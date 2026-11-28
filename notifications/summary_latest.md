@@ -1,37 +1,80 @@
-## [2026-11-28 23:20] Resumo do Ciclo
-
+## [2026-11-28 23:23] Resumo do Ciclo
 
 ### Crítico / Ação Necessária
-- Suporte AngolanVPN pendente: dúvida sobre nó de saída e falta de saldo; resposta humana necessária.
-- Catering: questão sobre conta/pagamento em aberto; responder ao pedido e acompanhar envio.
-- Full Cycle Black November Vitalícia: prazo segunda-feira às 23h59; decisão de matrícula pendente.
-- Africell: renovação automática de 2000 Kz em 2026-12-05 15:58; confirmar se desativar.
-- Auditoria Interna: reação sobre não conformidade no canal de denúncia; verificar follow-up.
+- 00:25 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO (3 mensagens) — ~ Laura Macedo: Quem pode proporcionar um show para a sra? _(atualização)_
+- 00:29 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO (3 mensagens) — ~ Laura Macedo: Quem pode proporcionar um show para a sra? _(atualização)_
+- 01:58 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO (3 mensagens) — ~ Laura Macedo: Quem pode proporcionar um show para a sra? _(atualização)_
+- 13:32 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO (5 mensagens) — ~ Grupo Fecom: Link do vídeo YouTube _(atualização)_
+- 13:58 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO (5 mensagens) — ~ Grupo Fecom: Link do vídeo YouTube _(atualização)_
+- 16:11 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO (6 mensagens) — J-MC aka Congo Records Congo Records: 🎥 Estaremos com #Inês_Santana_de_Sousa ⏎ Neste Domingo a partir das 16H ⏰ ⏎ Siga-nos em todas as redes sociais para acompanhar… _(atualização)_
+- 16:13 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO (6 mensagens) — J-MC aka Congo Records Congo Records: 🎥 Estaremos com #Inês_Santana_de_Sousa ⏎ Neste Domingo a partir das 16H ⏰ ⏎ Siga-nos em todas as redes sociais para acompanhar… _(atualização)_
+- 22:19 [SimpleX] hackliberty.org — This is not "malware" this is user error, if you are letting agents run executables without whitelist you are retarded _(atualização)_
+- 22:50 [SimpleX] hackliberty.org — This is not "malware" this is user error, if you are letting agents run executables without whitelist you are retarded _(atualização)_
+- 22:50 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO (5 mensagens) — J-MC aka Congo Records Congo Records: 🎥 Estaremos com #Inês_Santana_de_Sousa ⏎ Neste Domingo a partir das 16H ⏰ ⏎ Siga-nos em todas as redes sociais para acompanhar… _(atualização)_
+- 22:56 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO (5 mensagens) — J-MC aka Congo Records Congo Records: 🎥 Estaremos com #Inês_Santana_de_Sousa ⏎ Neste Domingo a partir das 16H ⏰ ⏎ Siga-nos em todas as redes sociais para acompanhar… _(atualização)_
 
 ### Movimentos Financeiros & Pagamentos
-- 15:00 Africell Afrinet 5GB 7d: renovação automática em 2026-12-05 15:58; 2000 Kz a deduzir do saldo; pendente; repetido em 15:14.
-- 15:00 Multicaixa Pagamento de Serviço: 2.000,00 Kz; efetuado com sucesso; origem/destino não especificados; repetido em 15:14.
-- 23:14 Resumo financeiro: sem outras linhas [FINANCEIRO]; alertas de saldo/pacote não marcados como financeiros tratados no restante.
+- 15:00 [Mensagens] africell — Subscreveste ao Afrinet 5GB (7d) será renovado automaticamente em 2026-12-05 às 15:58. 2000kz será deduzido do teu saldo. Marca *123*2*2# para desativar a renovação automática. _(atualização)_
+- 15:00 [Multicaixa] Pagamento de Serviço — Com valor de 2.000,00 (Kz) efetuado com sucesso
+- 15:14 [Mensagens] africell — Subscreveste ao Afrinet 5GB (7d) será renovado automaticamente em 2026-12-05 às 15:58. 2000kz será deduzido do teu saldo. Marca *123*2*2# para desativar a renovação automática. _(atualização)_
+- 15:14 [Multicaixa] Pagamento de Serviço — Com valor de 2.000,00 (Kz) efetuado com sucesso _(atualização)_
 
 ### Operacional & Negócio
-- AngolanVPN: propostas L3 de interligação privada ponto-a-ponto em Angola; segmentos petróleo/gás e comércio/retalho.
-- Agenda: PetroFest 2026 às 09:00 em Luanda.
-- GDG Luanda: DevFest 2026 divulgado.
-- Outlook: adição ao grupo Gestão de Almoços.
-- WhatsApp Business: proposta de venda T3 por 14 milhões Kz, negociável.
-- SimpleX hackliberty.org: discussão de segurança sobre modelos GGUF maliciosos e whitelisting; sem ação confirmada.
-- Suporte AngolanVPN: fio de resposta em aberto; sem ação registada no log.
+- 00:29 [Gmail] Leonardo Nunes Zeferino — Re: Suporte AngolanVPN ⏎ Não entendi. ⏎ A quinta, 26/11/2026, 04:59, SPACEALL TECHNOLOGIES <contact@spaceall.net> escreveu: ⏎ > ⏎ > Escolha um nó de saída e já estará funcionando. ⏎ > ⏎ > ⏎ > ⏎… _(atualização)_
+- 00:29 [Gmail] Moisés LC Moreno — [Solici…] LC Moreno - moreno ⏎ SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL ⏎ Nome do Responsável: moreno ⏎ Empresa: LC Moreno ⏎ E-mail Corporativo: moiseslcmoreno11@gmail.com ⏎ Telefone… _(atualização)_
+- 00:29 [Gmail] WhatsApp for Business — Get ready for your busiest season and reclaim ROI ⏎ A new enterprise report, peak-season tips and what success looks like on WhatsApp ⏎ A new enterprise report, peak-season tips and what success… _(atualização)_
+- 00:29 [Gmail] Felícia Armindo — Suporte AngolanVPN ⏎ Não tenho saldo como posso utilizar lo _(atualização)_
+- 00:29 [Gmail] Skilling Hub Events — Discover what's new in the Microsoft Partner Skilling Hub ⏎ Build what’s next. ⏎ Become a Frontier Firm with Microsoft Partner Skilling. ⏎ Discover what's new in the Microsoft Partner Skilling Hub… _(atualização)_
+- 01:58 [Gmail] Leonardo Nunes Zeferino — Re: Suporte AngolanVPN ⏎ Não entendi. ⏎ A quinta, 26/11/2026, 04:59, SPACEALL TECHNOLOGIES <contact@spaceall.net> escreveu: ⏎ > ⏎ > Escolha um nó de saída e já estará funcionando. ⏎ > ⏎ > ⏎ > ⏎… _(atualização)_
+- 01:58 [Gmail] Moisés LC Moreno — [Solici…] LC Moreno - moreno ⏎ SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL ⏎ Nome do Responsável: moreno ⏎ Empresa: LC Moreno ⏎ E-mail Corporativo: moiseslcmoreno11@gmail.com ⏎ Telefone… _(atualização)_
+- 01:58 [Gmail] WhatsApp for Business — Get ready for your busiest season and reclaim ROI ⏎ A new enterprise report, peak-season tips and what success looks like on WhatsApp ⏎ A new enterprise report, peak-season tips and what success… _(atualização)_
+- 01:58 [Gmail] Felícia Armindo — Suporte AngolanVPN ⏎ Não tenho saldo como posso utilizar lo _(atualização)_
+- 01:58 [Gmail] Skilling Hub Events — Discover what's new in the Microsoft Partner Skilling Hub ⏎ Build what’s next. ⏎ Become a Frontier Firm with Microsoft Partner Skilling. ⏎ Discover what's new in the Microsoft Partner Skilling Hub… _(atualização)_
+- 13:32 [Thunderbird] Memory Lolozhi — [Proposta L3] Sonangol - memory loloji ⏎ PROPOSTA DE INTERLIGAÇÃO PRIVADA L3 - SPACEALL Nome do Responsável: memory loloji Empresa: Sonangol E-mail Corporativo: memorylolozhi159@gmail.com Telefone / Wha… _(atualização)_
+- 13:32 [Thunderbird] Leonardo Nunes Zeferino — Re: Suporte AngolanVPN ⏎ Não entendi. _(atualização)_
+- 13:32 [Thunderbird] Memory Lolozhi — [Proposta L3] comércio indústrial - Memory loloji comercial lda ⏎ PROPOSTA DE INTERLIGAÇÃO PRIVADA L3 - SPACEALL Nome do Responsável: Memory loloji comercial lda Empresa: comércio indústrial E-mail Corp… _(atualização)_
+- 14:06 [WhatsApp Business] Underground Lusófono (250 mensagens) — Mencionou todas as pessoas: Marcial Hydrolicz: 📷 🎯✨ Confira: Artes impactantes!! ⏎ Na era da limitação criativa e da igualdade visual, construímos narrativas e criamos impactos p… _(atualização)_
+- 14:58 [WhatsApp Business] Underground Lusófono (250 mensagens) — Mencionou todas as pessoas: Marcial Hydrolicz: 📷 🎯✨ Confira: Artes impactantes!! ⏎ Na era da limitação criativa e da igualdade visual, construímos narrativas e criamos impactos p… _(atualização)_
+- 15:00 [Mensagens] Africell — Caro cliente, recebeu o valor de 5GB(7D) da Africell. Obrigado. _(atualização)_
+- 15:02 [WhatsApp Business] Underground Lusófono (250 mensagens) — Mencionou todas as pessoas: Marcial Hydrolicz: 📷 🎯✨ Confira: Artes impactantes!! ⏎ Na era da limitação criativa e da igualdade visual, construímos narrativas e criamos impactos p… _(atualização)_
+- 15:14 [Mensagens] Africell — Caro cliente, recebeu o valor de 5GB(7D) da Africell. Obrigado. _(atualização)_
+- 15:14 [WhatsApp Business] Underground Lusófono (250 mensagens) — Mencionou todas as pessoas: Marcial Hydrolicz: 📷 🎯✨ Confira: Artes impactantes!! ⏎ Na era da limitação criativa e da igualdade visual, construímos narrativas e criamos impactos p… _(atualização)_
+- 15:18 [WhatsApp Business] Underground Lusófono (250 mensagens) — Mencionou todas as pessoas: Marcial Hydrolicz: 📷 🎯✨ Confira: Artes impactantes!! ⏎ Na era da limitação criativa e da igualdade visual, construímos narrativas e criamos impactos p… _(atualização)_
+- 15:28 [Gmail] WhatsApp for Business — Get ready for your busiest season and reclaim ROI ⏎ A new enterprise report, peak-season tips and what success looks like on WhatsApp ⏎ A new enterprise report, peak-season tips and what success… _(atualização)_
+- 15:28 [Gmail] Skilling Hub Events — Discover what's new in the Microsoft Partner Skilling Hub ⏎ Build what’s next. ⏎ Become a Frontier Firm with Microsoft Partner Skilling. ⏎ Discover what's new in the Microsoft Partner Skilling Hub… _(atualização)_
+- 16:11 [Gmail] Skilling Hub Events — Discover what's new in the Microsoft Partner Skilling Hub ⏎ Build what’s next. ⏎ Become a Frontier Firm with Microsoft Partner Skilling. ⏎ Discover what's new in the Microsoft Partner Skilling Hub… _(atualização)_
+- 16:11 [Gmail] WhatsApp for Business — Get ready for your busiest season and reclaim ROI ⏎ A new enterprise report, peak-season tips and what success looks like on WhatsApp ⏎ A new enterprise report, peak-season tips and what success… _(atualização)_
+- 16:11 [WhatsApp Business] Underground Lusófono (251 mensagens) — Mencionou todas as pessoas: Marcial Hydrolicz: 📷 🎯✨ Confira: Artes impactantes!! ⏎ Na era da limitação criativa e da igualdade visual, construímos narrativas e criamos impactos p… _(atualização)_
+- 16:13 [WhatsApp Business] Underground Lusófono (252 mensagens) — Mencionou todas as pessoas: Marcial Hydrolicz: 📷 🎯✨ Confira: Artes impactantes!! ⏎ Na era da limitação criativa e da igualdade visual, construímos narrativas e criamos impactos p… _(atualização)_
+- 16:39 [Gmail] Moisés LC Moreno — [Solici…] LC Moreno - moreno ⏎ SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL ⏎ Nome do Responsável: moreno ⏎ Empresa: LC Moreno ⏎ E-mail Corporativo: moiseslcmoreno11@gmail.com ⏎ Telefone… _(atualização)_
+- 16:39 [Gmail] Skilling Hub Events — Discover what's new in the Microsoft Partner Skilling Hub ⏎ Build what’s next. ⏎ Become a Frontier Firm with Microsoft Partner Skilling. ⏎ Discover what's new in the Microsoft Partner Skilling Hub… _(atualização)_
+- 16:39 [Gmail] Leonardo Nunes Zeferino — Re: Suporte AngolanVPN ⏎ Não entendi. ⏎ A quinta, 26/11/2026, 04:59, SPACEALL TECHNOLOGIES <contact@spaceall.net> escreveu: ⏎ > ⏎ > Escolha um nó de saída e já estará funcionando. ⏎ > ⏎ > ⏎ > ⏎… _(atualização)_
+- 16:39 [Gmail] WhatsApp for Business — Get ready for your busiest season and reclaim ROI ⏎ A new enterprise report, peak-season tips and what success looks like on WhatsApp ⏎ A new enterprise report, peak-season tips and what success… _(atualização)_
+- 16:39 [Gmail] Felícia Armindo — Suporte AngolanVPN ⏎ Não tenho saldo como posso utilizar lo _(atualização)_
+- 22:15 [Gmail] WhatsApp for Business — Get ready for your busiest season and reclaim ROI ⏎ A new enterprise report, peak-season tips and what success looks like on WhatsApp ⏎ A new enterprise report, peak-season tips and what success… _(atualização)_
+- 22:15 [Gmail] 13 mensagens novas _(atualização)_
+- 22:15 [Gmail] Leonardo Nunes Zeferino — Re: Suporte AngolanVPN ⏎ Não entendi. ⏎ A quinta, 26/11/2026, 04:59, SPACEALL TECHNOLOGIES <contact@spaceall.net> escreveu: ⏎ > ⏎ > Escolha um nó de saída e já estará funcionando. ⏎ > ⏎ > ⏎ > ⏎… _(atualização)_
+- 22:15 [Gmail] Felícia Armindo — Suporte AngolanVPN ⏎ Não tenho saldo como posso utilizar lo _(atualização)_
+- 22:15 [Gmail] Moisés LC Moreno — [Solici…] LC Moreno - moreno ⏎ SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL ⏎ Nome do Responsável: moreno ⏎ Empresa: LC Moreno ⏎ E-mail Corporativo: moiseslcmoreno11@gmail.com ⏎ Telefone… _(atualização)_
+- 22:15 [Gmail] Skilling Hub Events — Discover what's new in the Microsoft Partner Skilling Hub ⏎ Build what’s next. ⏎ Become a Frontier Firm with Microsoft Partner Skilling. ⏎ Discover what's new in the Microsoft Partner Skilling Hub… _(atualização)_
+- 22:15 [Gmail] 11 mensagens novas _(atualização)_
+- 22:15 [Outlook] Gestão de Almoços — Você ingressou no grupo Gestão de Almoços ⏎ Trabalhe Perfeitamente em Conjunto Boas-vindas ao Grupo Gestão de Almoços Use o grupo para compartilhar mensagens e arquivos e coordenar os eventos de grup…
+- 22:15 [Outlook] Outlook — Resumo Diário de Reação - sábado, 28 de novembro de 2026 ⏎ Microsoft Outlook José Sandele reagiu à sua mensagem sexta 27/11/2026 15:35:00 RE: Auditoria Interna: Não conformidade Canal de Denúncia Feito para TC…
+- 22:19 [Gmail] WhatsApp for Business — Get ready for your busiest season and reclaim ROI ⏎ A new enterprise report, peak-season tips and what success looks like on WhatsApp ⏎ A new enterprise report, peak-season tips and what success… _(atualização)_
+- 22:19 [Gmail] Skilling Hub Events — Discover what's new in the Microsoft Partner Skilling Hub ⏎ Build what’s next. ⏎ Become a Frontier Firm with Microsoft Partner Skilling. ⏎ Discover what's new in the Microsoft Partner Skilling Hub… _(atualização)_
+- 22:50 [Gmail] WhatsApp for Business — Get ready for your busiest season and reclaim ROI ⏎ A new enterprise report, peak-season tips and what success looks like on WhatsApp ⏎ A new enterprise report, peak-season tips and what success… _(atualização)_
+- 22:50 [Gmail] Skilling Hub Events — Discover what's new in the Microsoft Partner Skilling Hub ⏎ Build what’s next. ⏎ Become a Frontier Firm with Microsoft Partner Skilling. ⏎ Discover what's new in the Microsoft Partner Skilling Hub… _(atualização)_
 
 ### Ruído / Informativo (Agrupado)
-- WhatsApp Business: 84 notificações no log; repetições, grupos, marketing e stickers; exemplo: atualizações repetidas em grupos.
-- Gmail: 61 notificações no log; newsletters, marketing e avisos automáticos; exemplo: Wi-Fi NOW e WhatsApp Business.
-- YouTube: 15 notificações no log; vídeos e canais variados; exemplo: atualizações de canais.
-- Messenger: 10 notificações no log; respostas a stories e contactos informais; exemplo: resposta com 💪👊.
-- Mensagens: 5 notificações no log; alertas de operadora; exemplo: pacote Afrinet e saldo baixo.
-- SimpleX: 4 notificações no log; conversa em hackliberty.org; exemplo: segurança e VPN.
-- Fotos: 3 notificações no log; memórias/selfies; exemplo: "Tudo pronto?".
-- Instagram: 2 notificações no log; curtidas em stories; exemplo: nova curtida.
-- Tempo: 2 notificações no log; Quilamba Quiaxi; exemplo: UV extremo e previsão amanhã.
-- Agenda: 1 notificação no log; evento já citado.
-- Telefone: 1 notificação no log; chamada não atendida.
-- Thunderbird: 1 notificação no log; newsletter Wi-Fi NOW repetida.
+- WhatsApp Business: 84 notificação(ões) — ex.: Hip Hop Interno Bruto (4 mensagens) — ~ mudjindjah: 🔗 Djizzoh_-_Esse Gajo Não Presta (Oficial Video Clip… (y…
+- Gmail: 61 notificação(ões) — ex.: WiFi NOW — Knowledge Brief: AI Ops for enterprise tracker | Everything you wanted to know about BLE - and wer…
+- YouTube: 15 notificação(ões) — ex.: Canonical Ubuntu — Bringing Delta to the web with GPUI | Ubuntu Summit 26.10
+- Messenger: 10 notificação(ões) — ex.: La Ganzza Nostra — La Ganzza respondeu à tua história: Podes até treinar bué garrafa também existo wy 😂 vamo…
+- Mensagens: 5 notificação(ões) — ex.: UNITEL — UNITEL: O saldo do seu cartao é inferior a 100 Kzs.
+- SimpleX: 4 notificação(ões) — ex.: hackliberty.org — Test
+- Fotos: 3 notificação(ões) — ex.: Tudo pronto?
+- Instagram: 2 notificação(ões) — ex.: pedrothiagogn — Curtiu seu story
+- Tempo: 2 notificação(ões) — ex.: Quilamba Quiaxi | Índice de UV — UV extremo. Limite a exposição solar sempre
+- Agenda: 1 notificação(ões) — ex.: PetroFest 2026: Inovação, Tecnologia e Networking — 09:00 ⏎ Luanda, Angola
+- Telefone: 1 notificação(ões) — ex.: Chamada não atendida — Mena Africell
+- Thunderbird: 1 notificação(ões) — ex.: Wi-Fi NOW — HAPPY THANKSGIVING, AMERICA! Wi-Fi 7 tracker update | Editorial: The next wireless frontier | Wee…
