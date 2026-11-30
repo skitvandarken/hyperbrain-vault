@@ -1,28 +1,28 @@
-## [2026-11-30 15:17] Resumo do Ciclo
+## [2026-11-30 15:23] Resumo do Ciclo
 
 ### Crítico / Ação Necessária
-- Fatura Host2Africa nº4213 vencida em 29/11/2026; AKZ 14.000,00; 1.º lembrete; pagar via referência Multicaixa ou escalar; decisão humana.
-- Africell Afrinet 5GB(7d): renovação automática em 2026-12-06 17:22; 2.000 Kz deduzidos do saldo; cancelar antes se indesejado; decisão humana.
-- SSI Plano de Prevenção Dez/2026: períodos 27/11–04/12 e 04/12–11/12 com fim 04/12 e 11/12; confirmar responsáveis/tarefas; decisão humana.
+- Host2Africa fatura nº4213 vencida em 29/11/2026; AKZ 14.000,00; 1.º lembrete; pagar via referência Multicaixa; decisão humana.
+- Africell Afrinet 5GB(7d) renova automaticamente em 2026-12-06 17:22; 2.000 Kz deduzidos do saldo; decidir cancelar antes.
+- SSI Plano de Prevenção Dez/2026: períodos 27/11–04/12 e 04/12–11/12; confirmar responsáveis/backups; texto truncado.
+- Full Cycle: oferta termina amanhã às 23h59; decidir inscrição em MBA com IA ou MBA Arquitetura Full Cycle.
 ### Movimentos Financeiros & Pagamentos
-- Host2Africa fatura nº4213: AKZ 14.000,00; origem Host2Africa; destino não especificado; gerada 30/10/2026; vencida 29/11/2026; por pagar; referência Multicaixa.
-- Africell Afrinet 5GB(7d): 2.000 Kz; origem saldo próprio; destino Africell; renovação automática 2026-12-06 17:22; dedução futura; cancelável.
-- Multicaixa Compra: montante e moeda não especificados; origem/destino não especificados; estado a confirmar no app; ver detalhe da compra.
-- Multicaixa Transferência Express: 34.200,00 Kz; efetuada com sucesso; origem/destino não especificados.
-- Multicaixa Pagamento de Serviço: 2.000,00 Kz; efetuado com sucesso; origem/destino não especificados.
-- Multicaixa Transferência Express: 13.900,00 Kz; efetuada com sucesso; origem/destino não especificados.
+- Host2Africa fatura nº4213: AKZ 14.000,00; emitida 30/10/2026; vencida 29/11/2026; por pagar; referência Multicaixa; origem Host2Africa; destino não indicado.
+- Africell Afrinet 5GB(7d): 2.000 Kz futuros; renovação automática 2026-12-06 17:22; dedução do saldo próprio; destino Africell; cancelável.
+- Multicaixa Compra: montante/moeda não indicados; origem/destino não indicados; estado não confirmado; detalhe na app.
+- Multicaixa Transferência Express: 34.200,00 Kz; efetuada com sucesso; origem/destino não indicados.
+- Multicaixa Pagamento de Serviço: 2.000,00 Kz; efetuado com sucesso; serviço/origem/destino não indicados.
+- Multicaixa Transferência Express: 13.900,00 Kz; efetuada com sucesso; origem/destino não indicados.
 ### Operacional & Negócio
-- Formação/comercial: Full Cycle — último dia amanhã às 23h59; MBA Engenharia de Software com IA e MBA Arquitetura Full Cycle; repetido nos grupos; inscrição = decisão.
-- Serviço móvel: Africell confirma recebimento de 5GB(7D); renovação Afrinet tratada em Crítico e Movimentos.
+- Africell (Mensagens): 5GB(7D) confirmado/recebido; renovação Afrinet tratada em Crítico e Financeiro.
 ### Ruído / Informativo (Agrupado)
-- Fotos 1: memória automática; ex "há 2 anos, a 29 de novembro".
-- Gmail 4: marketing e promoções; ex AliExpress ofertas + newsletter técnica.
+- Fotos 1: memória automática; ex. "há 2 anos".
+- Gmail 4: marketing/promoções; ex. "AliExpress ofertas".
 - Instagram 1: +2 novas curtidas no story.
-- LinkedIn 5: conexões, reações e publicações do setor; ex aviso de conexão.
-- Mensagens 1: pedido de satisfação TVCABO.
+- LinkedIn 5: conexões, reações e notícias; ex. certificação Tier III.
+- Mensagens 1: inquérito de satisfação TVCABO.
 - Messenger 1: mensagens não lidas.
 - Relógio 1: alarme perdido às 22:00.
-- SimpleX 1: discussão técnica sobre encriptação de VPS.
-- Thunderbird 1: notificação de suporte sem conteúdo adicional.
-- WhatsApp Business 10: menções em grupos, avisos repetidos, comprovativo catering; ex "@todos".
-- YouTube 5: lives e vídeos recomendados.
+- SimpleX 1: discussão sobre encriptação de VPS.
+- Thunderbird 1: suporte sem conteúdo adicional.
+- WhatsApp Business 10: grupos, menções e repetições; ex. "@todos".
+- YouTube 5: recomendações e live; ex. conteúdo técnico.
