@@ -1,43 +1,54 @@
 ## [2026-11-30 18:41] Resumo do Ciclo
 
 ### Crítico / Ação Necessária
-- Host2Africa: fatura 4213 vencida em 29/11/2026, AKZ14.000,00 pendente; pagar/verificar pagamento.
-- Africell: Afrinet 5GB (7d) renova em 2026-12-06 17:22, deduz 2.000 Kz; decidir manter ou desativar.
-- Angola Cables/DOC: manutenção SR20261126206764, CloudS2Africa-B2C; início 07/12/2026 23:59 UTC+1; preparar.
-- Google: alerta de segurança sem detalhes; verificar conta manualmente.
-- Mensagens: notificação sensível ocultada pelo coletor; verificar origem.
-- WhatsApp Business: mensagem não verificada sugerindo criar/entrar noutra conta; rever segurança.
-- WhatsApp Business: circular não verificada de evacuação médica urgente; verificar e acionar emergência se confirmado.
-- Full Cycle: prazo Black November hoje 2026-11-30 23h59; decidir inscrição.
+- 09:14 [Gmail] Host2Africa — Primeiro Lembrete de Factura Vencida | First Invoice Overdue Notice ⏎ Caro(a) SPACEALL COMERCIO E PREST DE SERVIÇOS (SPACEALL), ⏎ Este é um lembrete de que sua fatura nº. 4213 que foi gerada em 30/10/2026…
+- 16:58 [WhatsApp Business] UBUNTU SPOKEN - FALÁFRIKA (90 mensagens) — ~ António: CIRCULAR ⏎ EVACUAÇÃO MÉDICA DE URGÊNCIA ⏎ Ajude a fazer circular este pedido para salvarmos a vida do São Vicente. ⏎ É mesmo urgente. _(atualização)_
+- 17:00 [WhatsApp Business] UBUNTU SPOKEN - FALÁFRIKA (90 mensagens) — ~ António: CIRCULAR ⏎ EVACUAÇÃO MÉDICA DE URGÊNCIA ⏎ Ajude a fazer circular este pedido para salvarmos a vida do São Vicente. ⏎ É mesmo urgente. _(atualização)_
+
 ### Movimentos Financeiros & Pagamentos
-- 09:14 Gmail Host2Africa [FINANCEIRO]: AKZ14.000,00 AKZ; fatura 4213; vencida 29/11/2026; origem não indicada; destino Host2Africa; pendente; Referência Multicaixa.
-- 09:14 Mensagens Africell [FINANCEIRO]: 2.000 Kz; saldo→Africell; renovação automática Afrinet 5GB (7d); agendada 2026-12-06 17:22; agendado.
-- 09:14 Multicaixa Compra [FINANCEIRO]: montante não indicado; moeda não indicada; origem/destino não indicados; estado não indicado.
-- 09:14 Multicaixa Transferência Express [FINANCEIRO]: 34.200,00 Kz; origem/destino não indicados; efetuada com sucesso.
-- 09:14 Multicaixa Pagamento de Serviço [FINANCEIRO]: 2.000,00 Kz; origem/destino não indicados; efetuado com sucesso.
-- 09:14 Multicaixa Transferência Express [FINANCEIRO]: 13.900,00 Kz; origem/destino não indicados; efetuada com sucesso.
-- 16:58 Multicaixa Transferência Express [FINANCEIRO]: 65.000,00 Kz; origem/destino não indicados; efetuada com sucesso.
-- 16:58 Gmail Host2Africa pagamento: AKZ7.990,00 AKZ; fatura 1435; origem não indicada; destino Host2Africa; Pago; total pago AKZ7.990,00; remanescente 0.
+- 09:14 [Mensagens] africell — Subscreveste ao Afrinet 5GB (7d) será renovado automaticamente em 2026-12-06 às 17:22. 2000kz será deduzido do teu saldo. Marca *123*2*2# para desativar a renovação automática. _(atualização)_
+- 09:14 [Multicaixa] Compra — Veja aqui o detalhe da sua compra
+- 09:14 [Multicaixa] Transferência Express — Transferência de 34.200,00 (Kz) efetuada com sucesso
+- 09:14 [Multicaixa] Pagamento de Serviço — Com valor de 2.000,00 (Kz) efetuado com sucesso
+- 09:14 [Multicaixa] Transferência Express — Transferência de 13.900,00 (Kz) efetuada com sucesso
+- 16:58 [Multicaixa] Transferência Express — Transferência de 65.000,00 (Kz) efetuada com sucesso
+
 ### Operacional & Negócio
-- Angola Cables — Plano de Prevenção SSI dezembro 2026 (Outlook): turnos 27/11–04/12 e 04/12–11/12; responsável e backup definidos; contactos omitidos.
-- Angola Cables — REDES SOCIAIS | Aprovações (Teams): "Ok, entendido"; aprovação reconhecida.
-- Angola Cables marketing (WhatsApp Gabinete de Marketing - AC): partilha informativa Radar Economia & Mercado.
-- Catering (WhatsApp GL Services - Catering): comprovativo PDF assinado; "Visto"; "GL2"; comprovativo de pagamento de refeições 26 e 30/11/2026 sem montante; repetições.
-- Arrendamento Morro Bento (WhatsApp SÓ BUSINESS): espaço comercial 250.000 Kz + taxa serviço 4.000; comissão por parte do cliente.
-- Arrendamento Morro Bento (WhatsApp SÓ BUSINESS): T2 300.000 Kz incl. água/energia/segurança/internet; comissão por parte do cliente.
-- Arrendamento Morro Bento (WhatsApp SÓ BUSINESS): T3 novo 200.000 Kz + taxa serviço 3.000; 10 meses; sem estacionamento; comissão por parte do cliente.
-- Arrendamento Morro Bento (WhatsApp SÓ BUSINESS): T3 220.000 Kz negociável; pagamento semestral + taxa serviço 4.000; comissão por parte do cliente.
+- 09:14 [Gmail] Milesight IoT Team — 900+ Smart Radiator Thermostats for Smarter University Heating ⏎ Explore how Milesight WT10x and UG65 enable centralised heating management across a large university campus in Slovakia. ⏎ ͏ ͏ ͏ ͏ ͏…
+- 09:14 [LinkedIn] Dreça Manuel — Conecte-se com Dreça Manuel, com base na sua pesquisa recente.
+- 09:14 [LinkedIn] Porto de Luanda — O Porto de Luanda, através do seu pelouro de Estratégia, Segurança, Ambiente e Sustentabilidade, tem participado na articulação técnica e institucional do projecto da Plataforma Logística Integrada de…
+- 09:14 [LinkedIn] Virgílio Alves — Head of Sales da empresa Angola Cables e mais 1 pessoa reagiram a uma publicação: Mesmo na África do Sul, Cash is still King! Muito interessantes os dados deste inquérito realizado pelo Banco Central da…
+- 09:14 [LinkedIn] Raxio Data Centres — 1 comentários • Another major milestone for Raxio Angola! Raxio Angola has officially achieved Uptime Institute Tier III Certification of Constructed Facility for its AO1 data centre in Luanda. This…
+- 09:14 [LinkedIn] Augusto Baptista — Desenvolvedor web da empresa MARK SELLER ANGOLA e mais 51 pessoas reagiram a uma publicação: Arquitecto de Software ------------ Concluo mais uma formação em Arquitectura de Software, reforçando uma c…
+- 09:14 [Mensagens] TVCABO — Caro Cliente, ajude-nos a melhorar a sua experiencia com os servicos TVCABO https://apps.tvcabo.ao/survey/9222a5cc-6319-4a39-8ddb-63772faf48a6
+- 09:14 [Mensagens] Africell — Caro cliente, recebeu o valor de 5GB(7D) da Africell. Obrigado. _(atualização)_
+- 09:14 [Outlook] Edvaldo Gomes — SSI Plano de Prevenção | Dezembro - 2026 | Prevention plan of December - 2026 ⏎ Responsável Start Date End Date Contact Backup Edvaldo Gomes 27/11/2026 04/12/2026 +244933938514 Sebastião António 24493967…
+- 09:14 [Thunderbird] Leonardo Nunes Zeferino — Suporte AngolanVPN ⏎ Leonardo Nunes Zeferino @gmail.com _(atualização)_
+- 16:58 [Gmail] Google — Alerta de segurança
+- 16:58 [Gmail] DOC — SR20261126206764 || JANELA DE MANUTENÇÃO - ANGOLA CABLES || SERVIÇOS CLOUDS2AFRICA-B2C || INÍCIO 07/12/2026 11:59 PM UTC+1 ⏎ Atenciosamente / Best Regards ⏎ DOC ⏎ Centro Digital de Operações | Digital Operation Ce…
+- 16:58 [Gmail] Google — Partilhou alguns dados da Conta Google com a app platform.deepseek.com ⏎ Acompanhe os dados da sua Conta Google ⏎ fluxodigital2017@gmail.com ⏎ Recebeu este email porque usou a funcionalidade Iniciar sessão com…
+- 16:58 [Gmail] Google — Partilhou alguns dados da Conta Google com a app NVIDIA ⏎ Acompanhe os dados da sua Conta Google ⏎ fluxodigital2017@gmail.com ⏎ Recebeu este email porque usou a funcionalidade Iniciar sessão com a Google para i…
+- 16:58 [Gmail] AliExpress — Artigos tech que todo mundo quer: X4Q Pro 4GB 32GB X4 Pro DDR4 Amlogic S905X4 Smart TV Box... ⏎ Nada como novos equipamentos tecnológicos ⏎ . ⏎ -33% ⏎ 266.503,49 Kz ⏎ 178.583,44 Kz ⏎ . ⏎ . ⏎ Em alta ⏎ 222.1…
+- 16:58 [Gmail] Host2Africa — Confirmação de pagamento da factura | Invoice Payment Confirmation ⏎ Caro SPACEALL COMERCIO E PREST DE SERVIÇOS (SPACEALL), ⏎ Este é um recibo de pagamento da Factura 1435 enviada 09/11/2026 ⏎ Revendedor…
+- 16:58 [Gmail] NVIDIA Developer Relatio. — Welcome to the NVIDIA Developer Program ⏎ Tools and training to accelerate development ⏎ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏…
+- 16:58 [Gmail] noreply-cloud-accounts — Welcome to NVIDIA Cloud Account! ⏎ Welcome to NVIDIA Cloud Account! ⏎ Welcome to NVIDIA Cloud Account! ⏎ Hi Dear fluxodigital2017 , ⏎ You've taken the first step by creating your NVIDIA Cloud Ac…
+- 16:58 [LinkedIn] Eugene Kaspersky publicou — * The Tao of Computer Security Day * ⏎ Happy… International Computer Security Day! ⏎ As far as I know, nobody’s settled on any traditions for the occasion yet. But just think of the possibili…
+- 16:58 [LinkedIn] Filipe Miguel — Human Capital Technician da empresa Angola Cables e mais 143 pessoas reagiram a uma publicação: 👉🏿CRISTINA LOURENÇO AUFERE SALÁRIO MENSAL DE 181,6 MILHÕES DE KWANZAS NA BODIVA Cristina Lourenço, filha…
+- 16:58 [LinkedIn] Filipe Miguel — Você tem novas notificações de Filipe Miguel e Porto de Luanda. E mais 5 atualizações.
+- 16:58 [LinkedIn] Filipe Miguel publicou — Uma pequena contribuição para uma causa que é de todos nós. Sexta-feira, foi dia de limpeza na Praia da Nicha - Benfica, em Luanda. ⏎ Porque cuidar do ambiente começa com pequenos gestos. 🌱 ⏎ #…
+- 16:58 [Teams] REDES SOCIAIS | Aprovações — Rebeca Monteiro: Ok, entendido _(atualização)_
+- 17:50 [Gmail] Milesight IoT Team — 900+ Smart Radiator Thermostats for Smarter University Heating ⏎ Explore how Milesight WT10x and UG65 enable centralised heating management across a large university campus in Slovakia. ⏎ ͏ ͏ ͏ ͏ ͏… _(atualização)_
+- 18:10 [WhatsApp Business] #17 Imersão FullCycle (18 mensagens) — 📣 Mencionou o seu nome: ~ Equipe Full Cycle: 🔥 E se você aprendesse com especialistas do Google e da Microsoft? ⏎ No MBA em Engenharia de Software com IA, é assim: professores co… _(atualização)_
+
 ### Ruído / Informativo (Agrupado)
-- Gmail (11): promoções AliExpress/Milesight; avisos Google de partilha de dados; onboarding NVIDIA.
-- WhatsApp Business (9): menções @todos; grupos; mídia; ex. "256 bateria 80%".
-- YouTube (10): vídeos diversos; ex. podcast, tech, música.
-- LinkedIn (9): reações, notificações e posts públicos; ex. formação em arquitetura de software.
-- Mensagens (3): inquérito TVCABO; Africell 5GB 7D; promo Unitel 220 Kz/semana.
-- Fotos (2): memórias automáticas; ex. "há 2 anos a 29/11".
-- Instagram (4): curtidas, sugestões e stories.
-- Mapa da Corrida (2): incentivo a treino.
-- Relógio (2): alarme perdido 22:00; pedido para desligar alarme.
-- SimpleX (2): discussão técnica sobre encriptação VPS e race conditions.
-- Messenger (1): mensagens não lidas.
-- Thunderbird (1): notificação de suporte.
-- Tempo (1): amanhã Maianga; máx 29-31°C, mín 24-26°C.
+- WhatsApp Business: 33 notificação(ões) — ex.: Google Developer Group(GDG)- Luanda (4344 mensagens) — Mencionou todas as pessoas: ~ Adilson Fernandes: @todos
+- YouTube: 10 notificação(ões) — ex.: 🔴 Killah Priest — Killah Priest LIVE Podcraft
+- Gmail: 4 notificação(ões) — ex.: AliExpress — Brasileiros estão amando essa tecnologia ⏎ Oferta exclusiva para fãs de eletrônicos ⏎ Em Oferta…
+- Instagram: 4 notificação(ões) — ex.: 2+ novas curtidas — No seu story
+- Fotos: 2 notificação(ões) — ex.: 🎬 — Há 2 anos, a 29 de novembro
+- Relógio: 2 notificação(ões) — ex.: Alarme perdido — 22:00,Go to sleep
+- SimpleX: 2 notificação(ões) — ex.: hackliberty.org — Encrypting vps isn’t so safe no ? ⏎ Full disk encryption protects your data, but it has a l…
+- Mensagens: 2 notificação(ões) — ex.: Mena Unitel — Unitel: Liga Só para mim, 940079186. Aguardando!. ** (Pub) Idioma: Envia ACTIVAR para o 19538 p…
+- Mapa da Corrida: 2 notificação(ões) — ex.: Mapa da Corrida — Hora de arrasar no treino de hoje!
+- Messenger: 1 notificação(ões) — ex.: Messenger — Mensagens não lidas de La Ganzza Nostra e outras pessoas
+- Tempo: 1 notificação(ões) — ex.: Amanhã — Maianga | Nuvens matinais seguidas de sol da parte da tarde. Máx.: 29-31°C, mín.: 24-26°C.
