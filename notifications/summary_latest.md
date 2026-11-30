@@ -1,34 +1,30 @@
-## [2026-11-30 15:51] Resumo do Ciclo
-
+## [2026-11-30 15:57] Resumo do Ciclo
 
 ### Crítico / Ação Necessária
-- Host2Africa: fatura nº4213 vencida em 29/11, AKZ 14.000,00 por pagar; 1.º lembrete; pagar ou decidir ação.
-- Africell Afrinet 5GB(7d): renovação automática em 2026-12-06 17:22; 2.000 Kz do saldo; decidir cancelar antes do prazo.
-- Full Cycle Black November: último dia amanhã 23h59; decidir inscrição (MBA Eng. Software com IA ou MBA Arquitetura Full Cycle).
-- WhatsApp Business: aviso ambíguo sobre tentativas de entrar/criar outra conta; verificar acessos; sem invasão confirmada.
-
+- Host2Africa: fatura nº4213 vencida em 29/11; AKZ14.000,00 por pagar; 1.º lembrete; pagar ou decidir ação.
+- Africell: Afrinet 5GB(7d) renova em 2026-12-06 17:22; 2.000 Kz do saldo; decidir cancelar ou manter.
+- Full Cycle: Black November termina amanhã às 23h59; escolher MBA Eng. Software com IA ou MBA Arquitetura Full Cycle; decidir inscrição.
+- WhatsApp Business: mensagem ambígua sobre tentar entrar/criar outra conta; verificar acessos; invasão não confirmada.
+- Relógio: alarme perdido às 22:00; falha registada; sem ação de sistema confirmada.
 ### Movimentos Financeiros & Pagamentos
-- Host2Africa [Gmail]: fatura nº4213, emitida 30/10, vence 29/11, AKZ 14.000,00; por pagar; via referência Multicaixa; origem/destino não indicados.
-- Africell [Mensagens]: Afrinet 5GB(7d); renovação automática 2026-12-06 17:22; 2.000 Kz saldo próprio→Africell; agendada; cancelável.
-- Multicaixa Compra: montante/moeda não indicados; origem/destino não indicados; estado não confirmado; ver detalhe na app.
-- Multicaixa Transferência Express: 34.200,00 Kz; efetuada com sucesso; origem/destino não indicados.
-- Multicaixa Pagamento de Serviço: 2.000,00 Kz; efetuado com sucesso; serviço e origem/destino não indicados.
-- Multicaixa Transferência Express: 13.900,00 Kz; efetuada com sucesso; origem/destino não indicados.
-
+- Host2Africa [Gmail]: fatura nº4213, emitida 30/10, vence 29/11; AKZ14.000,00; 1.º lembrete; por pagar; ref. Multicaixa; origem/destino n/d.
+- Africell [Mensagens]: Afrinet 5GB(7d); renova 2026-12-06 17:22; 2.000 Kz saldo→Africell; agendada; cancelável.
+- Multicaixa Compra [Multicaixa]: montante/moeda e origem/destino n/d; estado não confirmado; ver detalhe.
+- Multicaixa Transferência Express [Multicaixa]: 34.200,00 Kz; efetuada; origem/destino n/d.
+- Multicaixa Pagamento de Serviço [Multicaixa]: 2.000,00 Kz; efetuado; serviço e origem/destino n/d.
+- Multicaixa Transferência Express [Multicaixa]: 13.900,00 Kz; efetuada; origem/destino n/d.
 ### Operacional & Negócio
-- SSI Plano de Prevenção (Outlook): escala dez/2026; turnos 27/11–04/12 e 04/12–11/12 com responsável e backup; contatos não replicados; texto truncado.
-- Africell (Mensagens): 5GB(7D) concedido; nenhum montante indicado.
-- WhatsApp Business (catering): comprovativo PDF assinado recebido; seguimentos 'Visto'/'GL2'; sem montante; atualizações repetidas.
-
+- SSI Plano de Prevenção dez/2026 (Outlook): turnos 27/11–04/12 e 04/12–11/12; responsável/backup; contatos truncados.
+- Africell (Mensagens): 5GB(7D) concedido; separado da renovação paga Afrinet.
+- Catering (WhatsApp Business): comprovativo PDF assinado recebido; seguimentos "Visto"/"GL2"; sem montante.
 ### Ruído / Informativo (Agrupado)
-- Fotos 1 — memória automática 'há 2 anos, 29/11'.
-- Gmail 4 — promoções AliExpress/Milesight; ex. newsletter tech.
-- Instagram 1 — +2 novas curtidas no story.
-- LinkedIn 5 — reações, conexões, publicações; ex. certificação Tier III.
-- Mensagens 1 — inquérito de satisfação TVCABO.
+- Fotos 1 — memória automática "há 2 anos".
+- Gmail 4 — promoções/newsletters; ex. tecnologia.
+- Instagram 1 — +2 curtidas no story.
+- LinkedIn 5 — reações/conexões/posts; ex. setorial.
+- Mensagens 1 — inquérito de satisfação.
 - Messenger 1 — mensagens não lidas.
-- Relógio 1 — alarme perdido 22:00 'Go to sleep'.
 - SimpleX 1 — discussão sobre encriptação de VPS.
 - Thunderbird 1 — suporte sem conteúdo adicional.
-- WhatsApp Business 5 — @todos em grupos, aviso político, bateria 80%; ex. '@todos'.
-- YouTube 5 — vídeos/lives sugeridos; ex. podcast/live.
+- WhatsApp Business 5 — @todos, aviso político, bateria 80%; ex. grupo.
+- YouTube 5 — vídeos/lives sugeridos; ex. podcast.
