@@ -1,9 +1,10 @@
-## [2026-11-30 18:41] Resumo do Ciclo
+## [2026-12-01 00:57] Resumo do Ciclo
 
 ### Crítico / Ação Necessária
 - 09:14 [Gmail] Host2Africa — Primeiro Lembrete de Factura Vencida | First Invoice Overdue Notice ⏎ Caro(a) SPACEALL COMERCIO E PREST DE SERVIÇOS (SPACEALL), ⏎ Este é um lembrete de que sua fatura nº. 4213 que foi gerada em 30/10/2026…
 - 16:58 [WhatsApp Business] UBUNTU SPOKEN - FALÁFRIKA (90 mensagens) — ~ António: CIRCULAR ⏎ EVACUAÇÃO MÉDICA DE URGÊNCIA ⏎ Ajude a fazer circular este pedido para salvarmos a vida do São Vicente. ⏎ É mesmo urgente. _(atualização)_
 - 17:00 [WhatsApp Business] UBUNTU SPOKEN - FALÁFRIKA (90 mensagens) — ~ António: CIRCULAR ⏎ EVACUAÇÃO MÉDICA DE URGÊNCIA ⏎ Ajude a fazer circular este pedido para salvarmos a vida do São Vicente. ⏎ É mesmo urgente. _(atualização)_
+- 19:47 [WhatsApp Business] UBUNTU SPOKEN - FALÁFRIKA (90 mensagens) — ~ António: CIRCULAR ⏎ EVACUAÇÃO MÉDICA DE URGÊNCIA ⏎ Ajude a fazer circular este pedido para salvarmos a vida do São Vicente. ⏎ É mesmo urgente. _(atualização)_
 
 ### Movimentos Financeiros & Pagamentos
 - 09:14 [Mensagens] africell — Subscreveste ao Afrinet 5GB (7d) será renovado automaticamente em 2026-12-06 às 17:22. 2000kz será deduzido do teu saldo. Marca *123*2*2# para desativar a renovação automática. _(atualização)_
@@ -39,16 +40,18 @@
 - 16:58 [Teams] REDES SOCIAIS | Aprovações — Rebeca Monteiro: Ok, entendido _(atualização)_
 - 17:50 [Gmail] Milesight IoT Team — 900+ Smart Radiator Thermostats for Smarter University Heating ⏎ Explore how Milesight WT10x and UG65 enable centralised heating management across a large university campus in Slovakia. ⏎ ͏ ͏ ͏ ͏ ͏… _(atualização)_
 - 18:10 [WhatsApp Business] #17 Imersão FullCycle (18 mensagens) — 📣 Mencionou o seu nome: ~ Equipe Full Cycle: 🔥 E se você aprendesse com especialistas do Google e da Microsoft? ⏎ No MBA em Engenharia de Software com IA, é assim: professores co… _(atualização)_
+- 19:47 [WhatsApp Business] #17 Imersão FullCycle (18 mensagens) — 📣 Mencionou o seu nome: ~ Equipe Full Cycle: 🔥 E se você aprendesse com especialistas do Google e da Microsoft? ⏎ No MBA em Engenharia de Software com IA, é assim: professores co… _(atualização)_
+- 19:51 [WhatsApp Business] Hip Hop Interno Bruto — Daniel Macedo: 🔗 Al Kapone: “O Rap salvou-me de vários caminhos per… | Nesta entrevista com o Underground Lusófono, Al Kapone revisita o início da sua caminhada, fala sobre a influência das ruas… _(atualização)_
 
 ### Ruído / Informativo (Agrupado)
-- WhatsApp Business: 33 notificação(ões) — ex.: Google Developer Group(GDG)- Luanda (4344 mensagens) — Mencionou todas as pessoas: ~ Adilson Fernandes: @todos
-- YouTube: 10 notificação(ões) — ex.: 🔴 Killah Priest — Killah Priest LIVE Podcraft
+- WhatsApp Business: 38 notificação(ões) — ex.: Google Developer Group(GDG)- Luanda (4344 mensagens) — Mencionou todas as pessoas: ~ Adilson Fernandes: @todos
+- YouTube: 12 notificação(ões) — ex.: 🔴 Killah Priest — Killah Priest LIVE Podcraft
+- Instagram: 5 notificação(ões) — ex.: 2+ novas curtidas — No seu story
 - Gmail: 4 notificação(ões) — ex.: AliExpress — Brasileiros estão amando essa tecnologia ⏎ Oferta exclusiva para fãs de eletrônicos ⏎ Em Oferta…
-- Instagram: 4 notificação(ões) — ex.: 2+ novas curtidas — No seu story
+- SimpleX: 3 notificação(ões) — ex.: hackliberty.org — Encrypting vps isn’t so safe no ? ⏎ Full disk encryption protects your data, but it has a l…
+- Mapa da Corrida: 3 notificação(ões) — ex.: Mapa da Corrida — Hora de arrasar no treino de hoje!
 - Fotos: 2 notificação(ões) — ex.: 🎬 — Há 2 anos, a 29 de novembro
+- Messenger: 2 notificação(ões) — ex.: Messenger — Mensagens não lidas de La Ganzza Nostra e outras pessoas
 - Relógio: 2 notificação(ões) — ex.: Alarme perdido — 22:00,Go to sleep
-- SimpleX: 2 notificação(ões) — ex.: hackliberty.org — Encrypting vps isn’t so safe no ? ⏎ Full disk encryption protects your data, but it has a l…
 - Mensagens: 2 notificação(ões) — ex.: Mena Unitel — Unitel: Liga Só para mim, 940079186. Aguardando!. ** (Pub) Idioma: Envia ACTIVAR para o 19538 p…
-- Mapa da Corrida: 2 notificação(ões) — ex.: Mapa da Corrida — Hora de arrasar no treino de hoje!
-- Messenger: 1 notificação(ões) — ex.: Messenger — Mensagens não lidas de La Ganzza Nostra e outras pessoas
 - Tempo: 1 notificação(ões) — ex.: Amanhã — Maianga | Nuvens matinais seguidas de sol da parte da tarde. Máx.: 29-31°C, mín.: 24-26°C.
