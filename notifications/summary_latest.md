@@ -1,28 +1,34 @@
-## [2026-12-01 14:43] Resumo do Ciclo
+## [2026-12-01 14:50] Resumo do Ciclo
+
 
 ### Crítico / Ação Necessária
-- Cloudflare: ação requerida para redefinir password comprometida; decisão humana; não expor/reutilizar credenciais.
-- Serviços do Google Play: risco de Gmail parar se limite de armazenamento; verificar espaço para proteger Gmail/Fotos/Drive.
-- Mensagens/Telefone: contacto às 10:05 + chamada não atendida às 10:38; decidir retorno; dados não repetidos.
-- AliExpress: Black Friday até 3 de dezembro; prazo marketing; sem ação obrigatória.
+- Cloudflare (Gmail): ação requerida redefinir password comprometida; decisão humana; não reutilizar credenciais.
+- Serviços do Google Play: Gmail pode parar se limite de armazenamento; verificar espaço Gmail/Fotos/Drive.
+- Mensagens/Telefone: tentativa de contacto e chamada não atendida; decidir retorno.
+- AliExpress (Gmail): Black Friday até 03/12; sem ação obrigatória.
+
 ### Movimentos Financeiros & Pagamentos
-- Multicaixa 10:38 pagamento de serviço: 1.000,00 Kz; sucesso; origem/destino não especificada.
-- Multicaixa 11:58 transferência entre cartões: 4.000,00 Kz; sucesso; origem/destino sem identificadores.
-- Multicaixa 14:36 atualização transferência entre cartões: 4.000,00 Kz; sucesso; origem/destino sem identificadores.
-- WhatsApp [FINANCEIRO] 10:38: T1 Sagrada Família; 200 mil/ano (moeda não especificada); visita 5.000 Kz; cliente paga serviços; proposta; origem/destino não especificada.
-- WhatsApp [FINANCEIRO] 14:36: T2 duplex Talatona; renda 180.000 Kz + extras; comissão cliente; serviço 4.000 Kz; entrada imediata; proposta; origem/destino não especificada.
+- 10:38 Multicaixa [FINANCEIRO]: pagamento de serviço 1.000,00 Kz; sucesso; origem/destino não espec.
+- 10:38 WhatsApp Business [FINANCEIRO]: T1; renda 200 fixo mil/ano (moeda não espec.) + visita 5.000 Kz + serviços cliente; proposta; origem/destino não espec.
+- 11:58 Multicaixa [FINANCEIRO]: transferência entre cartões 4.000,00 Kz; sucesso; origem/destino não espec.
+- 14:36 Multicaixa [FINANCEIRO]: atualização transferência entre cartões 4.000,00 Kz; sucesso; origem/destino não espec.
+- 14:36 WhatsApp Business [FINANCEIRO]: T2 duplex Talatona; renda 180.000 Kz + extras + serviço 4.000 Kz; comissão cliente; proposta; origem/destino não espec.
+
 ### Operacional & Negócio
 - SME: pedido concluído; passaporte levantado; confirmado em Mensagens e Outlook.
-- Teams: reunião semanal de marketing cancelada para 02/12 10:00-11:00; organizador ajustará no Outlook.
-- Catering/WhatsApp Business: Power Apps partilhado; não enviar mensagem à cozinha no final do form; não enviar mensagem final gerada; instrução repetida.
+- Reuniões: cancelamento Weekly Meeting | MKT & TelCables Nigeria 2026-12-02 10:00-11:00; organizador ajustará no Outlook.
+- Reuniões: cancelamento Weekly Meeting | MKT & TelCables South Africa 2027-02-04 10:00-11:00; confirmado em Outlook e Teams.
+- Catering: Power Apps para registo; não enviar mensagem à cozinha no final do form nem a mensagem final gerada; repetido.
+- Arrendamento: propostas T1 Sagrada Família e T2 duplex Talatona agrupadas em Movimentos Financeiros.
+
 ### Ruído / Informativo (Agrupado)
-- Fotos (5): ex. fotos de 2026 e Luanda.
-- Gmail (7): ex. marketing repetido; Milesight.
-- LinkedIn (2): ex. convite Zip; reação cibersegurança.
+- WhatsApp Business (23): ex. stickers, vídeos/fotos, links, grupos internos, marketing.
+- YouTube (9): ex. notícias, IA, culinária, conteúdos diversos.
+- Gmail (7): ex. AliExpress/Milesight marketing repetido.
+- Fotos (5): ex. nova animação/flagrante.
+- LinkedIn (2): ex. convite Zip/reação cibersegurança.
 - Mensagens (1): ex. aviso público PNA contra conduzir sob efeito de álcool.
 - SimpleX (1): ex. "Only if open loses".
 - Teams (1): ex. pedido informal de apoio para pneu.
 - Thunderbird (1): ex. marketing Milesight repetido.
-- WhatsApp Business (18): ex. stickers, vídeos, fotos, links, conversas internas e marketing.
-- YouTube (9): ex. culinária, notícias, tecnologia/IA.
 - Relógio (1): ex. pedido para desligar alarme.
