@@ -1,28 +1,28 @@
-## [2026-12-01 14:37] Resumo do Ciclo
-
+## [2026-12-01 14:43] Resumo do Ciclo
 
 ### Crítico / Ação Necessária
-- Cloudflare: pedido urgente para redefinir password comprometida; exige ação humana; não expor credenciais.
-- Serviços do Google Play: limite de armazenamento pode deixar Gmail sem funcionar e afetar Google Fotos/Drive; verificar espaço.
-- Mensagens/Telefone: tentativa de contacto às 10:05 + chamada não atendida às 10:38; decidir retorno; dados não repetidos.
-
+- Cloudflare: ação requerida para redefinir password comprometida; decisão humana; não expor/reutilizar credenciais.
+- Serviços do Google Play: risco de Gmail parar se limite de armazenamento; verificar espaço para proteger Gmail/Fotos/Drive.
+- Mensagens/Telefone: contacto às 10:05 + chamada não atendida às 10:38; decidir retorno; dados não repetidos.
+- AliExpress: Black Friday até 3 de dezembro; prazo marketing; sem ação obrigatória.
 ### Movimentos Financeiros & Pagamentos
-- Multicaixa 10:38: 1.000,00 Kz; pagamento de serviço; efetuado com sucesso; origem/destino não especificada.
-- Multicaixa 11:58: 4.000,00 Kz; transferência entre cartões; efetuada com sucesso; origem/destino sem identificadores.
-- WhatsApp Business [FINANCEIRO] 10:38: proposta T1 em Sagrada Família; 200 fixo mil pagamento anual (moeda não especificada) + 5.000 Kz taxa de visita; proposta não pagamento; cozinha após pagamento; cliente paga serviços; origem/destino de pagamento não especificada.
-
+- Multicaixa 10:38 pagamento de serviço: 1.000,00 Kz; sucesso; origem/destino não especificada.
+- Multicaixa 11:58 transferência entre cartões: 4.000,00 Kz; sucesso; origem/destino sem identificadores.
+- Multicaixa 14:36 atualização transferência entre cartões: 4.000,00 Kz; sucesso; origem/destino sem identificadores.
+- WhatsApp [FINANCEIRO] 10:38: T1 Sagrada Família; 200 mil/ano (moeda não especificada); visita 5.000 Kz; cliente paga serviços; proposta; origem/destino não especificada.
+- WhatsApp [FINANCEIRO] 14:36: T2 duplex Talatona; renda 180.000 Kz + extras; comissão cliente; serviço 4.000 Kz; entrada imediata; proposta; origem/destino não especificada.
 ### Operacional & Negócio
-- SME Serviço de Migração e Estrangeiros: pedido concluído; passaporte levantado; confirmado em Mensagens e Outlook; identificadores não repetidos.
-- Catering/WhatsApp Business: Power Apps partilhado; não enviar mensagem à cozinha no final do form; não enviar mensagem final gerada; instruções repetidas.
-
+- SME: pedido concluído; passaporte levantado; confirmado em Mensagens e Outlook.
+- Teams: reunião semanal de marketing cancelada para 02/12 10:00-11:00; organizador ajustará no Outlook.
+- Catering/WhatsApp Business: Power Apps partilhado; não enviar mensagem à cozinha no final do form; não enviar mensagem final gerada; instrução repetida.
 ### Ruído / Informativo (Agrupado)
-- Fotos (4): ex. fotos de 2026 e fotos de Luanda.
-- Gmail (7): ex. marketing repetido; sem ação operacional.
-- LinkedIn (1): ex. reações a publicação sobre cibersegurança.
-- Mensagens (1): ex. aviso público contra conduzir sob efeito de álcool.
-- SimpleX (1): ex. atualização curta no canal.
-- Teams (1): ex. pedido informal de apoio.
-- Thunderbird (1): ex. atualização repetida de marketing.
-- WhatsApp Business (13): ex. marketing, stickers, vídeos, links e conversas internas.
-- YouTube (6): ex. vídeos de culinária, notícias, tecnologia e IA.
+- Fotos (5): ex. fotos de 2026 e Luanda.
+- Gmail (7): ex. marketing repetido; Milesight.
+- LinkedIn (2): ex. convite Zip; reação cibersegurança.
+- Mensagens (1): ex. aviso público PNA contra conduzir sob efeito de álcool.
+- SimpleX (1): ex. "Only if open loses".
+- Teams (1): ex. pedido informal de apoio para pneu.
+- Thunderbird (1): ex. marketing Milesight repetido.
+- WhatsApp Business (18): ex. stickers, vídeos, fotos, links, conversas internas e marketing.
+- YouTube (9): ex. culinária, notícias, tecnologia/IA.
 - Relógio (1): ex. pedido para desligar alarme.
