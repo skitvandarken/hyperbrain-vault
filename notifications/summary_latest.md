@@ -1,4 +1,4 @@
-## [2026-12-01 18:37] Resumo do Ciclo
+## [2026-12-01 19:44] Resumo do Ciclo
 
 ### Crítico / Ação Necessária
 - 10:38 [Gmail] Cloudflare — [Action required] Reset a compromised password
@@ -56,18 +56,26 @@
 - 18:00 [Thunderbird] Microsoft AI Cloud Partner Program — Microsoft Ignite 2026 partner recap ⏎ Explore key announcements and next steps by partner type. Está a ter problemas com a visualização deste e-mail? | Ver como uma página Web <[[...…
 - 18:00 [Thunderbird] Milesight IoT Team — 900+ Smart Radiator Thermostats for Smarter University Heating ⏎ See how a leading fitness facility operator in Paraguay transformed indoor comfort and air quality management with smarter HVAC and I… _(atualização)_
 - 18:00 [Thunderbird] Carlos Francisco dos Santos Chris — Suporte AngolanVPN ⏎ Como conectar _(atualização)_
+- 19:33 [Gmail] Google Play — [Important notice] New PTC selections available on January 1, 2027 ⏎ Be aware of new PTCs ⏎ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏…
+- 19:33 [Thunderbird] Microsoft AI Cloud Partner Program — Microsoft Ignite 2026 partner recap ⏎ Explore key announcements and next steps by partner type. Está a ter problemas com a visualização deste e-mail? | Ver como uma página Web <[[...… _(atualização)_
+- 19:33 [Thunderbird] Milesight IoT Team — 900+ Smart Radiator Thermostats for Smarter University Heating ⏎ See how a leading fitness facility operator in Paraguay transformed indoor comfort and air quality management with smarter HVAC and I… _(atualização)_
+- 19:33 [Thunderbird] Memory Lolozhi — [Proposta L3] comércio indústrial - Memory loloji comercial lda ⏎ PROPOSTA DE INTERLIGAÇÃO PRIVADA L3 - SPACEALL Nome do Responsável: Memory loloji comercial lda Empresa: comércio indústrial E-mail Corp… _(atualização)_
+- 19:33 [Thunderbird] Carlos Francisco dos Santos Chris — Suporte AngolanVPN ⏎ Como conectar _(atualização)_
+- 19:33 [Thunderbird] Leonardo Nunes Zeferino — Re: Suporte AngolanVPN ⏎ Não entendi. _(atualização)_
+- 19:33 [WhatsApp Business] Google Developer Group(GDG)- Luanda (4565 mensagens) — Cliente DevCamp24: Colono voltou 🙆 _(atualização)_
+- 19:35 [WhatsApp Business] Google Developer Group(GDG)- Luanda (4565 mensagens) — Cliente DevCamp24: Colono voltou 🙆 _(atualização)_
 
 ### Ruído / Informativo (Agrupado)
-- WhatsApp Business: 41 notificação(ões) — ex.: GL Services - Catering (212 mensagens) — ~ Dorcas Maria Lombo: 💟 Enviou um sticker
-- YouTube: 14 notificação(ões) — ex.: A Studio Digital — Cooking Tutorial : 02 (Portal To Hell) - Lincoln Swing Street | A Studio Digital
+- WhatsApp Business: 53 notificação(ões) — ex.: GL Services - Catering (212 mensagens) — ~ Dorcas Maria Lombo: 💟 Enviou um sticker
+- YouTube: 17 notificação(ões) — ex.: A Studio Digital — Cooking Tutorial : 02 (Portal To Hell) - Lincoln Swing Street | A Studio Digital
 - Gmail: 6 notificação(ões) — ex.: AliExpress — A Black Friday está quase acabando ⏎ Comece por algo que você vai amar ⏎ A temporada da Black Fr…
 - Fotos: 5 notificação(ões) — ex.: 📸 — Belas fotos de 2026
+- Thunderbird: 4 notificação(ões) — ex.: Milesight IoT Marketing — Webinar Invitation: Discover Smarter Retail Intelligence ⏎ View in your browser ...…
 - Mensagens: 3 notificação(ões) — ex.: Wilson Intermediário Intermediário — O numero +244922143872 tentou contactar-lhe 01.12.2026 ,10:05.
-- Mapa da Corrida: 2 notificação(ões) — ex.: Mapa da Corrida — Hora de arrasar no treino de hoje!
-- Thunderbird: 2 notificação(ões) — ex.: Milesight IoT Marketing — Webinar Invitation: Discover Smarter Retail Intelligence ⏎ View in your browser ...…
+- Mapa da Corrida: 3 notificação(ões) — ex.: Mapa da Corrida — Hora de arrasar no treino de hoje!
+- SimpleX: 2 notificação(ões) — ex.: hackliberty.org — Only if open loses
+- Captura Samsung: 2 notificação(ões) — ex.: Captura de ecrã guardada — Toque aqui para ver a sua captura de ecrã.
 - Serviços do Google Play: 1 notificação(ões) — ex.: O Gmail vai deixar de funcionar em breve — Quando atinge o limite de armazenamento da sua conta, o Gmail, o G…
-- SimpleX: 1 notificação(ões) — ex.: hackliberty.org — Only if open loses
 - Telefone: 1 notificação(ões) — ex.: Chamada não atendida — Wilson Intermediário Intermediário
 - Relógio: 1 notificação(ões) — ex.: Desligar o seu alarme previsto?
 - Tempo: 1 notificação(ões) — ex.: Amanhã — Maianga | Nuvens matinais seguidas de sol da parte da tarde. Máx.: 30-32°C, mín.: 25-27°C.
-- Captura Samsung: 1 notificação(ões) — ex.: Captura de ecrã guardada — Toque aqui para ver a sua captura de ecrã.
