@@ -1,23 +1,27 @@
-## [2026-12-01 11:03] Resumo do Ciclo
+## [2026-12-01 11:08] Resumo do Ciclo
+
 
 ### Crítico / Ação Necessária
-- Cloudflare: ação exigida para repor palavra-passe comprometida; decisão humana de segurança; não repetir credenciais.
-- Serviços do Google Play: Gmail pode deixar de funcionar ao atingir limite; Gmail, Fotos e Drive afetados; verificar espaço.
-- AliExpress Black Friday: prazo até 3 de dez; cupons para primeiro pedido; marketing.
+- Cloudflare: ação exigida para repor palavra-passe comprometida; revisão humana de segurança.
+- Serviços do Google Play: Gmail pode deixar de funcionar ao atingir limite; Gmail, Google Fotos e Drive afetados; verificar espaço.
+- Contacto pendente: chamada não atendida + SMS de tentativa de contacto às 10:05; callback humano.
+- AliExpress: prazo promocional até 3 dez para cupons/ofertas; avaliar decisão de compra.
+
 ### Movimentos Financeiros & Pagamentos
-- Multicaixa [FINANCEIRO]: pagamento de serviço 1.000,00 Kz efetuado com sucesso; origem/destino não indicados.
-- WhatsApp Business [FINANCEIRO]: proposta não confirmada de arrendamento T1 Sagrada Família; 200 mil fixo/ano (moeda não espec.) + 5.000 Kz taxa visita; origem grupo; cliente paga serviços; cozinha após pagamento.
+- Multicaixa [FINANCEIRO] 10:38: pagamento de serviço 1.000,00 Kz efetuado com sucesso; origem/destino não indicados; moeda Kz.
+- WhatsApp Business [FINANCEIRO] 10:38: proposta T1; 200 mil fixo/ano + taxa 5.000 Kz; moeda renda não indicada; sem pagamento confirmado; origem grupo, destino não indicado.
+
 ### Operacional & Negócio
-- SME: pedido de passaporte concluído; levantado; aviso duplicado em Mensagens + Outlook; SME Serviço de Migração e Estrangeiros.
-- Contacto pendente: chamada não atendida + SMS a tentar contacto às 10:05; callback humano pendente; contacto omitido.
-- Teams AC Angola: pedido informal de ajuda para tirar pneu; responder.
-- WhatsApp Business: link Power Apps partilhado; instrução não enviar mensagem à cozinha no final do form; grupo de trabalho.
+- SME: pedido concluído e passaporte levantado; aviso duplicado em Mensagens e Outlook; serviço de migração e estrangeiros.
+- Teams: pedido informal de ajuda para tirar pneu; resposta humana no grupo.
+- WhatsApp Business: grupo partilha Power Apps; instrução não enviar mensagem à cozinha no final do form; contagem 212→216; link omitido.
+
 ### Ruído / Informativo (Agrupado)
 - Fotos (2): álbum pessoal; ex.: foto de Luanda.
-- Gmail (6): marketing; ex.: webinar/IoT de terceiros.
-- LinkedIn (1): reações a publicação sobre cibersegurança.
+- Gmail (6): marketing e IoT; ex.: webinar IoT.
+- LinkedIn (1): reação a publicação sobre cibersegurança.
 - Mensagens (1): aviso PNA contra beber e conduzir.
-- SimpleX (1): mensagem curta em grupo.
+- SimpleX (1): mensagem curta.
 - Thunderbird (1): marketing IoT repetido.
-- WhatsApp Business (7): stickers, links, vídeos, fotos e anúncios em grupos; ex.: sticker/link.
+- WhatsApp Business (6): anúncios, links, vídeo e foto em grupos; ex.: anúncio em grupo.
 - YouTube (4): vídeos; ex.: novo produto Cloud.
