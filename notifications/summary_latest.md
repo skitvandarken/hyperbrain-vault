@@ -1,23 +1,24 @@
-## [2026-12-01 14:24] Resumo do Ciclo
+## [2026-12-01 14:30] Resumo do Ciclo
 
 ### Crítico / Ação Necessária
-- Cloudflare: pedido de redefinir password por password comprometida; ação humana urgente, sem repetir credenciais.
-- Serviços do Google Play: Gmail pode deixar de funcionar por limite de armazenamento; afeta Gmail, Fotos e Drive; verificar espaço.
+- Cloudflare: pedido urgente para redefinir password comprometida; ação humana necessária, sem expor credenciais.
+- Serviços do Google Play: limite de armazenamento pode afetar Gmail, Fotos e Drive; verificar espaço antes de perda de acesso.
 ### Movimentos Financeiros & Pagamentos
-- Multicaixa: 1.000,00 Kz; pagamento de serviço; concluído com sucesso; origem/destino não especificada no log.
-- WhatsApp Business [FINANCEIRO]: proposta de arrendamento T1 em Sagrada Família; 200 fixo mil/ano + taxa visita 5.000 Kz; moeda parcial não especificada; proposta, não pagamento.
-- Multicaixa: 4.000,00 Kz; transferência entre cartões; concluída com sucesso; origem/destino sem identificadores.
+- Multicaixa: 1.000,00 Kz; pagamento de serviço; efetuado com sucesso; origem/destino não especificada.
+- Multicaixa: 4.000,00 Kz; transferência entre cartões; efetuada com sucesso; origem/destino sem identificadores.
+- WhatsApp Business [FINANCEIRO]: proposta T1 em Sagrada Família; 200 fixo mil/ano (moeda não especificada) + 5.000 Kz taxa; proposta, não pagamento; cozinha após pagamento.
 ### Operacional & Negócio
-- SME Serviço de Migração e Estrangeiros: pedido de passaporte concluído; passaporte levantado; confirmado em Mensagens e Outlook; IDs não repetidos.
+- SME Serviço de Migração e Estrangeiros: pedido concluído; passaporte levantado; confirmado em Mensagens e Outlook; identificadores não repetidos.
+- Catering/WhatsApp Business: Power Apps partilhado; não enviar mensagem à cozinha no final do form nem enviar mensagem final gerada.
 ### Ruído / Informativo (Agrupado)
-- Fotos: 4 notificação(ões); ex.: nova animação de foto a partir de burst recente.
-- Gmail: 7 notificação(ões); ex.: marketing repetido de AliExpress/Milesight, sem ação operacional.
-- LinkedIn: 1 notificação(ões); ex.: publicação sobre segurança cibernética com reações.
-- Mensagens: 2 notificação(ões); ex.: aviso PNA sobre condução segura.
-- SimpleX: 1 notificação(ões); ex.: atualização curta no canal.
-- Teams: 1 notificação(ões); ex.: pedido informal de ajuda no grupo.
-- Telefone: 1 notificação(ões); ex.: chamada não atendida.
-- Thunderbird: 1 notificação(ões); ex.: Milesight IoT repetido.
-- WhatsApp Business: 16 notificação(ões); ex.: mensagens internas de catering, marketing e stickers.
+- Fotos: 4 notificação(ões); ex.: fotos de Luanda e nova animação.
+- Gmail: 7 notificação(ões); ex.: marketing repetido, sem ação operacional.
+- LinkedIn: 1 notificação; ex.: reações a publicação sobre cibersegurança.
+- Mensagens: 2 notificação(ões); ex.: tentativa de contacto e aviso de condução segura.
+- SimpleX: 1 notificação; ex.: atualização curta no canal.
+- Teams: 1 notificação; ex.: pedido informal de apoio no grupo.
+- Telefone: 1 notificação; ex.: chamada não atendida.
+- Thunderbird: 1 notificação; ex.: atualização repetida de Milesight.
+- WhatsApp Business: 13 notificação(ões); ex.: conversas internas, marketing, stickers e vídeos.
 - YouTube: 6 notificação(ões); ex.: vídeos de culinária, tecnologia e notícias.
-- Relógio: 1 notificação(ões); ex.: pedido para desligar alarme.
+- Relógio: 1 notificação; ex.: pedido para desligar alarme.
