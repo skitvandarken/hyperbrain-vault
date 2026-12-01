@@ -1,36 +1,35 @@
-## [2026-12-01 23:11] Resumo do Ciclo
-
+## [2026-12-01 23:17] Resumo do Ciclo
 
 ### Crítico / Ação Necessária
-- Cloudflare: ação obrigatória redefinir password comprometida; executar reset e verificar acesso à conta.
-- Google/Google Play: limite de armazenamento pode parar Gmail; libertar espaço em Gmail, Drive e Fotos.
-- Latitude.sh: equipa ainda não verificada; bloqueia criar/gerir bare metal; concluir verificação.
-
+- Cloudflare (Gmail): ação obrigatória redefinir password comprometida e verificar acesso à conta.
+- Google/Serviços Google Play: limite de armazenamento pode suspender Gmail/Drive/Fotos; libertar espaço.
+- Latitude.sh (Outlook): equipa não verificada; bloqueia criar/gerir bare metal; concluir verificação (repetido 15:02/16:30).
+- AngolanVPN suporte: pedidos "Como conectar" e "Não entendi" sem resposta; responder ao remetente.
 ### Movimentos Financeiros & Pagamentos
-- 10:38 Multicaixa pagamento de serviço: 1.000,00 Kz; concluído; origem/destino não indicados.
-- 10:38 WhatsApp Business [FINANCEIRO]: anúncio T1; 200.000 pagamento anual + 5.000 Kz visita; moeda principal não explicitada; sem movimento.
-- 11:58 Multicaixa transferência entre cartões: 4.000,00 Kz; concluída; cartões redigidos; origem/destino não detalhados.
-- 14:36 Multicaixa atualização de transferência: 4.000,00 Kz; concluída; repete aviso das 11:58; origem/destino não indicados.
-- 17:08 Host2Africa (não [FINANCEIRO]): factura 1435 paga; 7.990,00 AKZ; remanescente 0; IVA 14% 0; Silver flux-host.com.
-
+- 10:38 Multicaixa pagamento de serviço 1.000,00 Kz concluído; origem/destino não indicados.
+- 11:58 Multicaixa transferência entre cartões 4.000,00 Kz concluída; origem/destino não detalhados.
+- 14:36 Multicaixa transferência entre cartões 4.000,00 Kz concluída; atualização repete aviso das 11:58.
+- 10:38 [FINANCEIRO] anúncio arrendamento T1: renda 200 mil anual; moeda não explicitada; 5.000 Kz taxa de visita; sem movimento.
+- 14:36 [FINANCEIRO] anúncio T2 duplex Talatona: renda 180.000 Kz + condomínio + caução; prestação 4.000 Kz; comissão por conta do cliente; sem movimento.
+- Host2Africa (não [FINANCEIRO]): factura 1435 paga 7.990,00 AKZ; total pago 7.990; remanescente 0; IVA 0; revendedor Silver flux-host.com.
 ### Operacional & Negócio
-- SME Serviço de Migração e Estrangeiros: pedido concluído; passaporte levantado; confirmado em Mensagens e Outlook.
-- AngolanVPN suporte: pedidos "Como conectar" e "Não entendi" aguardam resposta humana; remetente não nomeado.
-- AngolanVPN proposta L3: interligação privada Angola↔Angola; comércio/retalho; recebida via app enterprise; sem pagamento.
-- Cancelamentos: Weekly MKT & TelCables Nigeria/South Africa e Sprint Planning Marketing cancelados; sugerida revisão da agenda.
-- GL Services Catering: não enviar mensagem gerada no final; registar colegas; almoço servido; Power Apps partilhado.
-
+- SME Serviço de Migração e Estrangeiros: pedido de passaporte concluído; passaporte levantado; confirmado em Mensagens e Outlook.
+- AngolanVPN proposta L3: interligação privada Angola↔Angola; comércio & retalho; via AngolanVPN Enterprise App; sem pagamento.
+- Reuniões: cancelamentos repetidos Weekly MKT & TelCables Nigeria (dez. 02 10:00-11:00), Weekly MKT & TelCables South Africa (fev. 04 2027 10:00-11:00) e Marketing Sprint Planning (set. 17 2027 15:00-16:00); remetente diz ajustar agenda no Outlook; verificar calendário.
+- GL Services - Catering: instrução não enviar mensagem gerada no final; registar colegas; almoço servido; Power Apps partilhado.
+- Google Play (Gmail): novas seleções PTC disponíveis a partir de 1 jan 2027; rever.
 ### Ruído / Informativo (Agrupado)
-- WhatsApp Business: 82 restantes; ex.: catálogos de eletrónica/imóveis e stickers em grupos.
-- YouTube: 19 restantes; ex.: vídeo técnico e entretenimento.
-- Gmail: 6 restantes; ex.: newsletters comerciais.
-- Fotos: 5 restantes; ex.: registos e animação de fotos.
-- SimpleX: 5 restantes; ex.: discussão técnica em hackliberty.org.
-- Thunderbird: 4 restantes; ex.: newsletter Wi-Fi 7.
-- Mensagens: 3 restantes; ex.: aviso de chamada não atendida.
-- Mapa da Corrida: 3 restantes; ex.: lembrete de treino.
+- WhatsApp Business: 82 restantes; ex.: catálogos de eletrónica e anúncios de imóveis em grupos.
+- Gmail: 14 restantes; ex.: newsletters comerciais Milesight/AliExpress e avisos genéricos.
+- YouTube: 19 restantes; ex.: entretenimento e vídeos técnicos.
+- Thunderbird: 9 restantes; ex.: newsletters e avisos.
+- SimpleX: 5 restantes; ex.: discussão técnica hackliberty.org.
+- Fotos: 5 restantes; ex.: registos e animações.
+- Mapa da Corrida: 3 restantes; ex.: lembretes de treino.
+- Teams: 3 restantes; ex.: avisos de nova actividade e pedido informal de ajuda.
+- Mensagens: 2 restantes; ex.: aviso de chamada não atendida e mensagem PNA.
 - Relógio: 2 restantes; ex.: desligar alarme.
-- Captura Samsung: 2 restantes; ex.: captura guardada.
-- Serviços do Google Play: 1 restante; ex.: aviso de armazenamento.
+- Captura Samsung: 2 restantes; ex.: captura de ecrã guardada.
+- LinkedIn: 2 restantes; ex.: reação e convite.
 - Telefone: 1 restante; ex.: chamada não atendida.
-- Tempo: 1 restante; ex.: previsão para amanhã.
+- Tempo: 1 restante; ex.: previsão para amanhã em Maianga.
