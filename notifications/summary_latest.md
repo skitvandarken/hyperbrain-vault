@@ -1,20 +1,20 @@
-## [2026-12-01 11:08] Resumo do Ciclo
+## [2026-12-01 11:14] Resumo do Ciclo
 
 
 ### Crítico / Ação Necessária
 - Cloudflare: ação exigida para repor palavra-passe comprometida; revisão humana de segurança.
-- Serviços do Google Play: Gmail pode deixar de funcionar ao atingir limite; Gmail, Google Fotos e Drive afetados; verificar espaço.
-- Contacto pendente: chamada não atendida + SMS de tentativa de contacto às 10:05; callback humano.
-- AliExpress: prazo promocional até 3 dez para cupons/ofertas; avaliar decisão de compra.
+- Google Play: Gmail pode falhar ao atingir limite; Gmail, Fotos e Drive afetados; verificar espaço.
+- AliExpress: prazo 3 dez para cupons Black Friday; decisão humana de compra.
+- Contacto pendente: chamada não atendida + tentativa às 10:05; callback humano.
 
 ### Movimentos Financeiros & Pagamentos
-- Multicaixa [FINANCEIRO] 10:38: pagamento de serviço 1.000,00 Kz efetuado com sucesso; origem/destino não indicados; moeda Kz.
-- WhatsApp Business [FINANCEIRO] 10:38: proposta T1; 200 mil fixo/ano + taxa 5.000 Kz; moeda renda não indicada; sem pagamento confirmado; origem grupo, destino não indicado.
+- Multicaixa 10:38: Pagamento de Serviço 1.000,00 Kz efetuado; origem/destino não indicados.
+- WhatsApp Business 10:38: proposta T1; 200 mil fixo/ano + taxa 5.000 Kz; moeda renda não indicada; pagamento não confirmado; origem WA; destino não indicado.
 
 ### Operacional & Negócio
-- SME: pedido concluído e passaporte levantado; aviso duplicado em Mensagens e Outlook; serviço de migração e estrangeiros.
-- Teams: pedido informal de ajuda para tirar pneu; resposta humana no grupo.
-- WhatsApp Business: grupo partilha Power Apps; instrução não enviar mensagem à cozinha no final do form; contagem 212→216; link omitido.
+- SME: pedido concluído; passaporte levantado; aviso duplicado em Mensagens e Outlook.
+- Teams: pedido informal de ajuda para tirar pneu.
+- WhatsApp Business/catering: contagens 212→215→216; Power Apps partilhado; não enviar mensagem no WhatsApp da cozinha no final do form.
 
 ### Ruído / Informativo (Agrupado)
 - Fotos (2): álbum pessoal; ex.: foto de Luanda.
@@ -23,5 +23,5 @@
 - Mensagens (1): aviso PNA contra beber e conduzir.
 - SimpleX (1): mensagem curta.
 - Thunderbird (1): marketing IoT repetido.
-- WhatsApp Business (6): anúncios, links, vídeo e foto em grupos; ex.: anúncio em grupo.
+- WhatsApp Business (7): anúncios, stickers, vídeos/fotos e links; ex.: anúncio comercial.
 - YouTube (4): vídeos; ex.: novo produto Cloud.
