@@ -1,36 +1,39 @@
-## [2026-12-01 18:06] Resumo do Ciclo
-
+## [2026-12-01 18:13] Resumo do Ciclo
 
 ### Crítico / Ação Necessária
-- Cloudflare: ação necessária — repor palavra-passe comprometida; exige intervenção humana imediata (credenciais não repetidas).
-- Serviços do Google Play: risco de bloqueio — Gmail, Fotos e Drive param quando o limite de armazenamento é atingido; libertar espaço.
-- Latitude.sh: verificação da equipa pendente bloqueia a criação/gestão de servidores bare metal; concluir verificação.
+- Cloudflare/Gmail: pedido de ação humana para repor palavra-passe comprometida; credenciais não repetidas. (10:38)
+- Google Play: Gmail, Fotos e Drive podem parar ao atingir limite; risco de bloqueio; libertar espaço. (10:38)
+- Latitude.sh: equipa não verificada bloqueia servidores bare metal; concluir verificação. (15:02/16:30)
 
 ### Movimentos Financeiros & Pagamentos
-- 10:38 Multicaixa: Pagamento de Serviço 1.000,00 Kz; origem/destino não especificados; efetuado com sucesso.
-- 10:38 WhatsApp Business [FINANCEIRO]: proposta de arrendamento T1, 200.000 Kz/ano + taxa de visita 5.000 Kz; grupo SÓ BUSINESS; anúncio, sem pagamento concretizado.
-- 11:58 Multicaixa: Transferência entre cartões 4.000,00 Kz; origem/destino redigidos; efetuada com sucesso.
-- 14:36 Multicaixa: Transferência entre cartões 4.000,00 Kz; origem/destino redigidos; efetuada com sucesso (atualização; possível duplicação).
-- 14:36 WhatsApp Business [FINANCEIRO]: proposta de arrendamento T2 duplex, 180.000 Kz/ano + condomínio + caução + serviço 4.000 Kz; anúncio, sem pagamento concretizado.
-- 17:08 Gmail: pagamento de factura confirmado 7.990,00 AKZ (IVA 14% 0; sem restante); revendedor Silver; estado pago.
+- 10:38 Multicaixa [FINANCEIRO]: Pagamento de Serviço 1.000,00 Kz; efetuado; origem/destino não especificados.
+- 10:38 WhatsApp Business SÓ BUSINESS [FINANCEIRO]: arrendamento T1; 200.000/ano; moeda da renda não indicada; taxa 5.000 Kz; sem pagamento.
+- 11:58 Multicaixa [FINANCEIRO]: Transferência entre cartões 4.000,00 Kz; efetuada; origem/destino redigidos/não especificados.
+- 14:36 Multicaixa [FINANCEIRO] atualização: Transferência entre cartões 4.000,00 Kz; efetuada; marcada como atualização; conciliar antes de confirmar duplicação.
+- 14:36 WhatsApp Business SÓ BUSINESS [FINANCEIRO]: arrendamento T2 duplex; renda 180.000 Kz/ano; condomínio+caução; serviço 4.000 Kz; Kz; sem pagamento.
+- 14:38 WhatsApp Business SÓ BUSINESS [FINANCEIRO] atualização: foto; sem montante/moeda; sem pagamento.
+- 16:30 WhatsApp Business SÓ BUSINESS [FINANCEIRO]: oferta Cartier edição Love; 650 mil negociável; moeda não especificada; sem pagamento.
+- 16:56 WhatsApp Business SÓ BUSINESS [FINANCEIRO] atualização: mesma oferta Cartier; 650 mil negociável; sem pagamento.
+- 17:08 Gmail Host2Africa: factura paga; total 7.990,00 AKZ; IVA 14% 0; restante 0; estado Pago; revendedor Silver; não tag [FINANCEIRO].
 
 ### Operacional & Negócio
-- SME: pedido concluído e passaporte levantado; notificação duplicada em Mensagens e Outlook.
-- Contacto: chamada não atendida + tentativa de contacto às 10:05; resposta pendente.
-- Teams: pedido de apoio interno; verificar atribuição.
-- Reuniões: cancelamentos de reuniões semanais de marketing e de sprint planning; verificar reagendamento.
-- AngolanVPN: proposta L3 de interligação privada recebida; thread de suporte pendente por clarificação.
+- SME: pedido concluído; passaporte levantado; duplicado em Mensagens/Outlook; sem pendência aparente; dados não repetidos.
+- Contacto: chamada não atendida + tentativa; resposta pendente; dados pessoais não repetidos.
+- Teams: pedido interno de apoio para pneu; verificar atribuição.
+- Reuniões: cancelamentos repetidos por remetente interno; semanal Marketing e Sprint Planning; verificar reagendamento; rótulos divergentes.
+- AngolanVPN: proposta L3 de interligação privada Angola↔Angola, comércio/retalho; suporte pendente "Não entendi."/"Como conectar"; clarificar.
+- WhatsApp Business/GL Services - Catering: instruções repetidas sobre registo/almoço/formulário; link Power Apps; não enviar no WhatsApp da cozinha.
 
 ### Ruído / Informativo (Agrupado)
-- WhatsApp Business: 42 — ex.: sticker, foto ou vídeo em grupos.
-- YouTube: 13 — ex.: vídeo recomendado.
-- Gmail: 14 — ex.: promoção ou newsletter.
-- Fotos: 5 — ex.: captura automática ou animação.
-- Teams: 2 — ex.: nova atividade.
-- LinkedIn: 2 — ex.: reação ou convite.
-- Mapa da Corrida: 2 — ex.: lembrete de treino.
-- Mensagens: 1 — ex.: aviso PNA.
+- Fotos: 5 — ex.: nova animação ou flagrante automático.
+- Gmail: 16 — ex.: promoções, webinars e newsletters.
+- LinkedIn: 2 — ex.: reação/convite ou alerta de segurança.
+- Mensagens: 1 — ex.: aviso informativo.
+- Relógio: 1 — ex.: pedido para desligar alarme.
+- SimpleX: 1 — ex.: mensagem curta.
+- Teams: 2 — ex.: "nova actividade".
 - Tempo: 1 — ex.: previsão para amanhã.
-- SimpleX: 1 — ex.: mensagem recebida.
-- Thunderbird: 1 — ex.: newsletter de marketing.
-- Relógio: 1 — ex.: alarme.
+- Thunderbird: 5 — ex.: newsletter/webinar.
+- WhatsApp Business: 28 — ex.: sticker, foto, vídeo ou oferta em grupos.
+- YouTube: 13 — ex.: vídeo recomendado.
+- Mapa da Corrida: 2 — ex.: lembrete de treino.
