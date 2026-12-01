@@ -1,4 +1,4 @@
-## [2026-12-01 23:30] Resumo do Ciclo
+## [2026-12-01 23:33] Resumo do Ciclo
 
 ### Crítico / Ação Necessária
 - 10:38 [Gmail] Cloudflare — [Action required] Reset a compromised password
@@ -80,7 +80,7 @@
 - Mapa da Corrida: 3 notificação(ões) — ex.: Mapa da Corrida — Hora de arrasar no treino de hoje!
 - Relógio: 2 notificação(ões) — ex.: Desligar o seu alarme previsto?
 - Captura Samsung: 2 notificação(ões) — ex.: Captura de ecrã guardada — Toque aqui para ver a sua captura de ecrã.
+- Sistema Android: 2 notificação(ões) — ex.: Aviso de dados — Utilizou 2,05 GB de dados.
 - Serviços do Google Play: 1 notificação(ões) — ex.: O Gmail vai deixar de funcionar em breve — Quando atinge o limite de armazenamento da sua conta, o Gmail, o G…
 - Telefone: 1 notificação(ões) — ex.: Chamada não atendida — Wilson Intermediário Intermediário
 - Tempo: 1 notificação(ões) — ex.: Amanhã — Maianga | Nuvens matinais seguidas de sol da parte da tarde. Máx.: 30-32°C, mín.: 25-27°C.
-- Sistema Android: 1 notificação(ões) — ex.: Aviso de dados — Utilizou 2,05 GB de dados.
