@@ -1,36 +1,63 @@
-## [2026-12-01 17:38] Resumo do Ciclo
+## [2026-12-01 17:40] Resumo do Ciclo
 
 ### Crítico / Ação Necessária
-- Segurança: Cloudflare (Gmail) pede redefinição de palavra-passe por conta comprometida; tratar como incidente; ação humana imediata; não repetir credenciais.
-- Google Play: aviso de que Gmail deixa de funcionar ao atingir limite de armazenamento; afeta Gmail, Fotos e Drive; libertar espaço e verificar quota.
-- Latitude.sh: equipa por verificar bloqueia criação/gestão de servidores bare metal; verificar equipa; notificação repetida.
-- Contacto pendente: tentativa de contacto às 10:05 e chamada não atendida às 10:38; decidir retorno humano; dados de contacto redigidos.
+- 10:38 [Gmail] Cloudflare — [Action required] Reset a compromised password
+
 ### Movimentos Financeiros & Pagamentos
-- 10:38 Multicaixa [FINANCEIRO]: Pagamento de Serviço; 1.000,00 Kz; efetuado com sucesso; origem/destino não especificados.
-- 10:38 WhatsApp Business [FINANCEIRO]: proposta arrendamento MORADIA T1; renda anual 200.000 moeda n/d; taxa visita 5.000 Kz; serviços por conta do cliente; não pagamento.
-- 11:58 Multicaixa [FINANCEIRO]: Transferência entre cartões; 4.000,00 Kz; efetuada com sucesso; origem/destino entre cartões redigidos.
-- 14:36 Multicaixa [FINANCEIRO]: atualização da transferência; 4.000,00 Kz; sem novo montante; verificar extrato; origem/destino redigidos.
-- 14:36 WhatsApp Business [FINANCEIRO]: proposta arrendamento T2 duplex; renda 180.000 Kz; condomínio+caução extra; comissão cliente; prestação 4.000 Kz; entrada imediata; não pagamento.
-- 17:08 Gmail: fatura 1435 paga; total 7.990,00 AKZ; subtotal 7.990,00 AKZ; IVA 0,00; crédito 0,00; remanescente 0,00; estado Pago; origem/destino parcial.
+- 10:38 [Multicaixa] Pagamento de Serviço — Com valor de 1.000,00 (Kz) efetuado com sucesso
+- 10:38 [WhatsApp Business] SÓ BUSINESS 💷💸💵 (6551 mensagens) — ~ Adef Star Winner: 🎥 🏠 OPORTUNIDADE DE ARRENDAMENTO – MORADIA T1 ⏎ 📍 Localização: Sagrada Família ⏎ A dona vai montar a cozinha após o pagamento ⏎ 200 fixo mil pagamento anual ⏎… _(atualização)_
+- 11:58 [Multicaixa] Transferência entre cartões — Transferência de 4.000,00 (Kz) efetuada com sucesso
+- 14:36 [Multicaixa] Transferência entre cartões — Transferência de 4.000,00 (Kz) efetuada com sucesso _(atualização)_
+- 14:36 [WhatsApp Business] SÓ BUSINESS 💷💸💵 (6597 mensagens) — ~ Adef Star Winner: Disponível um apartamento em Talatona bairro militar, próximo ao centro logístico tipologia T2 estilo duplex ⏎ O mesmo apartamento dispõe de: ⏎ 2 dois quartos ⏎… _(atualização)_
+
 ### Operacional & Negócio
-- SME / Serviço de Migração e Estrangeiros: pedido concluído; passaporte entregue/levantado; não repetir número de pedido nem documento.
-- Catering: usar app Power Apps para registo; registar colegas; não enviar mensagem no WhatsApp da cozinha; não enviar mensagem gerada no final; repetido.
-- Comercial (WhatsApp Business): iPhone 13 Normal 128GB stock 400.000 Kz; semi-novo bateria 85% Face ID Pink 370.000 Kz negociável; repetido.
-- Comercial (WhatsApp Business): armação Cartier edição Love tamanho 145 estado 9/10 certificado; preço 650.000 negociável moeda n/d; repetido.
-- Reuniões: Weekly Meeting | MKT & TelCables Nigeria 2026-12-02 10:00-11:00 cancelada; organizadora ajusta calendário; duplicada Outlook/Teams.
-- Reuniões: Weekly Meeting | MKT & TelCables South Africa cancelada; instância 2027-02-04 10:00-11:00; duplicada Outlook/Teams.
-- Reuniões: Marketing | Sprint Planning Meetings cancelada; instância 2027-09-17 15:00-16:00; duplicada Outlook/Teams.
-- Tarefa informal (Teams AC Angola): pedido para ajudar a tirar pneu; sem prazo; decisão humana.
+- 10:38 [Gmail] AliExpress — ACABOU DE CHEGAR: novos itens com altas audiências ⏎ Seleção de produtos que você não pode perder ⏎ Abrir o aplicativo ⏎ . ⏎ -54% ⏎ 385.984,76 Kz ⏎ 177.991,86 Kz ⏎ . ⏎ . ⏎ -40% ⏎ 289.781,15 Kz ⏎ 173.906,95…
+- 10:38 [Gmail] AliExpress — Uma entrega especial para você ⏎ Edição feita com sucesso! ⏎ . ⏎ . ⏎ -54% ⏎ . ⏎ 174.977,26 Kz ⏎ . ⏎ -10% ⏎ . ⏎ 63.141,37 Kz ⏎ . ⏎ -53% ⏎ . ⏎ 10.077,40 Kz ⏎ . ⏎ Veja as ofertas ⏎ . ⏎ . ⏎ -40% ⏎ 170.950,73 Kz…
+- 10:38 [Gmail] Milesight IoT Team — 900+ Smart Radiator Thermostats for Smarter University Heating ⏎ Explore how Milesight WT10x and UG65 enable centralised heating management across a large university campus in Slovakia. ⏎ ͏ ͏ ͏ ͏ ͏… _(atualização)_
+- 10:38 [LinkedIn] Dionísio Hamuyela Dala — Pricing Technician da empresa Angola Cables e mais 15 pessoas reagiram a uma publicação: Neste Dia Mundial da Segurança Cibernética, proteja o seu negócio com o Shields2Africa da Angola Cables a…
+- 10:38 [Outlook] SME Serviço de Migração e Estrangeiros — Passaporte Entregue SMEO1711260731600 ⏎ Caro(a) Utente, O pedido SMEO1711260731600 está concluído. O passaporte #AO2691813 foi levantado. Serviço de Migração e Estrangeiros Pela…
+- 10:38 [Teams] AC Angola — Joao Massuquinina: Podias nos dar trabalho para te ajudar a tirar o pneu atoa! _(atualização)_
+- 10:38 [Thunderbird] Milesight IoT Team — 900+ Smart Radiator Thermostats for Smarter University Heating ⏎ See how a leading fitness facility operator in Paraguay transformed indoor comfort and air quality management with smarter HVAC and I… _(atualização)_
+- 10:38 [WhatsApp Business] Gabinete de Marketing - AC (3 mensagens) — Walter Fernandes - ANGOLA CABLES: 🔗 Intelligent CIO Africa Issue 119 | https://africa.magazine.intelligentcio.com/intelligent-cio-africa-issue-119/0226724001796054456/p1?utm_c… _(atualização)_
+- 10:38 [WhatsApp Business] Google Developer Group(GDG)- Luanda (4440 mensagens) — Cliente DevCamp24: Se especializa numa disciplina e não numa linguagem. ⏎ Por exemplo podemos ser expert em construir API restiful , isso vai te permitir navegar en… _(atualização)_
+- 10:48 [Gmail] Milesight IoT Team — 900+ Smart Radiator Thermostats for Smarter University Heating ⏎ Explore how Milesight WT10x and UG65 enable centralised heating management across a large university campus in Slovakia. ⏎ ͏ ͏ ͏ ͏ ͏… _(atualização)_
+- 14:36 [LinkedIn] LinkedIn — 👤 Você recebeu um convite. Eduardo Batchi já terminou a partida de Zip.
+- 14:36 [Teams] Rosema cancelou : dez. 02 10:00 - 11:00 — Cancelado: Weekly Meeting | MKT & TelCables Nigeria _(atualização)_
+- 14:36 [Teams] Weekly Meeting | MKT & TelCables Nigeria — Rosema Matias: Hello, team. Trust you are well. I'll adjust our meetings on your Outlook. _(atualização)_
+- 14:42 [Outlook] Rosema Matias — Cancelado: Weekly Meeting | MKT & TelCables South Africa
+- 14:42 [Teams] Rosema cancelou : fev. 04, 2027 10:00 - 11:00 — Cancelado: Weekly Meeting | MKT & TelCables South Africa _(atualização)_
+- 14:44 [Outlook] Rosema Matias — Cancelado: Weekly Meeting | MKT & TelCables South Africa
+- 14:44 [Outlook] Rosema Matias — Cancelado: Marketing | Sprint Planning Meetings
+- 14:44 [Teams] Rosema cancelou : set. 17, 2027 15:00 - 16:00 — Cancelado: Marketing | Sprint Planning Meetings _(atualização)_
+- 14:46 [Outlook] Rosema Matias — Cancelado: Weekly Meeting | MKT & TelCables South Africa
+- 14:46 [Outlook] Rosema Matias — Cancelado: Marketing | Sprint Planning Meetings
+- 14:48 [Teams] Há uma nova actividade
+- 14:50 [Outlook] Rosema Matias — Cancelado: Marketing | Sprint Planning Meetings
+- 15:02 [Outlook] Latitude.sh — Verify your team to get started ⏎ We have noticed you are part of a team that hasn't been verified yet. Verifying your team is an important step to start creating and managing bare metal servers on the Lat…
+- 16:30 [Gmail] Milesight IoT Team — 900+ Smart Radiator Thermostats for Smarter University Heating ⏎ Explore how Milesight WT10x and UG65 enable centralised heating management across a large university campus in Slovakia. ⏎ ͏ ͏ ͏ ͏ ͏… _(atualização)_
+- 16:30 [Outlook] Rosema Matias — Cancelado: Marketing | Sprint Planning Meetings _(atualização)_
+- 16:30 [Outlook] Rosema Matias — Cancelado: Weekly Meeting | MKT & TelCables South Africa _(atualização)_
+- 16:30 [Outlook] Latitude.sh — Verify your team to get started ⏎ We have noticed you are part of a team that hasn't been verified yet. Verifying your team is an important step to start creating and managing bare metal servers on the Lat… _(atualização)_
+- 16:30 [Teams] Há uma nova actividade _(atualização)_
+- 16:30 [Teams] Rosema cancelou : set. 17, 2027 15:00 - 16:00 — Cancelado: Marketing | Sprint Planning Meetings _(atualização)_
+- 16:32 [Outlook] Rosema Matias — Cancelado: Marketing | Sprint Planning Meetings _(atualização)_
+- 16:32 [Outlook] Rosema Matias — Cancelado: Weekly Meeting | MKT & TelCables South Africa _(atualização)_
+- 16:36 [Outlook] Rosema Matias — Cancelado: Marketing | Sprint Planning Meetings _(atualização)_
+- 16:36 [Outlook] Rosema Matias — Cancelado: Weekly Meeting | MKT & TelCables South Africa _(atualização)_
+- 17:08 [Gmail] Host2Africa — Confirmação de pagamento da factura | Invoice Payment Confirmation ⏎ Caro SPACEALL COMERCIO E PREST DE SERVIÇOS (SPACEALL), ⏎ Este é um recibo de pagamento da Factura 1435 enviada 09/11/2026 ⏎ Revendedor… _(atualização)_
+- 17:08 [Gmail] Google — Partilhou alguns dados da Conta Google com a app NVIDIA ⏎ Acompanhe os dados da sua Conta Google ⏎ fluxodigital2017@gmail.com ⏎ Recebeu este email porque usou a funcionalidade Iniciar sessão com a Google para i… _(atualização)_
+- 17:10 [Gmail] Microsoft AI Cloud Partner Program — Microsoft Ignite 2026 partner recap ⏎ Explore key announcements and next steps by partner type. ⏎ Está a ter problemas com a visualização deste e-mail? | Ver como uma página Web ⏎ Tu…
+- 17:10 [Gmail] Milesight IoT Team — 900+ Smart Radiator Thermostats for Smarter University Heating ⏎ Explore how Milesight WT10x and UG65 enable centralised heating management across a large university campus in Slovakia. ⏎ ͏ ͏ ͏ ͏ ͏… _(atualização)_
+
 ### Ruído / Informativo (Agrupado)
-- Fotos — 5 — ex. "Em flagrante" / "Belas fotos de 2026".
-- Gmail — 14 — promoções/marketing; webinars repetidos; avisos sem ação; ex. "AliExpress Black Friday".
-- LinkedIn — 2 — reação a publicação e convite recebido.
-- Mensagens — 1 — aviso público PNA contra beber e conduzir.
-- SimpleX — 1 — mensagem curta sem contexto.
-- Teams — 2 — "Há uma nova actividade".
-- Thunderbird — 1 — marketing Milesight sem ação.
-- WhatsApp Business — 26 — stickers/fotos/vídeos/links; grupos grandes; repetições; ex. "Enviou um vídeo".
-- YouTube — 12 — vídeos/live sem ação; ex. AWS re:Invent 2026.
-- Relógio — 1 — pergunta desligar alarme previsto.
-- Mapa da Corrida — 2 — lembretes de treino.
-- Tempo — 1 — amanhã Maianga nuvens/sol; máx 30-32°C mín 25-27°C.
+- WhatsApp Business: 40 notificação(ões) — ex.: GL Services - Catering (212 mensagens) — ~ Dorcas Maria Lombo: 💟 Enviou um sticker
+- YouTube: 12 notificação(ões) — ex.: A Studio Digital — Cooking Tutorial : 02 (Portal To Hell) - Lincoln Swing Street | A Studio Digital
+- Gmail: 6 notificação(ões) — ex.: AliExpress — A Black Friday está quase acabando ⏎ Comece por algo que você vai amar ⏎ A temporada da Black Fr…
+- Fotos: 5 notificação(ões) — ex.: 📸 — Belas fotos de 2026
+- Mensagens: 3 notificação(ões) — ex.: Wilson Intermediário Intermediário — O numero +244922143872 tentou contactar-lhe 01.12.2026 ,10:05.
+- Mapa da Corrida: 2 notificação(ões) — ex.: Mapa da Corrida — Hora de arrasar no treino de hoje!
+- Serviços do Google Play: 1 notificação(ões) — ex.: O Gmail vai deixar de funcionar em breve — Quando atinge o limite de armazenamento da sua conta, o Gmail, o G…
+- SimpleX: 1 notificação(ões) — ex.: hackliberty.org — Only if open loses
+- Telefone: 1 notificação(ões) — ex.: Chamada não atendida — Wilson Intermediário Intermediário
+- Relógio: 1 notificação(ões) — ex.: Desligar o seu alarme previsto?
+- Tempo: 1 notificação(ões) — ex.: Amanhã — Maianga | Nuvens matinais seguidas de sol da parte da tarde. Máx.: 30-32°C, mín.: 25-27°C.
