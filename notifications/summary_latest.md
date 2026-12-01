@@ -1,4 +1,4 @@
-## [2026-12-01 18:25] Resumo do Ciclo
+## [2026-12-01 18:31] Resumo do Ciclo
 
 ### Crítico / Ação Necessária
 - 10:38 [Gmail] Cloudflare — [Action required] Reset a compromised password
@@ -70,3 +70,4 @@
 - Telefone: 1 notificação(ões) — ex.: Chamada não atendida — Wilson Intermediário Intermediário
 - Relógio: 1 notificação(ões) — ex.: Desligar o seu alarme previsto?
 - Tempo: 1 notificação(ões) — ex.: Amanhã — Maianga | Nuvens matinais seguidas de sol da parte da tarde. Máx.: 30-32°C, mín.: 25-27°C.
+- Captura Samsung: 1 notificação(ões) — ex.: Captura de ecrã guardada — Toque aqui para ver a sua captura de ecrã.
