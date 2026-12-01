@@ -1,48 +1,48 @@
-## [2026-12-01 21:57] Resumo do Ciclo
+## [2026-12-01 22:04] Resumo do Ciclo
 
 
 ### Crítico / Ação Necessária
-- Segurança: Cloudflare/Gmail sinaliza palavra-passe comprometida e pede reset imediato; ação humana, sem expor credenciais. (Gmail 10:38)
-- Armazenamento: Serviços do Google Play avisa que, ao atingir limite, Gmail, Google Fotos e Drive ficam afetados; libertar espaço ou confirmar plano. (10:38)
-- Bloqueio: Latitude.sh exige verificação da equipa antes de criar/gerir servidores bare metal. (Outlook 15:02, 16:30)
-- Suporte: AngolanVPN com pedido "como conectar", resposta "não entendi" e dúvida pendente; precisa resposta humana. (Gmail 18:00, Thunderbird 17:52-19:33)
-- Chamada perdida/tentativa de contacto por mensagens em 01.12.2026 às 10:05; retornar. (Mensagens 10:38, Telefone 10:38)
+- Cloudflare pede reset imediato de palavra-passe comprometida; ação humana, sem expor credenciais.
+- Google Play avisa que limite de armazenamento afeta Gmail, Google Fotos e Drive; libertar espaço ou confirmar plano.
+- Latitude.sh bloqueia início por falta de verificação da equipa antes de criar/gerir bare metal.
+- AngolanVPN: dúvida "como conectar" e resposta "não entendi" pendente; resposta humana para desbloquear.
+- Contacto: tentativa por Mensagens às 10:05 e chamada não atendida; retornar sem expor telefone.
+- Agenda: cancelamentos exigem confirmar novo horário; datas e repetições em Operacional.
+- Prazos promocionais: Black Friday até 03/12 e FullCycle até 23:59 hoje; não bloqueiam operação.
 
 ### Movimentos Financeiros & Pagamentos
-- 10:38 Multicaixa [FINANCEIRO] Pagamento de Serviço: 1.000,00 Kz; origem/destino não indicados; estado efetuado com sucesso.
-- 10:38 WhatsApp Business [FINANCEIRO] SÓ BUSINESS: anúncio arrendamento T1; 200.000 Kz/ano + taxa visita 5.000 Kz + serviços a cargo do cliente; não é pagamento executado.
-- 11:58 Multicaixa [FINANCEIRO] Transferência entre cartões: 4.000,00 Kz; origem/destino não indicados; estado efetuada com sucesso.
-- 14:36 Multicaixa [FINANCEIRO] Transferência entre cartões: 4.000,00 Kz; origem/destino não indicados; atualização da mesma transferência; não somar novamente.
-- 14:36 WhatsApp Business [FINANCEIRO] SÓ BUSINESS: anúncio arrendamento T2 Talatona; 180.000 Kz/ano + condomínio/caução + comissão cliente + serviço 4.000 Kz; não pagamento executado.
-- 17:08 Gmail (não [FINANCEIRO]) Host2Africa: factura 1435 paga; total pago 7.990,00 AKZ; remanescente 0,00; estado Pago; IVA 14% 0,00; período 09/12/2026-08/01/2027.
+- 10:38 Multicaixa [FINANCEIRO]: pagamento de serviço 1.000,00 Kz; origem/destino não indicados; efetuado com sucesso.
+- 10:38 WhatsApp Business [FINANCEIRO]: anúncio T1 não pagamento; renda anual 200.000 Kz + visita 5.000 Kz + serviços cliente; destino não indicado.
+- 11:58 Multicaixa [FINANCEIRO]: transferência entre cartões 4.000,00 Kz; origem/destino não indicados; efetuada com sucesso.
+- 14:36 Multicaixa [FINANCEIRO]: mesma transferência 4.000,00 Kz repetida como atualização; não somar novamente; origem/destino não indicados.
+- 14:36 WhatsApp Business [FINANCEIRO]: anúncio T2 não pagamento; renda 180.000 Kz + condomínio + caução + comissão + serviço 4.000 Kz; destino não indicado.
+- 17:08 Gmail (não FINANCEIRO) Host2Africa: total pago 7.990,00 AKZ; remanescente 0,00; estado pago; origem Host2Africa; destino não indicado.
 
 ### Operacional & Negócio
-- AngolanVPN suporte: pedido de ligação/"como conectar" e dúvida "não entendi"; orientar/responder; contactos sensíveis redigidos. (Gmail/Thunderbird 17:52-19:33)
-- Proposta L3: interligação privada Ponto A↔Ponto B em Angola, comércio/retalho, via AngolanVPN Enterprise App; avaliar/negociar. (Thunderbird 17:52/19:33)
-- Reunião cancelada: Weekly Meeting MKT & TelCables Nigeria, dez.02 10:00-11:00; organizador vai ajustar horários no Outlook; confirmar novo horário. (Teams/Outlook 14:36)
-- Reunião cancelada: Weekly Meeting MKT & TelCables South Africa, fev.04 2027 10:00-11:00; notificações repetidas. (Outlook/Teams 14:42-16:36)
-- Reunião cancelada: Marketing Sprint Planning Meetings, set.17 2027 15:00-16:00; notificações repetidas. (Teams/Outlook 14:44-16:36)
-- Catering: instruções repetidas para registar presença/almoço e não enviar mensagem final no form/WhatsApp da cozinha; Power Apps partilhado. (WhatsApp Business 10:48-16:56)
-- SME: pedido concluído e passaporte levantado; sem dados sensíveis. (Mensagens/Outlook 10:38)
-- Segurança cibernética: comunicado sobre Shields2Africa/mitigação local com 4 camadas; informativo. (LinkedIn 10:38)
-- Pedido informal de ajuda operacional em Teams; decidir responsável. (Teams 10:38)
+- AngolanVPN suporte pendente: "como conectar"/"não entendi"; clarificar passos sem expor contactos.
+- AngolanVPN L3: interligação privada Ponto A↔Ponto B em Angola, comércio/retalho, Enterprise App; avaliar/negociar.
+- Reunião cancelada: Weekly MKT & TelCables Nigeria 02/12 10-11; organizador ajusta horário; confirmar agenda.
+- Reunião cancelada: Weekly MKT & TelCables South Africa 04/02/2027 10-11; repetições; confirmar agenda.
+- Reunião cancelada: Marketing Sprint Planning 17/09/2027 15-16; repetições; confirmar agenda.
+- Catering: registar presença/almoço; não enviar mensagem final no form nem à cozinha; Power Apps; instruções repetidas.
+- SME: pedido concluído e passaporte levantado; sem expor IDs sensíveis.
+- Teams: pedido informal de apoio operacional para pneu; decidir responsável.
+- Cibersegurança: comunicado Shields2Africa com 4 camadas de mitigação local; informativo.
+- WhatsApp Business: volume comercial com anúncios de venda/arrendamento; separar oportunidades reais de ruído.
 
 ### Ruído / Informativo (Agrupado)
-- Fotos — 5; ex.: animação/flagrante, sem ação.
-- Gmail — notificações restantes; ex.: newsletters/comunicados, marketing, avisos de sistema não citados; movimentos/financeiro/suporte não repetidos.
-- LinkedIn — itens restantes; ex.: convite Zip; comunicado não repetido.
-- Mensagens — itens restantes; ex.: PNA, SME; SME não repetido; chamada perdida não repetida.
-- Multicaixa — movimentos não repetidos; ver secção financeira.
-- Outlook — itens restantes; cancelamentos/Latitude não repetidos.
-- Serviços do Google Play — aviso não repetido; comunicados restantes.
-- SimpleX — mensagens restantes; ex.: hackliberty.org, sem ação.
-- Teams — itens restantes; cancelamentos/atividade não repetidos.
-- Telefone — chamada não atendida não repetida.
-- Thunderbird — newsletters restantes; suporte/proposta não repetidos.
-- WhatsApp Business — grande volume; ex.: stickers/fotos/vídeos/anúncios; citados não repetidos; financeiro não repetido.
-- YouTube — itens restantes; ex.: direto, vídeos, notícias, sem ação.
-- Relógio — pedido de desligar alarme; sem ação.
-- Mapa da Corrida — lembretes de treino; sem ação.
-- Tempo — previsão Maianga máx.30-32°C mín.25-27°C.
-- Captura Samsung — capturas guardadas; sem ação.
-- Galo CINZENTO — mensagem "4"; sem ação.
+- Fotos — 5; ex.: fotos, animação e flagrante; sem ação.
+- Gmail — 18 no total; ex.: newsletters AliExpress/Milesight; citados não repetidos.
+- LinkedIn — 2; ex.: convite; citados não repetidos.
+- Mensagens — 3; ex.: PNA; chamada e SME não repetidas.
+- Outlook — 15; ex.: comunicados; agenda/Latitude não repetidos.
+- SimpleX — 3; ex.: hackliberty.org; sem ação.
+- Teams — 9; ex.: nova actividade; agenda não repetida.
+- Thunderbird — 15; ex.: newsletters; suporte/proposta não repetidos.
+- WhatsApp Business — 77; ex.: stickers/fotos/vídeos/anúncios; citados não repetidos.
+- YouTube — 18; ex.: vídeos/direto; sem ação.
+- Relógio — 2; pedido desligar alarme; sem ação.
+- Mapa da Corrida — 3; lembretes de treino; sem ação.
+- Tempo — 1; amanhã Maianga máx.30-32°C mín.25-27°C.
+- Captura Samsung — 2; capturas guardadas; sem ação.
+- Galo CINZENTO — 1; mensagem "4"; sem ação.
