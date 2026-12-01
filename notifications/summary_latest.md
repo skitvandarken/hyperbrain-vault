@@ -1,41 +1,38 @@
-## [2026-12-01 20:17] Resumo do Ciclo
-
+## [2026-12-01 20:24] Resumo do Ciclo
 
 ### Crítico / Ação Necessária
-- Cloudflare: ação obrigatória redefinir senha comprometida; não reutilizar credenciais nem expor segredos.
-- Serviços do Google Play: Gmail pode parar se o armazenamento esgotar; Gmail, Fotos e Drive afetados; libertar espaço.
-- Latitude.sh: equipa não verificada bloqueia criação/gestão de servidores bare metal; verificar equipa.
-- Suporte AngolanVPN: pedido "Como conectar" sem resolução; clarificar configuração com responsável.
-
+- Cloudflare (Gmail 10:38): ação obrigatória redefinir senha comprometida; verificar que nenhum segredo foi reutilizado.
+- Serviços do Google Play (10:38): Gmail pode parar ao atingir limite de armazenamento; Gmail, Fotos e Drive afetados; libertar espaço.
+- Latitude.sh (Outlook 15:02/16:30): equipa não verificada; bloqueia criar/gerir servidores bare metal; verificar equipa.
+- AngolanVPN suporte (Gmail/Thunderbird 17:52/18:00+): pedido "como conectar" e "não entendi" sem resposta; resposta humana necessária.
+- Contacto (Mensagens/Telefone 10:38): tentativa de contacto 01.12 10:05 + chamada não atendida; retorno pendente; decisão humana.
 ### Movimentos Financeiros & Pagamentos
-- 10:38 Multicaixa [FINANCEIRO]: pagamento de serviço 1.000,00 Kz concluído; origem/destino não especificados.
-- 10:38 WhatsApp Business [FINANCEIRO]: proposta T1; renda 200.000/ano; visita 5.000 Kz; serviço 4.000 Kz; condomínio/caução extra; comissão por conta do cliente; sem pagamento.
-- 11:58 Multicaixa [FINANCEIRO]: transferência entre cartões 4.000,00 Kz concluída; origem/destino entre cartões não especificados.
-- 14:36 Multicaixa [FINANCEIRO]: atualização repete transferência 4.000,00 Kz concluída; não somar como novo; origem/destino não especificados.
-- 14:36 WhatsApp Business [FINANCEIRO]: proposta T2; renda 180.000 Kz; condomínio/caução extra; serviço 4.000 Kz; comissão por conta do cliente; entrada imediata; sem pagamento.
-- 17:08 Gmail pagamento: fatura paga AKZ 7.990,00; remanescente AKZ 0,00; estado Pago; período 09/12/2026–08/01/2027; origem/destino não especificados.
-
+- 10:38 Multicaixa pagamento de serviço 1.000,00 Kz concluído; origem/destino não especificado.
+- 10:38 WhatsApp SÓ BUSINESS [FINANCEIRO] proposta arrendamento T1: renda 200.000 Kz/ano; visita 5.000 Kz; prestação 4.000 Kz; condomínio/caução extra; comissão por conta do cliente; sem pagamento.
+- 11:58 Multicaixa transferência entre cartões 4.000,00 Kz concluída; repetida como atualização 14:36; contar uma vez; origem/destino entre cartões não especificado.
+- 14:36 WhatsApp SÓ BUSINESS [FINANCEIRO] proposta T2 duplex Talatona: renda 180.000 Kz; condomínio/caução extra; comissão por conta do cliente; prestação 4.000 Kz; entrada imediata; sem pagamento.
+- 17:08 Gmail Host2Africa fatura paga 7.990,00 AKZ; revendedor Silver 09/12/2026–08/01/2027; IVA 0; remanescente 0; estado Pago; origem/destino não especificado.
 ### Operacional & Negócio
-- SME migração: pedido concluído; passaporte levantado; sem pendência indicada.
-- Calendário MKT: cancelamentos repetidos de reuniões MKT/Sprint Planning; confirmar agenda final no Outlook; pedido de ajuste recebido.
-- Datas canceladas vistas: 2026-12-02 10:00–11:00; 2027-02-04 10:00–11:00; 2027-09-17 15:00–16:00.
-- Catering: registar presença; não enviar à cozinha no final; não enviar mensagem gerada no final; link Power Apps recebido.
-- AngolanVPN: proposta L3; interligação privada Angola↔Angola; Ponto A/Ponto B; Comércio & Retalho; sem pagamento; suporte separado em Crítico.
-- Contacto: tentativa de contacto e chamada não atendida; retorno pendente; sem conteúdo; contacto não repetido.
-- Teams: pedido informal de ajuda para tirar pneu; "Há uma nova actividade" repetida sem detalhe; verificar app.
-- Google: partilha de dados da Conta Google com app NVIDIA após início de sessão; sem ação imediata; conta não repetida.
-
+- SME/Migração: pedido SMEO1711260731600 concluído; passaporte levantado (Mensagens+Outlook 10:38); sem pendência.
+- AngolanVPN: proposta L3 interligação privada Angola↔Angola; comércio & retalho; via AngolanVPN Enterprise App; repetida 19:33 (Thunderbird 17:52).
+- Catering (WhatsApp GL Services): registar presença; não enviar mensagem gerada no final; não enviar à cozinha; almoço chegou; link Power Apps recebido.
+- Calendário MKT (Outlook/Teams): cancelamentos repetidos; Weekly Meeting MKT & TelCables Nigeria 2026-12-02 10:00–11:00 cancelada; agenda final a confirmar.
+- Calendário MKT (Outlook/Teams): Weekly Meeting MKT & TelCables South Africa 2027-02-04 10:00–11:00 cancelada; responsável ajusta reuniões no Outlook.
+- Calendário Marketing (Outlook/Teams): Sprint Planning Meetings 2027-09-17 15:00–16:00 cancelada; notificações repetidas; confirmar agenda final.
+- AC Angola (Teams 10:38): pedido informal de ajuda para tirar pneu; verificar contexto.
+- Google (Gmail 17:08): partilha de dados da Conta Google com app NVIDIA após início de sessão; sem ação imediata; conta não repetida.
 ### Ruído / Informativo (Agrupado)
-- Gmail — ~20 no log; resto newsletters comerciais/avisos; exemplo: promoções AliExpress; itens citados não repetidos.
-- WhatsApp Business — ~60 no log; resto multimédia, links, anúncios e actualizações; exemplo: stickers/fotos/vídeos; itens citados não repetidos.
-- YouTube — ~17 no log; resto entretenimento, notícias e recomendações; exemplo: vídeos recomendados; itens citados não repetidos.
-- Thunderbird — ~15 no log; resto newsletters comerciais/tecnológicas; exemplo: Microsoft Ignite/Milesight; itens citados não repetidos.
-- Fotos — ~5 no log; resto sugestões automáticas; exemplo: fotos guardadas e animação; itens citados não repetidos.
-- Mensagens — ~3 no log; resto aviso; exemplo: não beber e conduzir; itens citados não repetidos.
-- Serviços do Google Play — ~2 no log; resto aviso; exemplo: PTC disponível em 2027-01-01; itens citados não repetidos.
-- LinkedIn — ~2 no log; resto reações e convite; exemplo: convite recebido; itens citados não repetidos.
-- SimpleX — ~2 no log; resto canal comunitário; exemplo: mensagem comunitária; itens citados não repetidos.
-- Mapa da Corrida — ~3 no log; resto lembretes; exemplo: treino; itens citados não repetidos.
-- Captura Samsung — ~2 no log; resto capturas guardadas; exemplo: captura de ecrã; itens citados não repetidos.
-- Relógio — ~1 no log; resto alarme; exemplo: desligar alarme previsto; itens citados não repetidos.
-- Tempo — ~1 no log; resto previsão; exemplo: Maianga 2026-12-02; máx 30–32°C, mín 25–27°C; itens citados não repetidos.
+- Contagens totais no log; linhas já citadas acima não repetidas; exemplos curtos.
+- Fotos — 5 no log; ex: fotos guardadas, "Luanda", animação automática, "em flagrante".
+- Gmail — 20 no log; resto newsletters/promoções; ex: AliExpress, Milesight, Microsoft Ignite, "mensagens novas", PTC 2027-01-01.
+- LinkedIn — 2 no log; ex: reação cibersegurança + convite Zip.
+- Mensagens — 3 no log; resto aviso; ex: "não beber e conduzir".
+- SimpleX — 2 no log; ex: mensagens comunitárias.
+- Teams — 8 no log; resto "Há uma nova actividade" sem detalhe.
+- Thunderbird — 15 no log; resto newsletters; ex: Milesight, Microsoft Ignite, Wi-Fi NOW.
+- WhatsApp Business — 59 no log; resto multimédia/links/anúncios; ex: sticker/foto/vídeo, iPhone 13, Cartier 650mil.
+- YouTube — 17 no log; ex: recomendações, AWS re:Invent 2026, notícias, vídeos.
+- Relógio — 1 no log; ex: desligar alarme previsto.
+- Mapa da Corrida — 3 no log; ex: lembretes de treino.
+- Captura Samsung — 2 no log; ex: capturas de ecrã guardadas.
+- Tempo — 1 no log; ex: amanhã Maianga sol; máx 30–32°C, mín 25–27°C.
