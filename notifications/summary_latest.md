@@ -1,40 +1,41 @@
-## [2026-12-01 19:49] Resumo do Ciclo
+## [2026-12-01 19:54] Resumo do Ciclo
+
 
 ### Crítico / Ação Necessária
 - Cloudflare pede ação obrigatória para redefinir senha comprometida; tratar como segurança e não reutilizar credenciais.
-- Latitude.sh bloqueia início/gestão de servidores bare metal enquanto a equipa não for verificada; repetido às 15:02 e 16:30.
-- Serviços do Google Play avisam que Gmail, Fotos e Drive podem parar se o armazenamento esgotar; verificar espaço.
+- Latitude.sh bloqueia início/gestão de servidores bare metal até verificação da equipa; concluir verificação pedida.
+- Serviços do Google Play avisam que Gmail, Fotos e Drive podem ser afetados se o armazenamento esgotar; verificar espaço.
+- AngolanVPN: pedido “Como conectar” encontra resposta “Não entendi”; clarificar configuração com responsável.
+
 ### Movimentos Financeiros & Pagamentos
-- 10:38 Multicaixa pagamento de serviço 1.000 Kz efetuado com sucesso; origem/destino não detalhada; estado concluído.
-- 10:38 WhatsApp Business grupo financeiro propõe arrendamento T1: 200.000 Kz/ano + caução + taxa 5.000 Kz + serviço 4.000 Kz; proposta, sem pagamento.
-- 11:58 Multicaixa transferência entre cartões 4.000 Kz efetuada com sucesso; cartões redigidos; estado concluído.
-- 14:36 Multicaixa repete transferência 4.000 Kz como atualização; sem ID para desduplicar; estado concluído.
-- 14:36 WhatsApp Business grupo financeiro propõe arrendamento T2: 180.000 Kz/ano + caução + condomínio + comissão + serviço 4.000 Kz; proposta.
-- 14:38 WhatsApp Business grupo financeiro recebe foto sem montante; tag FINANCEIRO; sem movimento confirmado.
-- 17:08 Host2Africa confirma factura nº 1435 paga: AKZ 7.990,00; total pago AKZ 7.990,00; remanescente AKZ 0,00; tag GERAL no log.
+- 10:38 Multicaixa: pagamento de serviço 1.000,00 Kz concluído; origem/destino não especificada.
+- 10:38 grupo FINANCEIRO no WA Business: proposta T1 200.000 Kz/ano + caução + 5.000 Kz visita + 4.000 Kz serviço; sem pagamento.
+- 11:58 Multicaixa: transferência entre cartões 4.000,00 Kz concluída; origem/destino redigida.
+- 14:36 Multicaixa: transferência entre cartões 4.000,00 Kz concluída em atualização; não confirmar duplicado sem extrato/ID.
+- 14:36 grupo FINANCEIRO no WA Business: proposta T2 180.000 Kz/ano + caução/condomínio + comissão + 4.000 Kz serviço; sem pagamento.
+- 17:08 Host2Africa: factura n.º 1435 paga AKZ 7.990,00; total pago AKZ 7.990,00; remanescente AKZ 0,00; pagador não detalhado.
+
 ### Operacional & Negócio
-- Reuniões/calendário: cancelamentos e reagendamentos repetidos em marketing/sprint; há aviso de nova actividade; verificar calendário.
-- SME/migração: pedido concluído; passaporte levantado; não repetir número de pedido nem documento.
-- Proposta L3: interligação privada Angola↔Angola para comércio/retalho; contactos e nomes omitidos.
-- Suporte AngolanVPN: pedido de ligação e resposta “Não entendi”; exige clarificação humana.
-- Catering interno: instruções para registar presença; não enviar mensagem ao WhatsApp da cozinha; não enviar mensagem gerada no final.
-- Angola Cables: acção de cibersegurança e solução Shields2Africa com protecção em camadas.
-- Google informa partilha de dados com app NVIDIA após início de sessão; não repetir identificadores.
+- Outlook/Teams: cancelamentos repetidos de reuniões MKT e Sprint Planning; datas incluem 2026-12-02, 2027-02-04 e 2027-09-17; rever calendário.
+- Teams indica “Há uma nova actividade” sem detalhes; verificar nova reunião ou tarefa.
+- SME/Serviço de Migração e Estrangeiros: pedido de migração concluído; passaporte levantado.
+- Catering interno: registar presença; não enviar mensagem no WhatsApp da cozinha nem mensagem gerada no final.
+- Proposta AngolanVPN L3: interligação privada Angola↔Angola, Ponto A/Ponto B, comércio e retalho; contactos omitidos.
+- Angola Cables: campanha de cibersegurança com Shields2Africa; camadas Clean Pipe, Origin, Application e DNS Protection.
+- Google informa partilha de dados com app NVIDIA após início de sessão; sem ação imediata indicada; identificadores omitidos.
+
 ### Ruído / Informativo (Agrupado)
-- WhatsApp Business: ~45 notificações restantes em grupos; ex. multimédia, links, anúncios internos e “novas mensagens”.
-- YouTube: ~21 notificações; ex. lives, vídeos de notícias e canais de entretenimento.
-- Gmail: ~18 notificações; ex. newsletters, marketing e avisos genéricos de novas mensagens.
-- Thunderbird: ~9 notificações; ex. newsletters, marketing técnico e itens já citados não repetidos.
-- Fotos: 5 notificações; ex. sugestões automáticas e fotos guardadas.
-- Mapa da Corrida: 3 notificações; lembretes de treino.
-- Mensagens: 2 notificações; ex. campanha PNA e aviso genérico.
-- Captura Samsung: 2 capturas de ecrã guardadas.
-- SimpleX: 2 notificações em canal externo.
-- LinkedIn: 1 convite recebido; não repetir nomes.
-- Google Play: 1 aviso sobre novas selecções PTC em 2027-01-01.
-- Microsoft AI Cloud Partner Program: incluído em apps de email; recap Microsoft Ignite 2026.
-- Tempo: previsão para amanhã em Maianga; máx. 30-32°C, mín. 25-27°C.
-- Relógio: pedido para desligar alarme.
-- Telefone: chamada não atendida; número omitido.
-- Serviços do Google Play / Google Play: avisos informativos não repetidos.
-- Outlook/Teams: restante não citado após cancelamentos e nova actividade.
+- Gmail — ~16 restantes; ex. newsletters, marketing e avisos genéricos.
+- WhatsApp Business — ~48 restantes; ex. multimédia, links, anúncios, grupos e atualizações repetidas.
+- YouTube — ~17 restantes; ex. lives, entretenimento, notícias e vídeos recomendados.
+- Thunderbird — ~11 restantes; ex. newsletters, marketing técnico e atualizações repetidas.
+- Fotos — ~5 restantes; ex. sugestões automáticas e fotos guardadas.
+- Mensagens — ~2 restantes; ex. avisos genéricos e campanha informativa.
+- SimpleX — ~2 restantes; ex. mensagens em canal externo.
+- Mapa da Corrida — ~3 restantes; ex. lembretes de treino.
+- Captura Samsung — ~2 restantes; ex. captura de ecrã guardada.
+- Relógio — ~1 restante; ex. pedido de desligar alarme.
+- Tempo — ~1 restante; ex. previsão para Maianga.
+- Google Play — ~1 restante; ex. novas seleções PTC a partir de 2027-01-01.
+- LinkedIn — ~1 restante; ex. convite recebido.
+- Telefone — ~1 restante; ex. chamada não atendida.
