@@ -1,4 +1,4 @@
-## [2026-12-01 21:18] Resumo do Ciclo
+## [2026-12-01 21:23] Resumo do Ciclo
 
 ### Crítico / Ação Necessária
 - 10:38 [Gmail] Cloudflare — [Action required] Reset a compromised password
@@ -65,16 +65,18 @@
 - 19:33 [WhatsApp Business] Google Developer Group(GDG)- Luanda (4565 mensagens) — Cliente DevCamp24: Colono voltou 🙆 _(atualização)_
 - 19:35 [WhatsApp Business] Google Developer Group(GDG)- Luanda (4565 mensagens) — Cliente DevCamp24: Colono voltou 🙆 _(atualização)_
 - 20:27 [WhatsApp Business] #17 Imersão FullCycle (21 mensagens) — ~ Equipe Full Cycle: 📷 🚨 ÚLTIMA CHAMADA! ⏎ Você tem até as 23h59 para entrar no MBA em Engenharia de Software com IA com parcelas a partir de R$ 326/mês e sem taxa de matrícula.… _(atualização)_
+- 21:19 [WhatsApp Business] Google Developer Group(GDG)- Luanda (4593 mensagens) — Cliente DevCamp24: Uso para analisar BD. _(atualização)_
+- 21:23 [WhatsApp Business] Google Developer Group(GDG)- Luanda (4596 mensagens) — Cliente DevCamp24: DeepSeek mesmo no free consegue me mostrar erros de modelagem ou uma outra chave esquecida de declarar ou dependência circular. ⏎ Meus Claude é d… _(atualização)_
 
 ### Ruído / Informativo (Agrupado)
-- WhatsApp Business: 60 notificação(ões) — ex.: GL Services - Catering (212 mensagens) — ~ Dorcas Maria Lombo: 💟 Enviou um sticker
+- WhatsApp Business: 63 notificação(ões) — ex.: GL Services - Catering (212 mensagens) — ~ Dorcas Maria Lombo: 💟 Enviou um sticker
 - YouTube: 18 notificação(ões) — ex.: A Studio Digital — Cooking Tutorial : 02 (Portal To Hell) - Lincoln Swing Street | A Studio Digital
 - Gmail: 6 notificação(ões) — ex.: AliExpress — A Black Friday está quase acabando ⏎ Comece por algo que você vai amar ⏎ A temporada da Black Fr…
 - Fotos: 5 notificação(ões) — ex.: 📸 — Belas fotos de 2026
 - Thunderbird: 4 notificação(ões) — ex.: Milesight IoT Marketing — Webinar Invitation: Discover Smarter Retail Intelligence ⏎ View in your browser ...…
 - Mensagens: 3 notificação(ões) — ex.: Wilson Intermediário Intermediário — O numero +244922143872 tentou contactar-lhe 01.12.2026 ,10:05.
+- SimpleX: 3 notificação(ões) — ex.: hackliberty.org — Only if open loses
 - Mapa da Corrida: 3 notificação(ões) — ex.: Mapa da Corrida — Hora de arrasar no treino de hoje!
-- SimpleX: 2 notificação(ões) — ex.: hackliberty.org — Only if open loses
 - Relógio: 2 notificação(ões) — ex.: Desligar o seu alarme previsto?
 - Captura Samsung: 2 notificação(ões) — ex.: Captura de ecrã guardada — Toque aqui para ver a sua captura de ecrã.
 - Serviços do Google Play: 1 notificação(ões) — ex.: O Gmail vai deixar de funcionar em breve — Quando atinge o limite de armazenamento da sua conta, o Gmail, o G…
