@@ -1,22 +1,43 @@
-## [2026-12-02 09:23] Resumo do Ciclo
-
+## [2026-12-02 09:33] Resumo do Ciclo
 
 ### Crítico / Ação Necessária
-_(nada a assinalar)_
+- 09:19 [Gmail] Cloudflare — [Action required] Reset a compromised password _(atualização)_
 
 ### Movimentos Financeiros & Pagamentos
 _(nada a assinalar)_
 
 ### Operacional & Negócio
-- GDG Luanda (WhatsApp Business): discussão sobre controlo e limitação de permissões de agentes IA em sistemas multi-agente com acesso a bases de dados (3 atualizações).
-- Marketplace WhatsApp Business: propostas repetidas de venda/arrendamento em grupos — veículos, smartphones e imóvel T1 em curta estadia; comissões indicadas em algumas.
-- LinkedIn: certificação Digital Marketing Certified (HubSpot Academy) comunicada; +8 reações.
+- 00:48 [Gmail] Microsoft AI Cloud Partner Program — Microsoft Ignite 2026 partner recap ⏎ Explore key announcements and next steps by partner type. ⏎ Está a ter problemas com a visualização deste e-mail? | Ver como uma página Web ⏎ Tu… _(atualização)_
+- 00:48 [Gmail] Milesight IoT Team — 900+ Smart Radiator Thermostats for Smarter University Heating ⏎ Explore how Milesight WT10x and UG65 enable centralised heating management across a large university campus in Slovakia. ⏎ ͏ ͏ ͏ ͏ ͏… _(atualização)_
+- 00:50 [WhatsApp Business] Google Developer Group(GDG)- Luanda (4604 mensagens) — Cliente DevCamp24: Estou todo ouvido. ⏎ Um dos problemas que eu tive com o Copilot é sobre o controlo dos agentes. ⏎ O agente responsável pelo banco de dados acessa… _(atualização)_
+- 02:43 [Gmail] Microsoft AI Cloud Partner Program — Microsoft Ignite 2026 partner recap ⏎ Explore key announcements and next steps by partner type. ⏎ Está a ter problemas com a visualização deste e-mail? | Ver como uma página Web ⏎ Tu… _(atualização)_
+- 02:43 [Gmail] Milesight IoT Team — 900+ Smart Radiator Thermostats for Smarter University Heating ⏎ Explore how Milesight WT10x and UG65 enable centralised heating management across a large university campus in Slovakia. ⏎ ͏ ͏ ͏ ͏ ͏… _(atualização)_
+- 02:43 [WhatsApp Business] Google Developer Group(GDG)- Luanda (4604 mensagens) — Cliente DevCamp24: Estou todo ouvido. ⏎ Um dos problemas que eu tive com o Copilot é sobre o controlo dos agentes. ⏎ O agente responsável pelo banco de dados acessa… _(atualização)_
+- 05:47 [Gmail] Microsoft AI Cloud Partner Program — Microsoft Ignite 2026 partner recap ⏎ Explore key announcements and next steps by partner type. ⏎ Está a ter problemas com a visualização deste e-mail? | Ver como uma página Web ⏎ Tu… _(atualização)_
+- 05:49 [Gmail] Milesight IoT Team — 900+ Smart Radiator Thermostats for Smarter University Heating ⏎ Explore how Milesight WT10x and UG65 enable centralised heating management across a large university campus in Slovakia. ⏎ ͏ ͏ ͏ ͏ ͏… _(atualização)_
+- 05:49 [WhatsApp Business] Google Developer Group(GDG)- Luanda (4604 mensagens) — Cliente DevCamp24: Estou todo ouvido. ⏎ Um dos problemas que eu tive com o Copilot é sobre o controlo dos agentes. ⏎ O agente responsável pelo banco de dados acessa… _(atualização)_
+- 06:01 [LinkedIn] Rosema Matias — Global Communication and Partnerships Manager da empresa Angola Cables e mais 8 pessoas reagiram a uma publicação: J’ai le plaisir de vous annoncer que j’ai obtenu une nouvelle certification : Digital Ma…
+- 09:19 [Gmail] AliExpress — Uma entrega especial para você ⏎ Edição feita com sucesso! ⏎ . ⏎ . ⏎ -54% ⏎ . ⏎ 174.977,26 Kz ⏎ . ⏎ -10% ⏎ . ⏎ 63.141,37 Kz ⏎ . ⏎ -53% ⏎ . ⏎ 10.077,40 Kz ⏎ . ⏎ Veja as ofertas ⏎ . ⏎ . ⏎ -40% ⏎ 170.950,73 Kz… _(atualização)_
+- 09:19 [Gmail] Google Play — [Important notice] New PTC selections available on January 1, 2027 ⏎ Be aware of new PTCs ⏎ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏… _(atualização)_
+- 09:19 [Gmail] AliExpress — Lukeba.Jorge, isso é a sua cara ⏎ Prepare-se para se apaixonar! ⏎ . ⏎ . ⏎ -50% ⏎ . ⏎ 192.552,77 Kz ⏎ . ⏎ -10% ⏎ . ⏎ 64.221,66 Kz ⏎ . ⏎ -51% ⏎ . ⏎ 10.694,26 Kz ⏎ . ⏎ Veja as ofertas ⏎ . ⏎ . ⏎ -42% ⏎ 63.974,7…
+- 09:19 [Gmail] AliExpress — ACABOU DE CHEGAR: novos itens com altas audiências ⏎ Seleção de produtos que você não pode perder ⏎ Abrir o aplicativo ⏎ . ⏎ -54% ⏎ 385.984,76 Kz ⏎ 177.991,86 Kz ⏎ . ⏎ . ⏎ -40% ⏎ 289.781,15 Kz ⏎ 173.906,95… _(atualização)_
+- 09:19 [Gmail] AliExpress — Seu próximo gadget chegou! ⏎ Conheça seu próximo gadget ⏎ 177.991,86 Kz ⏎ 385.984,76 Kz | -54% ⏎ 64.345,80 Kz ⏎ 71.435,31 Kz ⏎ . ⏎ 104.992,36 Kz ⏎ 166.479,84 Kz ⏎ . ⏎ . ⏎ -30% ⏎ 28.740,67 Kz ⏎ . ⏎ . ⏎ -25%…
+- 09:19 [Gmail] AliExpress — Artigos tech que todo mundo quer: X4Q Pro 4GB 32GB X4 Pro DDR4 Amlogic S905X4 Smart TV Box... ⏎ Nada como novos equipamentos tecnológicos ⏎ . ⏎ -33% ⏎ 266.503,49 Kz ⏎ 178.583,44 Kz ⏎ . ⏎ . ⏎ Em alta ⏎ 222.1… _(atualização)_
+- 09:19 [Gmail] DOC — SR20261126206764 || JANELA DE MANUTENÇÃO - ANGOLA CABLES || SERVIÇOS CLOUDS2AFRICA-B2C || INÍCIO 07/12/2026 11:59 PM UTC+1 ⏎ Atenciosamente / Best Regards ⏎ DOC ⏎ Centro Digital de Operações | Digital Operation Ce… _(atualização)_
+- 09:19 [Gmail] Google — Alerta de segurança _(atualização)_
+- 09:21 [LinkedIn] Bruno Oliveira publicou — Durante sete anos, o SEFIC fez software para bancos. Num banco, uma factura errada não é um incómodo - é um problema regulatório. Aprendemos a construir com esse rigor. ⏎ Ao longo desse tempo f…
+- 09:27 [Thunderbird] Leonardo Nunes Zeferino — Re: Suporte AngolanVPN ⏎ Não entendi. _(atualização)_
+- 09:27 [Thunderbird] Milesight IoT Team — 900+ Smart Radiator Thermostats for Smarter University Heating ⏎ See how a leading fitness facility operator in Paraguay transformed indoor comfort and air quality management with smarter HVAC and I… _(atualização)_
+- 09:27 [Thunderbird] Memory Lolozhi — [Proposta L3] comércio indústrial - Memory loloji comercial lda ⏎ PROPOSTA DE INTERLIGAÇÃO PRIVADA L3 - SPACEALL Nome do Responsável: Memory loloji comercial lda Empresa: comércio indústrial E-mail Corp… _(atualização)_
+- 09:27 [Thunderbird] Microsoft AI Cloud Partner Program — Microsoft Ignite 2026 partner recap ⏎ Explore key announcements and next steps by partner type. Está a ter problemas com a visualização deste e-mail? | Ver como uma página Web <[[...… _(atualização)_
 
 ### Ruído / Informativo (Agrupado)
-- Sistema Android: 42 — avisos periódicos de uso de dados; consumo crescente (ex.: ~2,4→3,3 GB).
-- WhatsApp Business: 34 — fotos, vídeos, links e repetições em grupos; propostas operacionais citadas à parte.
-- Gmail: 9 — newsletters repetidas (Microsoft Ignite 2026; Milesight IoT).
-- SimpleX: 5 — discussões em hackliberty.org.
-- YouTube: 3 — vídeos de The WTF Zone.
-- Tempo: 2 — previsão; UV extremo em Maianga (09:17); aguaceiros matinais em Quilamba Quiaxi.
-- Mensagens: 1 — UNITEL: bónus pós-pago de dados esgotado.
+- Sistema Android: 42 notificação(ões) — ex.: Aviso de dados — Utilizou 2,37 GB de dados.
+- WhatsApp Business: 36 notificação(ões) — ex.: UBUNTU SPOKEN - FALÁFRIKA (92 mensagens) — ~ António: 🔗 America Said Chinese Cars Are Dangerous. Canada Ig……
+- SimpleX: 5 notificação(ões) — ex.: hackliberty.org — I'm in the camp someone found a speedup for RSA or ECC that hasn't been published and this…
+- Gmail: 5 notificação(ões) — ex.: Milesight IoT Marketing — Webinar Invitation: Discover Smarter Retail Intelligence ⏎ From storefront traffic…
+- YouTube: 3 notificação(ões) — ex.: The WTF Zone — Ray and Fred Get Sucked Into A Grifter's Mind
+- Tempo: 2 notificação(ões) — ex.: Hoje — Quilamba Quiaxi | Aguaceiros matinais. Máx.: 29-31°C, mín.: 25-27°C.
+- Thunderbird: 2 notificação(ões) — ex.: Milesight IoT Marketing — Webinar Invitation: Discover Smarter Retail Intelligence ⏎ View in your browser ...…
+- Mensagens: 1 notificação(ões) — ex.: UNITEL — UNITEL: O seu bonus pospago de dados esgotou.
+- Serviços do Google Play: 1 notificação(ões) — ex.: O Gmail vai deixar de funcionar em breve — Quando atinge o limite de armazenamento da sua conta, o Gmail, o G…
