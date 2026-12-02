@@ -3,20 +3,20 @@
     "compra": 45,
     "venda": 22
   },
-  "generated_at": "2026-12-02T15:28:47Z",
+  "generated_at": "2026-12-02T15:40:47Z",
   "oportunidades": [
     {
       "categoria": "venda",
       "contato": "",
-      "descricao": "Proposta de interligação privada L3 (SPACEALL): ponto A↔B em Angola, segmento comércio/retalho; contactos redigidos. (Thunderbird)",
+      "descricao": "Proposta L3 SPACEALL (Thunderbird, 09:27): interligação privada A↔B em Angola; comércio/retalho; sem pagamento confirmado.",
       "fonte": "",
-      "horario": "2026-12-02 15:28:47",
+      "horario": "2026-12-02 15:40:47",
       "localizacao": "",
       "preco": "",
       "tags": [
         "processado"
       ],
-      "titulo": "Proposta de interligação privada L3 (SPACEALL): ponto A↔B em Angola, segmento comércio/ret…"
+      "titulo": "Proposta L3 SPACEALL (Thunderbird, 09:27): interligação privada A↔B em Angola; comércio/re…"
     },
     {
       "categoria": "compra",
