@@ -1,0 +1,337 @@
+{
+  "schema": "hyperbrain.teams.digest.v1",
+  "generated_at": "2026-12-02T11:47:44.740Z",
+  "window": {
+    "from": "2026-11-16",
+    "to": "2026-12-01"
+  },
+  "counts": {
+    "raw": 66,
+    "unique": 53,
+    "threads": 15,
+    "high": 4,
+    "medium": 5,
+    "low": 6
+  },
+  "intents": {
+    "context": 26,
+    "meeting": 5,
+    "system": 3,
+    "action": 5,
+    "announcement": 4,
+    "noise": 8,
+    "decision": 2
+  },
+  "noise": {
+    "duplicates": 13,
+    "greetings": 2,
+    "acks": 6,
+    "system": 3
+  },
+  "threads": [
+    {
+      "id": "channel:alinhamento-mkt-digital-estrategia-vertical",
+      "name": "Alinhamento MKT - Digital & Estratégia - Vertical",
+      "type": "channel",
+      "messages": 14,
+      "participants": [
+        "Aldair António",
+        "Joel Oliveira",
+        "José Kayesse",
+        "Nsucami Victor",
+        "Rosema Matias"
+      ],
+      "first_seen": "2026-11-16 10:27",
+      "last_seen": "2026-11-27 12:52",
+      "intents": {
+        "noise": 1,
+        "context": 9,
+        "decision": 1,
+        "announcement": 1,
+        "action": 2
+      },
+      "value": "high",
+      "summary": "Revisão de criativos (normas de marca, CTA, idioma) e governação de pedidos.",
+      "actions": [
+        {
+          "title": "Formalizar pedidos por e-mail",
+          "owner": "team",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "id": "channel:redes-sociais-aprovacoes",
+      "name": "REDES SOCIAIS | Aprovações",
+      "type": "channel",
+      "messages": 10,
+      "participants": [
+        "Joel Oliveira",
+        "José Kayesse",
+        "Rebeca Monteiro",
+        "Samuel Carvalho",
+        "Walter Fernandes"
+      ],
+      "first_seen": "2026-11-16 10:27",
+      "last_seen": "2026-11-30 16:58",
+      "intents": {
+        "context": 7,
+        "announcement": 1,
+        "decision": 1,
+        "action": 1
+      },
+      "value": "high",
+      "summary": "Campanha para subsidiárias: alinhar documento, critérios de percentagem e posts.",
+      "actions": [
+        {
+          "title": "Preparar documento de alinhamento",
+          "owner": "team",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "id": "dm:chrystal-singh",
+      "name": "Chrystal Singh",
+      "type": "dm",
+      "messages": 6,
+      "participants": [
+        "Chrystal Singh"
+      ],
+      "first_seen": "2026-11-23 11:39",
+      "last_seen": "2026-11-23 12:03",
+      "intents": {
+        "action": 1,
+        "noise": 4,
+        "context": 1
+      },
+      "value": "high",
+      "summary": "Pedido externo: vídeo de parceiro para publicar noutro fórum.",
+      "actions": [
+        {
+          "title": "Partilhar vídeo de parceiro",
+          "owner": "me",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "id": "channel:africacom-2026-comm",
+      "name": "AFRICACOM 2026 - COMM",
+      "type": "channel",
+      "messages": 3,
+      "participants": [
+        "Joel Oliveira",
+        "Walter Fernandes"
+      ],
+      "first_seen": "2026-11-23 10:57",
+      "last_seen": "2026-11-23 11:27",
+      "intents": {
+        "context": 2,
+        "action": 1
+      },
+      "value": "high",
+      "summary": "Pedido de documento interno sobre o acervo de material para Claúdio Gomes.",
+      "actions": [
+        {
+          "title": "Criar documento interno",
+          "owner": "team",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "id": "meeting:weekly-meeting-mkt-telcables-nigeria",
+      "name": "Weekly Meeting | MKT & TelCables Nigeria",
+      "type": "meeting",
+      "messages": 4,
+      "participants": [
+        "Rosema",
+        "Rosema Matias",
+        "Samuel Carvalho"
+      ],
+      "first_seen": "2026-11-18 09:28",
+      "last_seen": "2026-12-01 14:36",
+      "intents": {
+        "context": 2,
+        "meeting": 2
+      },
+      "value": "medium",
+      "summary": "Reunião semanal cancelada; ajustar o calendário.",
+      "actions": []
+    },
+    {
+      "id": "channel:ac-angola",
+      "name": "AC Angola",
+      "type": "channel",
+      "messages": 2,
+      "participants": [
+        "Joao Massuquinina"
+      ],
+      "first_seen": "2026-11-26 16:58",
+      "last_seen": "2026-12-01 10:38",
+      "intents": {
+        "announcement": 1,
+        "context": 1
+      },
+      "value": "medium",
+      "summary": "Caminhada ao pôr do sol cancelada.",
+      "actions": []
+    },
+    {
+      "id": "meeting:weekly-meeting-mkt-telcables-south-africa",
+      "name": "Weekly Meeting | MKT & TelCables South Africa",
+      "type": "meeting",
+      "messages": 2,
+      "participants": [
+        "Attention",
+        "Rosema"
+      ],
+      "first_seen": "2026-11-26 16:58",
+      "last_seen": "2026-12-01 14:42",
+      "intents": {
+        "system": 1,
+        "meeting": 1
+      },
+      "value": "medium",
+      "summary": "Reunião semanal cancelada (fev. 2027).",
+      "actions": []
+    },
+    {
+      "id": "meeting:marketing-sprint-planning-meetings",
+      "name": "Marketing | Sprint Planning Meetings",
+      "type": "meeting",
+      "messages": 2,
+      "participants": [
+        "Rebeca Monteiro",
+        "Rosema"
+      ],
+      "first_seen": "2026-11-27 14:02",
+      "last_seen": "2026-12-01 14:44",
+      "intents": {
+        "announcement": 1,
+        "meeting": 1
+      },
+      "value": "medium",
+      "summary": "Sprint planning cancelado; pastas do SharePoint reorganizadas.",
+      "actions": []
+    },
+    {
+      "id": "meeting:invite",
+      "name": "Convite de reunião",
+      "type": "meeting",
+      "messages": 1,
+      "participants": [],
+      "first_seen": "2026-11-18 09:28",
+      "last_seen": "2026-11-18 09:28",
+      "intents": {
+        "meeting": 1
+      },
+      "value": "medium",
+      "summary": "Convite de reunião.",
+      "actions": []
+    },
+    {
+      "id": "dm:marcos-stefan",
+      "name": "Marcos Stefan",
+      "type": "dm",
+      "messages": 4,
+      "participants": [
+        "Marcos Stefan"
+      ],
+      "first_seen": "2026-11-23 10:31",
+      "last_seen": "2026-11-24 16:44",
+      "intents": {
+        "noise": 1,
+        "context": 2,
+        "system": 1
+      },
+      "value": "low",
+      "summary": "Conversa informal; sem ação.",
+      "actions": []
+    },
+    {
+      "id": "system:activity",
+      "name": "Atividade genérica",
+      "type": "system",
+      "messages": 1,
+      "participants": [],
+      "first_seen": "2026-12-01 14:48",
+      "last_seen": "2026-12-01 14:48",
+      "intents": {
+        "system": 1
+      },
+      "value": "low",
+      "summary": "Atividade genérica do Teams.",
+      "actions": []
+    },
+    {
+      "id": "meeting:bi-weekly-meeting-mkt-telcables-europe",
+      "name": "Bi-Weekly Meeting | MKT & TelCables Europe",
+      "type": "meeting",
+      "messages": 1,
+      "participants": [
+        "José Kayesse"
+      ],
+      "first_seen": "2026-11-27 14:02",
+      "last_seen": "2026-11-27 14:02",
+      "intents": {
+        "context": 1
+      },
+      "value": "low",
+      "summary": "Peças de comunicação partilhadas para os perfis, sob o lema Segurança.",
+      "actions": []
+    },
+    {
+      "id": "dm:edvaldo-e-lukeba",
+      "name": "Edvaldo e Lukeba",
+      "type": "dm",
+      "messages": 1,
+      "participants": [
+        "Edvaldo e Lukeba"
+      ],
+      "first_seen": "2026-11-26 16:58",
+      "last_seen": "2026-11-26 16:58",
+      "intents": {
+        "noise": 1
+      },
+      "value": "low",
+      "summary": "Conversa sem conteúdo acionável.",
+      "actions": []
+    },
+    {
+      "id": "channel:workshop-sobre-antissuborno-e-corrupcao",
+      "name": "Workshop sobre Antissuborno e Corrupção",
+      "type": "channel",
+      "messages": 1,
+      "participants": [
+        "Joao Massuquinina"
+      ],
+      "first_seen": "2026-11-24 16:44",
+      "last_seen": "2026-11-24 16:44",
+      "intents": {
+        "noise": 1
+      },
+      "value": "low",
+      "summary": "Comentário de conclusão do workshop.",
+      "actions": []
+    },
+    {
+      "id": "dm:jose-kayesse",
+      "name": "José Kayesse",
+      "type": "dm",
+      "messages": 1,
+      "participants": [
+        "José Kayesse"
+      ],
+      "first_seen": "2026-11-23 13:59",
+      "last_seen": "2026-11-23 13:59",
+      "intents": {
+        "context": 1
+      },
+      "value": "low",
+      "summary": "Link do LinkedIn partilhado.",
+      "actions": []
+    }
+  ]
+}
