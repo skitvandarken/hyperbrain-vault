@@ -1,7 +1,7 @@
 {
   "schema": "hyperbrain.tab.agenda.v1",
-  "generated_at": "2026-12-02T22:45:39.203Z",
-  "reference_day": "2026-12-02",
+  "generated_at": "2026-12-02T23:02:09.746Z",
+  "reference_day": "2026-12-03",
   "calendars": [
     {
       "id": "pt.ao#holiday@group.v.calendar.google.com",
@@ -15,38 +15,11 @@
   "total": 276,
   "counts": {
     "today": 1,
-    "upcoming": 108,
-    "past": 167,
+    "upcoming": 107,
+    "past": 168,
     "recurring": 4
   },
   "items": [
-    {
-      "key": "fluxodigital2017@gmail.com::jp6qmrh74c9o2oskvmgu7k6q28",
-      "id": "jp6qmrh74c9o2oskvmgu7k6q28",
-      "calendar_id": "fluxodigital2017@gmail.com",
-      "calendar_name": "fluxodigital2017@gmail.com",
-      "summary": "[Alerta 48h] Prazo Final: Programa de Líderes da Obama Foundation 2027–2028",
-      "description": "Lembrete antecipado (48h antes do encerramento): Termina a 4 de dezembro de 2026 o prazo de inscrição para o Programa de Líderes da Obama Foundation 2027–2028 (elegível para cidadãos de Angola e restantes países africanos), voltado a lídere…",
-      "location": "Online (Obama Foundation)",
-      "start": "2026-12-02T09:00:00+01:00",
-      "end": "2026-12-02T10:00:00+01:00",
-      "date": "2026-12-02",
-      "time": "08:00",
-      "end_date": "2026-12-02",
-      "end_time": "09:00",
-      "all_day": false,
-      "status": "confirmed",
-      "html_link": "https://www.google.com/calendar/event?eid=anA2cW1yaDc0YzlvMm9za3ZtZ3U3azZxMjggZmx1eG9kaWdpdGFsMjAxN0Bt",
-      "meet_link": "",
-      "organizer": "fluxodigital2017@gmail.com",
-      "attendees": [],
-      "attendees_count": 0,
-      "recurring": false,
-      "recurrence": [],
-      "recurrence_label": "",
-      "updated": "2026-11-18T05:05:39.088Z",
-      "bucket": "today"
-    },
     {
       "key": "fluxodigital2017@gmail.com::21mkpj03icm132mp4274mrjv8k",
       "id": "21mkpj03icm132mp4274mrjv8k",
@@ -72,7 +45,7 @@
       "recurrence": [],
       "recurrence_label": "",
       "updated": "2026-12-02T18:29:35.615Z",
-      "bucket": "upcoming"
+      "bucket": "today"
     },
     {
       "key": "fluxodigital2017@gmail.com::u4lfdvu8cfrg473gc63jlq7ngk",
@@ -2962,6 +2935,33 @@
       "recurrence_label": "",
       "updated": "2026-01-02T11:57:38.265Z",
       "bucket": "upcoming"
+    },
+    {
+      "key": "fluxodigital2017@gmail.com::jp6qmrh74c9o2oskvmgu7k6q28",
+      "id": "jp6qmrh74c9o2oskvmgu7k6q28",
+      "calendar_id": "fluxodigital2017@gmail.com",
+      "calendar_name": "fluxodigital2017@gmail.com",
+      "summary": "[Alerta 48h] Prazo Final: Programa de Líderes da Obama Foundation 2027–2028",
+      "description": "Lembrete antecipado (48h antes do encerramento): Termina a 4 de dezembro de 2026 o prazo de inscrição para o Programa de Líderes da Obama Foundation 2027–2028 (elegível para cidadãos de Angola e restantes países africanos), voltado a lídere…",
+      "location": "Online (Obama Foundation)",
+      "start": "2026-12-02T09:00:00+01:00",
+      "end": "2026-12-02T10:00:00+01:00",
+      "date": "2026-12-02",
+      "time": "08:00",
+      "end_date": "2026-12-02",
+      "end_time": "09:00",
+      "all_day": false,
+      "status": "confirmed",
+      "html_link": "https://www.google.com/calendar/event?eid=anA2cW1yaDc0YzlvMm9za3ZtZ3U3azZxMjggZmx1eG9kaWdpdGFsMjAxN0Bt",
+      "meet_link": "",
+      "organizer": "fluxodigital2017@gmail.com",
+      "attendees": [],
+      "attendees_count": 0,
+      "recurring": false,
+      "recurrence": [],
+      "recurrence_label": "",
+      "updated": "2026-11-18T05:05:39.088Z",
+      "bucket": "past"
     },
     {
       "key": "fluxodigital2017@gmail.com::8100p8aqpe4smgi1neu6oltgag",
