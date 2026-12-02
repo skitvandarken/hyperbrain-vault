@@ -1,27 +1,28 @@
-## [2026-12-02 06:59] Resumo do Ciclo
-
+## [2026-12-02 09:02] Resumo do Ciclo
 
 ### Crítico / Ação Necessária
-- UNITEL (Mensagens): bónus pós-pago de dados esgotado; verificar plano e renovar dados para evitar perda de conectividade. (02:57)
+_(nada a assinalar)_
 
 ### Movimentos Financeiros & Pagamentos
 _(nada a assinalar)_
 
 ### Operacional & Negócio
-- Toyota Hilux 2KD gasóleo série C; 12.000.000 (moeda não indicada); negociável; motor/caixa selados; documentos completos; cliente molha 300 mil Kz; Vendacom (Luanda).
-- Hyundai Tucson; 9.850.000 Kz negociável; automática; motor selado; 69 mil km; documentos completos; Talatona; cliente molha 200; VUM PAAH BUSINESS.
-- Toyota Coaster; 57.000.000 Kz; documentação completa; 59.252 km; comissão 4%; agendar visita; VUM PAAH BUSINESS.
-- iPhone 11 Pro Max 512GB; 340.000 Kz + comissão 20 mil; bateria 87%; nunca aberto; aceita trocas; VUM PAAH BUSINESS.
-- iPhone 13 128GB; 370.000 Kz negociável; bateria 85%; Face ID ok; semi-novo; Pink; AceNatinBusiness-Comercial.
-- iPhone 15 Pro 256GB; 670 mil (moeda não indicada); bateria 100%; aceita troca; Vendacom (Luanda).
-- iPhone 17 Pro Max 256GB; 1.480.000 mil (conforme anúncio; moeda não indicada); bateria 95%; nunca aberto; aceita troca; Vendacom (Luanda).
-- T1 mobiliado curta estadia, Talatona (hotel 4 Pétalas); 500.000 Kzs/mês fixo; paga 1 em 1 mês; cliente paga intermediário; extras (gerador, segurança, internet, câmeras); SÓ BUSINESS.
+- 00:48 [Gmail] Microsoft AI Cloud Partner Program — Microsoft Ignite 2026 partner recap ⏎ Explore key announcements and next steps by partner type. ⏎ Está a ter problemas com a visualização deste e-mail? | Ver como uma página Web ⏎ Tu… _(atualização)_
+- 00:48 [Gmail] Milesight IoT Team — 900+ Smart Radiator Thermostats for Smarter University Heating ⏎ Explore how Milesight WT10x and UG65 enable centralised heating management across a large university campus in Slovakia. ⏎ ͏ ͏ ͏ ͏ ͏… _(atualização)_
+- 00:50 [WhatsApp Business] Google Developer Group(GDG)- Luanda (4604 mensagens) — Cliente DevCamp24: Estou todo ouvido. ⏎ Um dos problemas que eu tive com o Copilot é sobre o controlo dos agentes. ⏎ O agente responsável pelo banco de dados acessa… _(atualização)_
+- 02:43 [Gmail] Microsoft AI Cloud Partner Program — Microsoft Ignite 2026 partner recap ⏎ Explore key announcements and next steps by partner type. ⏎ Está a ter problemas com a visualização deste e-mail? | Ver como uma página Web ⏎ Tu… _(atualização)_
+- 02:43 [Gmail] Milesight IoT Team — 900+ Smart Radiator Thermostats for Smarter University Heating ⏎ Explore how Milesight WT10x and UG65 enable centralised heating management across a large university campus in Slovakia. ⏎ ͏ ͏ ͏ ͏ ͏… _(atualização)_
+- 02:43 [WhatsApp Business] Google Developer Group(GDG)- Luanda (4604 mensagens) — Cliente DevCamp24: Estou todo ouvido. ⏎ Um dos problemas que eu tive com o Copilot é sobre o controlo dos agentes. ⏎ O agente responsável pelo banco de dados acessa… _(atualização)_
+- 05:47 [Gmail] Microsoft AI Cloud Partner Program — Microsoft Ignite 2026 partner recap ⏎ Explore key announcements and next steps by partner type. ⏎ Está a ter problemas com a visualização deste e-mail? | Ver como uma página Web ⏎ Tu… _(atualização)_
+- 05:49 [Gmail] Milesight IoT Team — 900+ Smart Radiator Thermostats for Smarter University Heating ⏎ Explore how Milesight WT10x and UG65 enable centralised heating management across a large university campus in Slovakia. ⏎ ͏ ͏ ͏ ͏ ͏… _(atualização)_
+- 05:49 [WhatsApp Business] Google Developer Group(GDG)- Luanda (4604 mensagens) — Cliente DevCamp24: Estou todo ouvido. ⏎ Um dos problemas que eu tive com o Copilot é sobre o controlo dos agentes. ⏎ O agente responsável pelo banco de dados acessa… _(atualização)_
+- 06:01 [LinkedIn] Rosema Matias — Global Communication and Partnerships Manager da empresa Angola Cables e mais 8 pessoas reagiram a uma publicação: J’ai le plaisir de vous annoncer que j’ai obtenu une nouvelle certification : Digital Ma…
 
 ### Ruído / Informativo (Agrupado)
-- Sistema Android (38): avisos repetidos de consumo de dados; uso sobe de 2,37 GB para 3,10 GB; ex.: consumo 3,10 GB.
-- WhatsApp Business (18): grupos com links, fotos/vídeos e comunidade; devocional de Natal; discussões sobre permissões de agentes de IA; ex.: vídeo 0:20.
-- Gmail (9): marketing/newsletters; recap Microsoft Ignite 2026 repetido; webinars Milesight IoT; ex.: recap Ignite 2026.
-- SimpleX (5): técnica de segurança e links; notas VPN/Tor/NAT vs OpenVPN/WireGuard; ex.: nota sobre Tor+NAT.
-- YouTube (3): The WTF Zone; PSA contra IA falsa; ex.: aviso sobre IA falsa.
-- LinkedIn (1): reação a publicação sobre certificação HubSpot Digital Marketing.
-- Tempo (1): Quilamba Quiaxi; aguaceiros matinais; máx. 29-31°C, mín. 25-27°C.
+- Sistema Android: 41 notificação(ões) — ex.: Aviso de dados — Utilizou 2,37 GB de dados.
+- WhatsApp Business: 31 notificação(ões) — ex.: UBUNTU SPOKEN - FALÁFRIKA (92 mensagens) — ~ António: 🔗 America Said Chinese Cars Are Dangerous. Canada Ig……
+- SimpleX: 5 notificação(ões) — ex.: hackliberty.org — I'm in the camp someone found a speedup for RSA or ECC that hasn't been published and this…
+- Gmail: 3 notificação(ões) — ex.: Milesight IoT Marketing — Webinar Invitation: Discover Smarter Retail Intelligence ⏎ From storefront traffic…
+- YouTube: 3 notificação(ões) — ex.: The WTF Zone — Ray and Fred Get Sucked Into A Grifter's Mind
+- Mensagens: 1 notificação(ões) — ex.: UNITEL — UNITEL: O seu bonus pospago de dados esgotou.
+- Tempo: 1 notificação(ões) — ex.: Hoje — Quilamba Quiaxi | Aguaceiros matinais. Máx.: 29-31°C, mín.: 25-27°C.
