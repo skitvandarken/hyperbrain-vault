@@ -1,22 +1,36 @@
 {
   "counts": {
-    "compra": 44,
+    "compra": 45,
     "venda": 22
   },
-  "generated_at": "2026-12-02T14:57:46Z",
+  "generated_at": "2026-12-02T15:03:17Z",
   "oportunidades": [
     {
       "categoria": "venda",
       "contato": "",
       "descricao": "Proposta de interligação privada L3 (SPACEALL): ponto A↔B em Angola, segmento comércio/retalho; contactos redigidos. (Thunderbird)",
       "fonte": "",
-      "horario": "2026-12-02 14:57:46",
+      "horario": "2026-12-02 15:03:17",
       "localizacao": "",
       "preco": "",
       "tags": [
         "processado"
       ],
       "titulo": "Proposta de interligação privada L3 (SPACEALL): ponto A↔B em Angola, segmento comércio/ret…"
+    },
+    {
+      "categoria": "compra",
+      "contato": "+244940313324",
+      "descricao": "Suzuki Swift GLX · Full start/stop · Motor selado · Gasolina · 46.000 km · Caixa automática selada · Tudo funciona · Série H · 📍Camama · 💸 7.800.000. negociável · Cliente molha 150 mil · Liga+244940313324 · @all",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-02 14:59:00",
+      "localizacao": "Camama",
+      "preco": "150 mil",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "7.800.000. negociável"
     },
     {
       "categoria": "venda",
@@ -912,5 +926,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 66
+  "total": 67
 }
