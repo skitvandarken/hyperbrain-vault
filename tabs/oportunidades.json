@@ -1,22 +1,36 @@
 {
   "counts": {
-    "compra": 46,
+    "compra": 47,
     "venda": 22
   },
-  "generated_at": "2026-12-02T16:24:52Z",
+  "generated_at": "2026-12-02T16:30:20Z",
   "oportunidades": [
     {
       "categoria": "venda",
       "contato": "",
       "descricao": "Proposta L3 SPACEALL (Thunderbird, 09:27): interligação privada A↔B em Angola; comércio/retalho; sem pagamento confirmado.",
       "fonte": "",
-      "horario": "2026-12-02 16:24:52",
+      "horario": "2026-12-02 16:30:20",
       "localizacao": "",
       "preco": "",
       "tags": [
         "processado"
       ],
       "titulo": "Proposta L3 SPACEALL (Thunderbird, 09:27): interligação privada A↔B em Angola; comércio/re…"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "🇦🇴🇦🇴🇦🇴🇦🇴🇦🇴🇦🇴🇦🇴 · Vende se Moradia V4 Grande com duas saídas na Vila Alice Largo de Teixeira de Páscoais · A Casa tem 4 Quartos Uma Sala vasta e Grande Uma Marquise dois Wcs um dentro outro no quintal traseiro 3 Quartos d…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-02 16:27:00",
+      "localizacao": "",
+      "preco": "da Casa 195",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Vende se Moradia V4 Grande com duas saídas na Vila Alice Largo de Teixeira de Páscoais"
     },
     {
       "categoria": "compra",
@@ -940,5 +954,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 68
+  "total": 69
 }
