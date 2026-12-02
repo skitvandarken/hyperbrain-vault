@@ -1,10 +1,23 @@
 {
   "counts": {
-    "compra": 50,
+    "compra": 51,
     "venda": 21
   },
-  "generated_at": "2026-12-02T17:46:51Z",
+  "generated_at": "2026-12-02T21:57:24Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "Lukeba.Jorge, olha isso incrível! · Prepare-se para se apaixonar! ·. ·. · -53% ·. · 99.143,53 Kz ·. · -16% ·. · 18.291,34 Kz ·. · -57% ·. · 41.250,89 Kz ·. · Veja as ofertas ·. ·. · -66% · 124.975,83 Kz ·. ·. · -60% · 62…",
+      "fonte": "Gmail",
+      "horario": "2026-12-02 21:52:00",
+      "localizacao": "",
+      "preco": "219.226,70 Kz",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Veja as ofertas"
+    },
     {
       "categoria": "compra",
       "contato": "+244940634214",
@@ -983,5 +996,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 71
+  "total": 72
 }

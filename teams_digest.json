@@ -1,12 +1,12 @@
 {
   "schema": "hyperbrain.teams.digest.v1",
-  "generated_at": "2026-12-02T18:28:44.234Z",
+  "generated_at": "2026-12-02T21:57:06.378Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-02"
   },
   "counts": {
-    "raw": 69,
+    "raw": 70,
     "unique": 56,
     "threads": 15,
     "high": 4,
@@ -23,7 +23,7 @@
     "decision": 2
   },
   "noise": {
-    "duplicates": 13,
+    "duplicates": 14,
     "greetings": 2,
     "acks": 6,
     "system": 3
