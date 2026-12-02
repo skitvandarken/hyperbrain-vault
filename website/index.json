@@ -1,0 +1,91 @@
+{
+  "schema": "hyperbrain.website.v1",
+  "updated_at": "2026-12-02T23:55:13.868Z",
+  "repos": [
+    "spaceallcorp/acsa",
+    "spaceallcorp/tcsaoficial",
+    "spaceallcorp/tceu",
+    "spaceallcorp/tcng"
+  ],
+  "instructions": [
+    {
+      "id": "HB-WEB-20261203-C185",
+      "mode": "execute",
+      "instruction": "verifique o estado funcional da pipeline cicd verifican os logs dos últimos jobs runs do ficheiro main.yml",
+      "repos": [
+        "spaceallcorp/tcng"
+      ],
+      "created_at": "2026-12-02T23:55:13.858Z",
+      "updated_at": "2026-12-02T23:55:13.865Z",
+      "status": "running",
+      "vault_markdown_path": "website/instructions/HB-WEB-20261203-C185.md",
+      "targets": [
+        {
+          "repo": "spaceallcorp/tcng",
+          "default_branch": "",
+          "status": "syncing",
+          "short_title": "verifique o estado funcional da pipeline cicd verifican os logs d...",
+          "plan": "",
+          "issue_number": null,
+          "issue_url": "",
+          "issue_state": "",
+          "commit_sha": "",
+          "commit_url": "",
+          "commit_message": "",
+          "files_changed": [],
+          "verify_status": "nao_verificado",
+          "verify_report": "",
+          "verify_evidences": [],
+          "verified_at": "",
+          "verifications": [],
+          "error": "",
+          "updated_at": "2026-12-02T23:55:13.865Z",
+          "logs": [
+            "[23:55:13] Instrução HB-WEB-20261203-C185 persistida no Vault (website/instructions/HB-WEB-20261203-C185.md).",
+            "[23:55:13] A consultar branch principal ativa no GitHub e sincronizar código..."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "HB-WEB-20261203-D3EA",
+      "mode": "execute",
+      "instruction": "verifique o estado funcional da pipeline cicd verifican os logs dos últimos jobs runs do ficheiro main.yml",
+      "repos": [
+        "spaceallcorp/tcng"
+      ],
+      "created_at": "2026-12-02T23:52:14.241Z",
+      "updated_at": "2026-12-02T23:52:14.995Z",
+      "status": "failed",
+      "vault_markdown_path": "website/instructions/HB-WEB-20261203-D3EA.md",
+      "targets": [
+        {
+          "repo": "spaceallcorp/tcng",
+          "default_branch": "",
+          "status": "failed",
+          "short_title": "verifique o estado funcional da pipeline cicd verifican os logs d...",
+          "plan": "",
+          "issue_number": null,
+          "issue_url": "",
+          "issue_state": "",
+          "commit_sha": "",
+          "commit_url": "",
+          "commit_message": "",
+          "files_changed": [],
+          "verify_status": "nao_verificado",
+          "verify_report": "",
+          "verify_evidences": [],
+          "verified_at": "",
+          "verifications": [],
+          "error": "GitHub API GET /repos/spaceallcorp/tcng -> HTTP 401: {\r\n  \"message\": \"Bad credentials\",\r\n  \"documentation_url\": \"https://docs.github.com/rest\",\r\n  \"status\": \"401\"\r\n}",
+          "updated_at": "2026-12-02T23:52:14.995Z",
+          "logs": [
+            "[23:52:14] Instrução HB-WEB-20261203-D3EA persistida no Vault (website/instructions/HB-WEB-20261203-D3EA.md).",
+            "[23:52:14] A consultar branch principal ativa no GitHub e sincronizar código...",
+            "[23:52:14] ERRO: GitHub API GET /repos/spaceallcorp/tcng -> HTTP 401: {\r\n  \"message\": \"Bad credentials\",\r\n  \"documentation_url\": \"https://docs.github.com/rest\",\r\n  \"status\": \"401\"\r\n}"
+          ]
+        }
+      ]
+    }
+  ]
+}
