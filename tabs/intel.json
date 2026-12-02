@@ -1,14 +1,14 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-02T14:21:57.168Z",
+  "generated_at": "2026-12-02T16:02:45.185Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-02"
   },
-  "total": 46,
+  "total": 47,
   "counts": {
     "webinar": 3,
-    "evento": 7,
+    "evento": 8,
     "seguranca": 6,
     "noticia": 25,
     "produto": 5
@@ -55,6 +55,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Milesight IoT Marketing Team — Live Webinar | Make HVAC More Energy-Efficient in Europe ⏎ Explore energy-efficient control for heating, split AC & VRF, meet our experts, and get a chance to win free product samples. ⏎ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ _(atualização)_"
+    },
+    {
+      "subcategory": "evento",
+      "type": "Conferência",
+      "topic": "Data & AI Keynote | AWS re:Invent 2026",
+      "body": "",
+      "date": "2026-12-02",
+      "at": "16:01",
+      "platform": "YouTube",
+      "source": "Data & AI Keynote | AWS re:Invent 2026",
+      "app": "YouTube",
+      "tag": "GERAL",
+      "title": "",
+      "text": "🔴 Data & AI Keynote | AWS re:Invent 2026 — Amazon Web Services está em direto"
     },
     {
       "subcategory": "evento",

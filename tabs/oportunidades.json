@@ -1,22 +1,36 @@
 {
   "counts": {
-    "compra": 45,
+    "compra": 46,
     "venda": 22
   },
-  "generated_at": "2026-12-02T15:57:16Z",
+  "generated_at": "2026-12-02T16:02:47Z",
   "oportunidades": [
     {
       "categoria": "venda",
       "contato": "",
       "descricao": "Proposta L3 SPACEALL (Thunderbird, 09:27): interligação privada A↔B em Angola; comércio/retalho; sem pagamento confirmado.",
       "fonte": "",
-      "horario": "2026-12-02 15:57:16",
+      "horario": "2026-12-02 16:02:47",
       "localizacao": "",
       "preco": "",
       "tags": [
         "processado"
       ],
       "titulo": "Proposta L3 SPACEALL (Thunderbird, 09:27): interligação privada A↔B em Angola; comércio/re…"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "iPhone 14 Pro Max · 128GB · Bateria 79%🔋 · Visor de origem · Disponível pra troca · Preço 540mil",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-02 16:01:00",
+      "localizacao": "",
+      "preco": "540mil",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "iPhone 14 Pro Max"
     },
     {
       "categoria": "compra",
@@ -926,5 +940,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 67
+  "total": 68
 }
