@@ -1,0 +1,916 @@
+{
+  "counts": {
+    "compra": 44,
+    "venda": 22
+  },
+  "generated_at": "2026-12-02T14:23:22Z",
+  "oportunidades": [
+    {
+      "categoria": "venda",
+      "contato": "",
+      "descricao": "Proposta de interligação privada L3 (SPACEALL): ponto A↔B em Angola, segmento comércio/retalho; contactos redigidos. (Thunderbird)",
+      "fonte": "",
+      "horario": "2026-12-02 14:23:22",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Proposta de interligação privada L3 (SPACEALL): ponto A↔B em Angola, segmento comércio/ret…"
+    },
+    {
+      "categoria": "venda",
+      "contato": "",
+      "descricao": "*Preciso de uma Vivenda na Cidade pra comprar.*Vila Alice, Maianga, Ingombota, Bairro Azul, Cassenda · Plafond até 150 milhões, pronto pagamento.",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-02 12:41:00",
+      "localizacao": "Maianga, Ingombota, Bairro Azul, Cassenda",
+      "preco": "150 milhões",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Preciso de uma Vivenda na Cidade pra comprar.*Vila Alice, Maianga, Ingombota, Bairro Azul,…"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "📷 Amarro para agora · *SUZUKI Xpresso · Motor Selado tampinha · Caixa automático · Série I · A.C manutenção · Km a conferir · ⛽ Gasolina · Interior novinho · Pintura limpa · Carro sem nenhum problema · Preço. 3.799.000 N…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-02 11:13:00",
+      "localizacao": "",
+      "preco": "3.799.000",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Carro sem nenhum problema"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "iPhone 11 Pro Max · 64GB · 76% · Nunca foi aberto · Tudo operacional · Preço:285mil",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-02 10:39:00",
+      "localizacao": "",
+      "preco": "285mil",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "iPhone 11 Pro Max"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "ARRENDA -SE UMA T3 LIMPA _LADO OPOSTO DO KOLY VILA · LIGEIRO BECO · 1:ANDAR · 3 QUARTOS · 1 QUARTO SUITE · SALA · W.C.DE APOIO · CASA LIMPA · PREÇO:170 MIL NEGOCIÁVEL ATÉ 150MIL · COMISSÃO POR PARTE DO CLIENTE · TAXA:4 M…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-02 10:37:00",
+      "localizacao": "",
+      "preco": "170 MIL",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "ARRENDA -SE UMA T3 LIMPA _LADO OPOSTO DO KOLY VILA"
+    },
+    {
+      "categoria": "compra",
+      "contato": "932426760",
+      "descricao": "📷 Despacho ‼️ · 11 pro Max · 256Gb · Bateria 100% ( alterada) · Face ID off ❌ · Fone limpo e operacional · 230mil negociável · 932426760",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-02 10:35:00",
+      "localizacao": "",
+      "preco": "230mil",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Bateria 100% ( alterada)"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "📷 16 normal branco · Capacidade 128gb || bateria 87% · Preço: 730.000.00 mil kz · 16 normal preto · Capacidade 128gb || bateria 82% · Preço: 730.000.00 mil kz · 16 Plus preto. · Capacidade 128gb · Americano 🇺🇸 · Bateria…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-02 10:19:00",
+      "localizacao": "",
+      "preco": "790.000.00 mil kz",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Capacidade 128gb || bateria 87%"
+    },
+    {
+      "categoria": "compra",
+      "contato": "924186445",
+      "descricao": "📷 Fazenda a venda com 900 Hectares, C-sul · 1- Localização: comuna de Calulo, Município do Libolo. · Dista á10 km do asfalto. · 2- Possui toda a documentação e direto de superficie. · 3- Terreno propício para qualquer cu…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-02 10:15:00",
+      "localizacao": "comuna de Calulo, Município do Libolo",
+      "preco": "175.000.000kz",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Fazenda a venda com 900 Hectares, C-sul"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "📷 iPhone 14 Pro Max · Capacidade:128Gb💾 · Bateria:84%🔋 · Preço:590.000kz💰",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-02 09:43:00",
+      "localizacao": "",
+      "preco": "590.000kz",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "iPhone 14 Pro Max"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "Lukeba.Jorge, isso é a sua cara · Prepare-se para se apaixonar! ·. ·. · -50% ·. · 192.552,77 Kz ·. · -10% ·. · 64.221,66 Kz ·. · -51% ·. · 10.694,26 Kz ·. · Veja as ofertas ·. ·. · -42% · 63.974,79 Kz ·. ·. · -18% · 125.…",
+      "fonte": "Gmail",
+      "horario": "2026-12-02 09:19:00",
+      "localizacao": "",
+      "preco": "204.032,55 Kz",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Veja as ofertas"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "📷 🚍 OPORTUNIDADE DE VENDA – TOYOTA COASTER 🚍 · ✨ Excelente oportunidade para quem procura uma viatura espaçosa e confortável! · 🚐 Marca: Toyota Coaster · 📄 Documentação: Completa · 💰 Preço de venda: 57.000.000 Kz · Kilom…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-02 06:33:00",
+      "localizacao": "",
+      "preco": "de venda: 57.000.000 Kz",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "OPORTUNIDADE DE VENDA – TOYOTA COASTER 🚍"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "📷 Hyundai Tucson · •Preço 9.850.000kz · Negociável · •Motor Selado · •Caixa Automática · •Ac Gela · •69mil Km · •Bancos em Couro · •Tela Android · •Série de Matrícula E · •Pneu de Socorro · •Jantes Especiais de Origem ·…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-02 05:53:00",
+      "localizacao": "Talatona",
+      "preco": "9.850.000kz",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Negociável"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "iPhone 11 Pro Max · Capacidade: 512GB · Bateria: 87% · Tudo Operacional · Nunca foi aberto · Preço: 340.000kz · Comissão:20mil · Aceito Trocas Justas",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-01 23:35:00",
+      "localizacao": "",
+      "preco": "340.000kz",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "iPhone 11 Pro Max"
+    },
+    {
+      "categoria": "compra",
+      "contato": "+244940313324",
+      "descricao": "DIREITO · KIA MORNING · ▪️Motor Selado 🔐 · ▪️CAIXA Automática Selada · ▪️AC Gela pouco · ▪️Rádio de Origem · ▪️Combustível: Gasolina · ▪️Interior super limpo · ▪️Documentação em Ordem · ▪️Matrícula: H · ▪️Preço: 6.200.00…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-01 23:09:00",
+      "localizacao": "Cacuaco comigo",
+      "preco": "6.200.000 kz",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Preço: 6.200.000 kz Negociavel"
+    },
+    {
+      "categoria": "compra",
+      "contato": "+244940313324",
+      "descricao": "DIREITO · CITROEN CROSS C4 · ▪️Motor Selado 🔐 · ▪️CAIXA Automática Selada · ▪️AC 🥶🥶🥶🥶 · ▪️Rádio de Origem · ▪️Combustível: Gasolina · ▪️Interior super limpo · ▪️Documentação em Ordem · ▪️Matrícula: F · ▪️Preço: 5.200.000…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-01 22:57:00",
+      "localizacao": "Cacuaco comigo",
+      "preco": "5.200.000 kz",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Preço: 5.200.000 kz Negociavel"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "TOYOTA HILUX 2KD · Preço: 12.000.000 Negociável · Motor 100% Selado 🔐 · Cx Manual Selado · Documentos Completo · Interior limpo · Exterior 🫧 · AC Gela Muito · ⛽ Gasóleo · Série C · Gps: Gamek a Direita · Cliente molha 30…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-01 22:47:00",
+      "localizacao": "Gamek a Direita",
+      "preco": "12.000.000",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Preço: 12.000.000 Negociável"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "IPhone 11 Normal⚪️ · 128GB · Bateria 100%🔋 · Face ID✅ · Preço_185MIL Negociável · @ATT: bateria alterada (Pedra) · Visor alterado.",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-01 21:53:00",
+      "localizacao": "",
+      "preco": "_185MIL",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "IPhone 11 Normal⚪️"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "🎥 Arrendar: T1 Mobiliado para curta estadia. · Talatona arredores do hotel 4Petálas📍 · Preço: 500.000kzs fixo · Pagamento 1 em 1 mês · ATT: Cliente paga pelo serviço do intermediário · Extras: · Gerador · Estacionamento…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-01 21:23:00",
+      "localizacao": "Talatona arredores do hotel 4Petálas📍",
+      "preco": "500.000kz",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Arrendar: T1 Mobiliado para curta estadia."
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "🎥 iPhone 11 Pro max · 256Gb · Bateria 71% · Visor e face id Off · Preço único : 190.000,00 AO",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-01 21:23:00",
+      "localizacao": "",
+      "preco": "190.000,00 AO",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "iPhone 11 Pro max"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "📷 Vendo meu iPhone X Normal · *Capacidade:64Gb ✅ · *Câmera super limpas✅ · *Bateria 100%✅ · *Face ID OF · *Origem Americana 🇺🇸 · 110Mil/105Mil Último preço · também aceito trocas e mais dinheiro",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-01 21:13:00",
+      "localizacao": "",
+      "preco": "110Mil",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Vendo meu iPhone X Normal"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "🎥 iPhone 11 normal · 128GB · Bateria 69% · Nunca foi aberto · Preço único : 180.000 AO",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-01 21:09:00",
+      "localizacao": "",
+      "preco": "180.000 AO",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "iPhone 11 normal"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "🎥 iPhone 13 Pro · 128Gb · Bateria 79% · Visor e câmera alterada · Preço único : 280.000,00 AO",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-01 21:03:00",
+      "localizacao": "",
+      "preco": "280.000,00 AO",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "iPhone 13 Pro"
+    },
+    {
+      "categoria": "compra",
+      "contato": "945049276",
+      "descricao": "📷 Oferta exclusiva! Router 5G ilimitado Universal · Com recarga, pronto para usar. · No valor mínimo 120.000 Kz. / negociável · Podes usar com chip da Africell Konekta 5G, Unitel e Movicel. · Rápido e estável. Basta liga…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-01 20:57:00",
+      "localizacao": "",
+      "preco": "120.000 Kz",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Oferta exclusiva! Router 5G ilimitado Universal"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "🎥 Armação da Cartier edição Love · Tamanho 145 · Estado 9/10 · Certificado ✅ · Preço:650mil negociável",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-01 16:30:00",
+      "localizacao": "",
+      "preco": "650mil",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Armação da Cartier edição Love"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "IPHONE 13 NORMAL · Memória: 128GB · Versão: 26.5 · Bateria: 85% · Face ID: Funciona · Cor: Pink · Estado do telefone: SEMI-NOVO · PREÇO: 370.000KZ · Negociável",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-01 16:30:00",
+      "localizacao": "",
+      "preco": "370.000KZ",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "IPHONE 13 NORMAL"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "🎥 🏠 OPORTUNIDADE DE ARRENDAMENTO – MORADIA T1 · 📍 Localização: Sagrada Família · A dona vai montar a cozinha após o pagamento · 200 fixo mil pagamento anual · 📌 Condições: · * O cliente paga pelos serviços prestados. · *…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-01 10:38:00",
+      "localizacao": "Sagrada Família",
+      "preco": "200 fixo mil",
+      "tags": [
+        "whatsapp",
+        "processado",
+        "financeiro"
+      ],
+      "titulo": "OPORTUNIDADE DE ARRENDAMENTO – MORADIA T1"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "📱 iPhone 13 Normal | 128GB · 💰 Preço: 400.000 Kz · Disponível em stock! 🔥",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-01 10:38:00",
+      "localizacao": "",
+      "preco": "400.000 Kz",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "iPhone 13 Normal | 128GB"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "Arrenda-se apartamento T-3 Disponível · Local: Morro bento lado oposto do AGHATA Hotel 📍 · T-3 Privada · Três quartos · Uma Sala · Um Wc · Uma cozinha · Condições: Água e energia da Rede, tanque de água, ladrilhado, teto…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-11-30 17:44:00",
+      "localizacao": "Morro bento lado oposto do AGHATA Hotel 📍",
+      "preco": "220 mil",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Arrenda-se apartamento T-3 Disponível"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "Atualização do Preço: 200mil Apartamento T-3 Novo Nunca Antes Habitado Disponível · Local: MORRO BENTO 📍 · T-3 Primeiro Andar · Três Quartos · Uma Sala · Uma Cozinha · Um Wc · Condições: Teto Placa, Ladrilhado, Canalizaç…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-11-30 17:14:00",
+      "localizacao": "MORRO BENTO 📍",
+      "preco": "200mil",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Atualização do Preço: 200mil Apartamento T-3 Novo Nunca Antes Habitado Disponível"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "🎥 Arrendamento de um apartamento t2 disponível · Localização: Morro bemto rua do hotel Hagata · 2 cuarto · 3 uma sala · 4 WC não tem suíte · Água da energia 24/24 · Preço:300 mil kz fixo incluso todos os serviços água en…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-11-30 17:00:00",
+      "localizacao": "Morro bemto rua do hotel Hagata",
+      "preco": "300 mil kz",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Arrendamento de um apartamento t2 disponível"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "🏠🏡 Grande oportunidade para sua família, temos para si de Venda um imóvel de tipologia T3 que conta:🏠🏡 · 🧭 Localização: Gameck Direita atrás do INAMET rua do Kangulungo 13 minutos da estrada. · ✔️3-Quarto ( Sendo um dos…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-11-28 14:14:00",
+      "localizacao": "Gameck Direita atrás do INAMET rua do Kangulungo",
+      "preco": "14milhões de kz",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Grande oportunidade para sua família, temos para si de Venda um imóvel de tipologia T3 que…"
+    },
+    {
+      "categoria": "venda",
+      "contato": "939559028",
+      "descricao": "[Proposta L3] Sonangol - memory loloji · PROPOSTA DE INTERLIGAÇÃO PRIVADA L3 - SPACEALL Nome do Responsável: memory loloji Empresa: Sonangol E-mail Corporativo: memorylolozhi159@gmail.com Telefone / WhatsApp: 939559028 T…",
+      "fonte": "Thunderbird",
+      "horario": "2026-11-28 13:32:00",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Proposta L3] Sonangol - memory loloji"
+    },
+    {
+      "categoria": "venda",
+      "contato": "939559028",
+      "descricao": "[Proposta L3] comércio indústrial - Memory loloji comercial lda · PROPOSTA DE INTERLIGAÇÃO PRIVADA L3 - SPACEALL Nome do Responsável: Memory loloji comercial lda Empresa: comércio indústrial E-mail Corporativo: memorylol…",
+      "fonte": "Thunderbird",
+      "horario": "2026-11-28 13:32:00",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Proposta L3] comércio indústrial - Memory loloji comercial lda"
+    },
+    {
+      "categoria": "venda",
+      "contato": "939559028",
+      "descricao": "[Proposta L3] comércio indústrial - Memory loloji comercial lda · PROPOSTA DE INTERLIGAÇÃO PRIVADA L3 - SPACEALL · Nome do Responsável: Memory loloji comercial lda · Empresa: comércio indústrial · E-mail Corporativo: mem…",
+      "fonte": "Gmail",
+      "horario": "2026-11-27 22:45:00",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Proposta L3] comércio indústrial - Memory loloji comercial lda"
+    },
+    {
+      "categoria": "venda",
+      "contato": "922898390",
+      "descricao": "[Solici…] LC Moreno - moreno · SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL · Nome do Responsável: moreno · Empresa: LC Moreno · E-mail Corporativo: moiseslcmoreno11@gmail.com · Telefone / WhatsApp: 9228983…",
+      "fonte": "Gmail",
+      "horario": "2026-11-27 12:52:00",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Solici…] LC Moreno - moreno"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "Em Arrendamento: Um Quarto Pequeno (Pra quem está a começar) · 📍Morro Bento/ Ruas Asfaltadas · Condições: · Chão liso · Teto placa · Wc limpo partilhado · Quintal pavimentado · Preço: 25.000 · Taxa de serviço: 4",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-11-26 13:18:00",
+      "localizacao": "Morro Bento/ Ruas Asfaltadas",
+      "preco": "25.000",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Em Arrendamento: Um Quarto Pequeno (Pra quem está a começar)"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "🎥 Espaço Comercial Bem Localizado Em Arrendamento · 📍Morro Bento/Lado Oposto Do Hotel Ágata · Disponível pra vários fins comerciais · Zona com fluxo humano · O engajamento do seu negócio começa aqui · Preço: 250.000 · Ta…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-11-25 20:28:00",
+      "localizacao": "Morro Bento/Lado Oposto Do Hotel Ágata",
+      "preco": "250.000",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Espaço Comercial Bem Localizado Em Arrendamento"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "🤝🏠 ARRENDA-SE APARTAMENTO T1 MOBILADO NA MAIANGA · Direito sem voltas Aninix tavares · 📍 Localização: Maianga, em frente à Pediatria. · 💰 Preço: 500.000 Kz · 🤝 · Pagamento trimestral ( 3 MESES ) · comissão por parte do c…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-11-25 15:15:00",
+      "localizacao": "MAIANGA",
+      "preco": "500.000 Kz",
+      "tags": [
+        "whatsapp",
+        "processado",
+        "financeiro"
+      ],
+      "titulo": "ARRENDA-SE APARTAMENTO T1 MOBILADO NA MAIANGA"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "ARRENDA-SE ESTE APARTAMENTO TIPOLOGIA T-1 · LOCALIZAÇÃO: MORRO-BENTO RUA DO KOLLY VILA NO FINAL · DETALHES ADICIONAIS: · (1) Sala · (1) Quarto · (1) Cozinha · (1) WC · CONDIÇÕES: · Ladrilhada teto falso · Água da rede pú…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-11-25 10:57:00",
+      "localizacao": "MORRO-BENTO RUA DO KOLLY VILA NO FINAL",
+      "preco": "120 MIL KZ",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "ARRENDA-SE ESTE APARTAMENTO TIPOLOGIA T-1"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "🏯🏯Grande oportunidade para empresários, temos para si de aluguer um espaço comercial que conta:🏯🏯 · 🧭 Localização: Golf 2 em direção ao Triângulo Antiga feira beira estrada. · ✔️ Restaurante · ✔️ Cyber · ✔️ Escritório ·…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-11-25 08:31:00",
+      "localizacao": "Golf 2 em direção ao Triângulo Antiga feira beir",
+      "preco": "400 mil kz",
+      "tags": [
+        "whatsapp",
+        "processado",
+        "financeiro"
+      ],
+      "titulo": "Grande oportunidade para empresários, temos para si de aluguer um espaço comercial que con…"
+    },
+    {
+      "categoria": "venda",
+      "contato": "934582268",
+      "descricao": "[Solici…] MadeirArte - Amândio Mateus · SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL · Nome do Responsável: Amândio Mateus · Empresa: MadeirArte · E-mail Corporativo: marceneiroamandiomateus@gmail.com · Tel…",
+      "fonte": "Gmail",
+      "horario": "2026-11-25 08:31:00",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Solici…] MadeirArte - Amândio Mateus"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "Só💸 BUSINESS 💸 · Sem fotografias não paga taxa · Em arrendamento um Quarto · Localizado: morro Bento atrás do Kero · Condições: Ladrilhado/ teto placa · Água da rede pública · Preço: 25 mil fixo · Comissão da parte do cl…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-11-24 16:52:00",
+      "localizacao": "morro Bento atrás do Kero",
+      "preco": "25 mil",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Em arrendamento um Quarto"
+    },
+    {
+      "categoria": "venda",
+      "contato": "963254752",
+      "descricao": "[Solici…] Angosat - André Samuel · SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL · Nome do Responsável: André Samuel · Empresa: Angosat · E-mail Corporativo: basprobaspro82@gmail.com · Telefone / WhatsApp: 9…",
+      "fonte": "Gmail",
+      "horario": "2026-11-24 16:44:00",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Solici…] Angosat - André Samuel"
+    },
+    {
+      "categoria": "venda",
+      "contato": "928020703",
+      "descricao": "[Solici…] Big suplementos - Fredy da costa · SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL · Nome do Responsável: Fredy da costa · Empresa: Big suplementos · E-mail Corporativo: fredydacosta94@gmail.com · Te…",
+      "fonte": "Gmail",
+      "horario": "2026-11-24 16:44:00",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Solici…] Big suplementos - Fredy da costa"
+    },
+    {
+      "categoria": "venda",
+      "contato": "951943806",
+      "descricao": "[Solici…] LC moreno - moreno · SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL · Nome do Responsável: moreno · Empresa: LC moreno · E-mail Corporativo: moiseslcmoreno11@gmail.com · Telefone / WhatsApp: 9519438…",
+      "fonte": "Gmail",
+      "horario": "2026-11-24 16:44:00",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Solici…] LC moreno - moreno"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "ATT: SEM FOTOS SÓ DEPENDE DA TUA DESPONIBLIDADE POR FALTA DE FOTOS NÃO PAGA DESLOCAÇÃO · SO SAIO DO ESPAÇO ATÉ FECHAR · ARRENDA - SE ESTE ESPAÇO DE TIPOLOGIA T1 PRIVADA BA ESTRADA PRINCIPAL PARA FINS COMERCIAIS · LOCALIZ…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-11-23 13:03:00",
+      "localizacao": "MORRO BENTO/ HOTEL AGATHA NA ESTRADA PRINCIPAL",
+      "preco": "150MIL",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "ARRENDA - SE ESTE ESPAÇO DE TIPOLOGIA T1 PRIVADA BA ESTRADA PRINCIPAL PARA FINS COMERCIAIS"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "SÓ 💸BUSINESS · Em Arrendamento: Moradia T3 Limpo · 📍 Morro BentO IGREJA UNIVERSAL · Comodidade: · 3-Quartos sendo uma suite · 1-Sala vasta · 1-Wc · 1-Cozinha com armários · 1-Quintal vasto Ladrilhada com acesso a viatura…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-11-23 12:45:00",
+      "localizacao": "Morro BentO IGREJA UNIVERSAL",
+      "preco": "300.000",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Em Arrendamento: Moradia T3 Limpo"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "Itens vendendo rápido: 2026, a mais recente TV Box MEELO Plus XTV MAX 4GB 32GB... · Ofertas boas demais para deixar passar ·. · -16% · 148.898,79 Kz · 125.069,28 Kz ·. ·. · -30% · 168.692,75 Kz · 118.116,72 Kz ·. ·. · -1…",
+      "fonte": "Gmail",
+      "horario": "2026-11-23 12:31:00",
+      "localizacao": "",
+      "preco": "173.441,10 Kz",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Itens vendendo rápido: 2026, a mais recente TV Box MEELO Plus XTV MAX 4GB 32GB ..."
+    },
+    {
+      "categoria": "venda",
+      "contato": "950334623",
+      "descricao": "[Solicitação de Proposta] Sé cleam - Sebastião José Manuel Dombo Hombe · SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL · Nome do Responsável: Sebastião José Manuel Dombo Hombe · Empresa: Sé cleam · E-mail Co…",
+      "fonte": "Gmail",
+      "horario": "2026-11-23 12:31:00",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Solicitação de Proposta] Sé cleam - Sebastião José Manuel Dombo Hombe"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "🎥 Apartamento T-3 Novo Nunca Antes Habitado Disponível · Local:Gamek a Direita Próximo ao novo Hospital · T-3 Primeiro Andar · Três Quartos · Uma Sala · Uma Cozinha · Um Wc · Condições: Teto Placa, Ladrilhado, Canalizaçã…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-11-23 10:35:00",
+      "localizacao": "Gamek a Direita Próximo ao novo Hospital",
+      "preco": "230mil",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Apartamento T-3 Novo Nunca Antes Habitado Disponível"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "🎥 Em Arrendamento: T2 Privada a 50.000 · 📍Gamek à direita atrás do INAMET · Condições: · 2-Quartos · 1-Sala · 1-Wc · 1-Cozinha · Teto normal · Ladrilhada · Zona de fácil acesso · Preço: 50.000 · Taxa de Serviço: 4 mil ·…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-11-23 04:45:00",
+      "localizacao": "Gamek à direita atrás do INAMET",
+      "preco": "50.000",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Em Arrendamento: T2 Privada a 50.000"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "ARRENDA-SE ESTE QUARTO ESPAÇOSO MOSAICADO · 1 QUARTO · WC PRIVADO · QUINTAL COMUM ESPECIE DE UM RESIDENCIAL · DESLOCAÇÃO: 4000KZS · PREÇO: 30 MIL KWANZAS NEGOCIÁVEL PAGAMENTO SIMESTRAL SEIS MESES · COMISSÃO POR PARTE DO/…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-11-18 12:30:00",
+      "localizacao": "GAMEK NA ENTRADA DA SEASIDE ANTES DA PUMANGOL H",
+      "preco": "30 MIL",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "ARRENDA-SE ESTE QUARTO ESPAÇOSO MOSAICADO"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "ARRENDA SE ESTA CASA TIPOLOGIA T1 · 1 QUARTO · SALA · COZINHA : POR SE FAZER APOS O PAGAMENTO UMA MARQUISE · WC · CONDIÇÕES: MOSAICADA TETO FALSO A CASA TODA · EXTRA · AGUA DA REDE PUBLICA · ENERGIA 24/24 · ZONA COM BAST…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-11-18 11:28:00",
+      "localizacao": "GAMEK A DIREITA RUA DA CATOLICA",
+      "preco": "65MIL",
+      "tags": [
+        "whatsapp",
+        "processado",
+        "financeiro"
+      ],
+      "titulo": "ARRENDA SE ESTA CASA TIPOLOGIA T1"
+    },
+    {
+      "categoria": "venda",
+      "contato": "",
+      "descricao": "Novo Pedido de Proposta de Alfredo Neves Nassapalo Domingos · Novo Pedido de Proposta Técnica Gratuita · Nome Completo: · Alfredo Neves Nassapalo Domingos · Email Corporativo: · alfredo.domingos@cajutecnologias.ao · Empr…",
+      "fonte": "Gmail",
+      "horario": "2026-11-18 09:28:00",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Novo Pedido de Proposta de Alfredo Neves Nassapalo Domingos"
+    },
+    {
+      "categoria": "venda",
+      "contato": "",
+      "descricao": "Proposta de Parceria de Interesse Comercial e Revenda de Serviços VSAT / Conectividade · Exmos. Senhores, · Com os melhores cumprimentos, · Venho por este meio manifestar o interesse da CAJÚ Tecnologias em estabelecer um…",
+      "fonte": "Gmail",
+      "horario": "2026-11-18 09:28:00",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Proposta de Parceria de Interesse Comercial e Revenda de Serviços VSAT / Conectividade"
+    },
+    {
+      "categoria": "venda",
+      "contato": "922292005",
+      "descricao": "[Solici…] Colégio Sevani Assaz - SEBASTIÃO VASCO NIMI · SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL · Nome do Responsável: SEBASTIÃO VASCO NIMI · Empresa: Colégio Sevani Assaz · E-mail Corporativo: sebasti…",
+      "fonte": "Gmail",
+      "horario": "2026-11-18 09:28:00",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Solici…] Colégio Sevani Assaz - SEBASTIÃO VASCO NIMI"
+    },
+    {
+      "categoria": "venda",
+      "contato": "942240289",
+      "descricao": "[Solici…] Sonangol - Adão Borges · SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL · Nome do Responsável: Adão Borges · Empresa: Sonangol · E-mail Corporativo: misterbbonitodacity@gmail.com · Telefone / WhatsA…",
+      "fonte": "Gmail",
+      "horario": "2026-11-18 09:28:00",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Solici…] Sonangol - Adão Borges"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "Em Arrendamento: Um Quarto Médio · 📍Morro Bento/Atras do Kibabo Saber Andar · Condições: · Chão liso · Teto normal · Wc partilha com uma porta · Água da rede · Zona de fácil acesso · Preço: 25.000 · Taxa de serviço: 3 mi…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-11-16 16:17:00",
+      "localizacao": "Morro Bento/Atras do Kibabo Saber Andar",
+      "preco": "25.000",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Em Arrendamento: Um Quarto Médio"
+    },
+    {
+      "categoria": "compra",
+      "contato": "924 027 757",
+      "descricao": "CPU Fornecedor: Disponíveis Discos rígidos (HD's) · 💾1TB apenas 35 mil kz · 💾2TB apenas 45 mil kz · 💾4TB apenas 110 mil kz · 💾6TB apenas 150 mil kz · 💾8TB apenas 210 mil kz · ❇️ Saúde: 100% ✅️ · Preços fixos 🔐 · Localiza…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-11-16 10:27:00",
+      "localizacao": "Gamek do Morro Bento 📍",
+      "preco": "210 mil kz",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "CPU Fornecedor: Disponíveis Discos rígidos (HD's)"
+    },
+    {
+      "categoria": "venda",
+      "contato": "937191548",
+      "descricao": "[Solicitação de Proposta] ACDA - Amadeu · SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL Nome do Responsável: Amadeu Empresa: ACDA E-mail Corporativo: amadeualmeida@yahoo.com.br Telefone / WhatsApp: 937191548…",
+      "fonte": "Thunderbird",
+      "horario": "2026-11-16 10:27:00",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Solicitação de Proposta] ACDA - Amadeu"
+    },
+    {
+      "categoria": "venda",
+      "contato": "954404826",
+      "descricao": "[Solicitação de Proposta] Achekgamer - judilson Vieira · SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL Nome do Responsável: judilson Vieira Empresa: Achekgamer E-mail Corporativo: juliobernadino2009@gmail.co…",
+      "fonte": "Thunderbird",
+      "horario": "2026-11-16 10:27:00",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Solicitação de Proposta] Achekgamer - judilson Vieira"
+    },
+    {
+      "categoria": "venda",
+      "contato": "941453937",
+      "descricao": "[Solicitação de Proposta] Conta própria - Gabriel mucanda · SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL Nome do Responsável: Gabriel mucanda Empresa: Conta própria E-mail Corporativo: Gabrielmucanda97@gmai…",
+      "fonte": "Thunderbird",
+      "horario": "2026-11-16 10:27:00",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Solicitação de Proposta] Conta própria - Gabriel mucanda"
+    },
+    {
+      "categoria": "venda",
+      "contato": "937191548",
+      "descricao": "[Solici…] ACDA - Amadeu · SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL · Nome do Responsável: Amadeu · Empresa: ACDA · E-mail Corporativo: amadeualmeida@yahoo.com.br · Telefone / WhatsApp: 937191548 · Topol…",
+      "fonte": "Gmail",
+      "horario": "2026-11-16 10:27:00",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Solici…] ACDA - Amadeu"
+    },
+    {
+      "categoria": "venda",
+      "contato": "954404826",
+      "descricao": "[Solici…] Achekgamer - judilson Vieira · SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL · Nome do Responsável: judilson Vieira · Empresa: Achekgamer · E-mail Corporativo: juliobernadino2009@gmail.com · Telefo…",
+      "fonte": "Gmail",
+      "horario": "2026-11-16 10:27:00",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Solici…] Achekgamer - judilson Vieira"
+    },
+    {
+      "categoria": "venda",
+      "contato": "974338532",
+      "descricao": "[Solici…] Cantina - Silva · SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL · Nome do Responsável: Silva · Empresa: Cantina · E-mail Corporativo: domingossilo56@gmail.com · Telefone / WhatsApp: 974338532 · Top…",
+      "fonte": "Gmail",
+      "horario": "2026-11-16 10:27:00",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Solici…] Cantina - Silva"
+    },
+    {
+      "categoria": "venda",
+      "contato": "941453937",
+      "descricao": "[Solici…] Conta própria - Gabriel mucanda · SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL · Nome do Responsável: Gabriel mucanda · Empresa: Conta própria · E-mail Corporativo: Gabrielmucanda97@gmail.com · Te…",
+      "fonte": "Gmail",
+      "horario": "2026-11-16 10:27:00",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Solici…] Conta própria - Gabriel mucanda"
+    }
+  ],
+  "schema": "hyperbrain.tab.oportunidades.v1",
+  "total": 66
+}

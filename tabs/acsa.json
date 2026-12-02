@@ -1,0 +1,452 @@
+{
+  "schema": "hyperbrain.tab.acsa.v1",
+  "generated_at": "2026-12-02T14:21:57.337Z",
+  "window": {
+    "from": "2026-11-16",
+    "to": "2026-12-02"
+  },
+  "total": 21,
+  "counts": {
+    "high": 5,
+    "medium": 10,
+    "low": 6,
+    "deduplicated": 3
+  },
+  "items": [
+    {
+      "id": "teams:channel:redes-sociais-aprovacoes",
+      "source": "teams",
+      "sources": [
+        "teams"
+      ],
+      "title": "REDES SOCIAIS | Aprovações",
+      "summary": "Campanha para subsidiárias: alinhar documento, critérios de percentagem e posts.",
+      "value": "high",
+      "action": {
+        "title": "Preparar documento de alinhamento",
+        "owner": "team"
+      },
+      "date": "2026-11-30",
+      "time": "16:58",
+      "timestamp": "2026-11-30 16:58",
+      "participants": [
+        "Joel Oliveira",
+        "José Kayesse",
+        "Rebeca Monteiro",
+        "Samuel Carvalho",
+        "Walter Fernandes"
+      ],
+      "messages": 10,
+      "sender": "",
+      "categoryLabel": "Ação"
+    },
+    {
+      "id": "teams:channel:alinhamento-mkt-digital-estrategia-vertical",
+      "source": "teams",
+      "sources": [
+        "teams"
+      ],
+      "title": "Alinhamento MKT - Digital & Estratégia - Vertical",
+      "summary": "Revisão de criativos (normas de marca, CTA, idioma) e governação de pedidos.",
+      "value": "high",
+      "action": {
+        "title": "Formalizar pedidos por e-mail",
+        "owner": "team"
+      },
+      "date": "2026-11-27",
+      "time": "12:52",
+      "timestamp": "2026-11-27 12:52",
+      "participants": [
+        "Aldair António",
+        "Joel Oliveira",
+        "José Kayesse",
+        "Nsucami Victor",
+        "Rosema Matias"
+      ],
+      "messages": 14,
+      "sender": "",
+      "categoryLabel": "Ação"
+    },
+    {
+      "id": "outlook:2026-11-23:15:25:Passaporte pronto para levantamento",
+      "source": "outlook",
+      "sources": [
+        "outlook"
+      ],
+      "title": "Passaporte pronto para levantamento",
+      "summary": "Caro(a) Utente, O passaporte #AO2691813 está pronto para ser levantado em Marginal. Serviço de Migração e Estrangeiros Pela Legalidade e Pela Integridade. Modelo 2026.15",
+      "value": "high",
+      "action": {
+        "title": "Levantar passaporte pronto no SME",
+        "owner": "me"
+      },
+      "date": "2026-11-23",
+      "time": "15:25",
+      "timestamp": "2026-11-23 15:25",
+      "participants": [],
+      "messages": 0,
+      "sender": "SME Serviço de Migração e Estrangeiros",
+      "categoryLabel": "Ação"
+    },
+    {
+      "id": "teams:dm:chrystal-singh",
+      "source": "teams",
+      "sources": [
+        "teams"
+      ],
+      "title": "Chrystal Singh",
+      "summary": "Pedido externo: vídeo de parceiro para publicar noutro fórum.",
+      "value": "high",
+      "action": {
+        "title": "Partilhar vídeo de parceiro",
+        "owner": "me"
+      },
+      "date": "2026-11-23",
+      "time": "12:03",
+      "timestamp": "2026-11-23 12:03",
+      "participants": [
+        "Chrystal Singh"
+      ],
+      "messages": 6,
+      "sender": "",
+      "categoryLabel": "Ação"
+    },
+    {
+      "id": "teams:channel:africacom-2026-comm",
+      "source": "teams",
+      "sources": [
+        "teams"
+      ],
+      "title": "AFRICACOM 2026 - COMM",
+      "summary": "Pedido de documento interno sobre o acervo de material para Claúdio Gomes.",
+      "value": "high",
+      "action": {
+        "title": "Criar documento interno",
+        "owner": "team"
+      },
+      "date": "2026-11-23",
+      "time": "11:27",
+      "timestamp": "2026-11-23 11:27",
+      "participants": [
+        "Joel Oliveira",
+        "Walter Fernandes"
+      ],
+      "messages": 3,
+      "sender": "",
+      "categoryLabel": "Ação"
+    },
+    {
+      "id": "teams:meeting:weekly-meeting-mkt-telcables-south-africa",
+      "source": "teams",
+      "sources": [
+        "teams",
+        "outlook"
+      ],
+      "title": "Weekly Meeting | MKT & TelCables South Africa",
+      "summary": "Reunião semanal cancelada (fev. 2027).",
+      "value": "medium",
+      "action": null,
+      "date": "2026-12-01",
+      "time": "16:36",
+      "timestamp": "2026-12-01 16:36",
+      "participants": [
+        "Attention",
+        "Rosema"
+      ],
+      "messages": 2,
+      "sender": "",
+      "categoryLabel": "Reunião"
+    },
+    {
+      "id": "teams:meeting:marketing-sprint-planning-meetings",
+      "source": "teams",
+      "sources": [
+        "teams",
+        "outlook"
+      ],
+      "title": "Marketing | Sprint Planning Meetings",
+      "summary": "Sprint planning cancelado; pastas do SharePoint reorganizadas.",
+      "value": "medium",
+      "action": null,
+      "date": "2026-12-01",
+      "time": "16:36",
+      "timestamp": "2026-12-01 16:36",
+      "participants": [
+        "Rebeca Monteiro",
+        "Rosema"
+      ],
+      "messages": 2,
+      "sender": "",
+      "categoryLabel": "Reunião"
+    },
+    {
+      "id": "teams:meeting:weekly-meeting-mkt-telcables-nigeria",
+      "source": "teams",
+      "sources": [
+        "teams",
+        "outlook"
+      ],
+      "title": "Weekly Meeting | MKT & TelCables Nigeria",
+      "summary": "Reunião semanal cancelada; ajustar o calendário.",
+      "value": "medium",
+      "action": null,
+      "date": "2026-12-01",
+      "time": "14:36",
+      "timestamp": "2026-12-01 14:36",
+      "participants": [
+        "Rosema",
+        "Rosema Matias",
+        "Samuel Carvalho"
+      ],
+      "messages": 4,
+      "sender": "",
+      "categoryLabel": "Reunião"
+    },
+    {
+      "id": "teams:channel:ac-angola",
+      "source": "teams",
+      "sources": [
+        "teams"
+      ],
+      "title": "AC Angola",
+      "summary": "Caminhada ao pôr do sol cancelada.",
+      "value": "medium",
+      "action": null,
+      "date": "2026-12-01",
+      "time": "10:38",
+      "timestamp": "2026-12-01 10:38",
+      "participants": [
+        "Joao Massuquinina"
+      ],
+      "messages": 2,
+      "sender": "",
+      "categoryLabel": "Anúncio"
+    },
+    {
+      "id": "outlook:2026-11-30:09:14:SSI Plano de Prevenção | Dezembro - 2026 | Prevention plan of December - 2026",
+      "source": "outlook",
+      "sources": [
+        "outlook"
+      ],
+      "title": "SSI Plano de Prevenção | Dezembro - 2026 | Prevention plan of December - 2026",
+      "summary": "Responsável Start Date End Date Contact Backup Edvaldo Gomes 27/11/2026 04/12/2026 +244933938514 Sebastião António 244939678987 Sebastião António 04/12/2026 11/12/2026 +24492888760…",
+      "value": "medium",
+      "action": null,
+      "date": "2026-11-30",
+      "time": "09:14",
+      "timestamp": "2026-11-30 09:14",
+      "participants": [],
+      "messages": 0,
+      "sender": "Edvaldo Gomes",
+      "categoryLabel": "Interno"
+    },
+    {
+      "id": "outlook:2026-11-23:13:19:SGI (IMS) | CERTIFICAÇÕES (CERTIFICATIONS) | 2026 - AGENDA (SCHEDULE) | SAIBA MAIS (LEARN MORE)!",
+      "source": "outlook",
+      "sources": [
+        "outlook"
+      ],
+      "title": "SGI (IMS) | CERTIFICAÇÕES (CERTIFICATIONS) | 2026 - AGENDA (SCHEDULE) | SAIBA MAIS (LEARN MORE)!",
+      "summary": "Atenciosamente / Best Regards SGI | mob: sgi.global@angolacables.co.ao https://www.angolacables.co.ao | AS 37468 Antes de imprimir esta mensagem, pense no meio ambiente. | Please c…",
+      "value": "medium",
+      "action": null,
+      "date": "2026-11-23",
+      "time": "13:19",
+      "timestamp": "2026-11-23 13:19",
+      "participants": [],
+      "messages": 0,
+      "sender": "SGI",
+      "categoryLabel": "Interno"
+    },
+    {
+      "id": "outlook:2026-11-23:10:49:ACELERA CLOUD | Nova Candidatura: SPACEALL",
+      "source": "outlook",
+      "sources": [
+        "outlook"
+      ],
+      "title": "ACELERA CLOUD | Nova Candidatura: SPACEALL",
+      "summary": "Saudações, @Lukeba Jorge",
+      "value": "medium",
+      "action": null,
+      "date": "2026-11-23",
+      "time": "10:49",
+      "timestamp": "2026-11-23 10:49",
+      "participants": [],
+      "messages": 0,
+      "sender": "Marcos Stefan",
+      "categoryLabel": "Negócio"
+    },
+    {
+      "id": "outlook:2026-11-23:10:41:Comunicado Interno | Reforço Urgente dos Procedimentos de Segurança e Utilização Responsável de Energia – Instalações Rosalinda",
+      "source": "outlook",
+      "sources": [
+        "outlook"
+      ],
+      "title": "Comunicado Interno | Reforço Urgente dos Procedimentos de Segurança e Utilização Responsável de Energia – Instalações Rosalinda",
+      "summary": "COMUNICADO INTERNO N.º 015/GCI/2026 Caros Colaboradores, Reforçamos junto de todos os colaboradores a necessidade de serem rigorosamente cumpridos os procedimentos de segurança e d…",
+      "value": "medium",
+      "action": null,
+      "date": "2026-11-23",
+      "time": "10:41",
+      "timestamp": "2026-11-23 10:41",
+      "participants": [],
+      "messages": 0,
+      "sender": "Comunicação Interna",
+      "categoryLabel": "Interno"
+    },
+    {
+      "id": "outlook:2026-11-23:10:03:ACELERA CLOUD | Nova Candidatura:",
+      "source": "outlook",
+      "sources": [
+        "outlook"
+      ],
+      "title": "ACELERA CLOUD | Nova Candidatura:",
+      "summary": "Mensagem original -------- Assunto: ACELERA CLOUD | Nova Candidatura: Data: 2026-04-29 18:53 De: candidaturas@acelera.clouds2africa.com Para: candidaturas@acelera.clouds2africa.com…",
+      "value": "medium",
+      "action": null,
+      "date": "2026-11-23",
+      "time": "10:03",
+      "timestamp": "2026-11-23 10:03",
+      "participants": [],
+      "messages": 0,
+      "sender": "ACELERA CLOUD | CANDIDATURAS",
+      "categoryLabel": "Negócio"
+    },
+    {
+      "id": "outlook:2026-11-23:10:03:Pedido de contacto: África Subsaariana",
+      "source": "outlook",
+      "sources": [
+        "outlook"
+      ],
+      "title": "Pedido de contacto: África Subsaariana",
+      "summary": "Bom dia Lukeba, Tomei boa nota, darei o devido tratamento. Obrigada. De: Lukeba Jorge <lukeba.jorge@angolacables.com> Enviado: 23 de novembro de 2026 06:27 Para: Vita Ngombo <vita.…",
+      "value": "medium",
+      "action": null,
+      "date": "2026-11-23",
+      "time": "10:03",
+      "timestamp": "2026-11-23 10:03",
+      "participants": [],
+      "messages": 0,
+      "sender": "Vita Ngombo",
+      "categoryLabel": "Negócio"
+    },
+    {
+      "id": "outlook:2026-12-01:10:38:Passaporte levantado",
+      "source": "outlook",
+      "sources": [
+        "outlook"
+      ],
+      "title": "Passaporte levantado",
+      "summary": "Caro(a) Utente, O pedido SMEO1711260731600 está concluído. O passaporte #AO2691813 foi levantado. Serviço de Migração e Estrangeiros Pela Legalidade e Pela Integridade. Modelo 2026…",
+      "value": "low",
+      "action": null,
+      "date": "2026-12-01",
+      "time": "10:38",
+      "timestamp": "2026-12-01 10:38",
+      "participants": [],
+      "messages": 0,
+      "sender": "SME Serviço de Migração e Estrangeiros",
+      "categoryLabel": "Oficial"
+    },
+    {
+      "id": "teams:meeting:bi-weekly-meeting-mkt-telcables-europe",
+      "source": "teams",
+      "sources": [
+        "teams"
+      ],
+      "title": "Bi-Weekly Meeting | MKT & TelCables Europe",
+      "summary": "Peças de comunicação partilhadas para os perfis, sob o lema Segurança.",
+      "value": "low",
+      "action": null,
+      "date": "2026-11-27",
+      "time": "14:02",
+      "timestamp": "2026-11-27 14:02",
+      "participants": [
+        "José Kayesse"
+      ],
+      "messages": 1,
+      "sender": "",
+      "categoryLabel": "Reunião"
+    },
+    {
+      "id": "teams:dm:edvaldo-e-lukeba",
+      "source": "teams",
+      "sources": [
+        "teams"
+      ],
+      "title": "Edvaldo e Lukeba",
+      "summary": "Conversa sem conteúdo acionável.",
+      "value": "low",
+      "action": null,
+      "date": "2026-11-26",
+      "time": "16:58",
+      "timestamp": "2026-11-26 16:58",
+      "participants": [
+        "Edvaldo e Lukeba"
+      ],
+      "messages": 1,
+      "sender": "",
+      "categoryLabel": "Contexto"
+    },
+    {
+      "id": "teams:dm:marcos-stefan",
+      "source": "teams",
+      "sources": [
+        "teams"
+      ],
+      "title": "Marcos Stefan",
+      "summary": "Conversa informal; sem ação.",
+      "value": "low",
+      "action": null,
+      "date": "2026-11-24",
+      "time": "16:44",
+      "timestamp": "2026-11-24 16:44",
+      "participants": [
+        "Marcos Stefan"
+      ],
+      "messages": 4,
+      "sender": "",
+      "categoryLabel": "Contexto"
+    },
+    {
+      "id": "teams:channel:workshop-sobre-antissuborno-e-corrupcao",
+      "source": "teams",
+      "sources": [
+        "teams"
+      ],
+      "title": "Workshop sobre Antissuborno e Corrupção",
+      "summary": "Comentário de conclusão do workshop.",
+      "value": "low",
+      "action": null,
+      "date": "2026-11-24",
+      "time": "16:44",
+      "timestamp": "2026-11-24 16:44",
+      "participants": [
+        "Joao Massuquinina"
+      ],
+      "messages": 1,
+      "sender": "",
+      "categoryLabel": "Contexto"
+    },
+    {
+      "id": "teams:dm:jose-kayesse",
+      "source": "teams",
+      "sources": [
+        "teams"
+      ],
+      "title": "José Kayesse",
+      "summary": "Link do LinkedIn partilhado.",
+      "value": "low",
+      "action": null,
+      "date": "2026-11-23",
+      "time": "13:59",
+      "timestamp": "2026-11-23 13:59",
+      "participants": [
+        "José Kayesse"
+      ],
+      "messages": 1,
+      "sender": "",
+      "categoryLabel": "Contexto"
+    }
+  ]
+}

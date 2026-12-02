@@ -1,0 +1,396 @@
+{
+  "schema": "hyperbrain.tab.financial.v1",
+  "generated_at": "2026-12-02T14:21:57.033Z",
+  "window": {
+    "from": "2026-11-16",
+    "to": "2026-12-02"
+  },
+  "total": 48,
+  "latest_day": "2026-12-01",
+  "items": [
+    {
+      "date": "2026-12-01",
+      "at": "14:36",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Transferência entre cartões — Transferência de 4.000,00 (Kz) efetuada com sucesso _(atualização)_"
+    },
+    {
+      "date": "2026-12-01",
+      "at": "11:58",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Transferência entre cartões — Transferência de 4.000,00 (Kz) efetuada com sucesso"
+    },
+    {
+      "date": "2026-12-01",
+      "at": "10:38",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Pagamento de Serviço — Com valor de 1.000,00 (Kz) efetuado com sucesso"
+    },
+    {
+      "date": "2026-11-30",
+      "at": "16:58",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Transferência Express — Transferência de 65.000,00 (Kz) efetuada com sucesso"
+    },
+    {
+      "date": "2026-11-30",
+      "at": "09:14",
+      "app": "Gmail",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Host2Africa — Primeiro Lembrete de Factura Vencida | First Invoice Overdue Notice ⏎ Caro(a) SPACEALL COMERCIO E PREST DE SERVIÇOS (SPACEALL), ⏎ Este é um lembrete de que sua fatura nº. 4213 que foi gerada em 30/10/2026 está vencida. ⏎ Sua forma de pagamento é: Referência Multicaixa ⏎ Para visualizar ou gerar a referência de pagamento Multicaixa clique aqui: Visualizar/Gerar Referência de Pagamento Multicaixa ⏎ Factura: 4213 ⏎ Saldo devido: AKZ14.000,00 AKZ ⏎ Data de vencimento: 29/11/2026 ⏎ Você pode acessar sua área de cliente para visualizar e pagar a fatura em https://host2africa.com/billing/viewinvoice…"
+    },
+    {
+      "date": "2026-11-30",
+      "at": "09:14",
+      "app": "Mensagens",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "africell — Subscreveste ao Afrinet 5GB (7d) será renovado automaticamente em 2026-12-06 às 17:22. 2000kz será deduzido do teu saldo. Marca *123*2*2# para desativar a renovação automática. _(atualização)_"
+    },
+    {
+      "date": "2026-11-30",
+      "at": "09:14",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Compra — Veja aqui o detalhe da sua compra"
+    },
+    {
+      "date": "2026-11-30",
+      "at": "09:14",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Transferência Express — Transferência de 34.200,00 (Kz) efetuada com sucesso"
+    },
+    {
+      "date": "2026-11-30",
+      "at": "09:14",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Pagamento de Serviço — Com valor de 2.000,00 (Kz) efetuado com sucesso"
+    },
+    {
+      "date": "2026-11-30",
+      "at": "09:14",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Transferência Express — Transferência de 13.900,00 (Kz) efetuada com sucesso"
+    },
+    {
+      "date": "2026-11-28",
+      "at": "15:14",
+      "app": "Mensagens",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "africell — Subscreveste ao Afrinet 5GB (7d) será renovado automaticamente em 2026-12-05 às 15:58. 2000kz será deduzido do teu saldo. Marca *123*2*2# para desativar a renovação automática. _(atualização)_"
+    },
+    {
+      "date": "2026-11-28",
+      "at": "15:14",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Pagamento de Serviço — Com valor de 2.000,00 (Kz) efetuado com sucesso _(atualização)_"
+    },
+    {
+      "date": "2026-11-28",
+      "at": "15:00",
+      "app": "Mensagens",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "africell — Subscreveste ao Afrinet 5GB (7d) será renovado automaticamente em 2026-12-05 às 15:58. 2000kz será deduzido do teu saldo. Marca *123*2*2# para desativar a renovação automática. _(atualização)_"
+    },
+    {
+      "date": "2026-11-28",
+      "at": "15:00",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Pagamento de Serviço — Com valor de 2.000,00 (Kz) efetuado com sucesso"
+    },
+    {
+      "date": "2026-11-27",
+      "at": "22:45",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Compra — Veja aqui o detalhe da sua compra"
+    },
+    {
+      "date": "2026-11-27",
+      "at": "17:07",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Transferência Express — Transferência de 5.250,00 (Kz) efetuada com sucesso"
+    },
+    {
+      "date": "2026-11-27",
+      "at": "14:10",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Transferência Express — Transferência de 20.000,00 (Kz) efetuada com sucesso"
+    },
+    {
+      "date": "2026-11-27",
+      "at": "13:36",
+      "app": "WhatsApp Business",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "GL Services - Catering (86 mensagens) — ~ Costa Cula: 📄 Pagamento das refeições referente aos dias dias: 19 de Novembro (3.500,00 Kz ); dia 24 de Novembro (2.500,00 Kz ) dia 26 de Novembro (3.500,00 Kz) Total: 9.500,00 Kz _(atualização)_"
+    },
+    {
+      "date": "2026-11-27",
+      "at": "13:34",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Transferência Bancária — Transferência no valor de 2.500,00 (Kz) efetuada com sucesso"
+    },
+    {
+      "date": "2026-11-27",
+      "at": "12:54",
+      "app": "Mensagens",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "africell — Subscreveste ao Afrinet 5GB (7d) será renovado automaticamente em 2026-12-04 às 13:53. 2000kz será deduzido do teu saldo. Marca *123*2*2# para desativar a renovação automática."
+    },
+    {
+      "date": "2026-11-27",
+      "at": "12:54",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Pagamento de Serviço — Com valor de 2.000,00 (Kz) efetuado com sucesso"
+    },
+    {
+      "date": "2026-11-27",
+      "at": "12:52",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Transferência Express — Transferência de 51.000,00 (Kz) efetuada com sucesso"
+    },
+    {
+      "date": "2026-11-27",
+      "at": "12:52",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Transferência entre cartões — Transferência de 25.000,00 (Kz) efetuada com sucesso _(atualização)_"
+    },
+    {
+      "date": "2026-11-27",
+      "at": "12:52",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Transferência Express — Transferência de 35.000,00 (Kz) efetuada com sucesso"
+    },
+    {
+      "date": "2026-11-27",
+      "at": "12:52",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Transferência entre cartões — Transferência de 5.000,00 (Kz) não foi efectuada _(atualização)_"
+    },
+    {
+      "date": "2026-11-27",
+      "at": "12:52",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Transferência Express — Transferência de 160.000,00 (Kz) efetuada com sucesso"
+    },
+    {
+      "date": "2026-11-27",
+      "at": "12:52",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Transferência Express — Transferência de 5.000,00 (Kz) efetuada com sucesso"
+    },
+    {
+      "date": "2026-11-26",
+      "at": "21:11",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Transferência entre cartões — Transferência de 25.000,00 (Kz) efetuada com sucesso"
+    },
+    {
+      "date": "2026-11-26",
+      "at": "21:11",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Transferência entre cartões — Transferência de 5.000,00 (Kz) não foi efectuada"
+    },
+    {
+      "date": "2026-11-26",
+      "at": "20:46",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Transferência entre cartões — Transferência de 250,00 (Kz) efetuada com sucesso"
+    },
+    {
+      "date": "2026-11-26",
+      "at": "16:42",
+      "app": "Gmail",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "support — Lembrete: os seus serviços serão suspensos em 21/11/2026 às 23:00 (hora de Luanda) ⏎ Carteira & Faturação ⏎ Período de graça — lembrete (48 h) ⏎ Olá Fluxo DG Comércio e Serviços, ⏎ O saldo da sua conta continua negativo (-1301.40 USD). ⏎ FALTAM MENOS DE 48 HORAS ⏎ O prazo para regularizar termina em 21/11/2026 às 23:00 (hora de Luanda). Depois dessa data, se o saldo continuar negativo, os serviços serão suspensos (os dados são preservados). ⏎ Carregue a carteira para evitar a interrupção. ⏎ Carregar carteira ⏎ Precisa de ajuda? Contacte o suporte ⏎ Clouds2africa · by Angola Cables — este é um… _(atualização)_"
+    },
+    {
+      "date": "2026-11-26",
+      "at": "13:14",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Pagamento de Serviço — Com valor de 2.000,00 (Kz) efetuado com sucesso"
+    },
+    {
+      "date": "2026-11-26",
+      "at": "13:14",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Transferência entre cartões — Transferência de 2.000,00 (Kz) efetuada com sucesso"
+    },
+    {
+      "date": "2026-11-24",
+      "at": "16:44",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Compra — Veja aqui o detalhe da sua compra"
+    },
+    {
+      "date": "2026-11-24",
+      "at": "16:44",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Transferência Express — Transferência de 200,00 (Kz) efetuada com sucesso _(atualização)_"
+    },
+    {
+      "date": "2026-11-24",
+      "at": "16:44",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Transferência Express — Transferência de 1.500,00 (Kz) efetuada com sucesso"
+    },
+    {
+      "date": "2026-11-24",
+      "at": "16:44",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Pagamento de Serviço — Com valor de 1.400,00 (Kz) efetuado com sucesso"
+    },
+    {
+      "date": "2026-11-24",
+      "at": "16:44",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Transferência Express — Transferência de 2.000,00 (Kz) efetuada com sucesso _(atualização)_"
+    },
+    {
+      "date": "2026-11-23",
+      "at": "13:23",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Transferência Express — Transferência de 200,00 (Kz) efetuada com sucesso"
+    },
+    {
+      "date": "2026-11-23",
+      "at": "13:15",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Transferência Express — Transferência de 2.000,00 (Kz) efetuada com sucesso"
+    },
+    {
+      "date": "2026-11-23",
+      "at": "10:05",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Compra — Veja aqui o detalhe da sua compra"
+    },
+    {
+      "date": "2026-11-23",
+      "at": "10:03",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Compra — Veja aqui o detalhe da sua compra"
+    },
+    {
+      "date": "2026-11-18",
+      "at": "09:36",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Compra — Veja aqui o detalhe da sua compra"
+    },
+    {
+      "date": "2026-11-18",
+      "at": "09:32",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Compra — Veja aqui o detalhe da sua compra"
+    },
+    {
+      "date": "2026-11-18",
+      "at": "09:28",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Compra — Veja aqui o detalhe da sua compra"
+    },
+    {
+      "date": "2026-11-18",
+      "at": "09:28",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Transferência entre cartões — Transferência de 1.000,00 (Kz) efetuada com sucesso"
+    },
+    {
+      "date": "2026-11-18",
+      "at": "09:28",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Transferência Express — Transferência de 7.000,00 (Kz) efetuada com sucesso"
+    },
+    {
+      "date": "2026-11-18",
+      "at": "09:28",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Transferência Bancária — Transferência no valor de 600,00 (Kz) efetuada com sucesso"
+    }
+  ]
+}
