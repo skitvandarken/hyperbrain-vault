@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 49,
+    "compra": 50,
     "venda": 21
   },
-  "generated_at": "2026-12-02T17:19:53Z",
+  "generated_at": "2026-12-02T17:46:51Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "+244940634214",
+      "descricao": "🎥 T2 Disponível · 📍Marteris rua 12 · 2 Quartos · 1 Sala · 1 WC · 1 Quintal {entra 2carro🚗} · Quintal Comum (1 porta) · Água 💦 corrente · Pagamento semestral · 💰140 mil FIXO💰 · Comissão 1 mês Fixo · Estou com as chaves 🔑…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-02 17:43:00",
+      "localizacao": "",
+      "preco": "140 mil",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "T2 Disponível"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -969,5 +983,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 70
+  "total": 71
 }
