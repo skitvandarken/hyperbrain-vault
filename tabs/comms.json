@@ -1,16 +1,16 @@
 {
   "schema": "hyperbrain.tab.comms.v1",
-  "generated_at": "2026-12-02T22:13:36.633Z",
+  "generated_at": "2026-12-02T22:18:01.440Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-02"
   },
-  "total": 10,
+  "total": 9,
   "counts": {
     "followups": 7,
     "followups_profissional": 2,
     "followups_pessoal": 5,
-    "memory": 3
+    "memory": 2
   },
   "followups": [
     {
@@ -217,7 +217,7 @@
       "kind": "documento",
       "entity": "SME · Passaporte",
       "title": "Passaporte #AO2691813",
-      "summary": "Pedido registado (11-18) → Levantado / Concluído (12-01)",
+      "summary": "Pedido registado (11-18) → Pronto em Marginal (11-23) → Levantado / Concluído (12-01)",
       "amount": "",
       "reference": "SMEO1711260731600",
       "status": "Levantado / Concluído",
@@ -225,12 +225,13 @@
       "time": "10:38",
       "timeline": [
         "2026-11-18 09:28 — Pedido registado",
+        "2026-11-23 15:25 — Pronto em Marginal",
         "2026-12-01 10:38 — Levantado / Concluído"
       ],
       "raw": "O pedido SMEO1711260731600 esta concluido. O passaporte #AO2691813 foi levantado."
     },
     {
-      "id": "quote:theo-universo-digital:sony z150 4k tripe uma bateria de cada fonte de alimentação ",
+      "id": "quote:theo-universo-digital:sony-z150-4k-tripe-uma-bateria-de-cada-fonte-de-",
       "kind": "orcamento",
       "entity": "Theo Universo Digital",
       "title": "Sony z150 4K · 1.000.000kz/dia",
@@ -244,22 +245,6 @@
         "2026-11-25 08:31 — recebido por SMS"
       ],
       "raw": "Sony z150 4K Tripe Uma bateria de cada Fonte de alimentação Elétrica 250/camara X4 =1.000.000kz/dia"
-    },
-    {
-      "id": "doc:sme-passaporte",
-      "kind": "documento",
-      "entity": "SME · Passaporte",
-      "title": "Passaporte #AO2691813",
-      "summary": "Pronto em Marginal (11-23)",
-      "amount": "",
-      "reference": "SME-PASSAPORTE",
-      "status": "Pronto em Marginal",
-      "date": "2026-11-23",
-      "time": "15:25",
-      "timeline": [
-        "2026-11-23 15:25 — Pronto em Marginal"
-      ],
-      "raw": "O passaporte #AO2691813 esta pronto para ser levantado em Marginal."
     }
   ]
 }
