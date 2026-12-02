@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 51,
+    "compra": 52,
     "venda": 21
   },
-  "generated_at": "2026-12-02T21:57:24Z",
+  "generated_at": "2026-12-02T22:02:42Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "244 932547742",
+      "descricao": "A carro venda de uma senhora docente (+ 244 932547742/ 954557518) · Ficha técnica - marca : Ford / modelo: escape · Motor selado e tampinha com selos · Caixa automática selada com todos os selos · Ac faz milagre série: F…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-02 21:58:00",
+      "localizacao": "BENFICA ( KIFICA )",
+      "preco": "Antes era 4.000.000",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "A carro venda de uma senhora docente (+ 244 932547742/ 954557518)"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -996,5 +1010,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 72
+  "total": 73
 }
