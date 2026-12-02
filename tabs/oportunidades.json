@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 52,
+    "compra": 53,
     "venda": 21
   },
-  "generated_at": "2026-12-02T22:02:42Z",
+  "generated_at": "2026-12-02T22:19:15Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "+244940313324",
+      "descricao": "DIREITO · NISSAN Hardbod · LIMPO* · ▪️Motor Selado 🔐 · ▪️CAIXA Manual · 102.000 km · ▪️Rádio Bluetooth · ▪️Duas 🔑🔑 · ▪️Combustível: Gasóleo · ▪️Ac 🥶🥶🥶 · ▪️Pintura de origem · ▪️Interior super limpo · ▪️Documentação em Or…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-02 22:14:00",
+      "localizacao": "Cacuaco",
+      "preco": "6.700.000 kz",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Preço: 6.700.000 kz Negociavel"
+    },
     {
       "categoria": "compra",
       "contato": "244 932547742",
@@ -1010,5 +1024,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 73
+  "total": 74
 }
