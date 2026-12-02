@@ -1,13 +1,13 @@
 {
   "schema": "hyperbrain.teams.digest.v1",
-  "generated_at": "2026-12-02T17:19:44.695Z",
+  "generated_at": "2026-12-02T17:25:14.394Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-02"
   },
   "counts": {
-    "raw": 68,
-    "unique": 55,
+    "raw": 69,
+    "unique": 56,
     "threads": 15,
     "high": 4,
     "medium": 5,
@@ -15,7 +15,7 @@
   },
   "intents": {
     "context": 27,
-    "announcement": 5,
+    "announcement": 6,
     "meeting": 5,
     "system": 3,
     "action": 5,
@@ -64,7 +64,7 @@
       "id": "channel:redes-sociais-aprovacoes",
       "name": "REDES SOCIAIS | Aprovações",
       "type": "channel",
-      "messages": 12,
+      "messages": 13,
       "participants": [
         "Joel Oliveira",
         "José Kayesse",
@@ -73,10 +73,10 @@
         "Walter Fernandes"
       ],
       "first_seen": "2026-11-16 11:27",
-      "last_seen": "2026-12-02 18:13",
+      "last_seen": "2026-12-02 18:21",
       "intents": {
         "context": 8,
-        "announcement": 2,
+        "announcement": 3,
         "decision": 1,
         "action": 1
       },
