@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.tab.acsa.v1",
-  "generated_at": "2026-12-02T16:24:45.631Z",
+  "generated_at": "2026-12-02T16:54:45.982Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-02"
@@ -136,28 +136,6 @@
       "categoryLabel": "Ação"
     },
     {
-      "id": "teams:meeting:weekly-meeting-mkt-telcables-south-africa",
-      "source": "teams",
-      "sources": [
-        "teams",
-        "outlook"
-      ],
-      "title": "Weekly Meeting | MKT & TelCables South Africa",
-      "summary": "Reunião semanal cancelada (fev. 2027).",
-      "value": "medium",
-      "action": null,
-      "date": "2026-12-01",
-      "time": "16:36",
-      "timestamp": "2026-12-01 16:36",
-      "participants": [
-        "Attention",
-        "Rosema"
-      ],
-      "messages": 2,
-      "sender": "",
-      "categoryLabel": "Reunião"
-    },
-    {
       "id": "teams:meeting:marketing-sprint-planning-meetings",
       "source": "teams",
       "sources": [
@@ -169,10 +147,32 @@
       "value": "medium",
       "action": null,
       "date": "2026-12-01",
-      "time": "16:36",
-      "timestamp": "2026-12-01 16:36",
+      "time": "15:44",
+      "timestamp": "2026-12-01 15:44",
       "participants": [
         "Rebeca Monteiro",
+        "Rosema"
+      ],
+      "messages": 2,
+      "sender": "",
+      "categoryLabel": "Reunião"
+    },
+    {
+      "id": "teams:meeting:weekly-meeting-mkt-telcables-south-africa",
+      "source": "teams",
+      "sources": [
+        "teams",
+        "outlook"
+      ],
+      "title": "Weekly Meeting | MKT & TelCables South Africa",
+      "summary": "Reunião semanal cancelada (fev. 2027).",
+      "value": "medium",
+      "action": null,
+      "date": "2026-12-01",
+      "time": "15:42",
+      "timestamp": "2026-12-01 15:42",
+      "participants": [
+        "Attention",
         "Rosema"
       ],
       "messages": 2,

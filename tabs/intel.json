@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-02T16:02:45.185Z",
+  "generated_at": "2026-12-02T16:54:45.556Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-02"
@@ -18,29 +18,15 @@
       "subcategory": "webinar",
       "type": "Webinar",
       "topic": "Webinar Invitation: Discover Smarter Retail Intelligence",
-      "body": "Retail intelligence starts with knowing how people interact with your store, but meaningful insights require more than basic entrance counts. From understanding storefront attracti…",
-      "date": "2026-12-02",
-      "at": "09:27",
+      "body": "From storefront traffic to in-store insights, explore how Milesight's retail sensing solutions help retailers see more and understand better.",
+      "date": "2026-12-01",
+      "at": "10:38",
       "platform": "Email",
       "source": "Milesight IoT Marketing",
-      "app": "Thunderbird",
-      "tag": "GERAL",
-      "title": "",
-      "text": "Milesight IoT Marketing — Webinar Invitation: Discover Smarter Retail Intelligence ⏎ View in your browser ... Retail intelligence starts with knowing how people interact with your store, but meaningful insights require more than basic entrance counts. From understanding storefront attraction to capturing in-store visitor activity, Milesight offers a comprehensive range of retail sensing solutions designed to help retailers gain a clearer picture of store performance. REGISTER FOR FREE Discover five ways Milesight helps bring more value to retail traffic data: 01. Measure Storefront Attract… _(atualização)_"
-    },
-    {
-      "subcategory": "webinar",
-      "type": "Webinar",
-      "topic": "Join Our Webinar: Explore New Possibilities in Retail Analytics",
-      "body": "Learn how to go beyond basic people counting and bring greater value to your retail solutions.",
-      "date": "2026-11-29",
-      "at": "07:19",
-      "platform": "Email",
-      "source": "Milesight IoT Team",
       "app": "Gmail",
       "tag": "GERAL",
       "title": "",
-      "text": "Milesight IoT Team — Join Our Webinar: Explore New Possibilities in Retail Analytics ⏎ Learn how to go beyond basic people counting and bring greater value to your retail solutions. ⏎ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ _(atualização)_"
+      "text": "Milesight IoT Marketing — Webinar Invitation: Discover Smarter Retail Intelligence ⏎ From storefront traffic to in-store insights, explore how Milesight's retail sensing solutions help retailers see more and understand better. ⏎ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏"
     },
     {
       "subcategory": "webinar",
@@ -55,6 +41,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Milesight IoT Marketing Team — Live Webinar | Make HVAC More Energy-Efficient in Europe ⏎ Explore energy-efficient control for heating, split AC & VRF, meet our experts, and get a chance to win free product samples. ⏎ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ _(atualização)_"
+    },
+    {
+      "subcategory": "webinar",
+      "type": "Webinar",
+      "topic": "Join Our Webinar: Explore New Possibilities in Retail Analytics",
+      "body": "Learn how to go beyond basic people counting and bring greater value to your retail solutions.",
+      "date": "2026-11-24",
+      "at": "16:44",
+      "platform": "Email",
+      "source": "Milesight IoT Team",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Milesight IoT Team — Join Our Webinar: Explore New Possibilities in Retail Analytics ⏎ Learn how to go beyond basic people counting and bring greater value to your retail solutions. ⏎ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏"
     },
     {
       "subcategory": "evento",
@@ -75,14 +75,14 @@
       "type": "Conferência",
       "topic": "Microsoft Ignite 2026 partner recap",
       "body": "Explore key announcements and next steps by partner type. <[[... <[[... Turn Microsoft Ignite 2026 innovation into customer outcomes Explore Microsoft Ignite resources Partners, Th…",
-      "date": "2026-12-02",
-      "at": "09:27",
+      "date": "2026-12-01",
+      "at": "18:00",
       "platform": "Email",
       "source": "Microsoft AI Cloud Partner Program",
       "app": "Thunderbird",
       "tag": "GERAL",
       "title": "",
-      "text": "Microsoft AI Cloud Partner Program — Microsoft Ignite 2026 partner recap ⏎ Explore key announcements and next steps by partner type. Está a ter problemas com a visualização deste e-mail? | Ver como uma página Web <[[... <[[... Turn Microsoft Ignite 2026 innovation into customer outcomes Explore Microsoft Ignite resources Partners, Thank you to everyone who joined us for Microsoft Ignite 2026, whether in person or online. Ignite brought together the next wave of innovation across Microsoft 365 Copilot and agents, AI, security, and data and cloud infrastructure. But the opportunity… _(atualização)_"
+      "text": "Microsoft AI Cloud Partner Program — Microsoft Ignite 2026 partner recap ⏎ Explore key announcements and next steps by partner type. Está a ter problemas com a visualização deste e-mail? | Ver como uma página Web <[[... <[[... Turn Microsoft Ignite 2026 innovation into customer outcomes Explore Microsoft Ignite resources Partners, Thank you to everyone who joined us for Microsoft Ignite 2026, whether in person or online. Ignite brought together the next wave of innovation across Microsoft 365 Copilot and agents, AI, security, and data and cloud infrastructure. But the opportunity…"
     },
     {
       "subcategory": "evento",
@@ -132,41 +132,41 @@
       "topic": "Unfinished Business | Rich Harris | Svelte Summit 2026",
       "body": "",
       "date": "2026-11-25",
-      "at": "12:27",
+      "at": "11:55",
       "platform": "YouTube",
       "source": "Svelte Society",
       "app": "YouTube",
       "tag": "GERAL",
       "title": "",
-      "text": "Svelte Society — Unfinished Business | Rich Harris | Svelte Summit 2026 _(atualização)_"
+      "text": "Svelte Society — Unfinished Business | Rich Harris | Svelte Summit 2026"
     },
     {
       "subcategory": "evento",
       "type": "Conferência",
       "topic": "Wi-Fi NOW",
       "body": "Eighteen expert sessions. Watch any time, at your own pace. WiFi World Congress Europe 2026 Deep learning: Watch all this year's WWC Europe sessions - at your leisure Expert presen…",
-      "date": "2026-11-23",
-      "at": "10:07",
+      "date": "2026-11-16",
+      "at": "13:56",
       "platform": "Email",
       "source": "Wi-Fi NOW",
       "app": "Gmail",
       "tag": "GERAL",
       "title": "",
-      "text": "Wi-Fi NOW — Deep learning: Watch ALL this year's WWC Europe sessions - at your leisure! ⏎ Eighteen expert sessions. Watch any time, at your own pace. ⏎ WiFi World Congress Europe 2026 ⏎ View this email in your browser ⏎ Deep learning: Watch all this year's WWC Europe sessions - at your leisure ⏎ Expert presentations & interviews with the global wireless leaders: ⏎ ★ Day One: The future connected home (six sessions) ⏎ ★ Day Two: Intelligent enterprise connectivity (seven sessions) ⏎ ★ Day Three: Future (emerging) wireless (six sessions) ⏎ Copyright © 2026 WiFi NOW, All rights reserved. ⏎ You are receiving… _(atualização)_"
+      "text": "Wi-Fi NOW — Deep learning: Watch ALL this year's WWC Europe sessions - at your leisure! ⏎ Eighteen expert sessions. Watch any time, at your own pace. ⏎ WiFi World Congress Europe 2026 ⏎ View this email in your browser ⏎ Deep learning: Watch all this year's WWC Europe sessions - at your leisure ⏎ Expert presentations & interviews with the global wireless leaders: ⏎ ★ Day One: The future connected home (six sessions) ⏎ ★ Day Two: Intelligent enterprise connectivity (seven sessions) ⏎ ★ Day Three: Future (emerging) wireless (six sessions) ⏎ Copyright © 2026 WiFi NOW, All rights reserved. ⏎ You are receiving…"
     },
     {
       "subcategory": "evento",
       "type": "Conferência",
       "topic": "April 19-21 2027: WWC is back - with more wireless insights & more reasons to join!",
       "body": "Now covering Wi-Fi, UWB, Bluetooth, & emerging wireless tech - don't miss it. Wi-Fi NOW Announcement WWC is back - with more wireless insights & more reasons to join! The next era …",
-      "date": "2026-11-18",
-      "at": "10:32",
+      "date": "2026-11-16",
+      "at": "10:27",
       "platform": "Email",
       "source": "WiFi NOW",
       "app": "Gmail",
       "tag": "GERAL",
       "title": "",
-      "text": "WiFi NOW — April 19-21 2027: WWC is back - with more wireless insights & more reasons to join! ⏎ Now covering Wi-Fi, UWB, Bluetooth, & emerging wireless tech - don't miss it. ⏎ Wi-Fi NOW Announcement ⏎ View this email in your browser ⏎ WWC is back - with more wireless insights & more reasons to join! ⏎ The next era of wireless innovation is taking shape: AI is transforming how networks are designed, managed, and experienced. Wi-Fi 8 is bringing a new focus on reliability and performance, while UWB, Wi-Fi HaLow, and Bluetooth are creating new opportunities across personal devices as well as industry. ⏎ N… _(atualização)_"
+      "text": "WiFi NOW — April 19-21 2027: WWC is back - with more wireless insights & more reasons to join! ⏎ Now covering Wi-Fi, UWB, Bluetooth, & emerging wireless tech - don't miss it. ⏎ Wi-Fi NOW Announcement ⏎ View this email in your browser ⏎ WWC is back - with more wireless insights & more reasons to join! ⏎ The next era of wireless innovation is taking shape: AI is transforming how networks are designed, managed, and experienced. Wi-Fi 8 is bringing a new focus on reliability and performance, while UWB, Wi-Fi HaLow, and Bluetooth are creating new opportunities across personal devices as well as industry. ⏎ N…"
     },
     {
       "subcategory": "seguranca",
@@ -174,13 +174,13 @@
       "topic": "Anthropic's AI Just Cracked Encryption.",
       "body": "",
       "date": "2026-12-01",
-      "at": "14:36",
+      "at": "12:46",
       "platform": "YouTube",
       "source": "In the Loop AI",
       "app": "YouTube",
       "tag": "GERAL",
       "title": "",
-      "text": "In the Loop AI — Anthropic's AI Just Cracked Encryption. _(atualização)_"
+      "text": "In the Loop AI — Anthropic's AI Just Cracked Encryption."
     },
     {
       "subcategory": "seguranca",
@@ -269,44 +269,16 @@
     {
       "subcategory": "noticia",
       "type": "Notícia",
-      "topic": "900+ Smart Radiator Thermostats for Smarter University Heating",
-      "body": "See how a leading fitness facility operator in Paraguay transformed indoor comfort and air quality management with smarter HVAC and IAQ automation. Powered by real-time insights, t…",
-      "date": "2026-12-02",
-      "at": "09:27",
-      "platform": "Email",
-      "source": "Milesight IoT Team",
-      "app": "Thunderbird",
-      "tag": "GERAL",
-      "title": "",
-      "text": "Milesight IoT Team — 900+ Smart Radiator Thermostats for Smarter University Heating ⏎ See how a leading fitness facility operator in Paraguay transformed indoor comfort and air quality management with smarter HVAC and IAQ automation. Powered by real-time insights, the solution enables healthier spaces, optimized operations, and a better experience for occupants across multiple locations. Background SmartFit, a leading fitness chain in Latin America, operates multiple facilities across Paraguay. To maintain a comfortable and healthy workout environment, its gyms rely on HVAC, ventilation, an… _(atualização)_"
-    },
-    {
-      "subcategory": "noticia",
-      "type": "Notícia",
-      "topic": "HAPPY THANKSGIVING, AMERICA! Wi-Fi 7 tracker update | Editorial: The next wireless frontier | Weekly news roundup",
-      "body": "WiFi NOW Weekly Newsletter Wednesday, November 25, 2026 Latest Wi-Fi 7 ISP tracker, the next wireless frontier, & weekly roundup ** [RESEARCH & ANALYSIS] New WiFi NOW research: 108…",
-      "date": "2026-12-02",
-      "at": "09:27",
-      "platform": "Email",
-      "source": "Wi-Fi NOW",
-      "app": "Thunderbird",
-      "tag": "GERAL",
-      "title": "",
-      "text": "Wi-Fi NOW — HAPPY THANKSGIVING, AMERICA! Wi-Fi 7 tracker update | Editorial: The next wireless frontier | Weekly news roundup ⏎ WiFi NOW Weekly Newsletter View this email in your browser ... Wednesday, November 25, 2026 Latest Wi-Fi 7 ISP tracker, the next wireless frontier, & weekly roundup ** [RESEARCH & ANALYSIS] New WiFi NOW research: 108 ISPs now offer Wi-Fi 7 - and at least 56 support 6 GHz The number of ISPs offering Wi-Fi 7 has increased by 27% since September to 108, while confirmed ISPs supporting 6 GHz has increased by 30%. ** Read more here. ** ** [EDITORIAL] The next wireless frontier: Intel… _(atualização)_"
-    },
-    {
-      "subcategory": "noticia",
-      "type": "Notícia",
       "topic": "Laravel Rust Has Landed And It's Fast (Explained in 5 minutes)",
       "body": "",
       "date": "2026-12-01",
-      "at": "23:53",
+      "at": "23:51",
       "platform": "YouTube",
       "source": "Better Stack",
       "app": "YouTube",
       "tag": "GERAL",
       "title": "",
-      "text": "Better Stack — Laravel Rust Has Landed And It's Fast (Explained in 5 minutes) _(atualização)_"
+      "text": "Better Stack — Laravel Rust Has Landed And It's Fast (Explained in 5 minutes)"
     },
     {
       "subcategory": "noticia",
@@ -321,6 +293,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "ForrestKnight — AI Has Broken Git"
+    },
+    {
+      "subcategory": "noticia",
+      "type": "Notícia",
+      "topic": "900+ Smart Radiator Thermostats for Smarter University Heating",
+      "body": "Explore how Milesight WT10x and UG65 enable centralised heating management across a large university campus in Slovakia.",
+      "date": "2026-11-30",
+      "at": "09:14",
+      "platform": "Email",
+      "source": "Milesight IoT Team",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Milesight IoT Team — 900+ Smart Radiator Thermostats for Smarter University Heating ⏎ Explore how Milesight WT10x and UG65 enable centralised heating management across a large university campus in Slovakia. ⏎ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏"
     },
     {
       "subcategory": "noticia",
@@ -353,34 +339,6 @@
     {
       "subcategory": "noticia",
       "type": "Notícia",
-      "topic": "Ultra-wideband News: Market set to nearly double by 2030, ABI says | Update: FCC's new rules | UWB in ACTION report",
-      "body": "All the wireless news & analysis. Every week - right here. WiFi NOW Weekly Newsletter Friday, November 20, 2026 ABI's market forecast, FCC's new UWB rules, & UWB in ACTION congress…",
-      "date": "2026-11-29",
-      "at": "07:21",
-      "platform": "Email",
-      "source": "Wi-Fi NOW",
-      "app": "Gmail",
-      "tag": "GERAL",
-      "title": "",
-      "text": "Wi-Fi NOW — Ultra-wideband News: Market set to nearly double by 2030, ABI says | Update: FCC's new rules | UWB in ACTION report ⏎ All the wireless news & analysis. Every week - right here. ⏎ WiFi NOW Weekly Newsletter ⏎ View this email in your browser ⏎ Friday, November 20, 2026 ⏎ ABI's market forecast, FCC's new UWB rules, & UWB in ACTION congress ⏎ [UWB MARKET FORECASTING] ⏎ ABI Research: UWB market set to nearly double to 1.18 billion devices by 2030 as huge new opportunities emerge ⏎ ABI Research forecasts that annual UWB device shipments will nearly double from 597 million units in 2026 to 1.18 bill… _(atualização)_"
-    },
-    {
-      "subcategory": "noticia",
-      "type": "Notícia",
-      "topic": "Knowledge Brief: AI Ops for enterprise tracker | Everything you wanted to know about BLE - and were afraid to ask",
-      "body": "WiFi NOW Resource Centre: All the wireless knowledge you need. Weekly Knowledge Brief: Our Technology guide to AI Operations Parts 4 & 5 November 22, 2026 ★ 110 Expert Resources [S…",
-      "date": "2026-11-29",
-      "at": "07:21",
-      "platform": "Email",
-      "source": "WiFi NOW",
-      "app": "Gmail",
-      "tag": "GERAL",
-      "title": "",
-      "text": "WiFi NOW — Knowledge Brief: AI Ops for enterprise tracker | Everything you wanted to know about BLE - and were afraid to ask ⏎ WiFi NOW Resource Centre: All the wireless knowledge you need. ⏎ Weekly Knowledge Brief: ⏎ Our Technology guide to AI Operations Parts 4 & 5 ⏎ November 22, 2026 ★ 110 Expert Resources ⏎ [SOLUTIONS & USE CASES] ⏎ AI Ops for Enterprise Wi-Fi Part Five: The AI Ops Vendor & Solutions Tracker ⏎ This final chapter of the WiFi NOW AI Ops series maps the emerging vendor ecosystem and compares the principal solutions available to enterprise customers. Read more here. ⏎ [TECHNOLOGY GUIDE]… _(atualização)_"
-    },
-    {
-      "subcategory": "noticia",
-      "type": "Notícia",
       "topic": "94% Fewer Tokens? I Tested Gortex With Claude Code",
       "body": "",
       "date": "2026-11-28",
@@ -391,6 +349,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Better Stack — 94% Fewer Tokens? I Tested Gortex With Claude Code _(atualização)_"
+    },
+    {
+      "subcategory": "noticia",
+      "type": "Notícia",
+      "topic": "HAPPY THANKSGIVING, AMERICA! Wi-Fi 7 tracker update | Editorial: The next wireless frontier | Weekly news roundup",
+      "body": "All the wireless news & analysis. Every week - right here. WiFi NOW Weekly Newsletter Wednesday, November 25, 2026 Latest Wi-Fi 7 ISP tracker, the next wireless frontier, & weekly …",
+      "date": "2026-11-28",
+      "at": "13:32",
+      "platform": "Email",
+      "source": "Wi-Fi NOW",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Wi-Fi NOW — HAPPY THANKSGIVING, AMERICA! Wi-Fi 7 tracker update | Editorial: The next wireless frontier | Weekly news roundup ⏎ All the wireless news & analysis. Every week - right here. ⏎ WiFi NOW Weekly Newsletter ⏎ View this email in your browser ⏎ Wednesday, November 25, 2026 ⏎ Latest Wi-Fi 7 ISP tracker, the next wireless frontier, & weekly roundup ⏎ [RESEARCH & ANALYSIS] ⏎ New WiFi NOW research: 108 ISPs now offer Wi-Fi 7 - and at least 56 support 6 GHz ⏎ The number of ISPs offering Wi-Fi 7 has increased by 27% since September to 108, while confirmed ISPs supporting 6 GHz has increased by 30%. ⏎ Re…"
     },
     {
       "subcategory": "noticia",
@@ -426,27 +398,13 @@
       "topic": "NVIDIA Just Proved Long Context Is Overrated #nvidia #ai #airesearch",
       "body": "",
       "date": "2026-11-27",
-      "at": "18:17",
+      "at": "17:17",
       "platform": "YouTube",
       "source": "Better Stack",
       "app": "YouTube",
       "tag": "GERAL",
       "title": "",
-      "text": "Better Stack — NVIDIA Just Proved Long Context Is Overrated #nvidia #ai #airesearch _(atualização)_"
-    },
-    {
-      "subcategory": "noticia",
-      "type": "Notícia",
-      "topic": "Important updates in Gemini Apps",
-      "body": "New privacy settings and safety measures. Hi Skit, We’re updating your privacy settings in Gemini Apps to give you even more control over your data and help make Gemini safer. We’l…",
-      "date": "2026-11-27",
-      "at": "17:07",
-      "platform": "Email",
-      "source": "Google Gemini",
-      "app": "Gmail",
-      "tag": "GERAL",
-      "title": "",
-      "text": "Google Gemini — Important updates in Gemini Apps ⏎ New privacy settings and safety measures. ⏎ Hi Skit, ⏎ We’re updating your privacy settings in Gemini Apps to give you even more control over your data and help make Gemini safer. We’ll start rolling out these changes in the coming weeks. ⏎ • ⏎ What’s changing: The Keep Activity setting currently controls how long your chats are saved and whether they are used to train generative AI models. Over the coming weeks, we will replace Keep Activity with two new settings. Using the first setting, ⏎ you will be able to co _(atualização)_"
+      "text": "Better Stack — NVIDIA Just Proved Long Context Is Overrated #nvidia #ai #airesearch"
     },
     {
       "subcategory": "noticia",
@@ -465,30 +423,30 @@
     {
       "subcategory": "noticia",
       "type": "Notícia",
+      "topic": "Important updates in Gemini Apps",
+      "body": "New privacy settings and safety measures. Hi Skit, We’re updating your privacy settings in Gemini Apps to give you even more control over your data and help make Gemini safer. We’l…",
+      "date": "2026-11-27",
+      "at": "12:54",
+      "platform": "Email",
+      "source": "Google Gemini",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Google Gemini — Important updates in Gemini Apps ⏎ New privacy settings and safety measures. ⏎ Hi Skit, ⏎ We’re updating your privacy settings in Gemini Apps to give you even more control over your data and help make Gemini safer. We’ll start rolling out these changes in the coming weeks. ⏎ • ⏎ What’s changing: The Keep Activity setting currently controls how long your chats are saved and whether they are used to train generative AI models. Over the coming weeks, we will replace Keep Activity with two new settings. Using the first setting, ⏎ you will be able to co"
+    },
+    {
+      "subcategory": "noticia",
+      "type": "Notícia",
       "topic": "Building secure Kubernetes infrastructure for federal workloads",
       "body": "",
       "date": "2026-11-26",
-      "at": "20:46",
+      "at": "17:08",
       "platform": "YouTube",
       "source": "Canonical Ubuntu",
       "app": "YouTube",
       "tag": "GERAL",
       "title": "",
-      "text": "Canonical Ubuntu — Building secure Kubernetes infrastructure for federal workloads _(atualização)_"
-    },
-    {
-      "subcategory": "noticia",
-      "type": "Notícia",
-      "topic": "Wi-Fi News: Extreme's big AI Ops bet pays off | WWC 2027 expands into UWB, BLE | Weekly roundup",
-      "body": "All the Wi-Fi news & analysis. Every week - right here. WiFi NOW Weekly Newsletter Tuesday, November 17, 2026 Extreme's Ai Ops, WWC 2027 announced, & weekly roundup [AI NETWORKING]…",
-      "date": "2026-11-26",
-      "at": "16:56",
-      "platform": "Email",
-      "source": "Wi-Fi NOW",
-      "app": "Gmail",
-      "tag": "GERAL",
-      "title": "",
-      "text": "Wi-Fi NOW — Wi-Fi News: Extreme's big AI Ops bet pays off | WWC 2027 expands into UWB, BLE | Weekly roundup ⏎ All the Wi-Fi news & analysis. Every week - right here. ⏎ WiFi NOW Weekly Newsletter ⏎ View this email in your browser ⏎ Tuesday, November 17, 2026 ⏎ Extreme's Ai Ops, WWC 2027 announced, & weekly roundup ⏎ [AI NETWORKING] ⏎ Extreme Networks’ big bet on agentic AI Ops is paying off – and there’s much more to come ⏎ Extreme Networks says its new agentic AI platform has already saved customers more than a thousand troubleshooting work hours during its first month. ⏎ Read more here. ⏎ [WWC ANNOUNCEM… _(atualização)_"
+      "text": "Canonical Ubuntu — Building secure Kubernetes infrastructure for federal workloads"
     },
     {
       "subcategory": "noticia",
@@ -523,14 +481,28 @@
       "type": "Notícia",
       "topic": "Anthropic before $1.5T IPO...",
       "body": "",
-      "date": "2026-11-26",
-      "at": "13:14",
+      "date": "2026-11-25",
+      "at": "20:58",
       "platform": "YouTube",
       "source": "Kai Lentit",
       "app": "YouTube",
       "tag": "GERAL",
       "title": "",
-      "text": "Kai Lentit — Anthropic before $1.5T IPO... _(atualização)_"
+      "text": "Kai Lentit — Anthropic before $1.5T IPO..."
+    },
+    {
+      "subcategory": "noticia",
+      "type": "Notícia",
+      "topic": "Knowledge Brief: AI Ops for enterprise tracker | Everything you wanted to know about BLE - and were afraid to ask",
+      "body": "WiFi NOW Resource Centre: All the wireless knowledge you need. Weekly Knowledge Brief: Our Technology guide to AI Operations Parts 4 & 5 November 22, 2026 ★ 110 Expert Resources [S…",
+      "date": "2026-11-25",
+      "at": "15:07",
+      "platform": "Email",
+      "source": "WiFi NOW",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "WiFi NOW — Knowledge Brief: AI Ops for enterprise tracker | Everything you wanted to know about BLE - and were afraid to ask ⏎ WiFi NOW Resource Centre: All the wireless knowledge you need. ⏎ Weekly Knowledge Brief: ⏎ Our Technology guide to AI Operations Parts 4 & 5 ⏎ November 22, 2026 ★ 110 Expert Resources ⏎ [SOLUTIONS & USE CASES] ⏎ AI Ops for Enterprise Wi-Fi Part Five: The AI Ops Vendor & Solutions Tracker ⏎ This final chapter of the WiFi NOW AI Ops series maps the emerging vendor ecosystem and compares the principal solutions available to enterprise customers. Read more here. ⏎ [TECHNOLOGY GUIDE]…"
     },
     {
       "subcategory": "noticia",
@@ -549,58 +521,86 @@
     {
       "subcategory": "noticia",
       "type": "Notícia",
-      "topic": "How GPUI Draws an App Like a Game",
-      "body": "",
-      "date": "2026-11-23",
-      "at": "16:33",
-      "platform": "YouTube",
-      "source": "Better Stack",
-      "app": "YouTube",
-      "tag": "GERAL",
-      "title": "",
-      "text": "Better Stack — How GPUI Draws an App Like a Game _(atualização)_"
-    },
-    {
-      "subcategory": "noticia",
-      "type": "Notícia",
       "topic": "Everything's Rust!",
       "body": "",
       "date": "2026-11-23",
-      "at": "16:33",
+      "at": "13:43",
       "platform": "YouTube",
       "source": "ForrestKnight",
       "app": "YouTube",
       "tag": "GERAL",
       "title": "",
-      "text": "ForrestKnight — Everything's Rust! _(atualização)_"
+      "text": "ForrestKnight — Everything's Rust!"
+    },
+    {
+      "subcategory": "noticia",
+      "type": "Notícia",
+      "topic": "How GPUI Draws an App Like a Game",
+      "body": "",
+      "date": "2026-11-23",
+      "at": "13:03",
+      "platform": "YouTube",
+      "source": "Better Stack",
+      "app": "YouTube",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Better Stack — How GPUI Draws an App Like a Game"
+    },
+    {
+      "subcategory": "noticia",
+      "type": "Notícia",
+      "topic": "Ultra-wideband News: Market set to nearly double by 2030, ABI says | Update: FCC's new rules | UWB in ACTION report",
+      "body": "All the wireless news & analysis. Every week - right here. WiFi NOW Weekly Newsletter Friday, November 20, 2026 ABI's market forecast, FCC's new UWB rules, & UWB in ACTION congress…",
+      "date": "2026-11-23",
+      "at": "10:15",
+      "platform": "Email",
+      "source": "Wi-Fi NOW",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Wi-Fi NOW — Ultra-wideband News: Market set to nearly double by 2030, ABI says | Update: FCC's new rules | UWB in ACTION report ⏎ All the wireless news & analysis. Every week - right here. ⏎ WiFi NOW Weekly Newsletter ⏎ View this email in your browser ⏎ Friday, November 20, 2026 ⏎ ABI's market forecast, FCC's new UWB rules, & UWB in ACTION congress ⏎ [UWB MARKET FORECASTING] ⏎ ABI Research: UWB market set to nearly double to 1.18 billion devices by 2030 as huge new opportunities emerge ⏎ ABI Research forecasts that annual UWB device shipments will nearly double from 597 million units in 2026 to 1.18 bill…"
+    },
+    {
+      "subcategory": "noticia",
+      "type": "Notícia",
+      "topic": "Wi-Fi News: Extreme's big AI Ops bet pays off | WWC 2027 expands into UWB, BLE | Weekly roundup",
+      "body": "All the Wi-Fi news & analysis. Every week - right here. WiFi NOW Weekly Newsletter Tuesday, November 17, 2026 Extreme's Ai Ops, WWC 2027 announced, & weekly roundup [AI NETWORKING]…",
+      "date": "2026-11-18",
+      "at": "09:28",
+      "platform": "Email",
+      "source": "Wi-Fi NOW",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Wi-Fi NOW — Wi-Fi News: Extreme's big AI Ops bet pays off | WWC 2027 expands into UWB, BLE | Weekly roundup ⏎ All the Wi-Fi news & analysis. Every week - right here. ⏎ WiFi NOW Weekly Newsletter ⏎ View this email in your browser ⏎ Tuesday, November 17, 2026 ⏎ Extreme's Ai Ops, WWC 2027 announced, & weekly roundup ⏎ [AI NETWORKING] ⏎ Extreme Networks’ big bet on agentic AI Ops is paying off – and there’s much more to come ⏎ Extreme Networks says its new agentic AI platform has already saved customers more than a thousand troubleshooting work hours during its first month. ⏎ Read more here. ⏎ [WWC ANNOUNCEM…"
     },
     {
       "subcategory": "noticia",
       "type": "Notícia",
       "topic": "Knowledge Brief: Bluetooth Technology Guide 2026-2027 - download it here | More about enterprise convergence",
       "body": "WiFi NOW Resource Centre: All the wireless knowledge you need. Weekly Knowledge Brief: Bluetooth Report 2026-2027, Convergence, & UWB in ACTION November 14, 2026 ★ 106 Expert Resou…",
-      "date": "2026-11-18",
-      "at": "10:32",
+      "date": "2026-11-16",
+      "at": "10:27",
       "platform": "Email",
       "source": "WiFi NOW",
       "app": "Gmail",
       "tag": "GERAL",
       "title": "",
-      "text": "WiFi NOW — Knowledge Brief: Bluetooth Technology Guide 2026-2027 - download it here | More about enterprise convergence ⏎ WiFi NOW Resource Centre: All the wireless knowledge you need. ⏎ Weekly Knowledge Brief: ⏎ Bluetooth Report 2026-2027, Convergence, & UWB in ACTION ⏎ November 14, 2026 ★ 106 Expert Resources ⏎ [RESEARCH REPORT] ⏎ The Bluetooth Technology Guide 2026-2027 including silicon/solutions tracker – download it here ⏎ Everything you need to know about the most important changes in Bluetooth for a decade in one 40-page guide. Download it here. ⏎ [EXPERT INSIGHTS & SOLUTIONS] ⏎ Wireless converg… _(atualização)_"
+      "text": "WiFi NOW — Knowledge Brief: Bluetooth Technology Guide 2026-2027 - download it here | More about enterprise convergence ⏎ WiFi NOW Resource Centre: All the wireless knowledge you need. ⏎ Weekly Knowledge Brief: ⏎ Bluetooth Report 2026-2027, Convergence, & UWB in ACTION ⏎ November 14, 2026 ★ 106 Expert Resources ⏎ [RESEARCH REPORT] ⏎ The Bluetooth Technology Guide 2026-2027 including silicon/solutions tracker – download it here ⏎ Everything you need to know about the most important changes in Bluetooth for a decade in one 40-page guide. Download it here. ⏎ [EXPERT INSIGHTS & SOLUTIONS] ⏎ Wireless converg…"
     },
     {
       "subcategory": "noticia",
       "type": "Notícia",
       "topic": "Wi-Fi News: Wi-Fi 8 is not about speed, Cisco says | Gfiber's edge AI & Wi-Fi 8 CPE | Weekly roundup",
       "body": "All the Wi-Fi news & analysis. Every week - right here. WiFi NOW Weekly Newsletter Wednesday, November 11, 2026 Cisco's Wi-Fi 8 take, Gfiber's edge AI & Wi-Fi 8 CPE, & weekly round…",
-      "date": "2026-11-18",
-      "at": "10:32",
+      "date": "2026-11-16",
+      "at": "10:27",
       "platform": "Email",
       "source": "Wi-Fi NOW",
       "app": "Gmail",
       "tag": "GERAL",
       "title": "",
-      "text": "Wi-Fi NOW — Wi-Fi News: Wi-Fi 8 is not about speed, Cisco says | Gfiber's edge AI & Wi-Fi 8 CPE | Weekly roundup ⏎ All the Wi-Fi news & analysis. Every week - right here. ⏎ WiFi NOW Weekly Newsletter ⏎ View this email in your browser ⏎ Wednesday, November 11, 2026 ⏎ Cisco's Wi-Fi 8 take, Gfiber's edge AI & Wi-Fi 8 CPE, & weekly roundup ⏎ [INDUSTRY LEADERS] ⏎ Interview: Wi‑Fi 8 isn’t about speed - but that’s exactly the point, says Cisco Wireless CTO Matt MacPherson ⏎ Instead, the next generation of Wi-Fi is being designed around making wireless networks behave more predictably under pressure. Read more h… _(atualização)_"
+      "text": "Wi-Fi NOW — Wi-Fi News: Wi-Fi 8 is not about speed, Cisco says | Gfiber's edge AI & Wi-Fi 8 CPE | Weekly roundup ⏎ All the Wi-Fi news & analysis. Every week - right here. ⏎ WiFi NOW Weekly Newsletter ⏎ View this email in your browser ⏎ Wednesday, November 11, 2026 ⏎ Cisco's Wi-Fi 8 take, Gfiber's edge AI & Wi-Fi 8 CPE, & weekly roundup ⏎ [INDUSTRY LEADERS] ⏎ Interview: Wi‑Fi 8 isn’t about speed - but that’s exactly the point, says Cisco Wireless CTO Matt MacPherson ⏎ Instead, the next generation of Wi-Fi is being designed around making wireless networks behave more predictably under pressure. Read more h…"
     },
     {
       "subcategory": "produto",

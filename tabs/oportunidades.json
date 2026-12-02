@@ -1,23 +1,10 @@
 {
   "counts": {
     "compra": 48,
-    "venda": 22
+    "venda": 21
   },
-  "generated_at": "2026-12-02T16:52:22Z",
+  "generated_at": "2026-12-02T16:54:49Z",
   "oportunidades": [
-    {
-      "categoria": "venda",
-      "contato": "",
-      "descricao": "Proposta L3 SPACEALL (Thunderbird, 09:27): interligação privada A↔B em Angola; comércio/retalho; sem pagamento confirmado.",
-      "fonte": "",
-      "horario": "2026-12-02 16:52:22",
-      "localizacao": "",
-      "preco": "",
-      "tags": [
-        "processado"
-      ],
-      "titulo": "Proposta L3 SPACEALL (Thunderbird, 09:27): interligação privada A↔B em Angola; comércio/re…"
-    },
     {
       "categoria": "compra",
       "contato": "",
@@ -968,5 +955,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 70
+  "total": 69
 }

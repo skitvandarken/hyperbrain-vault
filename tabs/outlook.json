@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.tab.outlook.v1",
-  "generated_at": "2026-12-02T14:21:57.329Z",
+  "generated_at": "2026-12-02T16:54:45.969Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-02"
@@ -34,13 +34,13 @@
       "topic": "Verificar equipa no Latitude.sh",
       "body": "We have noticed you are part of a team that hasn't been verified yet. Verifying your team is an important step to start creating and managing bare metal servers on the Latitude.sh …",
       "date": "2026-12-01",
-      "at": "16:30",
+      "at": "15:02",
       "platform": "Email",
       "source": "Latitude.sh",
       "app": "Outlook",
       "tag": "GERAL",
       "title": "",
-      "text": "Latitude.sh — Verify your team to get started ⏎ We have noticed you are part of a team that hasn't been verified yet. Verifying your team is an important step to start creating and managing bare metal servers on the Latitude.sh platform. If you need any help getting your team verified, reply to t _(atualização)_"
+      "text": "Latitude.sh — Verify your team to get started ⏎ We have noticed you are part of a team that hasn't been verified yet. Verifying your team is an important step to start creating and managing bare metal servers on the Latitude.sh platform. If you need any help getting your team verified, reply to t"
     },
     {
       "subcategory": "acao",
@@ -62,13 +62,13 @@
       "topic": "Cancelado — Marketing | Sprint Planning Meetings",
       "body": "",
       "date": "2026-12-01",
-      "at": "16:36",
+      "at": "14:50",
       "platform": "Email",
       "source": "Rosema Matias",
       "app": "Outlook",
       "tag": "GERAL",
       "title": "",
-      "text": "Rosema Matias — Cancelado: Marketing | Sprint Planning Meetings _(atualização)_"
+      "text": "Rosema Matias — Cancelado: Marketing | Sprint Planning Meetings"
     },
     {
       "subcategory": "agenda",
@@ -76,13 +76,13 @@
       "topic": "Cancelado — Weekly Meeting | MKT & TelCables South Africa",
       "body": "",
       "date": "2026-12-01",
-      "at": "16:36",
+      "at": "14:46",
       "platform": "Email",
       "source": "Rosema Matias",
       "app": "Outlook",
       "tag": "GERAL",
       "title": "",
-      "text": "Rosema Matias — Cancelado: Weekly Meeting | MKT & TelCables South Africa _(atualização)_"
+      "text": "Rosema Matias — Cancelado: Weekly Meeting | MKT & TelCables South Africa"
     },
     {
       "subcategory": "agenda",

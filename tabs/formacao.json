@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.tab.formacao.v1",
-  "generated_at": "2026-12-02T14:21:57.323Z",
+  "generated_at": "2026-12-02T16:54:45.950Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-02"
@@ -16,20 +16,6 @@
     {
       "subcategory": "curso",
       "type": "Curso",
-      "topic": "MBA em Engenharia de Software com IA",
-      "body": "MBA em Engenharia de Software com IA — formação para AI Engineers.",
-      "date": "2026-12-02",
-      "at": "13:27",
-      "platform": "WhatsApp Business",
-      "source": "Imersão FullCycle",
-      "app": "WhatsApp Business",
-      "tag": "GERAL",
-      "title": "",
-      "text": "#17 Imersão FullCycle (21 mensagens) — 📣 Mencionou o seu nome: ~ Equipe Full Cycle: ♾️ Imagina terminar seu MBA e continuar com acesso às aulas e atualizações pelo resto da sua carreira. ⏎ É isso mesmo! Até as 23h59 de hoje, você garante acesso vitalício com o maior desconto do ano. ⏎ Além disso, ao longo da formação, você ainda tem: ⏎ 🔹 Mais de 10 desafios práticos; ⏎ 🔹 Mais de 30 projetos para desenvolver; ⏎ 🔹 Talks ao vivo com especialistas; ⏎ 🔹 Certificado reconhecido pelo MEC. ⏎ ⏳ Mas você precisa correr se quiser entrar! Falta pouco para a Black encerrar. ⏎ Faça a sua matrícula agora mesmo 👇 ⏎ https://fcycle.co/30-11-b… _(atualização)_"
-    },
-    {
-      "subcategory": "curso",
-      "type": "Curso",
       "topic": "MBA em Arquitetura Full Cycle",
       "body": "MBA em Arquitetura Full Cycle — liderança e arquitetura de projetos de grande porte.",
       "date": "2026-12-01",
@@ -40,20 +26,6 @@
       "tag": "GERAL",
       "title": "",
       "text": "#26 Semana do arquiteto FC (201 mensagens) — 📣 Mencionou o seu nome: ~ Equipe Full Cycle: ♾️ Imagina terminar seu MBA e continuar com acesso às aulas e atualizações por toda a sua carreira. ⏎ É isso mesmo! Até as 23h59 de hoje, você garante acesso vitalício com o maior desconto do ano. ⏎ Além disso, ao longo da formação, você ainda tem: ⏎ 🔹 Participação especial do Uncle Bob; ⏎ 🔹 Desafios práticos avaliados por especialistas; ⏎ 🔹 Encontros ao vivo com convidados; ⏎ 🔹 Certificado reconhecido pelo MEC. ⏎ ⏳ Mas você precisa correr se quiser entrar! Falta pouco para a Black encerrar. ⏎ Faça a sua matrícula agora mesmo 👇 ⏎ https://fcyc… _(atualização)_"
-    },
-    {
-      "subcategory": "curso",
-      "type": "Curso",
-      "topic": "Discover what's new in the Microsoft Partner Skilling Hub",
-      "body": "Build what’s next. Become a Frontier Firm with Microsoft Partner Skilling. Discover what's new in the Microsoft Partner Skilling Hub Microsoft Partner Skilling Hub just got a major…",
-      "date": "2026-11-29",
-      "at": "07:19",
-      "platform": "Email",
-      "source": "Skilling Hub Events",
-      "app": "Gmail",
-      "tag": "GERAL",
-      "title": "",
-      "text": "Skilling Hub Events — Discover what's new in the Microsoft Partner Skilling Hub ⏎ Build what’s next. ⏎ Become a Frontier Firm with Microsoft Partner Skilling. ⏎ Discover what's new in the Microsoft Partner Skilling Hub ⏎ Microsoft Partner Skilling Hub just got a major upgrade. New bundles, smarter search, and a personal skilling assistant make it faster to find the training that matters for your next customer engagement. ⏎ Explore the latest Skilling Hub enhancements ⏎ Build skills faster with Microskilling Bundles ⏎ Discover new curated groupings of short, focused training organized around key Microsoft technolog… _(atualização)_"
     },
     {
       "subcategory": "curso",
@@ -86,30 +58,58 @@
     {
       "subcategory": "curso",
       "type": "Curso",
+      "topic": "Discover what's new in the Microsoft Partner Skilling Hub",
+      "body": "Build what’s next. Become a Frontier Firm with Microsoft Partner Skilling. Discover what's new in the Microsoft Partner Skilling Hub Microsoft Partner Skilling Hub just got a major…",
+      "date": "2026-11-24",
+      "at": "16:44",
+      "platform": "Email",
+      "source": "Skilling Hub Events",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Skilling Hub Events — Discover what's new in the Microsoft Partner Skilling Hub ⏎ Build what’s next. ⏎ Become a Frontier Firm with Microsoft Partner Skilling. ⏎ Discover what's new in the Microsoft Partner Skilling Hub ⏎ Microsoft Partner Skilling Hub just got a major upgrade. New bundles, smarter search, and a personal skilling assistant make it faster to find the training that matters for your next customer engagement. ⏎ Explore the latest Skilling Hub enhancements ⏎ Build skills faster with Microskilling Bundles ⏎ Discover new curated groupings of short, focused training organized around key Microsoft technolog…"
+    },
+    {
+      "subcategory": "curso",
+      "type": "Curso",
       "topic": "What Game Developers Study",
       "body": "",
       "date": "2026-11-23",
-      "at": "16:33",
+      "at": "11:33",
       "platform": "YouTube",
       "source": "JetBrains Academy",
       "app": "YouTube",
       "tag": "GERAL",
       "title": "",
-      "text": "JetBrains Academy — What Game Developers Study _(atualização)_"
+      "text": "JetBrains Academy — What Game Developers Study"
+    },
+    {
+      "subcategory": "curso",
+      "type": "Curso",
+      "topic": "MBA em Engenharia de Software com IA",
+      "body": "MBA em Engenharia de Software com IA — formação para AI Engineers.",
+      "date": "2026-11-16",
+      "at": "13:51",
+      "platform": "WhatsApp Business",
+      "source": "Imersão FullCycle",
+      "app": "WhatsApp Business",
+      "tag": "GERAL",
+      "title": "",
+      "text": "#17 Imersão FullCycle (191 mensagens) — 📣 Mencionou o seu nome: ~ Equipe Full Cycle: ✨ Fica o convite: conheça o MBA Eng. Software com IA e garanta o seu acesso vitalício. ⏎ Bora bater um papo com o nosso time. Vamos entender o seu momento e liberar a melhor oferta do ano, sem nenhuma taxa de matrícula. ⏎ 👉 https://fcycle.co/16-11-mba-ia-black-vitalicia"
     },
     {
       "subcategory": "bolsa",
       "type": "Bolsa",
       "topic": "Prazo Final: Acelerador AUDA-NEPAD Home Grown Solutions 2027 (União Africana)",
-      "body": "",
+      "body": "Online / União Africana (AUDA-NEPAD)",
       "date": "2026-11-18",
-      "at": "10:58",
+      "at": "09:28",
       "platform": "Agenda",
       "source": "Agenda",
       "app": "Agenda",
       "tag": "GERAL",
       "title": "",
-      "text": "Prazo Final: Acelerador AUDA-NEPAD Home Grown Solutions 2027 (União Africana) — 09:00 _(atualização)_"
+      "text": "Prazo Final: Acelerador AUDA-NEPAD Home Grown Solutions 2027 (União Africana) — 09:00 ⏎ Online / União Africana (AUDA-NEPAD)"
     },
     {
       "subcategory": "bolsa",
@@ -172,14 +172,14 @@
       "type": "Workshop",
       "topic": "Microsoft Frontier Tour for Partners is back!",
       "body": "Build what’s next. Become a Frontier Firm with Microsoft Partner Skilling. Hello, As part of the Microsoft Partner Skilling Hub community, you're invited to the Microsoft Frontier …",
-      "date": "2026-11-23",
-      "at": "04:45",
+      "date": "2026-11-18",
+      "at": "09:28",
       "platform": "Email",
       "source": "Skilling Hub Events",
       "app": "Gmail",
       "tag": "GERAL",
       "title": "",
-      "text": "Skilling Hub Events — Microsoft Frontier Tour for Partners is back! ⏎ Build what’s next. ⏎ Become a Frontier Firm with Microsoft Partner Skilling. ⏎ Hello, ⏎ As part of the Microsoft Partner Skilling Hub community, you're invited to the Microsoft Frontier Tour for Partners! Join Microsoft experts and industry leaders for immersive, in-person experiences designed to build the sales, technical, and business capabilities needed to succeed in the AI and agentic era. Explore upcoming locations and register to turn AI innovation into measurable customer impact. ⏎ Microsoft Frontier Tour for Partners is back! ⏎ Turn AI a… _(atualização)_"
+      "text": "Skilling Hub Events — Microsoft Frontier Tour for Partners is back! ⏎ Build what’s next. ⏎ Become a Frontier Firm with Microsoft Partner Skilling. ⏎ Hello, ⏎ As part of the Microsoft Partner Skilling Hub community, you're invited to the Microsoft Frontier Tour for Partners! Join Microsoft experts and industry leaders for immersive, in-person experiences designed to build the sales, technical, and business capabilities needed to succeed in the AI and agentic era. Explore upcoming locations and register to turn AI innovation into measurable customer impact. ⏎ Microsoft Frontier Tour for Partners is back! ⏎ Turn AI a…"
     }
   ]
 }
