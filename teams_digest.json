@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.teams.digest.v1",
-  "generated_at": "2026-12-02T16:19:14.255Z",
+  "generated_at": "2026-12-02T16:24:44.236Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-01"
@@ -41,8 +41,8 @@
         "Nsucami Victor",
         "Rosema Matias"
       ],
-      "first_seen": "2026-11-16 10:27",
-      "last_seen": "2026-11-27 12:52",
+      "first_seen": "2026-11-16 11:27",
+      "last_seen": "2026-11-27 13:52",
       "intents": {
         "noise": 1,
         "context": 9,
@@ -72,8 +72,8 @@
         "Samuel Carvalho",
         "Walter Fernandes"
       ],
-      "first_seen": "2026-11-16 10:27",
-      "last_seen": "2026-11-30 16:58",
+      "first_seen": "2026-11-16 11:27",
+      "last_seen": "2026-11-30 17:58",
       "intents": {
         "context": 7,
         "announcement": 1,
@@ -98,8 +98,8 @@
       "participants": [
         "Chrystal Singh"
       ],
-      "first_seen": "2026-11-23 11:39",
-      "last_seen": "2026-11-23 12:03",
+      "first_seen": "2026-11-23 12:39",
+      "last_seen": "2026-11-23 13:03",
       "intents": {
         "action": 1,
         "noise": 4,
@@ -124,8 +124,8 @@
         "Joel Oliveira",
         "Walter Fernandes"
       ],
-      "first_seen": "2026-11-23 10:57",
-      "last_seen": "2026-11-23 11:27",
+      "first_seen": "2026-11-23 11:57",
+      "last_seen": "2026-11-23 12:27",
       "intents": {
         "context": 2,
         "action": 1
@@ -150,8 +150,8 @@
         "Rosema Matias",
         "Samuel Carvalho"
       ],
-      "first_seen": "2026-11-18 09:28",
-      "last_seen": "2026-12-01 14:36",
+      "first_seen": "2026-11-18 10:28",
+      "last_seen": "2026-12-01 15:36",
       "intents": {
         "context": 2,
         "meeting": 2
@@ -168,8 +168,8 @@
       "participants": [
         "Joao Massuquinina"
       ],
-      "first_seen": "2026-11-26 16:58",
-      "last_seen": "2026-12-01 10:38",
+      "first_seen": "2026-11-26 17:58",
+      "last_seen": "2026-12-01 11:38",
       "intents": {
         "announcement": 1,
         "context": 1
@@ -187,8 +187,8 @@
         "Attention",
         "Rosema"
       ],
-      "first_seen": "2026-11-26 16:58",
-      "last_seen": "2026-12-01 14:42",
+      "first_seen": "2026-11-26 17:58",
+      "last_seen": "2026-12-01 15:42",
       "intents": {
         "system": 1,
         "meeting": 1
@@ -206,8 +206,8 @@
         "Rebeca Monteiro",
         "Rosema"
       ],
-      "first_seen": "2026-11-27 14:02",
-      "last_seen": "2026-12-01 14:44",
+      "first_seen": "2026-11-27 15:02",
+      "last_seen": "2026-12-01 15:44",
       "intents": {
         "announcement": 1,
         "meeting": 1
@@ -222,8 +222,8 @@
       "type": "meeting",
       "messages": 1,
       "participants": [],
-      "first_seen": "2026-11-18 09:28",
-      "last_seen": "2026-11-18 09:28",
+      "first_seen": "2026-11-18 10:28",
+      "last_seen": "2026-11-18 10:28",
       "intents": {
         "meeting": 1
       },
@@ -239,8 +239,8 @@
       "participants": [
         "Marcos Stefan"
       ],
-      "first_seen": "2026-11-23 10:31",
-      "last_seen": "2026-11-24 16:44",
+      "first_seen": "2026-11-23 11:31",
+      "last_seen": "2026-11-24 17:44",
       "intents": {
         "noise": 1,
         "context": 2,
@@ -256,8 +256,8 @@
       "type": "system",
       "messages": 1,
       "participants": [],
-      "first_seen": "2026-12-01 14:48",
-      "last_seen": "2026-12-01 14:48",
+      "first_seen": "2026-12-01 15:48",
+      "last_seen": "2026-12-01 15:48",
       "intents": {
         "system": 1
       },
@@ -273,8 +273,8 @@
       "participants": [
         "José Kayesse"
       ],
-      "first_seen": "2026-11-27 14:02",
-      "last_seen": "2026-11-27 14:02",
+      "first_seen": "2026-11-27 15:02",
+      "last_seen": "2026-11-27 15:02",
       "intents": {
         "context": 1
       },
@@ -290,8 +290,8 @@
       "participants": [
         "Edvaldo e Lukeba"
       ],
-      "first_seen": "2026-11-26 16:58",
-      "last_seen": "2026-11-26 16:58",
+      "first_seen": "2026-11-26 17:58",
+      "last_seen": "2026-11-26 17:58",
       "intents": {
         "noise": 1
       },
@@ -307,8 +307,8 @@
       "participants": [
         "Joao Massuquinina"
       ],
-      "first_seen": "2026-11-24 16:44",
-      "last_seen": "2026-11-24 16:44",
+      "first_seen": "2026-11-24 17:44",
+      "last_seen": "2026-11-24 17:44",
       "intents": {
         "noise": 1
       },
@@ -324,8 +324,8 @@
       "participants": [
         "José Kayesse"
       ],
-      "first_seen": "2026-11-23 13:59",
-      "last_seen": "2026-11-23 13:59",
+      "first_seen": "2026-11-23 14:59",
+      "last_seen": "2026-11-23 14:59",
       "intents": {
         "context": 1
       },
