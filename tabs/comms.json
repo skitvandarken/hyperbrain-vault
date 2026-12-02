@@ -1,0 +1,265 @@
+{
+  "schema": "hyperbrain.tab.comms.v1",
+  "generated_at": "2026-12-02T22:13:36.633Z",
+  "window": {
+    "from": "2026-11-16",
+    "to": "2026-12-02"
+  },
+  "total": 10,
+  "counts": {
+    "followups": 7,
+    "followups_profissional": 2,
+    "followups_pessoal": 5,
+    "memory": 3
+  },
+  "followups": [
+    {
+      "id": "followup:wilson-intermediario",
+      "contact": "Wilson Intermediário",
+      "aliases": [
+        "Wilson Intermediário"
+      ],
+      "phone": "+244 922 143 872",
+      "scope": "profissional",
+      "attempts": 1,
+      "channels": [
+        "SMS",
+        "Telefone"
+      ],
+      "last_date": "2026-12-01",
+      "last_time": "10:05",
+      "timestamp": "2026-12-01 10:05",
+      "note": "Chamada perdida (aviso SMS)",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "time": "10:05",
+          "channel": "SMS",
+          "summary": "Chamada perdida (aviso SMS)"
+        }
+      ]
+    },
+    {
+      "id": "followup:mena",
+      "contact": "Mena",
+      "aliases": [
+        "Mena Africell",
+        "Mena Unitel"
+      ],
+      "phone": "+244 940 079 186",
+      "scope": "pessoal",
+      "attempts": 4,
+      "channels": [
+        "Telefone",
+        "SMS"
+      ],
+      "last_date": "2026-11-30",
+      "last_time": "16:58",
+      "timestamp": "2026-11-30 16:58",
+      "note": "Pedido «Liga Só para mim»",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "time": "16:58",
+          "channel": "SMS",
+          "summary": "Pedido «Liga Só para mim»"
+        },
+        {
+          "date": "2026-11-28",
+          "time": "13:32",
+          "channel": "Telefone",
+          "summary": "Chamada não atendida"
+        },
+        {
+          "date": "2026-11-23",
+          "time": "13:05",
+          "channel": "Telefone",
+          "summary": "Chamada não atendida"
+        },
+        {
+          "date": "2026-11-16",
+          "time": "12:51",
+          "channel": "Telefone",
+          "summary": "Chamada não atendida"
+        }
+      ]
+    },
+    {
+      "id": "followup:antonio-t-ac",
+      "contact": "António T. - AC",
+      "aliases": [
+        "António T. - AC"
+      ],
+      "phone": "",
+      "scope": "profissional",
+      "attempts": 1,
+      "channels": [
+        "SMS"
+      ],
+      "last_date": "2026-11-25",
+      "last_time": "18:45",
+      "timestamp": "2026-11-25 18:45",
+      "note": "SMS: «Bro deixe uma SMS»",
+      "history": [
+        {
+          "date": "2026-11-25",
+          "time": "18:45",
+          "channel": "SMS",
+          "summary": "SMS: «Bro deixe uma SMS»"
+        }
+      ]
+    },
+    {
+      "id": "followup:cristina-vizinha",
+      "contact": "Cristina VIZINHA",
+      "aliases": [
+        "Cristina VIZINHA"
+      ],
+      "phone": "",
+      "scope": "pessoal",
+      "attempts": 1,
+      "channels": [
+        "Telefone"
+      ],
+      "last_date": "2026-11-25",
+      "last_time": "18:31",
+      "timestamp": "2026-11-25 18:31",
+      "note": "Chamada não atendida",
+      "history": [
+        {
+          "date": "2026-11-25",
+          "time": "18:31",
+          "channel": "Telefone",
+          "summary": "Chamada não atendida"
+        }
+      ]
+    },
+    {
+      "id": "followup:jorge",
+      "contact": "Jorge Africell",
+      "aliases": [
+        "Jorge Africell"
+      ],
+      "phone": "+244 952 538 114",
+      "scope": "pessoal",
+      "attempts": 1,
+      "channels": [
+        "SMS",
+        "Telefone"
+      ],
+      "last_date": "2026-11-24",
+      "last_time": "18:39",
+      "timestamp": "2026-11-24 18:39",
+      "note": "Chamada perdida (aviso SMS)",
+      "history": [
+        {
+          "date": "2026-11-24",
+          "time": "18:39",
+          "channel": "SMS",
+          "summary": "Chamada perdida (aviso SMS)"
+        }
+      ]
+    },
+    {
+      "id": "followup:luisa",
+      "contact": "Luísa",
+      "aliases": [
+        "Luísa"
+      ],
+      "phone": "",
+      "scope": "pessoal",
+      "attempts": 1,
+      "channels": [
+        "Telefone"
+      ],
+      "last_date": "2026-11-24",
+      "last_time": "16:44",
+      "timestamp": "2026-11-24 16:44",
+      "note": "Chamada não atendida",
+      "history": [
+        {
+          "date": "2026-11-24",
+          "time": "16:44",
+          "channel": "Telefone",
+          "summary": "Chamada não atendida"
+        }
+      ]
+    },
+    {
+      "id": "followup:helio-novo",
+      "contact": "Helio Novo",
+      "aliases": [
+        "Helio Novo"
+      ],
+      "phone": "",
+      "scope": "pessoal",
+      "attempts": 1,
+      "channels": [
+        "Telefone"
+      ],
+      "last_date": "2026-11-18",
+      "last_time": "11:02",
+      "timestamp": "2026-11-18 11:02",
+      "note": "Chamada não atendida",
+      "history": [
+        {
+          "date": "2026-11-18",
+          "time": "11:02",
+          "channel": "Telefone",
+          "summary": "Chamada não atendida"
+        }
+      ]
+    }
+  ],
+  "memory": [
+    {
+      "id": "doc:smeo1711260731600",
+      "kind": "documento",
+      "entity": "SME · Passaporte",
+      "title": "Passaporte #AO2691813",
+      "summary": "Pedido registado (11-18) → Levantado / Concluído (12-01)",
+      "amount": "",
+      "reference": "SMEO1711260731600",
+      "status": "Levantado / Concluído",
+      "date": "2026-12-01",
+      "time": "10:38",
+      "timeline": [
+        "2026-11-18 09:28 — Pedido registado",
+        "2026-12-01 10:38 — Levantado / Concluído"
+      ],
+      "raw": "O pedido SMEO1711260731600 esta concluido. O passaporte #AO2691813 foi levantado."
+    },
+    {
+      "id": "quote:theo-universo-digital:sony z150 4k tripe uma bateria de cada fonte de alimentação ",
+      "kind": "orcamento",
+      "entity": "Theo Universo Digital",
+      "title": "Sony z150 4K · 1.000.000kz/dia",
+      "summary": "Sony z150 4K · Tripe · Uma bateria de cada · Fonte de alimentação Elétrica · 250/camara · X4 · =1.000.000kz/dia",
+      "amount": "1.000.000kz/dia",
+      "reference": "",
+      "status": "Orçamento",
+      "date": "2026-11-25",
+      "time": "08:31",
+      "timeline": [
+        "2026-11-25 08:31 — recebido por SMS"
+      ],
+      "raw": "Sony z150 4K Tripe Uma bateria de cada Fonte de alimentação Elétrica 250/camara X4 =1.000.000kz/dia"
+    },
+    {
+      "id": "doc:sme-passaporte",
+      "kind": "documento",
+      "entity": "SME · Passaporte",
+      "title": "Passaporte #AO2691813",
+      "summary": "Pronto em Marginal (11-23)",
+      "amount": "",
+      "reference": "SME-PASSAPORTE",
+      "status": "Pronto em Marginal",
+      "date": "2026-11-23",
+      "time": "15:25",
+      "timeline": [
+        "2026-11-23 15:25 — Pronto em Marginal"
+      ],
+      "raw": "O passaporte #AO2691813 esta pronto para ser levantado em Marginal."
+    }
+  ]
+}
