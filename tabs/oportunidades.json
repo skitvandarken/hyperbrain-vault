@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 57,
+    "compra": 58,
     "venda": 21
   },
-  "generated_at": "2026-12-03T15:15:51Z",
+  "generated_at": "2026-12-03T16:26:59Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "🎥 Em Arrendamento: T2 · 📍Gamek à direita/Entrada do Arreio Arredores do Colégio Madre Rita · Condições: · 2-Quartos · 1-Sala Vasta · 1-Wc privado · Ladrilhada Teto Normal · Zona de fácil acesso · Água da rede pública · R…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-03 17:24:00",
+      "localizacao": "Gamek à direita/Entrada do Arreio Arredores do",
+      "preco": "80.000",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Em Arrendamento: T2"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -1080,5 +1094,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 78
+  "total": 79
 }
