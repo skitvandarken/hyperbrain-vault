@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.tab.agenda.v1",
-  "generated_at": "2026-12-02T23:02:09.746Z",
+  "generated_at": "2026-12-03T07:54:00.108Z",
   "reference_day": "2026-12-03",
   "calendars": [
     {
@@ -12,9 +12,9 @@
       "name": "fluxodigital2017@gmail.com"
     }
   ],
-  "total": 276,
+  "total": 277,
   "counts": {
-    "today": 1,
+    "today": 2,
     "upcoming": 107,
     "past": 168,
     "recurring": 4
@@ -45,6 +45,33 @@
       "recurrence": [],
       "recurrence_label": "",
       "updated": "2026-12-02T18:29:35.615Z",
+      "bucket": "today"
+    },
+    {
+      "key": "fluxodigital2017@gmail.com::96tlaf91lq11111g02mu31btfc",
+      "id": "96tlaf91lq11111g02mu31btfc",
+      "calendar_id": "fluxodigital2017@gmail.com",
+      "calendar_name": "fluxodigital2017@gmail.com",
+      "summary": "Exposição «Papa-Figos – Arte com Asas» (The Art Affair)",
+      "description": "Exposição solidária de artes plásticas «Papa-Figos – Arte com Asas», patente ao público nos dias 3 e 4 de Dezembro na galeria The Art Affair. · Com curadoria de Alexandra Gonçalves e promoção da Vinus-Sogrape, a mostra reúne obras de quatro…",
+      "location": "Galeria The Art Affair, Rua Pedro Félix Machado, n.º 51, 2.º E (perto do Largo Serpa Pinto), Luanda, Angola",
+      "start": "2026-12-03T10:00:00+01:00",
+      "end": "2026-12-04T18:00:00+01:00",
+      "date": "2026-12-03",
+      "time": "10:00",
+      "end_date": "2026-12-04",
+      "end_time": "18:00",
+      "all_day": false,
+      "status": "confirmed",
+      "html_link": "https://www.google.com/calendar/event?eid=OTZ0bGFmOTFscTExMTExZzAybXUzMWJ0ZmMgZmx1eG9kaWdpdGFsMjAxN0Bt",
+      "meet_link": "",
+      "organizer": "fluxodigital2017@gmail.com",
+      "attendees": [],
+      "attendees_count": 0,
+      "recurring": false,
+      "recurrence": [],
+      "recurrence_label": "",
+      "updated": "2026-12-03T06:47:49.750Z",
       "bucket": "today"
     },
     {
