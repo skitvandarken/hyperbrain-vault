@@ -1,18 +1,18 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-03T12:46:49.455Z",
+  "generated_at": "2026-12-03T13:03:18.793Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-03"
   },
-  "total": 51,
+  "total": 52,
   "counts": {
     "webinar": 3,
     "evento": 8,
     "seguranca": 7,
     "noticia": 27,
     "produto": 5,
-    "outro": 1
+    "outro": 2
   },
   "items": [
     {
@@ -714,6 +714,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Better Stack — Herdr Desktop Keeps Your Agents Running When Your Laptop Sleeps"
+    },
+    {
+      "subcategory": "outro",
+      "type": "Outro",
+      "topic": "Tales from the Cyber Crypt",
+      "body": "Once upon a time, a little boy (who also happened to be a senior manager at a company) received around a hundred push notifications in a short period of time. Eventually, having ha…",
+      "date": "2026-12-03",
+      "at": "13:00",
+      "platform": "LinkedIn",
+      "source": "Eugene Kaspersky",
+      "app": "LinkedIn",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Eugene Kaspersky publicou — * Tales from the Cyber Crypt * ⏎ Once upon a time, a little boy (who also happened to be a senior manager at a company) received around a hundred push notifications in a short period of time. Eventually, having had enough, he gave one of the one-time codes to an “IT specialist” on a messaging app. Minutes later the company’s secrets flew off into the dark night. ⏎ Here’s another tale from the cyber-hygiene-really-does-matter side… ⏎ Once upon another time, there was a little girl – who, also incredibly, worked in finance at a company. One day she clicked a link in an email – but, out of embar…"
     },
     {
       "subcategory": "outro",
