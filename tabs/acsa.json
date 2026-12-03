@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.tab.acsa.v1",
-  "generated_at": "2026-12-03T13:26:34.817Z",
+  "generated_at": "2026-12-03T14:43:04.507Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-03"
@@ -13,6 +13,33 @@
     "deduplicated": 3
   },
   "items": [
+    {
+      "id": "teams:channel:redes-sociais-aprovacoes",
+      "source": "teams",
+      "sources": [
+        "teams"
+      ],
+      "title": "REDES SOCIAIS | Aprovações",
+      "summary": "Campanha para subsidiárias: alinhar documento, critérios de percentagem e posts.",
+      "value": "high",
+      "action": {
+        "title": "Preparar documento de alinhamento",
+        "owner": "team"
+      },
+      "date": "2026-12-03",
+      "time": "16:40",
+      "timestamp": "2026-12-03 16:40",
+      "participants": [
+        "Joel Oliveira",
+        "José Kayesse",
+        "Rebeca Monteiro",
+        "Samuel Carvalho",
+        "Walter Fernandes"
+      ],
+      "messages": 14,
+      "sender": "",
+      "categoryLabel": "Ação"
+    },
     {
       "id": "teams:channel:alinhamento-mkt-digital-estrategia-vertical",
       "source": "teams",
@@ -37,33 +64,6 @@
         "Rosema Matias"
       ],
       "messages": 15,
-      "sender": "",
-      "categoryLabel": "Ação"
-    },
-    {
-      "id": "teams:channel:redes-sociais-aprovacoes",
-      "source": "teams",
-      "sources": [
-        "teams"
-      ],
-      "title": "REDES SOCIAIS | Aprovações",
-      "summary": "Campanha para subsidiárias: alinhar documento, critérios de percentagem e posts.",
-      "value": "high",
-      "action": {
-        "title": "Preparar documento de alinhamento",
-        "owner": "team"
-      },
-      "date": "2026-12-02",
-      "time": "18:21",
-      "timestamp": "2026-12-02 18:21",
-      "participants": [
-        "Joel Oliveira",
-        "José Kayesse",
-        "Rebeca Monteiro",
-        "Samuel Carvalho",
-        "Walter Fernandes"
-      ],
-      "messages": 13,
       "sender": "",
       "categoryLabel": "Ação"
     },
