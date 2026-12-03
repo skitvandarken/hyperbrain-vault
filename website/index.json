@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.website.v1",
-  "updated_at": "2026-12-03T00:17:38.962Z",
+  "updated_at": "2026-12-03T00:28:41.843Z",
   "repos": [
     "spaceallcorp/acsa",
     "spaceallcorp/tcsaoficial",
@@ -16,7 +16,7 @@
         "spaceallcorp/tcng"
       ],
       "created_at": "2026-12-02T23:55:13.858Z",
-      "updated_at": "2026-12-03T00:17:38.961Z",
+      "updated_at": "2026-12-03T00:28:41.842Z",
       "status": "failed",
       "vault_markdown_path": "website/instructions/HB-WEB-20261203-C185.md",
       "targets": [
@@ -34,12 +34,12 @@
           "commit_message": "",
           "files_changed": [],
           "verify_status": "erro",
-          "verify_report": "Command failed: /home/lukeba/.opencode/bin/opencode run És o auditor técnico do sistema Hyperbrain a realizar uma verificação ESTÁTICA (sem git clone) do repositório spaceallcorp/tcng na branch principal ativa `main` (HEAD: 74489d4).\nCódigo da instrução: HB-WEB-20261203-C185\nIssue associada: verificação direta (sem Issue vinculada)\n\nREGRAS OBRIGATÓRIAS:\n- Usa EXCLUSIVAMENTE os dados reais fornecidos abaixo (árvore de ficheiros, conteúdo estático obtido via GitHub API, commits recentes e execuções/logs do GitHub Actions). NÃO tentes aceder ao disco local nem executar git.\n- Analisa se o que foi",
+          "verify_report": "OpenCode falhou (code=1): Error: Unexpected error\n\nDatabase is not empty and has no session table",
           "verify_evidences": [],
-          "verified_at": "2026-12-03T00:17:38.961Z",
+          "verified_at": "2026-12-03T00:28:41.842Z",
           "verifications": [],
-          "error": "Command failed: /home/lukeba/.opencode/bin/opencode run És o auditor técnico do sistema Hyperbrain a realizar uma verificação ESTÁTICA (sem git clone) do repositório spaceallcorp/tcng na branch principal ativa `main` (HEAD: 74489d4).\nCódigo da instrução: HB-WEB-20261203-C185\nIssue associada: verificação direta (sem Issue vinculada)\n\nREGRAS OBRIGATÓRIAS:\n- Usa EXCLUSIVAMENTE os dados reais fornecidos abaixo (árvore de ficheiros, conteúdo estático obtido via GitHub API, commits recentes e execuções/logs do GitHub Actions). NÃO tentes aceder ao disco local nem executar git.\n- Analisa se o que foi",
-          "updated_at": "2026-12-03T00:17:38.961Z",
+          "error": "OpenCode falhou (code=1): Error: Unexpected error\n\nDatabase is not empty and has no session table",
+          "updated_at": "2026-12-03T00:28:41.842Z",
           "logs": [
             "[23:55:13] Instrução HB-WEB-20261203-C185 persistida no Vault (website/instructions/HB-WEB-20261203-C185.md).",
             "[23:55:13] A consultar branch principal ativa no GitHub e sincronizar código...",
@@ -57,7 +57,11 @@
             "[00:17:29] Verificação sob demanda iniciada...",
             "[00:17:29] A recolher árvore de ficheiros, código estático, commits e GitHub Actions via API (sem git clone)...",
             "[00:17:37] Snapshot estático obtido (main@74489d4): 412 ficheiros na árvore, 3 ficheiro(s) carregados para análise IA.",
-            "[00:17:38] ERRO na verificação: Command failed: /home/lukeba/.opencode/bin/opencode run És o auditor técnico do sistema Hyperbrain a realizar uma verificação ESTÁTICA (sem git clone) do repositório spaceallcorp/tcng na branch principal ativa `main` (HEAD: 74489d4).\nCódigo da instrução: HB-WEB-20261203-C185\nIssue associada: verificação direta (sem Issue vinculada)\n\nREGRAS OBRIGATÓRIAS:\n- Usa EXCLUSIVAMENTE os dados reais fornecidos abaixo (árvore de ficheiros, conteúdo estático obtido via GitHub API, commits recentes e execuções/logs do GitHub Actions). NÃO tentes aceder ao disco local nem executar git.\n- Analisa se o que foi"
+            "[00:17:38] ERRO na verificação: Command failed: /home/lukeba/.opencode/bin/opencode run És o auditor técnico do sistema Hyperbrain a realizar uma verificação ESTÁTICA (sem git clone) do repositório spaceallcorp/tcng na branch principal ativa `main` (HEAD: 74489d4).\nCódigo da instrução: HB-WEB-20261203-C185\nIssue associada: verificação direta (sem Issue vinculada)\n\nREGRAS OBRIGATÓRIAS:\n- Usa EXCLUSIVAMENTE os dados reais fornecidos abaixo (árvore de ficheiros, conteúdo estático obtido via GitHub API, commits recentes e execuções/logs do GitHub Actions). NÃO tentes aceder ao disco local nem executar git.\n- Analisa se o que foi",
+            "[00:28:33] Verificação sob demanda iniciada...",
+            "[00:28:33] A recolher árvore de ficheiros, código estático, commits e GitHub Actions via API (sem git clone)...",
+            "[00:28:40] Snapshot estático obtido (main@74489d4): 412 ficheiros na árvore, 3 ficheiro(s) carregados para análise IA.",
+            "[00:28:41] ERRO na verificação: OpenCode falhou (code=1): Error: Unexpected error\n\nDatabase is not empty and has no session table"
           ]
         }
       ]
