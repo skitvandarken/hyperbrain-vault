@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.tab.financial.v1",
-  "generated_at": "2026-12-03T12:46:49.298Z",
+  "generated_at": "2026-12-03T13:26:33.978Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-03"
@@ -10,7 +10,7 @@
   "items": [
     {
       "date": "2026-12-03",
-      "at": "12:42",
+      "at": "13:42",
       "app": "Multicaixa",
       "tag": "FINANCEIRO",
       "title": "",
@@ -18,7 +18,7 @@
     },
     {
       "date": "2026-12-03",
-      "at": "12:08",
+      "at": "13:08",
       "app": "Multicaixa",
       "tag": "FINANCEIRO",
       "title": "",
@@ -26,7 +26,7 @@
     },
     {
       "date": "2026-12-03",
-      "at": "11:32",
+      "at": "12:32",
       "app": "Multicaixa",
       "tag": "FINANCEIRO",
       "title": "",

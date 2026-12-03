@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.tab.acsa.v1",
-  "generated_at": "2026-12-03T12:46:49.596Z",
+  "generated_at": "2026-12-03T13:26:34.817Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-03"
@@ -27,8 +27,8 @@
         "owner": "team"
       },
       "date": "2026-12-03",
-      "time": "12:32",
-      "timestamp": "2026-12-03 12:32",
+      "time": "13:32",
+      "timestamp": "2026-12-03 13:32",
       "participants": [
         "Aldair António",
         "Joel Oliveira",
@@ -146,8 +146,8 @@
       "value": "medium",
       "action": null,
       "date": "2026-12-03",
-      "time": "13:42",
-      "timestamp": "2026-12-03 13:42",
+      "time": "14:42",
+      "timestamp": "2026-12-03 14:42",
       "participants": [
         "Joao Massuquinina",
         "Joel Oliveira"
@@ -168,8 +168,8 @@
       "value": "medium",
       "action": null,
       "date": "2026-12-03",
-      "time": "12:32",
-      "timestamp": "2026-12-03 12:32",
+      "time": "13:32",
+      "timestamp": "2026-12-03 13:32",
       "participants": [
         "Attention",
         "Fireflies.ai Notetaker Rick",
@@ -343,8 +343,8 @@
       "value": "low",
       "action": null,
       "date": "2026-12-03",
-      "time": "12:32",
-      "timestamp": "2026-12-03 12:32",
+      "time": "13:32",
+      "timestamp": "2026-12-03 13:32",
       "participants": [],
       "messages": 1,
       "sender": "",

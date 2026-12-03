@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.tab.comms.v1",
-  "generated_at": "2026-12-03T12:10:50.703Z",
+  "generated_at": "2026-12-03T13:26:34.950Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-03"
@@ -26,13 +26,13 @@
         "SMS"
       ],
       "last_date": "2026-12-03",
-      "last_time": "12:10",
-      "timestamp": "2026-12-03 12:10",
+      "last_time": "13:10",
+      "timestamp": "2026-12-03 13:10",
       "note": "SMS: «Muito obrigada»",
       "history": [
         {
           "date": "2026-12-03",
-          "time": "12:10",
+          "time": "13:10",
           "channel": "SMS",
           "summary": "SMS: «Muito obrigada»"
         }

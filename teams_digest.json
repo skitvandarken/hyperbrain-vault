@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.teams.digest.v1",
-  "generated_at": "2026-12-03T13:19:36.924Z",
+  "generated_at": "2026-12-03T13:26:33.137Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-03"
@@ -42,7 +42,7 @@
         "Rosema Matias"
       ],
       "first_seen": "2026-11-16 11:27",
-      "last_seen": "2026-12-03 12:32",
+      "last_seen": "2026-12-03 13:32",
       "intents": {
         "noise": 1,
         "context": 10,
@@ -151,7 +151,7 @@
         "Rosema"
       ],
       "first_seen": "2026-11-26 17:58",
-      "last_seen": "2026-12-03 12:32",
+      "last_seen": "2026-12-03 13:32",
       "intents": {
         "system": 1,
         "meeting": 2,
@@ -191,7 +191,7 @@
         "Joel Oliveira"
       ],
       "first_seen": "2026-11-26 17:58",
-      "last_seen": "2026-12-03 13:42",
+      "last_seen": "2026-12-03 14:42",
       "intents": {
         "announcement": 1,
         "context": 2
@@ -259,8 +259,8 @@
       "type": "channel",
       "messages": 1,
       "participants": [],
-      "first_seen": "2026-12-03 12:32",
-      "last_seen": "2026-12-03 12:32",
+      "first_seen": "2026-12-03 13:32",
+      "last_seen": "2026-12-03 13:32",
       "intents": {
         "context": 1
       },
