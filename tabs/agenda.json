@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.tab.agenda.v1",
-  "generated_at": "2026-12-03T07:54:00.108Z",
+  "generated_at": "2026-12-03T07:58:57.775Z",
   "reference_day": "2026-12-03",
   "calendars": [
     {
@@ -12,10 +12,10 @@
       "name": "fluxodigital2017@gmail.com"
     }
   ],
-  "total": 277,
+  "total": 280,
   "counts": {
-    "today": 2,
-    "upcoming": 107,
+    "today": 3,
+    "upcoming": 109,
     "past": 168,
     "recurring": 4
   },
@@ -72,6 +72,33 @@
       "recurrence": [],
       "recurrence_label": "",
       "updated": "2026-12-03T06:47:49.750Z",
+      "bucket": "today"
+    },
+    {
+      "key": "fluxodigital2017@gmail.com::q5kfdamcr3didu3c7ppnf6inuk",
+      "id": "q5kfdamcr3didu3c7ppnf6inuk",
+      "calendar_id": "fluxodigital2017@gmail.com",
+      "calendar_name": "fluxodigital2017@gmail.com",
+      "summary": "Luanda Art Weekend 2026 (1.ª Edição – 300 Obras)",
+      "description": "1.ª edição do Luanda Art Weekend, reunindo cerca de 300 obras de mais de 27 artistas angolanos (incluindo Job, AVX e Fady Nakusima), música, performances e gastronomia nos históricos Armazéns da Estação do Bungo. · Programação: · • Quinta (…",
+      "location": "Armazéns da Estação do Bungo (em frente à Rádio Vial), Luanda, Angola",
+      "start": "2026-12-03T18:00:00+01:00",
+      "end": "2026-12-06T18:00:00+01:00",
+      "date": "2026-12-03",
+      "time": "18:00",
+      "end_date": "2026-12-06",
+      "end_time": "18:00",
+      "all_day": false,
+      "status": "confirmed",
+      "html_link": "https://www.google.com/calendar/event?eid=cTVrZmRhbWNyM2RpZHUzYzdwcG5mNmludWsgZmx1eG9kaWdpdGFsMjAxN0Bt",
+      "meet_link": "",
+      "organizer": "fluxodigital2017@gmail.com",
+      "attendees": [],
+      "attendees_count": 0,
+      "recurring": false,
+      "recurrence": [],
+      "recurrence_label": "",
+      "updated": "2026-12-03T07:58:44.245Z",
       "bucket": "today"
     },
     {
@@ -264,6 +291,33 @@
       "bucket": "upcoming"
     },
     {
+      "key": "fluxodigital2017@gmail.com::3unohn6lmjp9h0prk0ilcqlakc",
+      "id": "3unohn6lmjp9h0prk0ilcqlakc",
+      "calendar_id": "fluxodigital2017@gmail.com",
+      "calendar_name": "fluxodigital2017@gmail.com",
+      "summary": "Lembrete: Bilhetes – Workshop de Engenharia 2026 (Digital.ao)",
+      "description": "Lembrete antecipado (48h antes) para aquisição de ingresso (5.000 AOA) para o Workshop de Engenharia 2026 no Auditório da Digital.ao (Sábado, 12 de Dezembro, 09h00). · Bilhetes (Ticket.ao): https://ticket.ao/event/workshop-de-engenharia-202…",
+      "location": "Auditório da Digital.ao, Luanda, Angola",
+      "start": "2026-12-10T11:00:00+01:00",
+      "end": "2026-12-10T11:15:00+01:00",
+      "date": "2026-12-10",
+      "time": "11:00",
+      "end_date": "2026-12-10",
+      "end_time": "11:15",
+      "all_day": false,
+      "status": "confirmed",
+      "html_link": "https://www.google.com/calendar/event?eid=M3Vub2huNmxtanA5aDBwcmswaWxjcWxha2MgZmx1eG9kaWdpdGFsMjAxN0Bt",
+      "meet_link": "",
+      "organizer": "fluxodigital2017@gmail.com",
+      "attendees": [],
+      "attendees_count": 0,
+      "recurring": false,
+      "recurrence": [],
+      "recurrence_label": "",
+      "updated": "2026-12-03T07:58:45.285Z",
+      "bucket": "upcoming"
+    },
+    {
       "key": "fluxodigital2017@gmail.com::7j2qsafrtncc65pu6mn66upjj4",
       "id": "7j2qsafrtncc65pu6mn66upjj4",
       "calendar_id": "fluxodigital2017@gmail.com",
@@ -342,6 +396,33 @@
       "recurrence": [],
       "recurrence_label": "",
       "updated": "2026-12-01T05:13:24.865Z",
+      "bucket": "upcoming"
+    },
+    {
+      "key": "fluxodigital2017@gmail.com::rjmcmdn1bnjs1vf2dfga1s6srg",
+      "id": "rjmcmdn1bnjs1vf2dfga1s6srg",
+      "calendar_id": "fluxodigital2017@gmail.com",
+      "calendar_name": "fluxodigital2017@gmail.com",
+      "summary": "Workshop de Engenharia 2026 (Auditório da Digital.ao)",
+      "description": "Workshop de Engenharia 2026 sob o tema «O Futuro da Engenharia em Angola», promovido pelo projecto Engenharia Obriga no Auditório da Digital.ao (formato híbrido: presencial e online). · O encontro reúne engenheiros, técnicos de informática …",
+      "location": "Auditório da Digital.ao, Luanda, Angola",
+      "start": "2026-12-12T09:00:00+01:00",
+      "end": "2026-12-12T13:00:00+01:00",
+      "date": "2026-12-12",
+      "time": "09:00",
+      "end_date": "2026-12-12",
+      "end_time": "13:00",
+      "all_day": false,
+      "status": "confirmed",
+      "html_link": "https://www.google.com/calendar/event?eid=cmptY21kbjFibmpzMXZmMmRmZ2ExczZzcmcgZmx1eG9kaWdpdGFsMjAxN0Bt",
+      "meet_link": "",
+      "organizer": "fluxodigital2017@gmail.com",
+      "attendees": [],
+      "attendees_count": 0,
+      "recurring": false,
+      "recurrence": [],
+      "recurrence_label": "",
+      "updated": "2026-12-03T07:58:44.623Z",
       "bucket": "upcoming"
     },
     {
