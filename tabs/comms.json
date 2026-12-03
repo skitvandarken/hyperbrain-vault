@@ -1,18 +1,43 @@
 {
   "schema": "hyperbrain.tab.comms.v1",
-  "generated_at": "2026-12-02T23:51:16.521Z",
+  "generated_at": "2026-12-03T12:10:50.703Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-03"
   },
-  "total": 9,
+  "total": 10,
   "counts": {
-    "followups": 7,
+    "followups": 8,
     "followups_profissional": 2,
-    "followups_pessoal": 5,
+    "followups_pessoal": 6,
     "memory": 2
   },
   "followups": [
+    {
+      "id": "followup:ruth-sobrinha",
+      "contact": "Ruth sobrinha",
+      "aliases": [
+        "Ruth sobrinha"
+      ],
+      "phone": "",
+      "scope": "pessoal",
+      "attempts": 1,
+      "channels": [
+        "SMS"
+      ],
+      "last_date": "2026-12-03",
+      "last_time": "12:10",
+      "timestamp": "2026-12-03 12:10",
+      "note": "SMS: «Muito obrigada»",
+      "history": [
+        {
+          "date": "2026-12-03",
+          "time": "12:10",
+          "channel": "SMS",
+          "summary": "SMS: «Muito obrigada»"
+        }
+      ]
+    },
     {
       "id": "followup:wilson-intermediario",
       "contact": "Wilson Intermediário",
