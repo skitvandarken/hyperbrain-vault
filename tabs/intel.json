@@ -1,14 +1,14 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-03T15:48:21.366Z",
+  "generated_at": "2026-12-03T16:15:51.457Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-03"
   },
-  "total": 54,
+  "total": 56,
   "counts": {
     "webinar": 3,
-    "evento": 8,
+    "evento": 10,
     "seguranca": 7,
     "noticia": 28,
     "produto": 5,
@@ -56,6 +56,34 @@
       "tag": "GERAL",
       "title": "",
       "text": "Milesight IoT Team — Join Our Webinar: Explore New Possibilities in Retail Analytics ⏎ Learn how to go beyond basic people counting and bring greater value to your retail solutions. ⏎ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏"
+    },
+    {
+      "subcategory": "evento",
+      "type": "Conferência",
+      "topic": "Turn Microsoft Ignite news into your next growth opportunity",
+      "body": "Explore new benefits and differentiation opportunities for your business New partner opportunities are ready for action Build capability, strengthen credibility, and pursue growth …",
+      "date": "2026-12-03",
+      "at": "17:12",
+      "platform": "Email",
+      "source": "Microsoft AI Cloud Partner Program",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Microsoft AI Cloud Partner Program — Turn Microsoft Ignite news into your next growth opportunity ⏎ Explore new benefits and differentiation opportunities for your business ⏎ Está a ter problemas com a visualização deste e-mail? | Ver como uma página Web ⏎ New partner opportunities are ready for action ⏎ Build capability, strengthen credibility, and pursue growth with the latest updates to benefits, designations, specializations, and incentives. ⏎ Get more from the partner program ⏎ At Microsoft Ignite, we shared data from IDC that shows how the Microsoft AI Cloud Partner Program works for you and your bottom line. The new IDC r…"
+    },
+    {
+      "subcategory": "evento",
+      "type": "Conferência",
+      "topic": "Technical Innovations Keynote | AWS re:Invent 2026",
+      "body": "",
+      "date": "2026-12-03",
+      "at": "17:12",
+      "platform": "YouTube",
+      "source": "Technical Innovations Keynote | AWS re:Invent 2026",
+      "app": "YouTube",
+      "tag": "GERAL",
+      "title": "",
+      "text": "🔴 Technical Innovations Keynote | AWS re:Invent 2026 — Amazon Web Services está em direto"
     },
     {
       "subcategory": "evento",
