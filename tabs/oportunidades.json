@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 56,
+    "compra": 57,
     "venda": 21
   },
-  "generated_at": "2026-12-03T13:26:46Z",
+  "generated_at": "2026-12-03T15:15:51Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "🔥🚘 HYUNDAI SONATA À VENDA! 🚘🔥 · ✨ Elegância, conforto e qualidade num só carro! · 🔧 Motor: Selado · ⚙️ Caixa automática: Selada · ❄️ Ar-condicionado: Gela bem · 📱 Tela: Android · 🔢 Série: HZ · 🛣️ Quilometragem: 49.000 km…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-03 16:10:00",
+      "localizacao": "Kilamba",
+      "preco": "8.300.000 Kz",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "HYUNDAI SONATA À VENDA! 🚘🔥"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -1066,5 +1080,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 77
+  "total": 78
 }

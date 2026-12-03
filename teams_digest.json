@@ -1,13 +1,13 @@
 {
   "schema": "hyperbrain.teams.digest.v1",
-  "generated_at": "2026-12-03T15:10:21.609Z",
+  "generated_at": "2026-12-03T15:15:45.223Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-03"
   },
   "counts": {
-    "raw": 77,
-    "unique": 63,
+    "raw": 78,
+    "unique": 64,
     "threads": 16,
     "high": 4,
     "medium": 5,
@@ -16,9 +16,9 @@
   "intents": {
     "context": 33,
     "meeting": 6,
+    "action": 6,
     "announcement": 6,
     "system": 3,
-    "action": 5,
     "noise": 8,
     "decision": 2
   },
@@ -29,6 +29,36 @@
     "system": 3
   },
   "threads": [
+    {
+      "id": "channel:redes-sociais-aprovacoes",
+      "name": "REDES SOCIAIS | Aprovações",
+      "type": "channel",
+      "messages": 16,
+      "participants": [
+        "Joel Oliveira",
+        "José Kayesse",
+        "Rebeca Monteiro",
+        "Samuel Carvalho",
+        "Walter Fernandes"
+      ],
+      "first_seen": "2026-11-16 11:27",
+      "last_seen": "2026-12-03 17:10",
+      "intents": {
+        "context": 10,
+        "announcement": 3,
+        "decision": 1,
+        "action": 2
+      },
+      "value": "high",
+      "summary": "Campanha para subsidiárias: alinhar documento, critérios de percentagem e posts.",
+      "actions": [
+        {
+          "title": "Preparar documento de alinhamento",
+          "owner": "team",
+          "status": "open"
+        }
+      ]
+    },
     {
       "id": "channel:alinhamento-mkt-digital-estrategia-vertical",
       "name": "Alinhamento MKT - Digital & Estratégia - Vertical",
@@ -55,36 +85,6 @@
       "actions": [
         {
           "title": "Formalizar pedidos por e-mail",
-          "owner": "team",
-          "status": "open"
-        }
-      ]
-    },
-    {
-      "id": "channel:redes-sociais-aprovacoes",
-      "name": "REDES SOCIAIS | Aprovações",
-      "type": "channel",
-      "messages": 15,
-      "participants": [
-        "Joel Oliveira",
-        "José Kayesse",
-        "Rebeca Monteiro",
-        "Samuel Carvalho",
-        "Walter Fernandes"
-      ],
-      "first_seen": "2026-11-16 11:27",
-      "last_seen": "2026-12-03 17:04",
-      "intents": {
-        "context": 10,
-        "announcement": 3,
-        "decision": 1,
-        "action": 1
-      },
-      "value": "high",
-      "summary": "Campanha para subsidiárias: alinhar documento, critérios de percentagem e posts.",
-      "actions": [
-        {
-          "title": "Preparar documento de alinhamento",
           "owner": "team",
           "status": "open"
         }
