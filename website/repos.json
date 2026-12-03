@@ -1,0 +1,30 @@
+[
+  {
+    "name": "ACSA",
+    "repo": "spaceallcorp/acsa",
+    "path": "/home/lukeba/ENTREGA/acsa",
+    "branch": "mvp",
+    "prodUrl": "https://github.com/spaceallcorp/acsa"
+  },
+  {
+    "name": "TCSA Oficial",
+    "repo": "spaceallcorp/tcsaoficial",
+    "path": "/home/lukeba/websites/tcsaoficial",
+    "branch": "main",
+    "prodUrl": ""
+  },
+  {
+    "name": "TCEU",
+    "repo": "spaceallcorp/tceu",
+    "path": "/home/lukeba/websites/tceu",
+    "branch": "main",
+    "prodUrl": ""
+  },
+  {
+    "name": "TCNG",
+    "repo": "spaceallcorp/tcng",
+    "path": "/home/lukeba/websites/tcng",
+    "branch": "main",
+    "prodUrl": ""
+  }
+]
