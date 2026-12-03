@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.website.v1",
-  "updated_at": "2026-12-03T00:54:18.809Z",
+  "updated_at": "2026-12-03T01:17:48.081Z",
   "repos": [
     "spaceallcorp/acsa",
     "spaceallcorp/tcsaoficial",
@@ -16,7 +16,7 @@
         "spaceallcorp/tcng"
       ],
       "created_at": "2026-12-02T23:55:13.858Z",
-      "updated_at": "2026-12-03T00:54:18.807Z",
+      "updated_at": "2026-12-03T01:17:48.079Z",
       "status": "failed",
       "vault_markdown_path": "website/instructions/HB-WEB-20261203-C185.md",
       "targets": [
@@ -33,13 +33,33 @@
           "commit_url": "",
           "commit_message": "",
           "files_changed": [],
-          "verify_status": "erro",
-          "verify_report": "OpenCode falhou (signal=SIGTERM, timeout/killed): sem saída em stderr/stdout (verifique OPENCODE_MODEL ou autenticação do opencode).",
-          "verify_evidences": [],
-          "verified_at": "2026-12-03T00:54:18.807Z",
-          "verifications": [],
-          "error": "OpenCode falhou (signal=SIGTERM, timeout/killed): sem saída em stderr/stdout (verifique OPENCODE_MODEL ou autenticação do opencode).",
-          "updated_at": "2026-12-03T00:54:18.807Z",
+          "verify_status": "implementado",
+          "verify_report": "A pipeline CI/CD `.github/workflows/main.yml` (\"🚀 Secure Angular Deploy with Firebase\") está presente e funcional na `main`; a execução mais recente no HEAD `74489d4` (run #42026212578, 2026-11-05 12:19) concluiu com `success`. Houve falhas recentes no step `🏗️ Build Angular App` (runs #42024697053, #41817343921, #41817295848), mas o último estado validado está sem falhas críticas.",
+          "verify_evidences": [
+            "`.github/workflows/main.yml`: workflow ativo em push para `main`, job `build-and-deploy` com checkout, setup Node 22, injeção de secrets, `npm install --legacy-peer-deps`, build Angular production, verificação de `sitema",
+            "Run #42026212578 (`main`, sha `74489d4`, \"revamp november\", 2026-11-05 12:19): `completed/success`; job `build-and-deploy` (127240961315) `completed/success`.",
+            "Run #42024697053 (`main`, sha `8e71c29`, 2026-11-05 12:09): `completed/failure`; job `build-and-deploy` (127235862177) falhou no step #6 `🏗️ Build Angular App` (exit code 1; erros de budget CSS excedido em `cloudservice",
+            "Runs adicionais: #41817343921 (`60e2ec0`, failure, build), #41817295848 (`ea9dbb6`, failure), #40693073012 (`ff23ef8`, success), #40690206612 (`de48685`, success), #40684665493 (`bedb1e7`, success), #40682427470 (`bb8d21"
+          ],
+          "verified_at": "2026-12-03T01:17:48.078Z",
+          "verifications": [
+            {
+              "checked_at": "2026-12-03T01:17:48.078Z",
+              "branch": "main",
+              "head_sha": "74489d4f0b649ddfb34593c4819757fefa18d86e",
+              "issue_state": "",
+              "status": "implementado",
+              "summary": "A pipeline CI/CD `.github/workflows/main.yml` (\"🚀 Secure Angular Deploy with Firebase\") está presente e funcional na `main`; a execução mais recente no HEAD `74489d4` (run #42026212578, 2026-11-05 12:19) concluiu com `success`. Houve falhas recentes no step `🏗️ Build Angular App` (runs #42024697053, #41817343921, #41817295848), mas o último estado validado está sem falhas críticas.",
+              "evidences": [
+                "`.github/workflows/main.yml`: workflow ativo em push para `main`, job `build-and-deploy` com checkout, setup Node 22, injeção de secrets, `npm install --legacy-peer-deps`, build Angular production, verificação de `sitema",
+                "Run #42026212578 (`main`, sha `74489d4`, \"revamp november\", 2026-11-05 12:19): `completed/success`; job `build-and-deploy` (127240961315) `completed/success`.",
+                "Run #42024697053 (`main`, sha `8e71c29`, 2026-11-05 12:09): `completed/failure`; job `build-and-deploy` (127235862177) falhou no step #6 `🏗️ Build Angular App` (exit code 1; erros de budget CSS excedido em `cloudservice",
+                "Runs adicionais: #41817343921 (`60e2ec0`, failure, build), #41817295848 (`ea9dbb6`, failure), #40693073012 (`ff23ef8`, success), #40690206612 (`de48685`, success), #40684665493 (`bedb1e7`, success), #40682427470 (`bb8d21"
+              ]
+            }
+          ],
+          "error": "",
+          "updated_at": "2026-12-03T01:17:48.079Z",
           "logs": [
             "[23:55:13] Instrução HB-WEB-20261203-C185 persistida no Vault (website/instructions/HB-WEB-20261203-C185.md).",
             "[23:55:13] A consultar branch principal ativa no GitHub e sincronizar código...",
@@ -65,7 +85,11 @@
             "[00:39:10] Verificação sob demanda iniciada...",
             "[00:39:10] A recolher árvore de ficheiros, código estático, commits e GitHub Actions via API (sem git clone)...",
             "[00:39:18] Snapshot estático obtido (main@74489d4): 412 ficheiros na árvore, 3 ficheiro(s) carregados para análise IA.",
-            "[00:54:18] ERRO na verificação: OpenCode falhou (signal=SIGTERM, timeout/killed): sem saída em stderr/stdout (verifique OPENCODE_MODEL ou autenticação do opencode)."
+            "[00:54:18] ERRO na verificação: OpenCode falhou (signal=SIGTERM, timeout/killed): sem saída em stderr/stdout (verifique OPENCODE_MODEL ou autenticação do opencode).",
+            "[01:17:15] Verificação sob demanda iniciada...",
+            "[01:17:15] A recolher árvore de ficheiros, código estático, commits e GitHub Actions via API (sem git clone)...",
+            "[01:17:24] Snapshot estático obtido (main@74489d4): 412 ficheiros na árvore, 3 ficheiro(s) carregados para análise IA.",
+            "[01:17:48] Verificação estática concluída em 23.9s (main@74489d4): IMPLEMENTADO — A pipeline CI/CD `.github/workflows/main.yml` (\"🚀 Secure Angular Deploy with Firebase\") está presente e funcional na `m"
           ]
         }
       ]
