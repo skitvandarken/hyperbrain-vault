@@ -1,18 +1,18 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-03T16:15:51.457Z",
+  "generated_at": "2026-12-03T16:32:21.299Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-03"
   },
-  "total": 56,
+  "total": 57,
   "counts": {
     "webinar": 3,
     "evento": 10,
     "seguranca": 7,
     "noticia": 28,
     "produto": 5,
-    "outro": 3
+    "outro": 4
   },
   "items": [
     {
@@ -756,6 +756,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Better Stack — Herdr Desktop Keeps Your Agents Running When Your Laptop Sleeps"
+    },
+    {
+      "subcategory": "outro",
+      "type": "Outro",
+      "topic": "Fix faster, fear less: the power of self-driving operations in the data center",
+      "body": "December 3, 2026: News from Wi-Fi NOW partners Fix faster, fear less: the power of self-driving operations in the data center Modern data center networks have evolved into complex,…",
+      "date": "2026-12-03",
+      "at": "17:26",
+      "platform": "Email",
+      "source": "Wi-Fi NOW",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Wi-Fi NOW — Fix faster, fear less: the power of self-driving operations in the data center ⏎ View this email in your browser ⏎ December 3, 2026: News from Wi-Fi NOW partners ⏎ Fix faster, fear less: the power of self-driving operations in the data center ⏎ Modern data center networks have evolved into complex, deeply interconnected systems, often built over time from patched together, multi-vendor solutions. Each expansion, workaround, and integration has added capability but also complexity... Click here for more ⏎ How FCC Proposals and IEEE 802.15.4ab Could Shape UWB Devices ⏎ MONTREAL, Canada, Novembe…"
     },
     {
       "subcategory": "outro",
