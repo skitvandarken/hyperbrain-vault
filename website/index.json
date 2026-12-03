@@ -1,11 +1,35 @@
 {
-  "schema": "hyperbrain.website.v1",
-  "updated_at": "2026-12-03T01:17:48.081Z",
+  "schema": "hyperbrain.website.v2",
+  "updated_at": "2026-12-03T01:55:07.094Z",
   "repos": [
-    "spaceallcorp/acsa",
-    "spaceallcorp/tcsaoficial",
-    "spaceallcorp/tceu",
-    "spaceallcorp/tcng"
+    {
+      "name": "ACSA",
+      "repo": "spaceallcorp/acsa",
+      "path": "/home/lukeba/ENTREGA/acsa",
+      "branch": "mvp",
+      "prodUrl": "https://github.com/spaceallcorp/acsa"
+    },
+    {
+      "name": "TCSA Oficial",
+      "repo": "spaceallcorp/tcsaoficial",
+      "path": "/home/lukeba/ENTREGA/tcsa/tcsaoficial",
+      "branch": "main",
+      "prodUrl": "https://github.com/spaceallcorp/tcsaoficial"
+    },
+    {
+      "name": "TCEU",
+      "repo": "spaceallcorp/tceu",
+      "path": "/home/lukeba/ENTREGA/tceu",
+      "branch": "prod",
+      "prodUrl": "https://github.com/spaceallcorp/tceu"
+    },
+    {
+      "name": "TCNG",
+      "repo": "spaceallcorp/tcng",
+      "path": "/home/lukeba/tcng",
+      "branch": "main",
+      "prodUrl": "https://github.com/spaceallcorp/tcng"
+    }
   ],
   "instructions": [
     {
@@ -16,39 +40,85 @@
         "spaceallcorp/tcng"
       ],
       "created_at": "2026-12-02T23:55:13.858Z",
-      "updated_at": "2026-12-03T01:17:48.079Z",
+      "updated_at": "2026-12-03T01:55:07.089Z",
       "status": "failed",
       "vault_markdown_path": "website/instructions/HB-WEB-20261203-C185.md",
       "targets": [
         {
+          "name": "TCNG",
           "repo": "spaceallcorp/tcng",
+          "path": "/home/lukeba/tcng",
+          "branch": "main",
+          "prod_url": "https://github.com/spaceallcorp/tcng",
           "default_branch": "main",
           "status": "failed",
           "short_title": "verifique o estado funcional da pipeline cicd verifican os logs d...",
           "plan": "",
           "issue_number": null,
+          "issue_ref": "",
           "issue_url": "",
           "issue_state": "",
-          "commit_sha": "",
-          "commit_url": "",
+          "commit_sha": "74489d4f0b649ddfb34593c4819757fefa18d86e",
+          "commit_url": "https://github.com/spaceallcorp/tcng/commit/74489d4f0b649ddfb34593c4819757fefa18d86e",
           "commit_message": "",
           "files_changed": [],
-          "verify_status": "implementado",
-          "verify_report": "A pipeline CI/CD `.github/workflows/main.yml` (\"🚀 Secure Angular Deploy with Firebase\") está presente e funcional na `main`; a execução mais recente no HEAD `74489d4` (run #42026212578, 2026-11-05 12:19) concluiu com `success`. Houve falhas recentes no step `🏗️ Build Angular App` (runs #42024697053, #41817343921, #41817295848), mas o último estado validado está sem falhas críticas.",
+          "verify_status": "implementado_producao",
+          "verify_report": "A pipeline CI/CD em `.github/workflows/main.yml` está presente em `origin/main` e operacional no commit auditado: a run #42026212578, exatamente sobre `sha=74489d4`, concluiu com `success`. As falhas registadas nas runs anteriores ocorreram em commits já superados e a verificação HTTP de produção devolve 200.",
           "verify_evidences": [
-            "`.github/workflows/main.yml`: workflow ativo em push para `main`, job `build-and-deploy` com checkout, setup Node 22, injeção de secrets, `npm install --legacy-peer-deps`, build Angular production, verificação de `sitema",
-            "Run #42026212578 (`main`, sha `74489d4`, \"revamp november\", 2026-11-05 12:19): `completed/success`; job `build-and-deploy` (127240961315) `completed/success`.",
-            "Run #42024697053 (`main`, sha `8e71c29`, 2026-11-05 12:09): `completed/failure`; job `build-and-deploy` (127235862177) falhou no step #6 `🏗️ Build Angular App` (exit code 1; erros de budget CSS excedido em `cloudservice",
-            "Runs adicionais: #41817343921 (`60e2ec0`, failure, build), #41817295848 (`ea9dbb6`, failure), #40693073012 (`ff23ef8`, success), #40690206612 (`de48685`, success), #40684665493 (`bedb1e7`, success), #40682427470 (`bb8d21"
+            "`.github/workflows/main.yml` (origin/main): workflow \"🚀 Secure Angular Deploy with Firebase\", job `build-and-deploy` com checkout, setup Node.js 22, injeção de secrets Firebase/Auth0, `npm install`, build de produção, v",
+            "Run #42026212578 | 🚀 Secure Angular Deploy with Firebase (.github/workflows/main.yml) | sha=74489d4 | status=completed | conclusion=success | 2026-11-05 12:19.",
+            "Run #40693073012 | sha=ff23ef8 | status=completed | conclusion=success | job \"build-and-deploy\" success | 2026-10-28 13:03.",
+            "Falhas históricas em commits anteriores ao auditado: #42024697053 (8e71c29), #41817343921 (60e2ec0), #41817295848 (ea9dbb6).",
+            "HTTP produção: https://github.com/spaceallcorp/tcng → 200 (1333ms), título \"GitHub - spaceallcorp/tcng · GitHub\".",
+            "Remoto origin/main@74489d4 sincronizado",
+            "GitHub Actions (🚀 Secure Angular Deploy with Firebase): success",
+            "Produção (https://github.com/spaceallcorp/tcng): HTTP 200 (1333ms)"
           ],
-          "verified_at": "2026-12-03T01:17:48.078Z",
+          "deploy_conclusion": "success",
+          "deploy_url": "https://github.com/spaceallcorp/tcng/actions/runs/42026212578",
+          "prod_http_status": 200,
+          "verified_at": "2026-12-03T01:55:07.087Z",
           "verifications": [
+            {
+              "checked_at": "2026-12-03T01:55:07.087Z",
+              "branch": "main",
+              "local_sha": "74489d4f0b649ddfb34593c4819757fefa18d86e",
+              "remote_sha": "74489d4f0b649ddfb34593c4819757fefa18d86e",
+              "head_sha": "74489d4f0b649ddfb34593c4819757fefa18d86e",
+              "synced_with_remote": true,
+              "issue_state": "",
+              "deploy_status": "completed",
+              "deploy_conclusion": "success",
+              "deploy_url": "https://github.com/spaceallcorp/tcng/actions/runs/42026212578",
+              "prod_url": "https://github.com/spaceallcorp/tcng",
+              "prod_http_status": 200,
+              "status": "implementado_producao",
+              "summary": "A pipeline CI/CD em `.github/workflows/main.yml` está presente em `origin/main` e operacional no commit auditado: a run #42026212578, exatamente sobre `sha=74489d4`, concluiu com `success`. As falhas registadas nas runs anteriores ocorreram em commits já superados e a verificação HTTP de produção devolve 200.",
+              "evidences": [
+                "`.github/workflows/main.yml` (origin/main): workflow \"🚀 Secure Angular Deploy with Firebase\", job `build-and-deploy` com checkout, setup Node.js 22, injeção de secrets Firebase/Auth0, `npm install`, build de produção, v",
+                "Run #42026212578 | 🚀 Secure Angular Deploy with Firebase (.github/workflows/main.yml) | sha=74489d4 | status=completed | conclusion=success | 2026-11-05 12:19.",
+                "Run #40693073012 | sha=ff23ef8 | status=completed | conclusion=success | job \"build-and-deploy\" success | 2026-10-28 13:03.",
+                "Falhas históricas em commits anteriores ao auditado: #42024697053 (8e71c29), #41817343921 (60e2ec0), #41817295848 (ea9dbb6).",
+                "HTTP produção: https://github.com/spaceallcorp/tcng → 200 (1333ms), título \"GitHub - spaceallcorp/tcng · GitHub\".",
+                "Remoto origin/main@74489d4 sincronizado",
+                "GitHub Actions (🚀 Secure Angular Deploy with Firebase): success",
+                "Produção (https://github.com/spaceallcorp/tcng): HTTP 200 (1333ms)"
+              ]
+            },
             {
               "checked_at": "2026-12-03T01:17:48.078Z",
               "branch": "main",
+              "local_sha": "",
+              "remote_sha": "74489d4f0b649ddfb34593c4819757fefa18d86e",
               "head_sha": "74489d4f0b649ddfb34593c4819757fefa18d86e",
+              "synced_with_remote": false,
               "issue_state": "",
-              "status": "implementado",
+              "deploy_status": "",
+              "deploy_conclusion": "",
+              "deploy_url": "",
+              "prod_url": "",
+              "prod_http_status": null,
+              "status": "implementado_producao",
               "summary": "A pipeline CI/CD `.github/workflows/main.yml` (\"🚀 Secure Angular Deploy with Firebase\") está presente e funcional na `main`; a execução mais recente no HEAD `74489d4` (run #42026212578, 2026-11-05 12:19) concluiu com `success`. Houve falhas recentes no step `🏗️ Build Angular App` (runs #42024697053, #41817343921, #41817295848), mas o último estado validado está sem falhas críticas.",
               "evidences": [
                 "`.github/workflows/main.yml`: workflow ativo em push para `main`, job `build-and-deploy` com checkout, setup Node 22, injeção de secrets, `npm install --legacy-peer-deps`, build Angular production, verificação de `sitema",
@@ -59,7 +129,7 @@
             }
           ],
           "error": "",
-          "updated_at": "2026-12-03T01:17:48.079Z",
+          "updated_at": "2026-12-03T01:55:07.089Z",
           "logs": [
             "[23:55:13] Instrução HB-WEB-20261203-C185 persistida no Vault (website/instructions/HB-WEB-20261203-C185.md).",
             "[23:55:13] A consultar branch principal ativa no GitHub e sincronizar código...",
@@ -89,7 +159,11 @@
             "[01:17:15] Verificação sob demanda iniciada...",
             "[01:17:15] A recolher árvore de ficheiros, código estático, commits e GitHub Actions via API (sem git clone)...",
             "[01:17:24] Snapshot estático obtido (main@74489d4): 412 ficheiros na árvore, 3 ficheiro(s) carregados para análise IA.",
-            "[01:17:48] Verificação estática concluída em 23.9s (main@74489d4): IMPLEMENTADO — A pipeline CI/CD `.github/workflows/main.yml` (\"🚀 Secure Angular Deploy with Firebase\") está presente e funcional na `m"
+            "[01:17:48] Verificação estática concluída em 23.9s (main@74489d4): IMPLEMENTADO — A pipeline CI/CD `.github/workflows/main.yml` (\"🚀 Secure Angular Deploy with Firebase\") está presente e funcional na `m",
+            "[01:54:31] Verificação remota e de produção iniciada...",
+            "[01:54:31] Passo 1/2: git fetch origin main (verificação remota sem gastar tokens IA)...",
+            "[01:54:33] Passo 1 OK (origin/main@74489d4). Passo 2/2: a validar árvore remota, GitHub Actions e prodUrl...",
+            "[01:55:07] Passo 2 concluído em 31.9s (origin/main@74489d4): IMPLEMENTADO_PRODUCAO."
           ]
         }
       ]
@@ -107,12 +181,17 @@
       "vault_markdown_path": "website/instructions/HB-WEB-20261203-D3EA.md",
       "targets": [
         {
+          "name": "TCNG",
           "repo": "spaceallcorp/tcng",
-          "default_branch": "",
+          "path": "/home/lukeba/tcng",
+          "branch": "main",
+          "prod_url": "https://github.com/spaceallcorp/tcng",
+          "default_branch": "main",
           "status": "failed",
           "short_title": "verifique o estado funcional da pipeline cicd verifican os logs d...",
           "plan": "",
           "issue_number": null,
+          "issue_ref": "",
           "issue_url": "",
           "issue_state": "",
           "commit_sha": "",
@@ -122,6 +201,9 @@
           "verify_status": "nao_verificado",
           "verify_report": "",
           "verify_evidences": [],
+          "deploy_conclusion": "",
+          "deploy_url": "",
+          "prod_http_status": null,
           "verified_at": "",
           "verifications": [],
           "error": "GitHub API GET /repos/spaceallcorp/tcng -> HTTP 401: {\r\n  \"message\": \"Bad credentials\",\r\n  \"documentation_url\": \"https://docs.github.com/rest\",\r\n  \"status\": \"401\"\r\n}",
