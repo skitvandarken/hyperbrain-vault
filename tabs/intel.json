@@ -1,16 +1,16 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-03T11:32:52.379Z",
+  "generated_at": "2026-12-03T12:46:49.455Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-03"
   },
-  "total": 50,
+  "total": 51,
   "counts": {
     "webinar": 3,
     "evento": 8,
     "seguranca": 7,
-    "noticia": 26,
+    "noticia": 27,
     "produto": 5,
     "outro": 1
   },
@@ -266,6 +266,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Eugene Kaspersky publicou — * On the benefits of total distrust – or a farewell to corporate VPN * ⏎ Corporate VPN is a technology of great historical importance: it’s what first made remote work a normal part of working life. The peak came during covid: without VPNs, mass remote-working simply wouldn’t have taken off. ⏎ But mass adoption also exposed the model’s limitations. By its very nature, a VPN doesn’t give the user access to a specific service; instead, it hands them the keys to an entire network or subnet. From there, the all-too-familiar fun begins: vulnerable gateways, stolen credentials, sprawling exceptions…"
+    },
+    {
+      "subcategory": "noticia",
+      "type": "Notícia",
+      "topic": "Re: TechAfrica News Interview with Sudhir Juggernath at the Africa Tech Festival 2026 is now live",
+      "body": "Thanks / Muito Obrigado Lukeba 😊 Rick Robertson (CPRP) Cell: +27 83 448 2484 From: Lukeba Jorge <lukeba.jorge@angolacables.com> Date: Thursday, 03 December 2026 at 14:00 To: rickj…",
+      "date": "2026-12-03",
+      "at": "12:42",
+      "platform": "Email",
+      "source": "Rick Robertson",
+      "app": "Outlook",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Rick Robertson — Re: TechAfrica News Interview with Sudhir Juggernath at the Africa Tech Festival 2026 is now live ⏎ Thanks / Muito Obrigado Lukeba 😊 Rick Robertson (CPRP) Cell: +27 83 448 2484 From: Lukeba Jorge <lukeba.jorge@angolacables.com> Date: Thursday, 03 December 2026 at 14:00 To: rickjk.robertson <rickjk.robert"
     },
     {
       "subcategory": "noticia",

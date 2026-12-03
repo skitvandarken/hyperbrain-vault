@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.tab.acsa.v1",
-  "generated_at": "2026-12-03T11:32:52.704Z",
+  "generated_at": "2026-12-03T12:46:49.596Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-03"
@@ -136,6 +136,27 @@
       "categoryLabel": "Ação"
     },
     {
+      "id": "teams:channel:ac-angola",
+      "source": "teams",
+      "sources": [
+        "teams"
+      ],
+      "title": "AC Angola",
+      "summary": "Caminhada ao pôr do sol cancelada.",
+      "value": "medium",
+      "action": null,
+      "date": "2026-12-03",
+      "time": "13:42",
+      "timestamp": "2026-12-03 13:42",
+      "participants": [
+        "Joao Massuquinina",
+        "Joel Oliveira"
+      ],
+      "messages": 3,
+      "sender": "",
+      "categoryLabel": "Anúncio"
+    },
+    {
       "id": "teams:meeting:weekly-meeting-mkt-telcables-south-africa",
       "source": "teams",
       "sources": [
@@ -202,26 +223,6 @@
       "messages": 4,
       "sender": "",
       "categoryLabel": "Reunião"
-    },
-    {
-      "id": "teams:channel:ac-angola",
-      "source": "teams",
-      "sources": [
-        "teams"
-      ],
-      "title": "AC Angola",
-      "summary": "Caminhada ao pôr do sol cancelada.",
-      "value": "medium",
-      "action": null,
-      "date": "2026-12-01",
-      "time": "11:38",
-      "timestamp": "2026-12-01 11:38",
-      "participants": [
-        "Joao Massuquinina"
-      ],
-      "messages": 2,
-      "sender": "",
-      "categoryLabel": "Anúncio"
     },
     {
       "id": "outlook:2026-11-30:09:14:SSI Plano de Prevenção | Dezembro - 2026 | Prevention plan of December - 2026",
