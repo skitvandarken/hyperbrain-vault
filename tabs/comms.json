@@ -1,18 +1,43 @@
 {
   "schema": "hyperbrain.tab.comms.v1",
-  "generated_at": "2026-12-03T13:26:34.950Z",
+  "generated_at": "2026-12-03T17:16:21.117Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-03"
   },
-  "total": 10,
+  "total": 11,
   "counts": {
-    "followups": 8,
+    "followups": 9,
     "followups_profissional": 2,
-    "followups_pessoal": 6,
+    "followups_pessoal": 7,
     "memory": 2
   },
   "followups": [
+    {
+      "id": "followup:ramiro-certo",
+      "contact": "Ramiro Certo",
+      "aliases": [
+        "Ramiro Certo"
+      ],
+      "phone": "+244 944 014 185",
+      "scope": "pessoal",
+      "attempts": 1,
+      "channels": [
+        "SMS"
+      ],
+      "last_date": "2026-12-03",
+      "last_time": "18:10",
+      "timestamp": "2026-12-03 18:10",
+      "note": "Pedido «Liga Só para mim»",
+      "history": [
+        {
+          "date": "2026-12-03",
+          "time": "18:10",
+          "channel": "SMS",
+          "summary": "Pedido «Liga Só para mim»"
+        }
+      ]
+    },
     {
       "id": "followup:ruth-sobrinha",
       "contact": "Ruth sobrinha",
