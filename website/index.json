@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.website.v1",
-  "updated_at": "2026-12-03T00:28:41.843Z",
+  "updated_at": "2026-12-03T00:39:18.759Z",
   "repos": [
     "spaceallcorp/acsa",
     "spaceallcorp/tcsaoficial",
@@ -16,7 +16,7 @@
         "spaceallcorp/tcng"
       ],
       "created_at": "2026-12-02T23:55:13.858Z",
-      "updated_at": "2026-12-03T00:28:41.842Z",
+      "updated_at": "2026-12-03T00:39:18.758Z",
       "status": "failed",
       "vault_markdown_path": "website/instructions/HB-WEB-20261203-C185.md",
       "targets": [
@@ -33,13 +33,13 @@
           "commit_url": "",
           "commit_message": "",
           "files_changed": [],
-          "verify_status": "erro",
+          "verify_status": "verificando",
           "verify_report": "OpenCode falhou (code=1): Error: Unexpected error\n\nDatabase is not empty and has no session table",
           "verify_evidences": [],
           "verified_at": "2026-12-03T00:28:41.842Z",
           "verifications": [],
-          "error": "OpenCode falhou (code=1): Error: Unexpected error\n\nDatabase is not empty and has no session table",
-          "updated_at": "2026-12-03T00:28:41.842Z",
+          "error": "",
+          "updated_at": "2026-12-03T00:39:18.758Z",
           "logs": [
             "[23:55:13] Instrução HB-WEB-20261203-C185 persistida no Vault (website/instructions/HB-WEB-20261203-C185.md).",
             "[23:55:13] A consultar branch principal ativa no GitHub e sincronizar código...",
@@ -61,7 +61,10 @@
             "[00:28:33] Verificação sob demanda iniciada...",
             "[00:28:33] A recolher árvore de ficheiros, código estático, commits e GitHub Actions via API (sem git clone)...",
             "[00:28:40] Snapshot estático obtido (main@74489d4): 412 ficheiros na árvore, 3 ficheiro(s) carregados para análise IA.",
-            "[00:28:41] ERRO na verificação: OpenCode falhou (code=1): Error: Unexpected error\n\nDatabase is not empty and has no session table"
+            "[00:28:41] ERRO na verificação: OpenCode falhou (code=1): Error: Unexpected error\n\nDatabase is not empty and has no session table",
+            "[00:39:10] Verificação sob demanda iniciada...",
+            "[00:39:10] A recolher árvore de ficheiros, código estático, commits e GitHub Actions via API (sem git clone)...",
+            "[00:39:18] Snapshot estático obtido (main@74489d4): 412 ficheiros na árvore, 3 ficheiro(s) carregados para análise IA."
           ]
         }
       ]
