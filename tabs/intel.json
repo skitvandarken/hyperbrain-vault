@@ -1,18 +1,18 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-03T14:10:21.626Z",
+  "generated_at": "2026-12-03T15:48:21.366Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-03"
   },
-  "total": 53,
+  "total": 54,
   "counts": {
     "webinar": 3,
     "evento": 8,
     "seguranca": 7,
     "noticia": 28,
     "produto": 5,
-    "outro": 2
+    "outro": 3
   },
   "items": [
     {
@@ -728,6 +728,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Better Stack — Herdr Desktop Keeps Your Agents Running When Your Laptop Sleeps"
+    },
+    {
+      "subcategory": "outro",
+      "type": "Outro",
+      "topic": "Happy Birthday, SMS!",
+      "body": "Here’s another anniversary for you: 34 years ago today (on December 3, 1992), the first SMS text message was sent – from a computer to a phone that couldn’t reply! The message was …",
+      "date": "2026-12-03",
+      "at": "16:42",
+      "platform": "LinkedIn",
+      "source": "Eugene Kaspersky",
+      "app": "LinkedIn",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Eugene Kaspersky publicou — * Happy Birthday, SMS! * ⏎ Here’s another anniversary for you: 34 years ago today (on December 3, 1992), the first SMS text message was sent – from a computer to a phone that couldn’t reply! ⏎ The message was “Merry Christmas.” Yes – with a “.” and not an “!”! And yes – why that festive message was sent more than three weeks before Christmas I’ve no idea. I guess they had to put something… ⏎ Anyway, since 1992, text messages slowly started being adopted by the masses for unintrusive but constant keeping-in-touch: the ability to text to get a short message across without actually calling the o…"
     },
     {
       "subcategory": "outro",
