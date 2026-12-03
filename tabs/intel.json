@@ -1,17 +1,18 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-02T23:51:16.393Z",
+  "generated_at": "2026-12-03T11:32:52.379Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-03"
   },
-  "total": 47,
+  "total": 50,
   "counts": {
     "webinar": 3,
     "evento": 8,
-    "seguranca": 6,
-    "noticia": 25,
-    "produto": 5
+    "seguranca": 7,
+    "noticia": 26,
+    "produto": 5,
+    "outro": 1
   },
   "items": [
     {
@@ -171,6 +172,20 @@
     {
       "subcategory": "seguranca",
       "type": "Segurança",
+      "topic": "A supply-chain attack can put malware on to a device even before it leaves the factory. This used to be an issue mainly for consumers; now businesses …",
+      "body": "A few relevant facts: 🔹The number of Android devices that ship with malware already installed is rising fast. 🔹Of those infected devices, 88% carry either Triada or Keenadu. Both…",
+      "date": "2026-12-03",
+      "at": "11:32",
+      "platform": "LinkedIn",
+      "source": "Eugene Kaspersky",
+      "app": "LinkedIn",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Eugene Kaspersky publicou — A supply-chain attack can put malware on to a device even before it leaves the factory. This used to be an issue mainly for consumers; now businesses are running into it too. ⏎ A few relevant facts: ⏎ 🔹The number of Android devices that ship with malware already installed is rising fast. ⏎ 🔹Of those infected devices, 88% carry either Triada or Keenadu. Both are modular backdoors that can embed themselves in any app. ⏎ 🔹There’s no way to remove this kind of malware from the system partition. ⏎ Attackers can steal a company’s data, spy on its operations, and/or use its devices as part of a b…"
+    },
+    {
+      "subcategory": "seguranca",
+      "type": "Segurança",
       "topic": "Anthropic's AI Just Cracked Encryption.",
       "body": "",
       "date": "2026-12-01",
@@ -251,6 +266,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Eugene Kaspersky publicou — * On the benefits of total distrust – or a farewell to corporate VPN * ⏎ Corporate VPN is a technology of great historical importance: it’s what first made remote work a normal part of working life. The peak came during covid: without VPNs, mass remote-working simply wouldn’t have taken off. ⏎ But mass adoption also exposed the model’s limitations. By its very nature, a VPN doesn’t give the user access to a specific service; instead, it hands them the keys to an entire network or subnet. From there, the all-too-familiar fun begins: vulnerable gateways, stolen credentials, sprawling exceptions…"
+    },
+    {
+      "subcategory": "noticia",
+      "type": "Notícia",
+      "topic": "A 17-year-old just made AI clipping free",
+      "body": "",
+      "date": "2026-12-03",
+      "at": "11:32",
+      "platform": "YouTube",
+      "source": "Simon Høiberg",
+      "app": "YouTube",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Simon Høiberg — A 17-year-old just made AI clipping free"
     },
     {
       "subcategory": "noticia",
@@ -671,6 +700,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Better Stack — Herdr Desktop Keeps Your Agents Running When Your Laptop Sleeps"
+    },
+    {
+      "subcategory": "outro",
+      "type": "Outro",
+      "topic": "From pilot to production: securing AI infrastructure",
+      "body": "So how can IT leaders scale AI without compromising security? Latest updates and insights from Canonical Ubuntu. Hi Lukeba, As enterprises move AI from experimentation to productio…",
+      "date": "2026-12-03",
+      "at": "11:32",
+      "platform": "Email",
+      "source": "Canonical | Ubuntu",
+      "app": "Outlook",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Canonical | Ubuntu — From pilot to production: securing AI infrastructure ⏎ So how can IT leaders scale AI without compromising security? Latest updates and insights from Canonical Ubuntu. Hi Lukeba, As enterprises move AI from experimentation to production, security becomes harder to manage. Different environments a"
     }
   ]
 }

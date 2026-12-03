@@ -1,22 +1,22 @@
 {
   "schema": "hyperbrain.teams.digest.v1",
-  "generated_at": "2026-12-03T11:27:30.545Z",
+  "generated_at": "2026-12-03T11:32:50.835Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-02"
+    "to": "2026-12-03"
   },
   "counts": {
-    "raw": 70,
-    "unique": 56,
-    "threads": 15,
+    "raw": 74,
+    "unique": 60,
+    "threads": 16,
     "high": 4,
     "medium": 5,
-    "low": 6
+    "low": 7
   },
   "intents": {
-    "context": 27,
+    "context": 30,
+    "meeting": 6,
     "announcement": 6,
-    "meeting": 5,
     "system": 3,
     "action": 5,
     "noise": 8,
@@ -33,7 +33,7 @@
       "id": "channel:alinhamento-mkt-digital-estrategia-vertical",
       "name": "Alinhamento MKT - Digital & Estratégia - Vertical",
       "type": "channel",
-      "messages": 14,
+      "messages": 15,
       "participants": [
         "Aldair António",
         "Joel Oliveira",
@@ -42,10 +42,10 @@
         "Rosema Matias"
       ],
       "first_seen": "2026-11-16 11:27",
-      "last_seen": "2026-11-27 13:52",
+      "last_seen": "2026-12-03 12:32",
       "intents": {
         "noise": 1,
-        "context": 9,
+        "context": 10,
         "decision": 1,
         "announcement": 1,
         "action": 2
@@ -141,6 +141,27 @@
       ]
     },
     {
+      "id": "meeting:weekly-meeting-mkt-telcables-south-africa",
+      "name": "Weekly Meeting | MKT & TelCables South Africa",
+      "type": "meeting",
+      "messages": 4,
+      "participants": [
+        "Attention",
+        "Fireflies.ai Notetaker Rick",
+        "Rosema"
+      ],
+      "first_seen": "2026-11-26 17:58",
+      "last_seen": "2026-12-03 12:32",
+      "intents": {
+        "system": 1,
+        "meeting": 2,
+        "context": 1
+      },
+      "value": "medium",
+      "summary": "Reunião semanal cancelada (fev. 2027).",
+      "actions": []
+    },
+    {
       "id": "meeting:weekly-meeting-mkt-telcables-nigeria",
       "name": "Weekly Meeting | MKT & TelCables Nigeria",
       "type": "meeting",
@@ -176,25 +197,6 @@
       },
       "value": "medium",
       "summary": "Caminhada ao pôr do sol cancelada.",
-      "actions": []
-    },
-    {
-      "id": "meeting:weekly-meeting-mkt-telcables-south-africa",
-      "name": "Weekly Meeting | MKT & TelCables South Africa",
-      "type": "meeting",
-      "messages": 2,
-      "participants": [
-        "Attention",
-        "Rosema"
-      ],
-      "first_seen": "2026-11-26 17:58",
-      "last_seen": "2026-12-01 15:42",
-      "intents": {
-        "system": 1,
-        "meeting": 1
-      },
-      "value": "medium",
-      "summary": "Reunião semanal cancelada (fev. 2027).",
       "actions": []
     },
     {
@@ -248,6 +250,21 @@
       },
       "value": "low",
       "summary": "Conversa informal; sem ação.",
+      "actions": []
+    },
+    {
+      "id": "channel:amancio-pedro",
+      "name": "Amancio Pedro",
+      "type": "channel",
+      "messages": 1,
+      "participants": [],
+      "first_seen": "2026-12-03 12:32",
+      "last_seen": "2026-12-03 12:32",
+      "intents": {
+        "context": 1
+      },
+      "value": "low",
+      "summary": "3.400,00",
       "actions": []
     },
     {

@@ -1,18 +1,45 @@
 {
   "schema": "hyperbrain.tab.acsa.v1",
-  "generated_at": "2026-12-02T23:51:16.484Z",
+  "generated_at": "2026-12-03T11:32:52.704Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-03"
   },
-  "total": 21,
+  "total": 22,
   "counts": {
     "high": 5,
     "medium": 10,
-    "low": 6,
+    "low": 7,
     "deduplicated": 3
   },
   "items": [
+    {
+      "id": "teams:channel:alinhamento-mkt-digital-estrategia-vertical",
+      "source": "teams",
+      "sources": [
+        "teams"
+      ],
+      "title": "Alinhamento MKT - Digital & Estratégia - Vertical",
+      "summary": "Revisão de criativos (normas de marca, CTA, idioma) e governação de pedidos.",
+      "value": "high",
+      "action": {
+        "title": "Formalizar pedidos por e-mail",
+        "owner": "team"
+      },
+      "date": "2026-12-03",
+      "time": "12:32",
+      "timestamp": "2026-12-03 12:32",
+      "participants": [
+        "Aldair António",
+        "Joel Oliveira",
+        "José Kayesse",
+        "Nsucami Victor",
+        "Rosema Matias"
+      ],
+      "messages": 15,
+      "sender": "",
+      "categoryLabel": "Ação"
+    },
     {
       "id": "teams:channel:redes-sociais-aprovacoes",
       "source": "teams",
@@ -37,33 +64,6 @@
         "Walter Fernandes"
       ],
       "messages": 13,
-      "sender": "",
-      "categoryLabel": "Ação"
-    },
-    {
-      "id": "teams:channel:alinhamento-mkt-digital-estrategia-vertical",
-      "source": "teams",
-      "sources": [
-        "teams"
-      ],
-      "title": "Alinhamento MKT - Digital & Estratégia - Vertical",
-      "summary": "Revisão de criativos (normas de marca, CTA, idioma) e governação de pedidos.",
-      "value": "high",
-      "action": {
-        "title": "Formalizar pedidos por e-mail",
-        "owner": "team"
-      },
-      "date": "2026-11-27",
-      "time": "13:52",
-      "timestamp": "2026-11-27 13:52",
-      "participants": [
-        "Aldair António",
-        "Joel Oliveira",
-        "José Kayesse",
-        "Nsucami Victor",
-        "Rosema Matias"
-      ],
-      "messages": 14,
       "sender": "",
       "categoryLabel": "Ação"
     },
@@ -136,6 +136,29 @@
       "categoryLabel": "Ação"
     },
     {
+      "id": "teams:meeting:weekly-meeting-mkt-telcables-south-africa",
+      "source": "teams",
+      "sources": [
+        "teams",
+        "outlook"
+      ],
+      "title": "Weekly Meeting | MKT & TelCables South Africa",
+      "summary": "Reunião semanal cancelada (fev. 2027).",
+      "value": "medium",
+      "action": null,
+      "date": "2026-12-03",
+      "time": "12:32",
+      "timestamp": "2026-12-03 12:32",
+      "participants": [
+        "Attention",
+        "Fireflies.ai Notetaker Rick",
+        "Rosema"
+      ],
+      "messages": 4,
+      "sender": "",
+      "categoryLabel": "Reunião"
+    },
+    {
       "id": "teams:meeting:marketing-sprint-planning-meetings",
       "source": "teams",
       "sources": [
@@ -151,28 +174,6 @@
       "timestamp": "2026-12-01 15:44",
       "participants": [
         "Rebeca Monteiro",
-        "Rosema"
-      ],
-      "messages": 2,
-      "sender": "",
-      "categoryLabel": "Reunião"
-    },
-    {
-      "id": "teams:meeting:weekly-meeting-mkt-telcables-south-africa",
-      "source": "teams",
-      "sources": [
-        "teams",
-        "outlook"
-      ],
-      "title": "Weekly Meeting | MKT & TelCables South Africa",
-      "summary": "Reunião semanal cancelada (fev. 2027).",
-      "value": "medium",
-      "action": null,
-      "date": "2026-12-01",
-      "time": "15:42",
-      "timestamp": "2026-12-01 15:42",
-      "participants": [
-        "Attention",
         "Rosema"
       ],
       "messages": 2,
@@ -329,6 +330,24 @@
       "messages": 0,
       "sender": "Vita Ngombo",
       "categoryLabel": "Negócio"
+    },
+    {
+      "id": "teams:channel:amancio-pedro",
+      "source": "teams",
+      "sources": [
+        "teams"
+      ],
+      "title": "Amancio Pedro",
+      "summary": "3.400,00",
+      "value": "low",
+      "action": null,
+      "date": "2026-12-03",
+      "time": "12:32",
+      "timestamp": "2026-12-03 12:32",
+      "participants": [],
+      "messages": 1,
+      "sender": "",
+      "categoryLabel": "Contexto"
     },
     {
       "id": "outlook:2026-12-01:10:38:Passaporte levantado",

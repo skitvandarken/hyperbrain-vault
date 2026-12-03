@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 54,
+    "compra": 55,
     "venda": 21
   },
-  "generated_at": "2026-12-02T22:24:43Z",
+  "generated_at": "2026-12-03T11:33:02Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "Disponível 12normal · 128Gb · Bateria 85% · Semi novo · Preço:295mil · Disponível para trocas justas",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-03 11:32:00",
+      "localizacao": "",
+      "preco": "295mil",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Disponível 12normal"
+    },
     {
       "categoria": "compra",
       "contato": "+244 932547742",
@@ -1038,5 +1052,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 75
+  "total": 76
 }

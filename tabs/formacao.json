@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.tab.formacao.v1",
-  "generated_at": "2026-12-02T23:51:16.474Z",
+  "generated_at": "2026-12-03T11:32:52.665Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-03"
@@ -18,8 +18,8 @@
       "type": "Curso",
       "topic": "MBA em Arquitetura Full Cycle",
       "body": "MBA em Arquitetura Full Cycle — liderança e arquitetura de projetos de grande porte.",
-      "date": "2026-12-02",
-      "at": "22:30",
+      "date": "2026-12-03",
+      "at": "11:32",
       "platform": "WhatsApp Business",
       "source": "Semana do arquiteto FC",
       "app": "WhatsApp Business",
