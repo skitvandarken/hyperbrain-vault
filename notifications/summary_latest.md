@@ -1,37 +1,38 @@
-## [2026-12-03 17:41] Resumo do Ciclo
+## [2026-12-04 15:57] Resumo do Ciclo
 
 
 ### Crítico / Ação Necessária
-- Suporte VPN: cliente voltou a dizer que não percebeu a explicação (4 avisos); reenviar esclarecimento e confirmar encerramento.
-- Segurança de routers: fabricante disponibilizou release 6.2.0 com prazo até 3/12 e recomenda atualização; decidir janela e validar impacto.
-- Faturação eletrónica: fornecedor avisa de intervenção nas Finanças Públicas a 4/12, 09h–23h; antecipar emissões e comunicar constrangimentos.
-- Multicaixa: compra às 12:32 sem valor, moeda ou destino; conferir débito antes de fechar o dia.
+- Prazo hoje: candidatura ao Programa de Líderes da Obama Foundation 2027–2028, 09:00–17:00 online; decidir submissão antes do fecho.
+- Email do Millennium bcp com "Ação Necessária" para confirmar dados de contacto; validar autenticidade antes de responder (risco de phishing).
+- Suporte AngolanVPN: 8 mensagens de vários utilizadores a reportar app inoperante; priorizar triagem e resposta.
+- UNITEL: Plano Mais expira em 38 minutos; ativar novo plano ou confirmar perda de serviço.
+- Multicaixa: 2 compras sem montante, moeda ou destino; reconciliar débitos antes de fechar o dia.
+- AirLink OS 6.2.0 (segurança) disponível; definir janela de atualização e validar impacto.
+- SimpleX: aviso de "secureboot violation" no arranque; investigar integridade do dispositivo.
 
 ### Movimentos Financeiros & Pagamentos
-- Multicaixa, compra às 12:32 — montante e moeda não informados; origem/destino omitidos; registada, detalhe por consultar.
-- Multicaixa, Transferência Express de 5.000,00 Kz às 13:08 (reenviada 13:42) — origem/destino não informados; concluída com sucesso.
+- Transferência Express Multicaixa de 6.800,00 Kz às 15:46 — concluída com sucesso; origem/destino não divulgados.
+- Compra Multicaixa às 15:46 — montante, moeda e destino não informados; detalhe por consultar.
+- Compra Multicaixa às 15:50 — montante, moeda e destino não informados; detalhe por consultar.
 
 ### Operacional & Negócio
-- Deploys: dois fluxos Angular/Firebase em produção concluídos (commits 635848a e b243eb5), com reenvios às 12:32.
-- Proposta L3: pedido de interligação privada entre pontos em Angola, setor comércio/retalho, via app VPN empresarial; vários reenvios.
-- Reunião semanal de marketing com contraparte regional iniciada às 12:32, com bot de notas a gravar e aviso de privacidade.
-- Alinhamento MKT: colega confirmou simplificação do trabalho; acompanhamento sobre desenvolvimento via Teams/Outlook.
-- Comunicação externa: parceiro agradece follow-up sobre entrevista divulgada em festival tech africano de 2026.
-- Aprovações de redes sociais: maquete enviada para revisão e debate sobre datas; pedido de esclarecimento em canal interno aguarda resposta.
-- Consultas comerciais: pedidos urgentes, disponibilidade e preços em grupos de vendas, sem fecho registado.
+- Reunião de Sprint Planning de Marketing, 15:00–16:00 em Teams.
+- Teams: partilha de publicação sobre conectividade/infraestruturas e envio de maquete para revisão; mensagens de acompanhamento.
+- LinkedIn: mensagem de contacto pendente há 3 dias e nova notificação; avaliar resposta.
+- Google Business Profile: pedido para criar a primeira publicação local.
+- AirLink: webinar trimestral de canal a 19/01 com inscrições abertas.
+- Luanda Art Weekend 2026 decorre até 6/12 nos Armazéns do Bungo.
 
 ### Ruído / Informativo (Agrupado)
-- Sistema Android: 65 avisos — ex.: consumo de dados subiu de ~4,2 GB para 6,5 GB.
-- WhatsApp Business: 105 avisos — ex.: catálogos de viaturas e telemóveis em grupos de vendas.
-- Gmail: 35 mensagens — ex.: recap do Ignite 2026 e seleções da AliExpress.
-- Thunderbird: 8 mensagens — ex.: boletim Wi-Fi NOW sobre o Wi-Fi 8.
-- YouTube: 7 vídeos — ex.: curta animado e keynote da AWS re:Invent.
-- LinkedIn: 4 publicações — ex.: alerta sobre malware pré-instalado em Android.
-- Outlook: 3 mensagens — ex.: felicitação interna e artigo sobre IA segura.
-- SimpleX: 3 mensagens — ex.: conversa sobre história e política.
-- Fotos: 3 atualizações — ex.: memória fotográfica de Luanda.
-- Calendário: 2 lembretes — ex.: exposição de arte e Luanda Art Weekend.
-- Mensagens: 2 avisos — ex.: agradecimento curto.
-- Messenger: 2 mensagens — ex.: saudação simples.
-- Teams: 1 mensagem — ex.: valor de 3.400,00 sem moeda ou contexto.
-- Aplicações recomendadas: 1 aviso — ex.: atualização do Smart Tutor.
+- Gmail: 22 mensagens — 8 pedidos de suporte VPN (ver Crítico); restantes newsletters e promoções (ex.: Ignite 2026, Wi-Fi 8, AliExpress).
+- WhatsApp Business: 14 avisos — ex.: oferta de router 5G, arrendamento T1 e convite de réveillon.
+- Outlook: 9 mensagens — ex.: relatório de mercado, felicitações de aniversário e newsletter Milesight.
+- YouTube: 5 vídeos — ex.: análises a routers Wi-Fi 7 e modelos de IA infetados.
+- Mensagens: 5 SMS — ex.: confirmação de pedido UNITEL, número disponível e publicidade.
+- LinkedIn: 3 atualizações — ex.: mensagem pendente e publicação sobre aniversário do SMS.
+- SimpleX: 2 mensagens — ex.: discussão sobre segurança de palavras-passe em Linux.
+- Calendário: 2 lembretes — ex.: Luanda Art Weekend 2026.
+- Sistema Android: 1 aviso — consumo de dados em 7,61 GB.
+- Messenger: 1 mensagem — conversa informal sobre trabalho.
+- Fotos: 1 atualização — pasta com ícone.
+- Mapa da Corrida: 1 aviso — início de atividade.
