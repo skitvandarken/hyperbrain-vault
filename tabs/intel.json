@@ -1,20 +1,34 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-03T16:32:21.299Z",
+  "generated_at": "2026-12-04T14:47:32.576Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-03"
+    "to": "2026-12-04"
   },
-  "total": 57,
+  "total": 63,
   "counts": {
-    "webinar": 3,
-    "evento": 10,
-    "seguranca": 7,
-    "noticia": 28,
-    "produto": 5,
+    "webinar": 4,
+    "evento": 11,
+    "seguranca": 8,
+    "noticia": 30,
+    "produto": 6,
     "outro": 4
   },
   "items": [
+    {
+      "subcategory": "webinar",
+      "type": "Webinar",
+      "topic": "[Partne…] Register: Jan 19 AirLink Year-End Quarterly Channel Webinar",
+      "body": "Secure your spot for updates on AirLink services and partner resources. ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ …",
+      "date": "2026-12-04",
+      "at": "15:46",
+      "platform": "Email",
+      "source": "Hieu Duong",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Hieu Duong — [Partne…] Register: Jan 19 AirLink Year-End Quarterly Channel Webinar ⏎ Secure your spot for updates on AirLink services and partner resources. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­…"
+    },
     {
       "subcategory": "webinar",
       "type": "Webinar",
@@ -56,6 +70,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Milesight IoT Team — Join Our Webinar: Explore New Possibilities in Retail Analytics ⏎ Learn how to go beyond basic people counting and bring greater value to your retail solutions. ⏎ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏"
+    },
+    {
+      "subcategory": "evento",
+      "type": "Conferência",
+      "topic": "Microsoft Ignite 2026: New AI benefits, a new package, and more",
+      "body": "Explore the benefits and differentiation opportunities built for your growth. Microsoft Ignite 2026: Exciting new ways for you to grow At Microsoft Ignite, we added more AI to bene…",
+      "date": "2026-12-04",
+      "at": "15:46",
+      "platform": "Email",
+      "source": "Microsoft AI Cloud Partner Program",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Microsoft AI Cloud Partner Program — Microsoft Ignite 2026: New AI benefits, a new package, and more ⏎ Explore the benefits and differentiation opportunities built for your growth. ⏎ Está a ter problemas com a visualização deste e-mail? | Ver como uma página Web ⏎ Microsoft Ignite 2026: Exciting new ways for you to grow ⏎ At Microsoft Ignite, we added more AI to benefits packages, introduced a new package and several new designations, and shared exciting IDC research. ⏎ Explore new benefits ⏎ At Microsoft Ignite, we announced exciting updates to the Microsoft AI Cloud Partner Program. Whether you’re a new partner or you’re looki…"
     },
     {
       "subcategory": "evento",
@@ -200,6 +228,20 @@
     {
       "subcategory": "seguranca",
       "type": "Segurança",
+      "topic": "One Image Can Hijack a Backdoored AI Model (TrojanMaxxing) #ai #security #huggingface",
+      "body": "",
+      "date": "2026-12-04",
+      "at": "15:46",
+      "platform": "YouTube",
+      "source": "Better Stack",
+      "app": "YouTube",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Better Stack — One Image Can Hijack a Backdoored AI Model (TrojanMaxxing) #ai #security #huggingface"
+    },
+    {
+      "subcategory": "seguranca",
+      "type": "Segurança",
       "topic": "A supply-chain attack can put malware on to a device even before it leaves the factory. This used to be an issue mainly for consumers; now businesses …",
       "body": "A few relevant facts: 🔹The number of Android devices that ship with malware already installed is rising fast. 🔹Of those infected devices, 88% carry either Triada or Keenadu. Both…",
       "date": "2026-12-03",
@@ -294,6 +336,34 @@
       "tag": "GERAL",
       "title": "",
       "text": "Eugene Kaspersky publicou — * On the benefits of total distrust – or a farewell to corporate VPN * ⏎ Corporate VPN is a technology of great historical importance: it’s what first made remote work a normal part of working life. The peak came during covid: without VPNs, mass remote-working simply wouldn’t have taken off. ⏎ But mass adoption also exposed the model’s limitations. By its very nature, a VPN doesn’t give the user access to a specific service; instead, it hands them the keys to an entire network or subnet. From there, the all-too-familiar fun begins: vulnerable gateways, stolen credentials, sprawling exceptions…"
+    },
+    {
+      "subcategory": "noticia",
+      "type": "Notícia",
+      "topic": "Desert Moon Market Intelligence Report as at Friday, 4 December 2026",
+      "body": "Good morning everyone, As the year starts winding down, I trust you are all looking forward to some rest and relaxation after what has been another busy year! For your information …",
+      "date": "2026-12-04",
+      "at": "15:46",
+      "platform": "Email",
+      "source": "Rick Robertson",
+      "app": "Outlook",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Rick Robertson — Desert Moon Market Intelligence Report as at Friday, 4 December 2026 ⏎ Good morning everyone, As the year starts winding down, I trust you are all looking forward to some rest and relaxation after what has been another busy year! For your information and reference, here is the latest DM Market Intelligence Report as at"
+    },
+    {
+      "subcategory": "noticia",
+      "type": "Notícia",
+      "topic": "Infected Models Are Spreading on Hugging Face #ai #aimodel #huggingface",
+      "body": "",
+      "date": "2026-12-04",
+      "at": "15:46",
+      "platform": "YouTube",
+      "source": "Better Stack",
+      "app": "YouTube",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Better Stack — Infected Models Are Spreading on Hugging Face #ai #aimodel #huggingface"
     },
     {
       "subcategory": "noticia",
@@ -686,6 +756,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Wi-Fi NOW — Wi-Fi News: Wi-Fi 8 is not about speed, Cisco says | Gfiber's edge AI & Wi-Fi 8 CPE | Weekly roundup ⏎ All the Wi-Fi news & analysis. Every week - right here. ⏎ WiFi NOW Weekly Newsletter ⏎ View this email in your browser ⏎ Wednesday, November 11, 2026 ⏎ Cisco's Wi-Fi 8 take, Gfiber's edge AI & Wi-Fi 8 CPE, & weekly roundup ⏎ [INDUSTRY LEADERS] ⏎ Interview: Wi‑Fi 8 isn’t about speed - but that’s exactly the point, says Cisco Wireless CTO Matt MacPherson ⏎ Instead, the next generation of Wi-Fi is being designed around making wireless networks behave more predictably under pressure. Read more h…"
+    },
+    {
+      "subcategory": "produto",
+      "type": "Produto",
+      "topic": "New Course on Milesight IoT Academy: Energy Efficiency Solutions",
+      "body": "Explore IoT-driven energy monitoring and lighting control, and learn how to improve building energy efficiency through real-world applications.",
+      "date": "2026-12-04",
+      "at": "15:46",
+      "platform": "Email",
+      "source": "Milesight IoT Team",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Milesight IoT Team — New Course on Milesight IoT Academy: Energy Efficiency Solutions ⏎ Explore IoT-driven energy monitoring and lighting control, and learn how to improve building energy efficiency through real-world applications. ⏎ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏"
     },
     {
       "subcategory": "produto",

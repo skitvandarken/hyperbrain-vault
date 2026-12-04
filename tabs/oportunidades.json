@@ -1,10 +1,38 @@
 {
   "counts": {
-    "compra": 58,
+    "compra": 60,
     "venda": 21
   },
-  "generated_at": "2026-12-03T16:26:59Z",
+  "generated_at": "2026-12-04T14:47:39Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "📷 Despacho meu router universal ilimitado com o chip da africel 5G. Tudo em teu nomo. · Ligou está a usar · Até 32 pessoas conectadas · Preço: 90 mil kz negociável",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-04 15:46:00",
+      "localizacao": "",
+      "preco": "90 mil kz",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Despacho meu router universal ilimitado com o chip da africel 5G. Tudo em teu nomo."
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "🎥 Em Arrendamento: T1 Tudo Dentro (Residencial Limpo) · 📍Morro Bento/Atras Do Kero · Comodidade: · 1-Quarto · 1-Sala · 1-Wc · 1-Marquise · Condições: · Ladrilhada · Teto falso na Sala · Preço: 85.000 fixo · Taxa de servi…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-04 15:46:00",
+      "localizacao": "Morro Bento/Atras Do Kero",
+      "preco": "85.000",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Em Arrendamento: T1 Tudo Dentro (Residencial Limpo)"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -1094,5 +1122,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 79
+  "total": 81
 }

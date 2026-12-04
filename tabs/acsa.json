@@ -1,16 +1,16 @@
 {
   "schema": "hyperbrain.tab.acsa.v1",
-  "generated_at": "2026-12-03T15:15:46.078Z",
+  "generated_at": "2026-12-04T14:47:32.749Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-03"
+    "to": "2026-12-04"
   },
   "total": 22,
   "counts": {
     "high": 5,
     "medium": 10,
     "low": 7,
-    "deduplicated": 3
+    "deduplicated": 4
   },
   "items": [
     {
@@ -136,6 +136,28 @@
       "categoryLabel": "Ação"
     },
     {
+      "id": "teams:meeting:marketing-sprint-planning-meetings",
+      "source": "teams",
+      "sources": [
+        "teams",
+        "outlook"
+      ],
+      "title": "Marketing | Sprint Planning Meetings",
+      "summary": "Sprint planning cancelado; pastas do SharePoint reorganizadas.",
+      "value": "medium",
+      "action": null,
+      "date": "2026-12-04",
+      "time": "15:46",
+      "timestamp": "2026-12-04 15:46",
+      "participants": [
+        "Rebeca Monteiro",
+        "Rosema"
+      ],
+      "messages": 2,
+      "sender": "",
+      "categoryLabel": "Reunião"
+    },
+    {
       "id": "teams:channel:ac-angola",
       "source": "teams",
       "sources": [
@@ -176,28 +198,6 @@
         "Rosema"
       ],
       "messages": 4,
-      "sender": "",
-      "categoryLabel": "Reunião"
-    },
-    {
-      "id": "teams:meeting:marketing-sprint-planning-meetings",
-      "source": "teams",
-      "sources": [
-        "teams",
-        "outlook"
-      ],
-      "title": "Marketing | Sprint Planning Meetings",
-      "summary": "Sprint planning cancelado; pastas do SharePoint reorganizadas.",
-      "value": "medium",
-      "action": null,
-      "date": "2026-12-01",
-      "time": "15:44",
-      "timestamp": "2026-12-01 15:44",
-      "participants": [
-        "Rebeca Monteiro",
-        "Rosema"
-      ],
-      "messages": 2,
       "sender": "",
       "categoryLabel": "Reunião"
     },

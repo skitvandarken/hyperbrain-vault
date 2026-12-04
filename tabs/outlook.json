@@ -1,14 +1,14 @@
 {
   "schema": "hyperbrain.tab.outlook.v1",
-  "generated_at": "2026-12-02T23:51:16.479Z",
+  "generated_at": "2026-12-04T14:47:32.741Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-03"
+    "to": "2026-12-04"
   },
-  "total": 13,
+  "total": 14,
   "counts": {
     "acao": 3,
-    "agenda": 3,
+    "agenda": 4,
     "negocio": 3,
     "oficial": 1,
     "operacional": 3
@@ -55,6 +55,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "SME Serviço de Migração e Estrangeiros — Passaporte Emitido SMEO1711260731600 ⏎ Caro(a) Utente, O passaporte #AO2691813 está pronto para ser levantado em Marginal. Serviço de Migração e Estrangeiros Pela Legalidade e Pela Integridade. Modelo 2026.15"
+    },
+    {
+      "subcategory": "agenda",
+      "type": "Agenda",
+      "topic": "Marketing | Sprint Planning Meetings",
+      "body": "Reunião do Microsoft Teams",
+      "date": "2026-12-04",
+      "at": "15:46",
+      "platform": "Microsoft Teams",
+      "source": "Marketing | Sprint Planning Meetings",
+      "app": "Outlook",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Marketing | Sprint Planning Meetings — 15:00 - 16:00 ⏎ Reunião do Microsoft Teams"
     },
     {
       "subcategory": "agenda",

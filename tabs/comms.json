@@ -1,18 +1,43 @@
 {
   "schema": "hyperbrain.tab.comms.v1",
-  "generated_at": "2026-12-03T17:16:21.117Z",
+  "generated_at": "2026-12-04T14:47:32.805Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-03"
+    "to": "2026-12-04"
   },
-  "total": 11,
+  "total": 12,
   "counts": {
-    "followups": 9,
+    "followups": 10,
     "followups_profissional": 2,
-    "followups_pessoal": 7,
+    "followups_pessoal": 8,
     "memory": 2
   },
   "followups": [
+    {
+      "id": "followup:larcyu-timbragem-casacos",
+      "contact": "Larcyu TIMBRAGEM CASACOS",
+      "aliases": [
+        "Larcyu TIMBRAGEM CASACOS"
+      ],
+      "phone": "",
+      "scope": "pessoal",
+      "attempts": 1,
+      "channels": [
+        "SMS"
+      ],
+      "last_date": "2026-12-04",
+      "last_time": "15:46",
+      "timestamp": "2026-12-04 15:46",
+      "note": "SMS: «Spaceall.net»",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "time": "15:46",
+          "channel": "SMS",
+          "summary": "SMS: «Spaceall.net»"
+        }
+      ]
+    },
     {
       "id": "followup:ramiro-certo",
       "contact": "Ramiro Certo",
