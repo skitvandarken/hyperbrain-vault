@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 61,
+    "compra": 62,
     "venda": 21
   },
-  "generated_at": "2026-12-04T15:30:45Z",
+  "generated_at": "2026-12-04T17:15:20Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "TIPOLOGIA T2, 1minutos até a estrada · Grande Oportunidade🏡 · *(🏠 Futungo 🏡)*120mil · 2-Quartos · 1-Sala vasta · 1-cozinha · 1-Wc · Casa boa ·, tem tanque de água e sai água · Localização: Futungo para no triângulo · (At…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-04 18:10:00",
+      "localizacao": "Futungo para no triângulo",
+      "preco": "120mil",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "TIPOLOGIA T2, 1minutos até a estrada"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -1136,5 +1150,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 82
+  "total": 83
 }
