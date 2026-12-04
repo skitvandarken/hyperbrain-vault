@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 60,
+    "compra": 61,
     "venda": 21
   },
-  "generated_at": "2026-12-04T14:47:39Z",
+  "generated_at": "2026-12-04T15:30:45Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "🚨ATENÇÃO 🚨 · Leia Atentamente. ·  13 normal novo📦 · Capacidade: 128GB · 🔹 Estado: NOVO. · 🔹 cor: Branco. · 🔋 Bateria: 100% · ℹ️: logo que o cliente abriu a caixa recebeu uma chamada e reparou que apenas falava no alto-f…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-04 16:26:00",
+      "localizacao": "",
+      "preco": "325.000,00kz",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Bateria: 100%"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -1122,5 +1136,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 81
+  "total": 82
 }
