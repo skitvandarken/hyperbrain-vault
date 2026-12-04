@@ -1,16 +1,16 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-04T14:56:41.718Z",
+  "generated_at": "2026-12-04T15:58:13.206Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-04"
   },
-  "total": 64,
+  "total": 65,
   "counts": {
     "webinar": 4,
     "evento": 11,
     "seguranca": 8,
-    "noticia": 30,
+    "noticia": 31,
     "produto": 6,
     "outro": 5
   },
@@ -336,6 +336,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Eugene Kaspersky publicou — * On the benefits of total distrust – or a farewell to corporate VPN * ⏎ Corporate VPN is a technology of great historical importance: it’s what first made remote work a normal part of working life. The peak came during covid: without VPNs, mass remote-working simply wouldn’t have taken off. ⏎ But mass adoption also exposed the model’s limitations. By its very nature, a VPN doesn’t give the user access to a specific service; instead, it hands them the keys to an entire network or subnet. From there, the all-too-familiar fun begins: vulnerable gateways, stolen credentials, sprawling exceptions…"
+    },
+    {
+      "subcategory": "noticia",
+      "type": "Notícia",
+      "topic": "Post-Quantum news break TechCEO.",
+      "body": "",
+      "date": "2026-12-04",
+      "at": "16:54",
+      "platform": "YouTube",
+      "source": "Kai Lentit",
+      "app": "YouTube",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Kai Lentit — Post-Quantum news break TechCEO."
     },
     {
       "subcategory": "noticia",
