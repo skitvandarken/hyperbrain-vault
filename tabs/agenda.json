@@ -1,7 +1,7 @@
 {
   "schema": "hyperbrain.tab.agenda.v1",
-  "generated_at": "2026-12-03T14:48:35.077Z",
-  "reference_day": "2026-12-03",
+  "generated_at": "2026-12-04T08:35:58.217Z",
+  "reference_day": "2026-12-04",
   "calendars": [
     {
       "id": "pt.ao#holiday@group.v.calendar.google.com",
@@ -12,41 +12,14 @@
       "name": "fluxodigital2017@gmail.com"
     }
   ],
-  "total": 282,
+  "total": 286,
   "counts": {
-    "today": 3,
-    "upcoming": 111,
-    "past": 168,
+    "today": 5,
+    "upcoming": 112,
+    "past": 169,
     "recurring": 4
   },
   "items": [
-    {
-      "key": "fluxodigital2017@gmail.com::21mkpj03icm132mp4274mrjv8k",
-      "id": "21mkpj03icm132mp4274mrjv8k",
-      "calendar_id": "fluxodigital2017@gmail.com",
-      "calendar_name": "fluxodigital2017@gmail.com",
-      "summary": "1.º Workshop Temático sobre Direitos Humanos – Sessão 1 (Univ. Lusíada & Mosaiko)",
-      "description": "1.ª sessão do 1.º Workshop Temático sobre Direitos Humanos promovido pela Faculdade de Direito e Relações Internacionais (FDRI) da Universidade Lusíada de Angola em parceria com o Mosaiko, abordando temas como cidadania, voto e direitos na …",
-      "location": "Universidade Lusíada de Angola, Luanda, Angola",
-      "start": "2026-12-03T09:00:00+01:00",
-      "end": "2026-12-03T12:00:00+01:00",
-      "date": "2026-12-03",
-      "time": "09:00",
-      "end_date": "2026-12-03",
-      "end_time": "12:00",
-      "all_day": false,
-      "status": "confirmed",
-      "html_link": "https://www.google.com/calendar/event?eid=MjFta3BqMDNpY20xMzJtcDQyNzRtcmp2OGsgZmx1eG9kaWdpdGFsMjAxN0Bt",
-      "meet_link": "",
-      "organizer": "fluxodigital2017@gmail.com",
-      "attendees": [],
-      "attendees_count": 0,
-      "recurring": false,
-      "recurrence": [],
-      "recurrence_label": "",
-      "updated": "2026-12-02T18:29:35.615Z",
-      "bucket": "today"
-    },
     {
       "key": "fluxodigital2017@gmail.com::96tlaf91lq11111g02mu31btfc",
       "id": "96tlaf91lq11111g02mu31btfc",
@@ -126,7 +99,7 @@
       "recurrence": [],
       "recurrence_label": "",
       "updated": "2026-11-18T05:05:42.323Z",
-      "bucket": "upcoming"
+      "bucket": "today"
     },
     {
       "key": "fluxodigital2017@gmail.com::n26fkivl3vefhl6d010ak43ato",
@@ -153,7 +126,7 @@
       "recurrence": [],
       "recurrence_label": "",
       "updated": "2026-12-02T18:29:36.802Z",
-      "bucket": "upcoming"
+      "bucket": "today"
     },
     {
       "key": "fluxodigital2017@gmail.com::v81uuf5cuqjs9ufd4skp5ml3ls",
@@ -180,7 +153,7 @@
       "recurrence": [],
       "recurrence_label": "",
       "updated": "2026-11-14T05:39:15.959Z",
-      "bucket": "upcoming"
+      "bucket": "today"
     },
     {
       "key": "fluxodigital2017@gmail.com::0nafs8ia096d4cf28ct8qj6sd0",
@@ -318,6 +291,33 @@
       "bucket": "upcoming"
     },
     {
+      "key": "fluxodigital2017@gmail.com::8v7149sc115b9uge8mt81t1u3o",
+      "id": "8v7149sc115b9uge8mt81t1u3o",
+      "calendar_id": "fluxodigital2017@gmail.com",
+      "calendar_name": "fluxodigital2017@gmail.com",
+      "summary": "Lembrete: Inscrição – Imersão IA para Empreendedores",
+      "description": "Lembrete antecipado (48h antes) para garantir vaga (limitada a 40 participantes, 25.000 Kz) na Imersão IA para Empreendedores (Sábado, 12 de Dezembro, das 09h00 às 12h00, na Samba). · Inscrição e Bilhetes (Ticket.ao): https://ticket.ao/even…",
+      "location": "Estrada da Samba, Antigo Controlo – Samba, Luanda, Angola",
+      "start": "2026-12-10T11:30:00+01:00",
+      "end": "2026-12-10T11:45:00+01:00",
+      "date": "2026-12-10",
+      "time": "11:30",
+      "end_date": "2026-12-10",
+      "end_time": "11:45",
+      "all_day": false,
+      "status": "confirmed",
+      "html_link": "https://www.google.com/calendar/event?eid=OHY3MTQ5c2MxMTViOXVnZThtdDgxdDF1M28gZmx1eG9kaWdpdGFsMjAxN0Bt",
+      "meet_link": "",
+      "organizer": "fluxodigital2017@gmail.com",
+      "attendees": [],
+      "attendees_count": 0,
+      "recurring": false,
+      "recurrence": [],
+      "recurrence_label": "",
+      "updated": "2026-12-04T07:33:30.569Z",
+      "bucket": "upcoming"
+    },
+    {
       "key": "fluxodigital2017@gmail.com::7j2qsafrtncc65pu6mn66upjj4",
       "id": "7j2qsafrtncc65pu6mn66upjj4",
       "calendar_id": "fluxodigital2017@gmail.com",
@@ -399,6 +399,33 @@
       "bucket": "upcoming"
     },
     {
+      "key": "fluxodigital2017@gmail.com::m359gt1ceii73q0ej6c2o7ucqg",
+      "id": "m359gt1ceii73q0ej6c2o7ucqg",
+      "calendar_id": "fluxodigital2017@gmail.com",
+      "calendar_name": "fluxodigital2017@gmail.com",
+      "summary": "Imersão IA para Empreendedores (Capacita)",
+      "description": "Formação prática «Imersão IA para Empreendedores» sobre como usar a Inteligência Artificial para criar, vender, organizar e escalar negócios (realização: Capacita | parceiro: Wongo Learning Management System). · Inclui certificação homologa…",
+      "location": "Estrada da Samba, Antigo Controlo – Samba, Luanda, Angola",
+      "start": "2026-12-12T09:00:00+01:00",
+      "end": "2026-12-12T12:00:00+01:00",
+      "date": "2026-12-12",
+      "time": "09:00",
+      "end_date": "2026-12-12",
+      "end_time": "12:00",
+      "all_day": false,
+      "status": "confirmed",
+      "html_link": "https://www.google.com/calendar/event?eid=bTM1OWd0MWNlaWk3M3EwZWo2YzJvN3VjcWcgZmx1eG9kaWdpdGFsMjAxN0Bt",
+      "meet_link": "",
+      "organizer": "fluxodigital2017@gmail.com",
+      "attendees": [],
+      "attendees_count": 0,
+      "recurring": false,
+      "recurrence": [],
+      "recurrence_label": "",
+      "updated": "2026-12-04T07:33:30.056Z",
+      "bucket": "upcoming"
+    },
+    {
       "key": "fluxodigital2017@gmail.com::rjmcmdn1bnjs1vf2dfga1s6srg",
       "id": "rjmcmdn1bnjs1vf2dfga1s6srg",
       "calendar_id": "fluxodigital2017@gmail.com",
@@ -453,6 +480,33 @@
       "bucket": "upcoming"
     },
     {
+      "key": "fluxodigital2017@gmail.com::b0016dsjuf99vjt07iuhfbe088",
+      "id": "b0016dsjuf99vjt07iuhfbe088",
+      "calendar_id": "fluxodigital2017@gmail.com",
+      "calendar_name": "fluxodigital2017@gmail.com",
+      "summary": "[Alerta 48h] Prazo Final: Programa AstraZeneca para Jovens Líderes em Saúde 2027 (AFS)",
+      "description": "Lembrete antecipado (48h antes do encerramento): Termina a 15 de dezembro de 2026 o prazo de candidatura às Bolsas AstraZeneca Young Health Programme (YHP) para a Assembleia da Juventude da AFS 2027, em Nova Iorque (24–25 de fevereiro de 20…",
+      "location": "Online (AstraZeneca / AFS Youth Assembly)",
+      "start": "2026-12-13T09:00:00+01:00",
+      "end": "2026-12-13T10:00:00+01:00",
+      "date": "2026-12-13",
+      "time": "09:00",
+      "end_date": "2026-12-13",
+      "end_time": "10:00",
+      "all_day": false,
+      "status": "confirmed",
+      "html_link": "https://www.google.com/calendar/event?eid=YjAwMTZkc2p1Zjk5dmp0MDdpdWhmYmUwODggZmx1eG9kaWdpdGFsMjAxN0Bt",
+      "meet_link": "",
+      "organizer": "fluxodigital2017@gmail.com",
+      "attendees": [],
+      "attendees_count": 0,
+      "recurring": false,
+      "recurrence": [],
+      "recurrence_label": "",
+      "updated": "2026-12-04T05:36:14.060Z",
+      "bucket": "upcoming"
+    },
+    {
       "key": "fluxodigital2017@gmail.com::snqndvk749j6d0irtfg0r9p15o",
       "id": "snqndvk749j6d0irtfg0r9p15o",
       "calendar_id": "fluxodigital2017@gmail.com",
@@ -477,6 +531,33 @@
       "recurrence": [],
       "recurrence_label": "",
       "updated": "2026-11-14T05:39:19.559Z",
+      "bucket": "upcoming"
+    },
+    {
+      "key": "fluxodigital2017@gmail.com::ku56uf2nplidkmdtqafbnli80g",
+      "id": "ku56uf2nplidkmdtqafbnli80g",
+      "calendar_id": "fluxodigital2017@gmail.com",
+      "calendar_name": "fluxodigital2017@gmail.com",
+      "summary": "Prazo Final: Programa AstraZeneca para Jovens Líderes em Saúde 2027 (AFS Youth Assembly)",
+      "description": "Data-limite para submissão de candidaturas ao Programa AstraZeneca para Jovens Líderes em Saúde 2027 (Bolsas da Assembleia da Juventude da AFS), para participar presencialmente na 32.ª AFS Youth Assembly em Nova Iorque, EUA (24–25 de fevere…",
+      "location": "Online (AstraZeneca / AFS Youth Assembly – Nova Iorque ou Genebra)",
+      "start": "2026-12-15T09:00:00+01:00",
+      "end": "2026-12-15T17:00:00+01:00",
+      "date": "2026-12-15",
+      "time": "09:00",
+      "end_date": "2026-12-15",
+      "end_time": "17:00",
+      "all_day": false,
+      "status": "confirmed",
+      "html_link": "https://www.google.com/calendar/event?eid=a3U1NnVmMm5wbGlka21kdHFhZmJubGk4MGcgZmx1eG9kaWdpdGFsMjAxN0Bt",
+      "meet_link": "",
+      "organizer": "fluxodigital2017@gmail.com",
+      "attendees": [],
+      "attendees_count": 0,
+      "recurring": false,
+      "recurrence": [],
+      "recurrence_label": "",
+      "updated": "2026-12-04T05:36:14.185Z",
       "bucket": "upcoming"
     },
     {
@@ -3097,6 +3178,33 @@
       "recurrence_label": "",
       "updated": "2026-01-02T11:57:38.265Z",
       "bucket": "upcoming"
+    },
+    {
+      "key": "fluxodigital2017@gmail.com::21mkpj03icm132mp4274mrjv8k",
+      "id": "21mkpj03icm132mp4274mrjv8k",
+      "calendar_id": "fluxodigital2017@gmail.com",
+      "calendar_name": "fluxodigital2017@gmail.com",
+      "summary": "1.º Workshop Temático sobre Direitos Humanos – Sessão 1 (Univ. Lusíada & Mosaiko)",
+      "description": "1.ª sessão do 1.º Workshop Temático sobre Direitos Humanos promovido pela Faculdade de Direito e Relações Internacionais (FDRI) da Universidade Lusíada de Angola em parceria com o Mosaiko, abordando temas como cidadania, voto e direitos na …",
+      "location": "Universidade Lusíada de Angola, Luanda, Angola",
+      "start": "2026-12-03T09:00:00+01:00",
+      "end": "2026-12-03T12:00:00+01:00",
+      "date": "2026-12-03",
+      "time": "09:00",
+      "end_date": "2026-12-03",
+      "end_time": "12:00",
+      "all_day": false,
+      "status": "confirmed",
+      "html_link": "https://www.google.com/calendar/event?eid=MjFta3BqMDNpY20xMzJtcDQyNzRtcmp2OGsgZmx1eG9kaWdpdGFsMjAxN0Bt",
+      "meet_link": "",
+      "organizer": "fluxodigital2017@gmail.com",
+      "attendees": [],
+      "attendees_count": 0,
+      "recurring": false,
+      "recurrence": [],
+      "recurrence_label": "",
+      "updated": "2026-12-02T18:29:35.615Z",
+      "bucket": "past"
     },
     {
       "key": "fluxodigital2017@gmail.com::jp6qmrh74c9o2oskvmgu7k6q28",
