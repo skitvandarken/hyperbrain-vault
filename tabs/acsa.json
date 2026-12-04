@@ -1,15 +1,15 @@
 {
   "schema": "hyperbrain.tab.acsa.v1",
-  "generated_at": "2026-12-04T14:47:32.749Z",
+  "generated_at": "2026-12-04T15:08:41.809Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-04"
   },
-  "total": 22,
+  "total": 23,
   "counts": {
     "high": 5,
     "medium": 10,
-    "low": 7,
+    "low": 8,
     "deduplicated": 4
   },
   "items": [
@@ -331,6 +331,24 @@
       "messages": 0,
       "sender": "Vita Ngombo",
       "categoryLabel": "Negócio"
+    },
+    {
+      "id": "teams:channel:amancio-p-reagiu-a-sua-mensagem-em-conversa",
+      "source": "teams",
+      "sources": [
+        "teams"
+      ],
+      "title": "Amancio P. reagiu à sua mensagem em Conversa",
+      "summary": "Amancio P. reagiu à sua mensagem em Conversa",
+      "value": "low",
+      "action": null,
+      "date": "2026-12-04",
+      "time": "17:06",
+      "timestamp": "2026-12-04 17:06",
+      "participants": [],
+      "messages": 1,
+      "sender": "",
+      "categoryLabel": "Contexto"
     },
     {
       "id": "teams:channel:amancio-pedro",

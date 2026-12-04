@@ -1,31 +1,31 @@
 {
   "schema": "hyperbrain.teams.digest.v1",
-  "generated_at": "2026-12-04T15:03:11.579Z",
+  "generated_at": "2026-12-04T15:08:41.405Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-03"
+    "to": "2026-12-04"
   },
   "counts": {
-    "raw": 78,
-    "unique": 64,
-    "threads": 16,
+    "raw": 79,
+    "unique": 65,
+    "threads": 17,
     "high": 4,
     "medium": 5,
-    "low": 7
+    "low": 8
   },
   "intents": {
+    "noise": 9,
     "context": 33,
     "meeting": 6,
     "action": 6,
     "announcement": 6,
     "system": 3,
-    "noise": 8,
     "decision": 2
   },
   "noise": {
     "duplicates": 14,
     "greetings": 2,
-    "acks": 6,
+    "acks": 7,
     "system": 3
   },
   "threads": [
@@ -251,6 +251,21 @@
       },
       "value": "low",
       "summary": "Conversa informal; sem ação.",
+      "actions": []
+    },
+    {
+      "id": "channel:amancio-p-reagiu-a-sua-mensagem-em-conversa",
+      "name": "Amancio P. reagiu à sua mensagem em Conversa",
+      "type": "channel",
+      "messages": 1,
+      "participants": [],
+      "first_seen": "2026-12-04 17:06",
+      "last_seen": "2026-12-04 17:06",
+      "intents": {
+        "noise": 1
+      },
+      "value": "low",
+      "summary": "Amancio P. reagiu à sua mensagem em Conversa",
       "actions": []
     },
     {
