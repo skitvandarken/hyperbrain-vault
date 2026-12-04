@@ -1,7 +1,7 @@
 {
   "schema": "hyperbrain.calendar.events.v1",
-  "generated_at": "2026-12-04T14:09:15.456Z",
-  "total": 287,
+  "generated_at": "2026-12-04T14:14:44.362Z",
+  "total": 288,
   "calendars": [
     {
       "id": "pt.ao#holiday@group.v.calendar.google.com",
@@ -2924,6 +2924,32 @@
       "recurrence": [],
       "recurrence_label": "",
       "updated": "2026-11-14T05:39:18.186Z"
+    },
+    {
+      "key": "fluxodigital2017@gmail.com::jnvu6ab8frc6e0eg3adkgh5rrg",
+      "id": "jnvu6ab8frc6e0eg3adkgh5rrg",
+      "calendar_id": "fluxodigital2017@gmail.com",
+      "calendar_name": "fluxodigital2017@gmail.com",
+      "summary": "PORTFÓLIO'26 – Encontro Criativo (2.ª Edição)",
+      "description": "2.ª edição do PORTFÓLIO'26 – Encontro Criativo da comunidade criativa angolana na Fortaleza de São Miguel. Um dia inteiro de talks, painéis, ativações de marca, networking e prémios reunindo profissionais de design, publicidade, audiovisual…",
+      "location": "Fortaleza de São Miguel (Calçada de São Miguel, 56RF+H97), Luanda, Angola",
+      "start": "2026-12-05T10:00:00+01:00",
+      "end": "2026-12-05T18:00:00+01:00",
+      "date": "2026-12-05",
+      "time": "10:00",
+      "end_date": "2026-12-05",
+      "end_time": "18:00",
+      "all_day": false,
+      "status": "confirmed",
+      "html_link": "https://www.google.com/calendar/event?eid=am52dTZhYjhmcmM2ZTBlZzNhZGtnaDVycmcgZmx1eG9kaWdpdGFsMjAxN0Bt",
+      "meet_link": "",
+      "organizer": "fluxodigital2017@gmail.com",
+      "attendees": [],
+      "attendees_count": 0,
+      "recurring": false,
+      "recurrence": [],
+      "recurrence_label": "",
+      "updated": "2026-12-04T14:09:57.209Z"
     },
     {
       "key": "fluxodigital2017@gmail.com::ilc2m7ppfk1ko340j9sm1u91d8",
