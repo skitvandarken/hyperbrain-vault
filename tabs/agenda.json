@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.tab.agenda.v1",
-  "generated_at": "2026-12-04T08:35:58.217Z",
+  "generated_at": "2026-12-04T14:09:15.458Z",
   "reference_day": "2026-12-04",
   "calendars": [
     {
@@ -12,10 +12,10 @@
       "name": "fluxodigital2017@gmail.com"
     }
   ],
-  "total": 286,
+  "total": 287,
   "counts": {
     "today": 5,
-    "upcoming": 112,
+    "upcoming": 113,
     "past": 169,
     "recurring": 4
   },
@@ -154,6 +154,33 @@
       "recurrence_label": "",
       "updated": "2026-11-14T05:39:15.959Z",
       "bucket": "today"
+    },
+    {
+      "key": "fluxodigital2017@gmail.com::ilc2m7ppfk1ko340j9sm1u91d8",
+      "id": "ilc2m7ppfk1ko340j9sm1u91d8",
+      "calendar_id": "fluxodigital2017@gmail.com",
+      "calendar_name": "fluxodigital2017@gmail.com",
+      "summary": "3.ª Conferência Anual sobre Educação Financeira e Empreendedorismo (Fernavic Group)",
+      "description": "3.ª Conferência Anual sobre Educação Financeira e Empreendedorismo, promovida pela Fernavic Group sob o lema «O Verdadeiro Propósito do Empreendedorismo». · Temas e destaques: · • Acesso aos grandes contratos e opções de investimento financ…",
+      "location": "Luanda, Angola (Recinto a confirmar pela Fernavic Group)",
+      "start": "2026-12-05T09:00:00+01:00",
+      "end": "2026-12-05T13:00:00+01:00",
+      "date": "2026-12-05",
+      "time": "09:00",
+      "end_date": "2026-12-05",
+      "end_time": "13:00",
+      "all_day": false,
+      "status": "confirmed",
+      "html_link": "https://www.google.com/calendar/event?eid=aWxjMm03cHBmazFrbzM0MGo5c20xdTkxZDggZmx1eG9kaWdpdGFsMjAxN0Bt",
+      "meet_link": "",
+      "organizer": "fluxodigital2017@gmail.com",
+      "attendees": [],
+      "attendees_count": 0,
+      "recurring": false,
+      "recurrence": [],
+      "recurrence_label": "",
+      "updated": "2026-12-04T09:49:08.307Z",
+      "bucket": "upcoming"
     },
     {
       "key": "fluxodigital2017@gmail.com::0nafs8ia096d4cf28ct8qj6sd0",
