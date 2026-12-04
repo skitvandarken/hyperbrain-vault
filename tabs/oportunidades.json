@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 62,
+    "compra": 63,
     "venda": 21
   },
-  "generated_at": "2026-12-04T17:15:20Z",
+  "generated_at": "2026-12-04T17:37:17Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "2️⃣iPhone 11 Pro Max 64GB · Baterias 76%-74% · Nunca antes abertos · Tudo operacional · Preço:275mil cada",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-04 18:34:00",
+      "localizacao": "",
+      "preco": "275mil",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "2️⃣iPhone 11 Pro Max 64GB"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -1150,5 +1164,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 83
+  "total": 84
 }
