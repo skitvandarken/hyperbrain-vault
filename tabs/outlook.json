@@ -1,17 +1,17 @@
 {
   "schema": "hyperbrain.tab.outlook.v1",
-  "generated_at": "2026-12-04T14:47:32.741Z",
+  "generated_at": "2026-12-04T17:04:13.179Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-04"
   },
-  "total": 14,
+  "total": 15,
   "counts": {
     "acao": 3,
     "agenda": 4,
     "negocio": 3,
     "oficial": 1,
-    "operacional": 3
+    "operacional": 4
   },
   "items": [
     {
@@ -167,6 +167,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "SME Serviço de Migração e Estrangeiros — Passaporte Entregue SMEO1711260731600 ⏎ Caro(a) Utente, O pedido SMEO1711260731600 está concluído. O passaporte #AO2691813 foi levantado. Serviço de Migração e Estrangeiros Pela Legalidade e Pela Integridade. Modelo 2026.15"
+    },
+    {
+      "subcategory": "operacional",
+      "type": "Interno",
+      "topic": "AUDITORIA EXTERNA (EXTERNAL AUDIT) | CERTIFICAÇÕES (CERTIFICATIONS) | SGI (IMS) | 2026 - RESULTADO (RESULT)!",
+      "body": "Atenciosamente / Best Regards SGI | mob: sgi.global@angolacables.co.ao https://www.angolacables.co.ao | AS 37468 Antes de imprimir esta mensagem, pense no meio ambiente. | Please c…",
+      "date": "2026-12-04",
+      "at": "17:58",
+      "platform": "Email",
+      "source": "SGI",
+      "app": "Outlook",
+      "tag": "GERAL",
+      "title": "",
+      "text": "SGI — AUDITORIA EXTERNA (EXTERNAL AUDIT) | CERTIFICAÇÕES (CERTIFICATIONS) | SGI (IMS) | 2026 - RESULTADO (RESULT)! ⏎ Atenciosamente / Best Regards SGI | mob: sgi.global@angolacables.co.ao https://www.angolacables.co.ao | AS 37468 Antes de imprimir esta mensagem, pense no meio ambiente. | Please consider the environment before printing this email. NOTA DE C"
     },
     {
       "subcategory": "operacional",

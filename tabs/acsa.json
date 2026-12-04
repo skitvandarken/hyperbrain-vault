@@ -1,14 +1,14 @@
 {
   "schema": "hyperbrain.tab.acsa.v1",
-  "generated_at": "2026-12-04T15:08:41.809Z",
+  "generated_at": "2026-12-04T17:04:13.191Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-04"
   },
-  "total": 23,
+  "total": 24,
   "counts": {
     "high": 5,
-    "medium": 10,
+    "medium": 11,
     "low": 8,
     "deduplicated": 4
   },
@@ -134,6 +134,24 @@
       "messages": 3,
       "sender": "",
       "categoryLabel": "Ação"
+    },
+    {
+      "id": "outlook:2026-12-04:17:58:AUDITORIA EXTERNA (EXTERNAL AUDIT) | CERTIFICAÇÕES (CERTIFICATIONS) | SGI (IMS) | 2026 - RESULTADO (RESULT)!",
+      "source": "outlook",
+      "sources": [
+        "outlook"
+      ],
+      "title": "AUDITORIA EXTERNA (EXTERNAL AUDIT) | CERTIFICAÇÕES (CERTIFICATIONS) | SGI (IMS) | 2026 - RESULTADO (RESULT)!",
+      "summary": "Atenciosamente / Best Regards SGI | mob: sgi.global@angolacables.co.ao https://www.angolacables.co.ao | AS 37468 Antes de imprimir esta mensagem, pense no meio ambiente. | Please c…",
+      "value": "medium",
+      "action": null,
+      "date": "2026-12-04",
+      "time": "17:58",
+      "timestamp": "2026-12-04 17:58",
+      "participants": [],
+      "messages": 0,
+      "sender": "SGI",
+      "categoryLabel": "Interno"
     },
     {
       "id": "teams:meeting:marketing-sprint-planning-meetings",
