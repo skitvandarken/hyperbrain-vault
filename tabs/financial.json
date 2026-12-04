@@ -1,13 +1,21 @@
 {
   "schema": "hyperbrain.tab.financial.v1",
-  "generated_at": "2026-12-04T14:52:41.639Z",
+  "generated_at": "2026-12-04T17:20:42.244Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-04"
   },
-  "total": 54,
+  "total": 55,
   "latest_day": "2026-12-04",
   "items": [
+    {
+      "date": "2026-12-04",
+      "at": "18:16",
+      "app": "WhatsApp Business",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "VUM PAAH BUSINESS 🖥⌨️🖱 (339 mensagens) — ~ Baião 🥇: 🏡 PROCURA-SE MORADIA PARA COMPRA ⏎ Cliente procura uma moradia com quintal, localizada preferencialmente nas seguintes zonas: ⏎ - B.E.S. ⏎ - São Paulo ⏎ - BO ⏎ - Vila Alice ⏎ Requisitos: ⏎ - Casa com quintal; ⏎ - Pode necessitar de algumas obras ou melhorias; ⏎ - Boa localização e potencial de valorização. ⏎ 💰 Plafond máximo: 150.000.000 Kz (150 milhões de kwanzas). ⏎ Interessados que tenham imóveis dentro destas características, por favor, entrem em contacto. _(atualização)_"
+    },
     {
       "date": "2026-12-04",
       "at": "15:50",
