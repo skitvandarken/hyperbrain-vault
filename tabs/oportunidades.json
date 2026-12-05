@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 63,
+    "compra": 64,
     "venda": 21
   },
-  "generated_at": "2026-12-04T17:37:17Z",
+  "generated_at": "2026-12-05T06:11:34Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "🎥 🔴 Apenas solteiro (a) · Arrenda-se Este Anexo T1 · 📍 Gamek á direita, próximo da estrada · 1 Quarto · Sala · Cozinha ( adaptada na sala ) · Wc ( fora, mas é privado ) · Ladrilhado · Teto falso · Quintal comum · Preço:…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-05 07:10:00",
+      "localizacao": "Gamek á direita, próximo da estrada",
+      "preco": "65 mil",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Arrenda-se Este Anexo T1"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -1164,5 +1178,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 84
+  "total": 85
 }
