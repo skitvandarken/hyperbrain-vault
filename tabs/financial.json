@@ -1,13 +1,61 @@
 {
   "schema": "hyperbrain.tab.financial.v1",
-  "generated_at": "2026-12-05T06:11:28.064Z",
+  "generated_at": "2026-12-08T03:11:26.916Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-05"
+    "to": "2026-12-08"
   },
-  "total": 55,
-  "latest_day": "2026-12-04",
+  "total": 61,
+  "latest_day": "2026-12-08",
   "items": [
+    {
+      "date": "2026-12-08",
+      "at": "04:10",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Transferência Bancária — Transferência no valor de 25.000,00 (Kz) efetuada com sucesso _(atualização)_"
+    },
+    {
+      "date": "2026-12-08",
+      "at": "03:54",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Transferência Bancária — Transferência no valor de 25.000,00 (Kz) efetuada com sucesso"
+    },
+    {
+      "date": "2026-12-07",
+      "at": "14:23",
+      "app": "Gmail",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "gomes mucanza [universo . — A Sua Empresa É Abrangida? ⏎ A resposta depende do regime do IVA. Veja em qual está. ⏎ Bom dia, ⏎ Em que regime do IVA está a sua empresa? ⏎ Você já criou uma conta no Sílica. Antes de continuar, vale a pena responder a esta pergunta: faltam 25 dias para 1 de Janeiro. ⏎ Regime Geral ou Simplificado: a partir de 1 de Janeiro de 2027, a factura electrónica passa a ser obrigatória. ⏎ Regime de Exclusão: não é obrigado. Pode aderir, se quiser, com um pedido à AGT. ⏎ Não sabe qual é o seu? Confirme no seu cadastro fiscal ou com o seu contabilista. ⏎ Nos regimes abrangidos, o software de facturação…"
+    },
+    {
+      "date": "2026-12-07",
+      "at": "11:29",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Transferência Express — Transferência de 4.000,00 (Kz) recebida com sucesso"
+    },
+    {
+      "date": "2026-12-07",
+      "at": "11:29",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Compra — Veja aqui o detalhe da sua compra"
+    },
+    {
+      "date": "2026-12-05",
+      "at": "07:47",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Transferência entre cartões — Transferência de 3.000,00 (Kz) efetuada com sucesso"
+    },
     {
       "date": "2026-12-04",
       "at": "18:16",

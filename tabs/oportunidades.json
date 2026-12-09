@@ -1,10 +1,395 @@
 {
   "counts": {
-    "compra": 64,
-    "venda": 21
+    "compra": 87,
+    "venda": 26
   },
-  "generated_at": "2026-12-05T06:11:34Z",
+  "generated_at": "2026-12-08T03:17:02Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "KIA SORENTO 2018 · •Motor selado 4Cc · •Km 38 mil · •Série H · •3 modos de condução · •AWD tracção · •Impecável estado técnico e de conservação · •Preço: 16.950.000 kz negociável z · •Comissão 350.000 kz · •GPS - Gamek a…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-08 04:14:00",
+      "localizacao": "Gamek a direita/Kilamba _(atualização)_",
+      "preco": "16.950.000 kz",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Preço: 16.950.000 kz negociável z"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "ARRENDA-SE UM APARTAMENTO DE TIPOLOGIA T2 · LOCALIZADO: MORRO BENTO LADO OPOSTO DA UNIVERSAL · VALOR DO IMÓVEL:200.000.00 A0A NEGOCIÁVEL PAGAMENTO SEMESTRAL. · A CASA DISPÕE DE: · 1_2-QUARTOS E SENDO UM SUÍTE. · 2_1- SAL…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-08 03:08:00",
+      "localizacao": "MORRO BENTO LADO OPOSTO DA UNIVERSAL",
+      "preco": "DO IMÓVEL:200.000.00",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "ARRENDA-SE UM APARTAMENTO DE TIPOLOGIA T2"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "🎥 Localização-Gamek a direita · T2 disponível para Arrendamento · 2 - Quartos · 1 - Sala Muito vasta · 1 - WC dentro · 1 - Cozinha Americana · Entra Carro · 1 minuto da estrada principal · Tudo dentro · 110 mil Kwanzas n…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-07 18:07:00",
+      "localizacao": "Gamek a direita",
+      "preco": "110 mil",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "T2 disponível para Arrendamento"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "Em Arrendamento T2 · Dentro de um residencia carro ·. · Localização: Rotunda do Camama sentido quem vai ao nova vida Bairro Soba Kapassa a 8 do asfalto ·. · 2-Quartos · 1-Sala · 1-Cozinha · 1-WC de apoio dentro ·. · Cond…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-07 17:41:00",
+      "localizacao": "Camama sentido quem vai ao nova vida Bairro Soba",
+      "preco": "170 mil kz",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Em Arrendamento T2"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "Em Arrendamento: T1 Tudo Dentro nas ruas Asfaltadas · 📍 Morro Bento/Chick Chick · Condições: · 1-Quarto Suite + 1 Wc de apoio · 1-Sala Vasta · 1-Marquise pra adaptar uma cozinha · Quintal pavimentado com acesso a viatura…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-07 17:37:00",
+      "localizacao": "Morro Bento/Chick Chick",
+      "preco": "75.000",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Em Arrendamento: T1 Tudo Dentro nas ruas Asfaltadas"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "ARRENDA -SE · Vivenda V3+2 com piscina e mobilada localizado no condomínio Vale do Imbondeiro - Talatona · Renda: 6.000.000.",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-07 17:07:00",
+      "localizacao": "Talatona",
+      "preco": "6.000.000",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "ARRENDA -SE"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "Procuro o direito 🏡 OPORTUNIDADE DE INVESTIMENTO — TERRENO À VENDA · 📍 LOCALIZAÇÃO PRIVILEGIADA · Frente ao Estádio 11 de Novembro, na estrada no sentido Calemba 2 → Via Express. · 📐 Área: 8,4 hectares · 💰 Preço: 110.000…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-07 16:49:00",
+      "localizacao": "PRIVILEGIADA",
+      "preco": "924.000.000 Kz",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Procuro o direito 🏡 OPORTUNIDADE DE INVESTIMENTO — TERRENO À VENDA"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "Arrenda-se moradia t2 no complexo da Maianga/ Bairro Azul · Compartimentos: · 2-Quartos · 1-Sala · 1-Cozinha · 1-Wc · Valor de renda:220mil kzs · Modalidade: 8 meses ou anual · Comissão por parte do cliente · Prestação d…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-07 16:45:00",
+      "localizacao": "Maianga/ Bairro Azul",
+      "preco": "de renda:220mil kz",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Arrenda-se moradia t2 no complexo da Maianga/ Bairro Azul"
+    },
+    {
+      "categoria": "compra",
+      "contato": "931130735",
+      "descricao": "📷 IPHONE XR Limpo🚨 · 64GB - BT: 87% · TUDO OPERACIONAL · NUNCA ABERTO · Localização: zango · PREÇO: 180MIL · TEL 931130735 950303448",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-07 16:41:00",
+      "localizacao": "zango",
+      "preco": "180MIL",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "IPHONE XR Limpo🚨"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "iPhone 14 Pro · 128GB · Bateria 76%🔋 · Visor novo de origem · Tudo operacional ✅ · Disponível para troca · Preço 465mil",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-07 15:49:00",
+      "localizacao": "",
+      "preco": "465mil",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "iPhone 14 Pro"
+    },
+    {
+      "categoria": "compra",
+      "contato": "931130735",
+      "descricao": "📷 IPHONE XR Limpo🚨 · 64GB - BT: 87% · TUDO OPERACIONAL · NUNCA ABERTO · Localização: zango · PREÇO: 185MIL · TEL 931130735 950303448",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-07 15:23:00",
+      "localizacao": "zango",
+      "preco": "185MIL",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "IPHONE XR Limpo🚨"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "📷 PREÇO BAIXOA FAZENDA LOCALIZADA NA KIBALA - \" (Cuanza Sul) · Local: Comuna do Catofe-Kibala · ♧ Área Total de 2.174.357 (Dois mil cento e setenta e quatro hectares e trinta e cinco áreas e sete décimos. 🌿) · TERRENO ID…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-07 15:21:00",
+      "localizacao": "IZADA NA KIBALA - \" (Cuanza Sul)",
+      "preco": "2.174.357",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "TERRENO IDEAL PARA AGRICULTURA; PASTO E TILAPIA ETC."
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "🎥 IPhone 11normal · 128gb · 🔋84% · Preço:265.000,00💸 · IPhone 17pro · 256gb · 🔋99% · Preço:1.290.000,00 · Lobito📍",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-07 15:13:00",
+      "localizacao": "",
+      "preco": "265.000,00",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "IPhone 11normal"
+    },
+    {
+      "categoria": "compra",
+      "contato": "+244940313324",
+      "descricao": "Amarro estou no carro · HYUNDAI I10 1.0 LIMPO · ● Motor: selado · ● Caixa Automática · ● Interior / Exterior Impecável · Série E · ● Documentos certos · *PREÇO : 3.200.000kz Negociavel · GPS: cidade minha banda Comigo 📍…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-07 15:05:00",
+      "localizacao": "",
+      "preco": "3.200.000kz",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Amarro estou no carro"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "Vamos fazer seu primeiro pedido? · Tem ofertas realmente imperdíveis! · Veja as ofertas ·. ·. · -5% · 88.631,93 Kz ·. ·. · -31% · 145.045,24 Kz ·. ·. ·. · 151.962,80 Kz ·. ·. ·. · 172.167,89 Kz ·. ·. ·. · 74.249,22 Kz ·.…",
+      "fonte": "Gmail",
+      "horario": "2026-12-07 14:47:00",
+      "localizacao": "",
+      "preco": "415.791,15 Kz",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Tem ofertas realmente imperdíveis!"
+    },
+    {
+      "categoria": "compra",
+      "contato": "+244940313324",
+      "descricao": "DONO LIGOU -ME AGORA MANDOU BAIXA O PREÇO ESTÁ AFLITISSIMO CORRE · Chevrolet AVEO · LIMPO* · ▪️Motor impecável · ▪️CAIXA Automática · ▪️93.000 km · ▪️Rádio Bluetooth · ▪️Duas 🔑🔑 · ▪️Combustível: Gasolina ⛽️ · ▪️Ac manute…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-07 14:43:00",
+      "localizacao": "Cacuaco",
+      "preco": "1.900.000 kz",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Preço: 1.900.000 kz Negociavel"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "Faça seu pedido e ganhe um brinde · Tem ofertas realmente imperdíveis! · Veja as ofertas ·. ·. · -5% · 88.631,93 Kz ·. ·. · -31% · 145.045,24 Kz ·. ·. ·. · 151.962,80 Kz ·. ·. ·. · 172.167,89 Kz ·. ·. ·. · 74.249,22 Kz ·…",
+      "fonte": "Gmail",
+      "horario": "2026-12-07 14:23:00",
+      "localizacao": "",
+      "preco": "415.791,15 Kz",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Tem ofertas realmente imperdíveis!"
+    },
+    {
+      "categoria": "compra",
+      "contato": "940313324",
+      "descricao": "DIREITO · AMARRO CAIU AGORA · HYUNDAY GRANDE i10 · Motor impecável · Caixa Automatica · *Serie H * · 75 mil km · Ignição chave 🔑🔑 · Ac 🥶🥶 · Gasolina⛽️ · Todos extras · Documentos certos · Valor: 3.600.000kz Bem_Negociáve…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-07 13:33:00",
+      "localizacao": "Cacuaco comigo",
+      "preco": "3.600.000kz",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Valor: 3.600.000kz Bem_Negociável"
+    },
+    {
+      "categoria": "compra",
+      "contato": "931130735",
+      "descricao": "📷 HYUNDAI ACCENT 1.6 2V🚨 · •Motor Selado 100% · •Caixa Automática selada · •Interior e exterior limpo · •Ac Gás · •Série F · •Documentação Completa · •Localização: Zango 2 · •Preço: 4.950.000 Negociável pouca margem · Cl…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-07 13:19:00",
+      "localizacao": "Zango 2",
+      "preco": "4.950.000",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Preço: 4.950.000 Negociável pouca margem"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "📷 iPhone X normal semi novo · 64GB · Bateria 99% · Nunca aberto · True tone ON · Tudo operacional · Preço :140 mil",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-07 12:19:00",
+      "localizacao": "",
+      "preco": "140 mil",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "iPhone X normal semi novo"
+    },
+    {
+      "categoria": "venda",
+      "contato": "963038986",
+      "descricao": "[Solici…] SIR - NIF: 5401021461 · SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL · Nome do Responsável: Janiro Miguel · Empresa: SIR · NIF da Empresa: 5401021461 · E-mail Corporativo: janiromiguelscurinhos@em…",
+      "fonte": "Gmail",
+      "horario": "2026-12-07 12:13:00",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Solici…] SIR - NIF: 5401021461"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "Seu primeiro pedido com brinde grátis · Tem ofertas realmente imperdíveis! · Veja as ofertas ·. ·. · -5% · 88.631,93 Kz ·. ·. · -31% · 145.045,24 Kz ·. ·. ·. · 151.962,80 Kz ·. ·. ·. · 172.167,89 Kz ·. ·. ·. · 74.249,22…",
+      "fonte": "Gmail",
+      "horario": "2026-12-07 12:01:00",
+      "localizacao": "",
+      "preco": "415.791,15 Kz",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Tem ofertas realmente imperdíveis!"
+    },
+    {
+      "categoria": "venda",
+      "contato": "940550335",
+      "descricao": "[Solicitação de Proposta] Melita - Tiago · SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL · Nome do Responsável: Tiago · Empresa: Melita · E-mail Corporativo: tiagowizer42@gmail.com · Telefone / WhatsApp: 940…",
+      "fonte": "Gmail",
+      "horario": "2026-12-07 12:01:00",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Solicitação de Proposta] Melita - Tiago"
+    },
+    {
+      "categoria": "venda",
+      "contato": "921623603",
+      "descricao": "[Solicitação de Proposta] gdgs - terat · SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL · Nome do Responsável: terat · Empresa: gdgs · E-mail Corporativo: tiagowizer42@gmail.com · Telefone / WhatsApp: 9216236…",
+      "fonte": "Gmail",
+      "horario": "2026-12-07 12:01:00",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Solicitação de Proposta] gdgs - terat"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "🎥 Atualização do Preço: 200mil Apartamento T-3 Novo Nunca Antes Habitado Disponível · Local:Gamek a Direita Próximo ao novo Hospital · T-3 Primeiro Andar · Três Quartos · Uma Sala · Uma Cozinha · Um Wc · Condições: Teto…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-06 06:37:00",
+      "localizacao": "Gamek a Direita Próximo ao novo Hospital",
+      "preco": "200mil",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Atualização do Preço: 200mil Apartamento T-3 Novo Nunca Antes Habitado Disponível"
+    },
+    {
+      "categoria": "venda",
+      "contato": "928180556",
+      "descricao": "[Solici…] venkas energia - NIF: 5001246088 · SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL · Nome do Responsável: VERDI NKASU KUFUTU · Empresa: venkas energia · NIF da Empresa: 5001246088 · E-mail Corporativ…",
+      "fonte": "Gmail",
+      "horario": "2026-12-06 06:37:00",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Solici…] venkas energia - NIF: 5001246088"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "📷 VENDA IMEDIATA · *HYUNDAI SANTAFÉ 4cilindro. · MOTOR: Selado. · CAIXA: Automática Selada · AC: Gela · PREÇO: 10.300.000Negociável · SÉRIE: H. · DOCUMENTAÇÃO: Certa · LOCALIZAÇÃO: Vila Alice · CLIENTE GRATIFICA: 200mil…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-05 07:57:00",
+      "localizacao": "Vila Alice",
+      "preco": "10.300.000",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "PREÇO: 10.300.000Negociável"
+    },
+    {
+      "categoria": "venda",
+      "contato": "",
+      "descricao": "Bom dia, família! Preciso de 10 unidades de contentor de 45 pés.",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-05 07:53:00",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Bom dia, família! Preciso de 10 unidades de contentor de 45 pés. _(atualização)_"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -1178,5 +1563,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 85
+  "total": 113
 }

@@ -1,20 +1,34 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-05T06:11:28.258Z",
+  "generated_at": "2026-12-08T02:11:49.844Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-05"
+    "to": "2026-12-08"
   },
-  "total": 65,
+  "total": 69,
   "counts": {
     "webinar": 4,
-    "evento": 11,
+    "evento": 12,
     "seguranca": 8,
-    "noticia": 31,
+    "noticia": 34,
     "produto": 6,
     "outro": 5
   },
   "items": [
+    {
+      "subcategory": "webinar",
+      "type": "Webinar",
+      "topic": "Webinar Invitation: Discover Smarter Retail Intelligence",
+      "body": "From storefront traffic to in-store insights, explore how Milesight's retail sensing solutions help retailers see more and understand better.",
+      "date": "2026-12-07",
+      "at": "12:01",
+      "platform": "Email",
+      "source": "Milesight IoT Marketing",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Milesight IoT Marketing — Webinar Invitation: Discover Smarter Retail Intelligence ⏎ From storefront traffic to in-store insights, explore how Milesight's retail sensing solutions help retailers see more and understand better. ⏎ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏"
+    },
     {
       "subcategory": "webinar",
       "type": "Webinar",
@@ -28,20 +42,6 @@
       "tag": "GERAL",
       "title": "",
       "text": "Hieu Duong — [Partne…] Register: Jan 19 AirLink Year-End Quarterly Channel Webinar ⏎ Secure your spot for updates on AirLink services and partner resources. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­…"
-    },
-    {
-      "subcategory": "webinar",
-      "type": "Webinar",
-      "topic": "Webinar Invitation: Discover Smarter Retail Intelligence",
-      "body": "From storefront traffic to in-store insights, explore how Milesight's retail sensing solutions help retailers see more and understand better.",
-      "date": "2026-12-01",
-      "at": "10:38",
-      "platform": "Email",
-      "source": "Milesight IoT Marketing",
-      "app": "Gmail",
-      "tag": "GERAL",
-      "title": "",
-      "text": "Milesight IoT Marketing — Webinar Invitation: Discover Smarter Retail Intelligence ⏎ From storefront traffic to in-store insights, explore how Milesight's retail sensing solutions help retailers see more and understand better. ⏎ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏"
     },
     {
       "subcategory": "webinar",
@@ -70,6 +70,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Milesight IoT Team — Join Our Webinar: Explore New Possibilities in Retail Analytics ⏎ Learn how to go beyond basic people counting and bring greater value to your retail solutions. ⏎ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏"
+    },
+    {
+      "subcategory": "evento",
+      "type": "Conferência",
+      "topic": "Marketplace: Microsoft Ignite 2026 recap",
+      "body": "New Marketplace announcements from Microsoft Ignite New announcements to power ecosystem growth on Microsoft Marketplace Learn more We announced new Microsoft Marketplace capabilit…",
+      "date": "2026-12-07",
+      "at": "16:47",
+      "platform": "Email",
+      "source": "Microsoft AI Cloud Partner Program",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Microsoft AI Cloud Partner Program — Marketplace: Microsoft Ignite 2026 recap ⏎ New Marketplace announcements from Microsoft Ignite ⏎ Está a ter problemas com a visualização deste e-mail? | Ver como uma página Web ⏎ New announcements to power ecosystem growth on Microsoft Marketplace ⏎ Learn more ⏎ We announced new Microsoft Marketplace capabilities at Microsoft Ignite to support your business growth. Here's what's new: ⏎ Scale globally, deliver locally: Multiparty private offers have expanded to nearly 40 markets in the past six months, with Malaysia and Saudi Arabia now available. ⏎ Simplify sales, accelerate growth: One step…"
     },
     {
       "subcategory": "evento",
@@ -340,6 +354,62 @@
     {
       "subcategory": "noticia",
       "type": "Notícia",
+      "topic": "Distinguished Engineer.",
+      "body": "",
+      "date": "2026-12-07",
+      "at": "18:23",
+      "platform": "YouTube",
+      "source": "Kai Lentit",
+      "app": "YouTube",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Kai Lentit — Distinguished Engineer."
+    },
+    {
+      "subcategory": "noticia",
+      "type": "Notícia",
+      "topic": "Wi-Fi NOW",
+      "body": "All the Wi-Fi news & analysis. Every week - right here. WiFi NOW Weekly Newsletter Wednesday, December 2, 2026 Updated Wi-Fi 8 tracker, weekly roundup, & Cisco's Wi-Fi 8 view [AI N…",
+      "date": "2026-12-07",
+      "at": "12:01",
+      "platform": "Email",
+      "source": "Wi-Fi NOW",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Wi-Fi NOW — Wi-Fi News: Updated Wi-Fi 8 tracker | Cisco's Wi-Fi 8 view | Weekly roundup | Tech Watch with Hamina! ⏎ All the Wi-Fi news & analysis. Every week - right here. ⏎ WiFi NOW Weekly Newsletter ⏎ View this email in your browser ⏎ Wednesday, December 2, 2026 ⏎ Updated Wi-Fi 8 tracker, weekly roundup, & Cisco's Wi-Fi 8 view ⏎ [AI NETWORKING] ⏎ UPDATED Wi-Fi 8 tracker: Wi-Fi 8 routers reach retail as gFiber and VNPT unveil broadband gateways ⏎ Certified Wi-Fi 8 products are still more than a year away but that’s not stopping vendors and ISPs from launching or announcing Wi-Fi 8 products. ⏎ Read more…"
+    },
+    {
+      "subcategory": "noticia",
+      "type": "Notícia",
+      "topic": "Knowledge Brief: Transforming Wi-Fi network design with AI | Understanding ambient IoT | intelligent residential gateways",
+      "body": "Explore Hamina’s AI Wi-Fi design, the Ambient IoT standards landscape, and the three pillars of intelligent residential gateways. Weekly Knowledge Brief: AI Wi-Fi design, Ambient I…",
+      "date": "2026-12-07",
+      "at": "12:01",
+      "platform": "Email",
+      "source": "WiFi NOW",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "WiFi NOW — Knowledge Brief: Transforming Wi-Fi network design with AI | Understanding ambient IoT | intelligent residential gateways ⏎ Explore Hamina’s AI Wi-Fi design, the Ambient IoT standards landscape, and the three pillars of intelligent residential gateways. ⏎ Weekly Knowledge Brief: ⏎ AI Wi-Fi design, Ambient IoT, and intelligent residential gateways ⏎ December 5, 2026 ⏎ [EXPERT INSIGHTS] ⏎ Hamina Wireless: How AI is transforming enterprise Wi-Fi network design ⏎ Hamina Wireless uses AI to model buildings, plan capacity, place access points, and route cables. Founder Jussi Kiviniemi explains how…"
+    },
+    {
+      "subcategory": "noticia",
+      "type": "Notícia",
+      "topic": "Weekly Gmail Unsubscribe Report (Nov 30 – Dec 7, 2026)",
+      "body": "Here is your weekly Gmail unsubscribe report for the past 7 days (November 30 – December 7, 2026), covering 29 senders/services across 61 subscription emails. Top Senders by Volume…",
+      "date": "2026-12-07",
+      "at": "12:01",
+      "platform": "Email",
+      "source": "mim",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "mim — Weekly Gmail Unsubscribe Report (Nov 30 – Dec 7, 2026) ⏎ Here is your weekly Gmail unsubscribe report for the past 7 days (November 30 – December 7, 2026), covering 29 senders/services across 61 subscription emails. ⏎ Top Senders by Volume ⏎ Sender / Service ⏎ Email Address ⏎ Category ⏎ Emails (7d) ⏎ Unsubscribe ⏎ Facebook (Close Friend Updates) ⏎ close_friend_updates@facebookmail.com ⏎ Social Media ⏎ 12 ⏎ Unsubscribe ⏎ Filipe Deschamps Newsletter ⏎ newsletter@filipedeschamps.com.br ⏎ Newsletter / Digest ⏎ 5 ⏎ Unsubscribe ⏎ AliExpress ⏎ promotion@aliexpress.com / ae-item-radar43@newarrival.al…"
+    },
+    {
+      "subcategory": "noticia",
+      "type": "Notícia",
       "topic": "Post-Quantum news break TechCEO.",
       "body": "",
       "date": "2026-12-04",
@@ -420,20 +490,6 @@
       "tag": "GERAL",
       "title": "",
       "text": "Simon Høiberg — A 17-year-old just made AI clipping free"
-    },
-    {
-      "subcategory": "noticia",
-      "type": "Notícia",
-      "topic": "Wi-Fi NOW",
-      "body": "WiFi NOW Weekly Newsletter Wednesday, December 2, 2026 Updated Wi-Fi 8 tracker, weekly roundup, & Cisco's Wi-Fi 8 view ** [AI NETWORKING] UPDATED Wi-Fi 8 tracker: Wi-Fi 8 routers r…",
-      "date": "2026-12-02",
-      "at": "17:11",
-      "platform": "Email",
-      "source": "Wi-Fi NOW",
-      "app": "Thunderbird",
-      "tag": "GERAL",
-      "title": "",
-      "text": "Wi-Fi NOW — Wi-Fi News: Updated Wi-Fi 8 tracker | Cisco's Wi-Fi 8 view | Weekly roundup | Tech Watch with Hamina! ⏎ WiFi NOW Weekly Newsletter View this email in your browser ... Wednesday, December 2, 2026 Updated Wi-Fi 8 tracker, weekly roundup, & Cisco's Wi-Fi 8 view ** [AI NETWORKING] UPDATED Wi-Fi 8 tracker: Wi-Fi 8 routers reach retail as gFiber and VNPT unveil broadband gateways Certified Wi-Fi 8 products are still more than a year away but that’s not stopping vendors and ISPs from launching or announcing Wi-Fi 8 products. ** Read more here. ** ** [WEEKLY ROUNDUP] Wi-Fi 8 release schedule advances…"
     },
     {
       "subcategory": "noticia",

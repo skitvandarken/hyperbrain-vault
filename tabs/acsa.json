@@ -1,14 +1,14 @@
 {
   "schema": "hyperbrain.tab.acsa.v1",
-  "generated_at": "2026-12-05T06:11:28.398Z",
+  "generated_at": "2026-12-08T02:11:50.094Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-05"
+    "to": "2026-12-08"
   },
-  "total": 24,
+  "total": 25,
   "counts": {
     "high": 5,
-    "medium": 11,
+    "medium": 12,
     "low": 8,
     "deduplicated": 4
   },
@@ -136,6 +136,48 @@
       "categoryLabel": "Ação"
     },
     {
+      "id": "teams:meeting:marketing-sprint-planning-meetings",
+      "source": "teams",
+      "sources": [
+        "teams",
+        "outlook"
+      ],
+      "title": "Marketing | Sprint Planning Meetings",
+      "summary": "Sprint planning cancelado; pastas do SharePoint reorganizadas.",
+      "value": "medium",
+      "action": null,
+      "date": "2026-12-07",
+      "time": "18:11",
+      "timestamp": "2026-12-07 18:11",
+      "participants": [
+        "Rebeca Monteiro",
+        "Rosema",
+        "Rosema Matias",
+        "Samuel Carvalho"
+      ],
+      "messages": 6,
+      "sender": "",
+      "categoryLabel": "Reunião"
+    },
+    {
+      "id": "outlook:2026-12-07:11:29:IaaS | ENC: Pedido de contacto: África Subsaariana",
+      "source": "outlook",
+      "sources": [
+        "outlook"
+      ],
+      "title": "IaaS | ENC: Pedido de contacto: África Subsaariana",
+      "summary": "Bom dia Lukeba Darei o seguimento Obrigado Cumprimentos, Atenciosamente / Best Regards Vita Miguel Gestor de Produtos | Product Manager mob: +244938038130 vita.miguel@angolacables.…",
+      "value": "medium",
+      "action": null,
+      "date": "2026-12-07",
+      "time": "11:29",
+      "timestamp": "2026-12-07 11:29",
+      "participants": [],
+      "messages": 0,
+      "sender": "Vita Miguel",
+      "categoryLabel": "Negócio"
+    },
+    {
       "id": "outlook:2026-12-04:17:58:AUDITORIA EXTERNA (EXTERNAL AUDIT) | CERTIFICAÇÕES (CERTIFICATIONS) | SGI (IMS) | 2026 - RESULTADO (RESULT)!",
       "source": "outlook",
       "sources": [
@@ -152,28 +194,6 @@
       "messages": 0,
       "sender": "SGI",
       "categoryLabel": "Interno"
-    },
-    {
-      "id": "teams:meeting:marketing-sprint-planning-meetings",
-      "source": "teams",
-      "sources": [
-        "teams",
-        "outlook"
-      ],
-      "title": "Marketing | Sprint Planning Meetings",
-      "summary": "Sprint planning cancelado; pastas do SharePoint reorganizadas.",
-      "value": "medium",
-      "action": null,
-      "date": "2026-12-04",
-      "time": "15:46",
-      "timestamp": "2026-12-04 15:46",
-      "participants": [
-        "Rebeca Monteiro",
-        "Rosema"
-      ],
-      "messages": 2,
-      "sender": "",
-      "categoryLabel": "Reunião"
     },
     {
       "id": "teams:channel:ac-angola",
@@ -351,6 +371,26 @@
       "categoryLabel": "Negócio"
     },
     {
+      "id": "teams:dm:marcos-stefan",
+      "source": "teams",
+      "sources": [
+        "teams"
+      ],
+      "title": "Marcos Stefan",
+      "summary": "Conversa informal; sem ação.",
+      "value": "low",
+      "action": null,
+      "date": "2026-12-07",
+      "time": "14:11",
+      "timestamp": "2026-12-07 14:11",
+      "participants": [
+        "Marcos Stefan"
+      ],
+      "messages": 5,
+      "sender": "",
+      "categoryLabel": "Contexto"
+    },
+    {
       "id": "teams:channel:amancio-p-reagiu-a-sua-mensagem-em-conversa",
       "source": "teams",
       "sources": [
@@ -441,26 +481,6 @@
         "Edvaldo e Lukeba"
       ],
       "messages": 1,
-      "sender": "",
-      "categoryLabel": "Contexto"
-    },
-    {
-      "id": "teams:dm:marcos-stefan",
-      "source": "teams",
-      "sources": [
-        "teams"
-      ],
-      "title": "Marcos Stefan",
-      "summary": "Conversa informal; sem ação.",
-      "value": "low",
-      "action": null,
-      "date": "2026-11-24",
-      "time": "17:44",
-      "timestamp": "2026-11-24 17:44",
-      "participants": [
-        "Marcos Stefan"
-      ],
-      "messages": 4,
       "sender": "",
       "categoryLabel": "Contexto"
     },

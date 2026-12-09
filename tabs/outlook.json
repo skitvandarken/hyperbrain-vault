@@ -1,15 +1,15 @@
 {
   "schema": "hyperbrain.tab.outlook.v1",
-  "generated_at": "2026-12-05T06:11:28.393Z",
+  "generated_at": "2026-12-08T02:11:50.087Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-05"
+    "to": "2026-12-08"
   },
-  "total": 15,
+  "total": 16,
   "counts": {
     "acao": 3,
     "agenda": 4,
-    "negocio": 3,
+    "negocio": 4,
     "oficial": 1,
     "operacional": 4
   },
@@ -111,6 +111,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Weekly Meeting | MKT & TelCables Nigeria — 10:00 - 11:00 ⏎ Reunião do Microsoft Teams"
+    },
+    {
+      "subcategory": "negocio",
+      "type": "Negócio",
+      "topic": "IaaS | ENC: Pedido de contacto: África Subsaariana",
+      "body": "Bom dia Lukeba Darei o seguimento Obrigado Cumprimentos, Atenciosamente / Best Regards Vita Miguel Gestor de Produtos | Product Manager mob: +244938038130 vita.miguel@angolacables.…",
+      "date": "2026-12-07",
+      "at": "11:29",
+      "platform": "Email",
+      "source": "Vita Miguel",
+      "app": "Outlook",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Vita Miguel — RE: IaaS | ENC: Pedido de contacto: África Subsaariana ⏎ Bom dia Lukeba Darei o seguimento Obrigado Cumprimentos, Atenciosamente / Best Regards Vita Miguel Gestor de Produtos | Product Manager mob: +244938038130 vita.miguel@angolacables.co.ao https://www.angolacables.com | AS 37468 . Antes de"
     },
     {
       "subcategory": "negocio",

@@ -1,21 +1,21 @@
 {
   "schema": "hyperbrain.teams.digest.v1",
-  "generated_at": "2026-12-05T06:15:41.911Z",
+  "generated_at": "2026-12-09T16:12:18.423Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-04"
+    "to": "2026-12-07"
   },
   "counts": {
-    "raw": 79,
-    "unique": 65,
+    "raw": 84,
+    "unique": 70,
     "threads": 17,
     "high": 4,
     "medium": 5,
     "low": 8
   },
   "intents": {
+    "context": 38,
     "noise": 9,
-    "context": 33,
     "meeting": 6,
     "action": 6,
     "announcement": 6,
@@ -141,6 +141,28 @@
       ]
     },
     {
+      "id": "meeting:marketing-sprint-planning-meetings",
+      "name": "Marketing | Sprint Planning Meetings",
+      "type": "meeting",
+      "messages": 6,
+      "participants": [
+        "Rebeca Monteiro",
+        "Rosema",
+        "Rosema Matias",
+        "Samuel Carvalho"
+      ],
+      "first_seen": "2026-11-27 15:02",
+      "last_seen": "2026-12-07 18:11",
+      "intents": {
+        "announcement": 1,
+        "meeting": 1,
+        "context": 4
+      },
+      "value": "medium",
+      "summary": "Sprint planning cancelado; pastas do SharePoint reorganizadas.",
+      "actions": []
+    },
+    {
       "id": "meeting:weekly-meeting-mkt-telcables-south-africa",
       "name": "Weekly Meeting | MKT & TelCables South Africa",
       "type": "meeting",
@@ -201,25 +223,6 @@
       "actions": []
     },
     {
-      "id": "meeting:marketing-sprint-planning-meetings",
-      "name": "Marketing | Sprint Planning Meetings",
-      "type": "meeting",
-      "messages": 2,
-      "participants": [
-        "Rebeca Monteiro",
-        "Rosema"
-      ],
-      "first_seen": "2026-11-27 15:02",
-      "last_seen": "2026-12-01 15:44",
-      "intents": {
-        "announcement": 1,
-        "meeting": 1
-      },
-      "value": "medium",
-      "summary": "Sprint planning cancelado; pastas do SharePoint reorganizadas.",
-      "actions": []
-    },
-    {
       "id": "meeting:invite",
       "name": "Convite de reunião",
       "type": "meeting",
@@ -238,15 +241,15 @@
       "id": "dm:marcos-stefan",
       "name": "Marcos Stefan",
       "type": "dm",
-      "messages": 4,
+      "messages": 5,
       "participants": [
         "Marcos Stefan"
       ],
       "first_seen": "2026-11-23 11:31",
-      "last_seen": "2026-11-24 17:44",
+      "last_seen": "2026-12-07 14:11",
       "intents": {
         "noise": 1,
-        "context": 2,
+        "context": 3,
         "system": 1
       },
       "value": "low",
