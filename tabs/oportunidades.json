@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 89,
+    "compra": 90,
     "venda": 26
   },
-  "generated_at": "2026-12-09T17:00:50Z",
+  "generated_at": "2026-12-09T17:05:50Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "IPHONE 13 NORMAL DESPACHO · 128GB · 75% DURÁVEL · TUDO OPERACIONAL · PREÇO : 285mil negociável",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-09 18:03:00",
+      "localizacao": "",
+      "preco": "285mil",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "IPHONE 13 NORMAL DESPACHO"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -1591,5 +1605,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 115
+  "total": 116
 }
