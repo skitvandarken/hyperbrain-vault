@@ -1,23 +1,23 @@
 {
   "schema": "hyperbrain.teams.digest.v1",
-  "generated_at": "2026-12-09T16:44:16.849Z",
+  "generated_at": "2026-12-09T16:49:47.145Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-07"
+    "to": "2026-12-09"
   },
   "counts": {
-    "raw": 84,
-    "unique": 70,
-    "threads": 17,
+    "raw": 88,
+    "unique": 74,
+    "threads": 19,
     "high": 4,
     "medium": 5,
-    "low": 8
+    "low": 10
   },
   "intents": {
-    "context": 38,
+    "context": 41,
+    "action": 7,
     "noise": 9,
     "meeting": 6,
-    "action": 6,
     "announcement": 6,
     "system": 3,
     "decision": 2
@@ -33,7 +33,7 @@
       "id": "channel:redes-sociais-aprovacoes",
       "name": "REDES SOCIAIS | Aprovações",
       "type": "channel",
-      "messages": 16,
+      "messages": 17,
       "participants": [
         "Joel Oliveira",
         "José Kayesse",
@@ -42,9 +42,9 @@
         "Walter Fernandes"
       ],
       "first_seen": "2026-11-16 11:27",
-      "last_seen": "2026-12-03 17:10",
+      "last_seen": "2026-12-09 18:47",
       "intents": {
-        "context": 10,
+        "context": 11,
         "announcement": 3,
         "decision": 1,
         "action": 2
@@ -63,7 +63,7 @@
       "id": "channel:alinhamento-mkt-digital-estrategia-vertical",
       "name": "Alinhamento MKT - Digital & Estratégia - Vertical",
       "type": "channel",
-      "messages": 15,
+      "messages": 16,
       "participants": [
         "Aldair António",
         "Joel Oliveira",
@@ -72,13 +72,13 @@
         "Rosema Matias"
       ],
       "first_seen": "2026-11-16 11:27",
-      "last_seen": "2026-12-03 13:32",
+      "last_seen": "2026-12-09 18:47",
       "intents": {
         "noise": 1,
         "context": 10,
         "decision": 1,
         "announcement": 1,
-        "action": 2
+        "action": 3
       },
       "value": "high",
       "summary": "Revisão de criativos (normas de marca, CTA, idioma) e governação de pedidos.",
@@ -254,6 +254,40 @@
       },
       "value": "low",
       "summary": "Conversa informal; sem ação.",
+      "actions": []
+    },
+    {
+      "id": "channel:sessao-quinzenal-marketing-did",
+      "name": "Sessão Quinzenal | Marketing & DID",
+      "type": "channel",
+      "messages": 1,
+      "participants": [
+        "José Kayesse"
+      ],
+      "first_seen": "2026-12-09 18:47",
+      "last_seen": "2026-12-09 18:47",
+      "intents": {
+        "context": 1
+      },
+      "value": "low",
+      "summary": "Everyone Recomendo a visão deste argumento no site da Cloud, primeiro temos 1 minuto e abaixo temos 5 minutos",
+      "actions": []
+    },
+    {
+      "id": "channel:rosema-fez-uma-atualizacao-jan-29-2025-10-00-11",
+      "name": "Rosema fez uma atualização : jan. 29, 2025 10:00 - 11",
+      "type": "channel",
+      "messages": 1,
+      "participants": [
+        "00"
+      ],
+      "first_seen": "2026-12-09 18:47",
+      "last_seen": "2026-12-09 18:47",
+      "intents": {
+        "context": 1
+      },
+      "value": "low",
+      "summary": "Bi-Weekly Meeting | MKT & TelCables Nigeria",
       "actions": []
     },
     {

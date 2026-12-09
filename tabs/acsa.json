@@ -1,15 +1,15 @@
 {
   "schema": "hyperbrain.tab.acsa.v1",
-  "generated_at": "2026-12-09T16:33:37.854Z",
+  "generated_at": "2026-12-09T16:49:48.208Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-09"
   },
-  "total": 25,
+  "total": 27,
   "counts": {
     "high": 5,
     "medium": 12,
-    "low": 8,
+    "low": 10,
     "deduplicated": 4
   },
   "items": [
@@ -26,9 +26,9 @@
         "title": "Preparar documento de alinhamento",
         "owner": "team"
       },
-      "date": "2026-12-03",
-      "time": "17:10",
-      "timestamp": "2026-12-03 17:10",
+      "date": "2026-12-09",
+      "time": "18:47",
+      "timestamp": "2026-12-09 18:47",
       "participants": [
         "Joel Oliveira",
         "José Kayesse",
@@ -36,7 +36,7 @@
         "Samuel Carvalho",
         "Walter Fernandes"
       ],
-      "messages": 16,
+      "messages": 17,
       "sender": "",
       "categoryLabel": "Ação"
     },
@@ -53,9 +53,9 @@
         "title": "Formalizar pedidos por e-mail",
         "owner": "team"
       },
-      "date": "2026-12-03",
-      "time": "13:32",
-      "timestamp": "2026-12-03 13:32",
+      "date": "2026-12-09",
+      "time": "18:47",
+      "timestamp": "2026-12-09 18:47",
       "participants": [
         "Aldair António",
         "Joel Oliveira",
@@ -63,7 +63,7 @@
         "Nsucami Victor",
         "Rosema Matias"
       ],
-      "messages": 15,
+      "messages": 16,
       "sender": "",
       "categoryLabel": "Ação"
     },
@@ -369,6 +369,46 @@
       "messages": 0,
       "sender": "Vita Ngombo",
       "categoryLabel": "Negócio"
+    },
+    {
+      "id": "teams:channel:sessao-quinzenal-marketing-did",
+      "source": "teams",
+      "sources": [
+        "teams"
+      ],
+      "title": "Sessão Quinzenal | Marketing & DID",
+      "summary": "Everyone Recomendo a visão deste argumento no site da Cloud, primeiro temos 1 minuto e abaixo temos 5 minutos",
+      "value": "low",
+      "action": null,
+      "date": "2026-12-09",
+      "time": "18:47",
+      "timestamp": "2026-12-09 18:47",
+      "participants": [
+        "José Kayesse"
+      ],
+      "messages": 1,
+      "sender": "",
+      "categoryLabel": "Contexto"
+    },
+    {
+      "id": "teams:channel:rosema-fez-uma-atualizacao-jan-29-2025-10-00-11",
+      "source": "teams",
+      "sources": [
+        "teams"
+      ],
+      "title": "Rosema fez uma atualização : jan. 29, 2025 10:00 - 11",
+      "summary": "Bi-Weekly Meeting | MKT & TelCables Nigeria",
+      "value": "low",
+      "action": null,
+      "date": "2026-12-09",
+      "time": "18:47",
+      "timestamp": "2026-12-09 18:47",
+      "participants": [
+        "00"
+      ],
+      "messages": 1,
+      "sender": "",
+      "categoryLabel": "Contexto"
     },
     {
       "id": "teams:dm:marcos-stefan",
