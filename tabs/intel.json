@@ -1,16 +1,16 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-09T16:33:37.695Z",
+  "generated_at": "2026-12-09T16:44:17.622Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-09"
   },
-  "total": 70,
+  "total": 71,
   "counts": {
     "webinar": 4,
     "evento": 12,
     "seguranca": 8,
-    "noticia": 34,
+    "noticia": 35,
     "produto": 6,
     "outro": 6
   },
@@ -354,6 +354,34 @@
     {
       "subcategory": "noticia",
       "type": "Notícia",
+      "topic": "Wi-Fi News: Record WLAN revenues for 3Q26 | Weekly roundup | WiFi NOW Awards finalists announced!",
+      "body": "Wi-Fi 7 tops half of indoor AP shipments, plus eero, OpenWiFi and HaLow news. WiFi NOW Weekly Newsletter Wednesday, December 9, 2026 Record WLAN revenue, weekly roundup, and WiFi N…",
+      "date": "2026-12-09",
+      "at": "17:41",
+      "platform": "Email",
+      "source": "Wi-Fi NOW",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Wi-Fi NOW — Wi-Fi News: Record WLAN revenues for 3Q26 | Weekly roundup | WiFi NOW Awards finalists announced! ⏎ Wi-Fi 7 tops half of indoor AP shipments, plus eero, OpenWiFi and HaLow news. ⏎ WiFi NOW Weekly Newsletter ⏎ View this email in your browser ⏎ Wednesday, December 9, 2026 ⏎ Record WLAN revenue, weekly roundup, and WiFi NOW Awards finalists ⏎ [RESEARCH & ANALYSIS] ⏎ Enterprise WLAN market sets quarterly revenue record as Wi-Fi 7 tops 50% of indoor AP shipments, Dell’Oro says ⏎ Dell’Oro Group says enterprise WLAN revenue hit a record in Q3 2026 as Wi-Fi 7 accounted for more than half of indoor ac…"
+    },
+    {
+      "subcategory": "noticia",
+      "type": "Notícia",
+      "topic": "Knowledge Brief: Transforming Wi-Fi network design with AI | Understanding ambient IoT | intelligent residential gateways",
+      "body": "Explore Hamina’s AI Wi-Fi design, the Ambient IoT standards landscape, and the three pillars of intelligent residential gateways. Weekly Knowledge Brief: AI Wi-Fi design, Ambient I…",
+      "date": "2026-12-09",
+      "at": "17:41",
+      "platform": "Email",
+      "source": "WiFi NOW",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "WiFi NOW — Knowledge Brief: Transforming Wi-Fi network design with AI | Understanding ambient IoT | intelligent residential gateways ⏎ Explore Hamina’s AI Wi-Fi design, the Ambient IoT standards landscape, and the three pillars of intelligent residential gateways. ⏎ Weekly Knowledge Brief: ⏎ AI Wi-Fi design, Ambient IoT, and intelligent residential gateways ⏎ December 5, 2026 ⏎ [EXPERT INSIGHTS] ⏎ Hamina Wireless: How AI is transforming enterprise Wi-Fi network design ⏎ Hamina Wireless uses AI to model buildings, plan capacity, place access points, and route cables. Founder Jussi Kiviniemi explains how…"
+    },
+    {
+      "subcategory": "noticia",
+      "type": "Notícia",
       "topic": "Distinguished Engineer.",
       "body": "",
       "date": "2026-12-07",
@@ -378,20 +406,6 @@
       "tag": "GERAL",
       "title": "",
       "text": "Wi-Fi NOW — Wi-Fi News: Updated Wi-Fi 8 tracker | Cisco's Wi-Fi 8 view | Weekly roundup | Tech Watch with Hamina! ⏎ All the Wi-Fi news & analysis. Every week - right here. ⏎ WiFi NOW Weekly Newsletter ⏎ View this email in your browser ⏎ Wednesday, December 2, 2026 ⏎ Updated Wi-Fi 8 tracker, weekly roundup, & Cisco's Wi-Fi 8 view ⏎ [AI NETWORKING] ⏎ UPDATED Wi-Fi 8 tracker: Wi-Fi 8 routers reach retail as gFiber and VNPT unveil broadband gateways ⏎ Certified Wi-Fi 8 products are still more than a year away but that’s not stopping vendors and ISPs from launching or announcing Wi-Fi 8 products. ⏎ Read more…"
-    },
-    {
-      "subcategory": "noticia",
-      "type": "Notícia",
-      "topic": "Knowledge Brief: Transforming Wi-Fi network design with AI | Understanding ambient IoT | intelligent residential gateways",
-      "body": "Explore Hamina’s AI Wi-Fi design, the Ambient IoT standards landscape, and the three pillars of intelligent residential gateways. Weekly Knowledge Brief: AI Wi-Fi design, Ambient I…",
-      "date": "2026-12-07",
-      "at": "12:01",
-      "platform": "Email",
-      "source": "WiFi NOW",
-      "app": "Gmail",
-      "tag": "GERAL",
-      "title": "",
-      "text": "WiFi NOW — Knowledge Brief: Transforming Wi-Fi network design with AI | Understanding ambient IoT | intelligent residential gateways ⏎ Explore Hamina’s AI Wi-Fi design, the Ambient IoT standards landscape, and the three pillars of intelligent residential gateways. ⏎ Weekly Knowledge Brief: ⏎ AI Wi-Fi design, Ambient IoT, and intelligent residential gateways ⏎ December 5, 2026 ⏎ [EXPERT INSIGHTS] ⏎ Hamina Wireless: How AI is transforming enterprise Wi-Fi network design ⏎ Hamina Wireless uses AI to model buildings, plan capacity, place access points, and route cables. Founder Jussi Kiviniemi explains how…"
     },
     {
       "subcategory": "noticia",
