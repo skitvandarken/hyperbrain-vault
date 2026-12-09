@@ -1,18 +1,18 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-08T02:11:49.844Z",
+  "generated_at": "2026-12-09T16:33:37.695Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-08"
+    "to": "2026-12-09"
   },
-  "total": 69,
+  "total": 70,
   "counts": {
     "webinar": 4,
     "evento": 12,
     "seguranca": 8,
     "noticia": 34,
     "produto": 6,
-    "outro": 5
+    "outro": 6
   },
   "items": [
     {
@@ -910,6 +910,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Better Stack — Herdr Desktop Keeps Your Agents Running When Your Laptop Sleeps"
+    },
+    {
+      "subcategory": "outro",
+      "type": "Outro",
+      "topic": "Itens vendendo rápido: Aparelho de Rede QOTOM 10Gb Denverton CPU C3558 C3758R 5...",
+      "body": "Ofertas boas demais para deixar passar . -40% 203.207,25 Kz 121.990,72 Kz . . -67% 96.459,84 Kz 31.437,94 Kz . . -22% 31.592,81 Kz 24.701,24 Kz Mais . . . 222.167,36 Kz . . -60% 12…",
+      "date": "2026-12-09",
+      "at": "17:31",
+      "platform": "Email",
+      "source": "AliExpress",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "AliExpress — Itens vendendo rápido: Aparelho de Rede QOTOM 10Gb Denverton CPU C3558 C3758R 5... ⏎ Ofertas boas demais para deixar passar ⏎ . ⏎ -40% ⏎ 203.207,25 Kz ⏎ 121.990,72 Kz ⏎ . ⏎ . ⏎ -67% ⏎ 96.459,84 Kz ⏎ 31.437,94 Kz ⏎ . ⏎ . ⏎ -22% ⏎ 31.592,81 Kz ⏎ 24.701,24 Kz ⏎ Mais ⏎ . ⏎ . ⏎ . ⏎ 222.167,36 Kz ⏎ . ⏎ . ⏎ -60% ⏎ 126.437,61 Kz ⏎ . ⏎ . ⏎ -10% ⏎ 126.083,63 Kz ⏎ . ⏎ . ⏎ -25% ⏎ 166.946,32 Kz ⏎ . ⏎ . ⏎ -48% ⏎ 93.506,31 Kz ⏎ . ⏎ . ⏎ -32% ⏎ 139.435,35 Kz ⏎ . ⏎ . ⏎ . ⏎ 272.288,87 Kz ⏎ . ⏎ . ⏎ -30% ⏎ 105.596,97 Kz ⏎ . ⏎ . ⏎ -28% ⏎ 37.223,32 Kz ⏎ . ⏎ . ⏎ -30% ⏎ 97.289,48 Kz ⏎ . ⏎ . ⏎ . ⏎ 37.787,48 Kz ⏎ . ⏎ .…"
     },
     {
       "subcategory": "outro",
