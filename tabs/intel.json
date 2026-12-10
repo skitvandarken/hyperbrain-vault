@@ -1,16 +1,16 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-10T11:39:26.156Z",
+  "generated_at": "2026-12-10T12:01:25.566Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-10"
   },
-  "total": 73,
+  "total": 74,
   "counts": {
     "webinar": 4,
     "evento": 12,
     "seguranca": 9,
-    "noticia": 35,
+    "noticia": 36,
     "produto": 6,
     "outro": 7
   },
@@ -364,6 +364,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Eugene Kaspersky publicou — * On the benefits of total distrust – or a farewell to corporate VPN * ⏎ Corporate VPN is a technology of great historical importance: it’s what first made remote work a normal part of working life. The peak came during covid: without VPNs, mass remote-working simply wouldn’t have taken off. ⏎ But mass adoption also exposed the model’s limitations. By its very nature, a VPN doesn’t give the user access to a specific service; instead, it hands them the keys to an entire network or subnet. From there, the all-too-familiar fun begins: vulnerable gateways, stolen credentials, sprawling exceptions…"
+    },
+    {
+      "subcategory": "noticia",
+      "type": "Notícia",
+      "topic": "Starting now: What's next for the public cloud after Ubuntu 22.04 LTS end of standard support?",
+      "body": "Hi Lukeba, Your talk, What's next for the public cloud after Ubuntu 22.04 LTS end of standard support?, is about to begin. We look forward to your participation! Join live talk now…",
+      "date": "2026-12-10",
+      "at": "13:00",
+      "platform": "Email",
+      "source": "BrightTALK",
+      "app": "Outlook",
+      "tag": "GERAL",
+      "title": "",
+      "text": "BrightTALK — Starting now: What's next for the public cloud after Ubuntu 22.04 LTS end of standard support? ⏎ Hi Lukeba, Your talk, What's next for the public cloud after Ubuntu 22.04 LTS end of standard support?, is about to begin. We look forward to your participation! Join live talk now Thank you, Ubuntu and Canonical You received this email because"
     },
     {
       "subcategory": "noticia",
