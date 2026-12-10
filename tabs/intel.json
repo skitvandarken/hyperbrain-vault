@@ -1,16 +1,16 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-10T16:08:25.759Z",
+  "generated_at": "2026-12-10T16:13:55.491Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-10"
   },
-  "total": 77,
+  "total": 79,
   "counts": {
     "webinar": 4,
-    "evento": 12,
+    "evento": 13,
     "seguranca": 10,
-    "noticia": 37,
+    "noticia": 38,
     "produto": 6,
     "outro": 8
   },
@@ -70,6 +70,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Milesight IoT Team — Join Our Webinar: Explore New Possibilities in Retail Analytics ⏎ Learn how to go beyond basic people counting and bring greater value to your retail solutions. ⏎ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏"
+    },
+    {
+      "subcategory": "evento",
+      "type": "Conferência",
+      "topic": "Make Microsoft Ignite insights work harder for your business",
+      "body": "Turn Microsoft Ignite insights into action in the Partner Activation Zone. Your Microsoft Ignite next steps start here Access partner-focused announcements and on-demand sessions i…",
+      "date": "2026-12-10",
+      "at": "17:13",
+      "platform": "Email",
+      "source": "Microsoft AI Cloud Partner Program",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Microsoft AI Cloud Partner Program — Make Microsoft Ignite insights work harder for your business ⏎ Turn Microsoft Ignite insights into action in the Partner Activation Zone. ⏎ Está a ter problemas com a visualização deste e-mail? | Ver como uma página Web ⏎ Your Microsoft Ignite next steps start here ⏎ Access partner-focused announcements and on-demand sessions in the Partner Activation Zone. ⏎ Start in the Partner Activation Zone ⏎ Microsoft Ignite was just the beginning. Here’s what comes next. ⏎ The Partner Activation Zone brings together partner-focused Microsoft Ignite announcements and on-demand sessions so you can revisi…"
     },
     {
       "subcategory": "evento",
@@ -378,6 +392,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Eugene Kaspersky publicou — * On the benefits of total distrust – or a farewell to corporate VPN * ⏎ Corporate VPN is a technology of great historical importance: it’s what first made remote work a normal part of working life. The peak came during covid: without VPNs, mass remote-working simply wouldn’t have taken off. ⏎ But mass adoption also exposed the model’s limitations. By its very nature, a VPN doesn’t give the user access to a specific service; instead, it hands them the keys to an entire network or subnet. From there, the all-too-familiar fun begins: vulnerable gateways, stolen credentials, sprawling exceptions…"
+    },
+    {
+      "subcategory": "noticia",
+      "type": "Notícia",
+      "topic": "A different AI voice for each speaker",
+      "body": "Three updates, one minute to read. Hi Lukeba Three product updates from this month, in one minute. A different AI voice for every speaker. KUDO AI switches voices when the speaker …",
+      "date": "2026-12-10",
+      "at": "17:13",
+      "platform": "Webex",
+      "source": "The Brief, from KUDO",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "The Brief, from KUDO — A different AI voice for each speaker ⏎ Three updates, one minute to read. ⏎ Hi Lukeba ⏎ Three product updates from this month, in one minute. ⏎ A different AI voice for every speaker. KUDO AI switches voices when the speaker changes, and each speaker keeps theirs for the whole session in every language. Panels and Q&As become easy to follow by ear. Read the full release ⏎ Subtitle overlay. Live translated subtitles in a floating window you can move, resize and fade. Useful on a second screen, a phone or a broadcast feed. Read more ⏎ Webex. Same KUDO AI, now inside Webex meetings and events.…"
     },
     {
       "subcategory": "noticia",
