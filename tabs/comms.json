@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.tab.comms.v1",
-  "generated_at": "2026-12-10T09:40:30.784Z",
+  "generated_at": "2026-12-10T09:45:56.489Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-10"
@@ -13,6 +13,37 @@
     "memory": 2
   },
   "followups": [
+    {
+      "id": "followup:filipa-irma",
+      "contact": "Filipa Irmã",
+      "aliases": [
+        "Filipa Irmã"
+      ],
+      "phone": "",
+      "scope": "pessoal",
+      "attempts": 2,
+      "channels": [
+        "Telefone"
+      ],
+      "last_date": "2026-12-10",
+      "last_time": "10:42",
+      "timestamp": "2026-12-10 10:42",
+      "note": "Chamada não atendida",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "time": "10:42",
+          "channel": "Telefone",
+          "summary": "Chamada não atendida"
+        },
+        {
+          "date": "2026-12-10",
+          "time": "10:38",
+          "channel": "Telefone",
+          "summary": "Chamada não atendida"
+        }
+      ]
+    },
     {
       "id": "followup:sogepower",
       "contact": "SOGEPOWER",
@@ -35,31 +66,6 @@
           "time": "10:38",
           "channel": "SMS",
           "summary": "SMS: «Vai viajar fim do ano? Faz a manutencao periodica do seu veiculo e viaje tranquilo e com s…»"
-        }
-      ]
-    },
-    {
-      "id": "followup:filipa-irma",
-      "contact": "Filipa Irmã",
-      "aliases": [
-        "Filipa Irmã"
-      ],
-      "phone": "",
-      "scope": "pessoal",
-      "attempts": 1,
-      "channels": [
-        "Telefone"
-      ],
-      "last_date": "2026-12-10",
-      "last_time": "10:38",
-      "timestamp": "2026-12-10 10:38",
-      "note": "Chamada não atendida",
-      "history": [
-        {
-          "date": "2026-12-10",
-          "time": "10:38",
-          "channel": "Telefone",
-          "summary": "Chamada não atendida"
         }
       ]
     },
