@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 100,
+    "compra": 101,
     "venda": 27
   },
-  "generated_at": "2026-12-10T14:41:59Z",
+  "generated_at": "2026-12-10T14:47:30Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "Arrendo este T2 · Uma sala · Cozinha americana · Climatizado · Quintal com privacidade partilhado só entrada · Garagem · Preço 140 mil · Kz negociável · Casa Limpa · nunca antes habitado · Comissão vem do cliente · Taxa…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-10 15:45:00",
+      "localizacao": "Fubo ,Depois da casa juventude junto ao restaura",
+      "preco": "140 mil",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Arrendo este T2"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -1759,5 +1773,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 127
+  "total": 128
 }
