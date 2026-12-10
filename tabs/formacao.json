@@ -1,18 +1,32 @@
 {
   "schema": "hyperbrain.tab.formacao.v1",
-  "generated_at": "2026-12-09T16:38:49.110Z",
+  "generated_at": "2026-12-10T09:40:30.708Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-09"
+    "to": "2026-12-10"
   },
-  "total": 12,
+  "total": 14,
   "counts": {
-    "curso": 6,
-    "bolsa": 2,
+    "curso": 7,
+    "bolsa": 3,
     "webinar": 3,
     "evento": 1
   },
   "items": [
+    {
+      "subcategory": "curso",
+      "type": "Curso",
+      "topic": "Lembrete: Bilhetes – Workshop de Engenharia 2026 (Digital.ao)",
+      "body": "Auditório da Digital.ao, Luanda, Angola",
+      "date": "2026-12-10",
+      "at": "10:38",
+      "platform": "Agenda",
+      "source": "Agenda",
+      "app": "Calendário",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Lembrete: Bilhetes – Workshop de Engenharia 2026 (Digital.ao) — 11:00 – 11:15 ⏎ Auditório da Digital.ao, Luanda, Angola"
+    },
     {
       "subcategory": "curso",
       "type": "Curso",
@@ -96,6 +110,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "#17 Imersão FullCycle (191 mensagens) — 📣 Mencionou o seu nome: ~ Equipe Full Cycle: ✨ Fica o convite: conheça o MBA Eng. Software com IA e garanta o seu acesso vitalício. ⏎ Bora bater um papo com o nosso time. Vamos entender o seu momento e liberar a melhor oferta do ano, sem nenhuma taxa de matrícula. ⏎ 👉 https://fcycle.co/16-11-mba-ia-black-vitalicia"
+    },
+    {
+      "subcategory": "bolsa",
+      "type": "Bolsa",
+      "topic": "Lembrete: Inscrições – ADS 2026 e DevFest Luanda 2026",
+      "body": "",
+      "date": "2026-12-10",
+      "at": "10:38",
+      "platform": "Agenda",
+      "source": "Agenda",
+      "app": "Agenda",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Lembrete: Inscrições – ADS 2026 e DevFest Luanda 2026 — 10:30"
     },
     {
       "subcategory": "bolsa",

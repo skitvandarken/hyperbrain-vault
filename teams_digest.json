@@ -1,20 +1,20 @@
 {
   "schema": "hyperbrain.teams.digest.v1",
-  "generated_at": "2026-12-10T09:35:06.913Z",
+  "generated_at": "2026-12-10T09:40:29.122Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-09"
+    "to": "2026-12-10"
   },
   "counts": {
-    "raw": 88,
-    "unique": 74,
+    "raw": 89,
+    "unique": 75,
     "threads": 19,
     "high": 4,
     "medium": 5,
     "low": 10
   },
   "intents": {
-    "context": 41,
+    "context": 42,
     "action": 7,
     "noise": 9,
     "meeting": 6,
@@ -166,18 +166,19 @@
       "id": "meeting:weekly-meeting-mkt-telcables-south-africa",
       "name": "Weekly Meeting | MKT & TelCables South Africa",
       "type": "meeting",
-      "messages": 4,
+      "messages": 5,
       "participants": [
         "Attention",
         "Fireflies.ai Notetaker Rick",
-        "Rosema"
+        "Rosema",
+        "Seshni Moodaly"
       ],
       "first_seen": "2026-11-26 17:58",
-      "last_seen": "2026-12-03 13:32",
+      "last_seen": "2026-12-10 11:38",
       "intents": {
         "system": 1,
         "meeting": 2,
-        "context": 1
+        "context": 2
       },
       "value": "medium",
       "summary": "Reunião semanal cancelada (fev. 2027).",

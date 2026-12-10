@@ -1,16 +1,16 @@
 {
   "schema": "hyperbrain.tab.acsa.v1",
-  "generated_at": "2026-12-09T16:49:48.208Z",
+  "generated_at": "2026-12-10T09:40:30.725Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-09"
+    "to": "2026-12-10"
   },
   "total": 27,
   "counts": {
     "high": 5,
     "medium": 12,
     "low": 10,
-    "deduplicated": 4
+    "deduplicated": 5
   },
   "items": [
     {
@@ -136,6 +136,30 @@
       "categoryLabel": "Ação"
     },
     {
+      "id": "teams:meeting:weekly-meeting-mkt-telcables-south-africa",
+      "source": "teams",
+      "sources": [
+        "teams",
+        "outlook"
+      ],
+      "title": "Weekly Meeting | MKT & TelCables South Africa",
+      "summary": "Reunião semanal cancelada (fev. 2027).",
+      "value": "medium",
+      "action": null,
+      "date": "2026-12-10",
+      "time": "11:38",
+      "timestamp": "2026-12-10 11:38",
+      "participants": [
+        "Attention",
+        "Fireflies.ai Notetaker Rick",
+        "Rosema",
+        "Seshni Moodaly"
+      ],
+      "messages": 5,
+      "sender": "",
+      "categoryLabel": "Reunião"
+    },
+    {
       "id": "teams:meeting:marketing-sprint-planning-meetings",
       "source": "teams",
       "sources": [
@@ -215,29 +239,6 @@
       "messages": 3,
       "sender": "",
       "categoryLabel": "Anúncio"
-    },
-    {
-      "id": "teams:meeting:weekly-meeting-mkt-telcables-south-africa",
-      "source": "teams",
-      "sources": [
-        "teams",
-        "outlook"
-      ],
-      "title": "Weekly Meeting | MKT & TelCables South Africa",
-      "summary": "Reunião semanal cancelada (fev. 2027).",
-      "value": "medium",
-      "action": null,
-      "date": "2026-12-03",
-      "time": "13:32",
-      "timestamp": "2026-12-03 13:32",
-      "participants": [
-        "Attention",
-        "Fireflies.ai Notetaker Rick",
-        "Rosema"
-      ],
-      "messages": 4,
-      "sender": "",
-      "categoryLabel": "Reunião"
     },
     {
       "id": "teams:meeting:weekly-meeting-mkt-telcables-nigeria",
