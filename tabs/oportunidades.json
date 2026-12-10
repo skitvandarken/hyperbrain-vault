@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 90,
+    "compra": 91,
     "venda": 26
   },
-  "generated_at": "2026-12-09T17:05:50Z",
+  "generated_at": "2026-12-10T10:40:01Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "ESTOU NA CASA CORRE · ARRENDA-SE APARTAMENTO T1 · LOCALIZADO NO MORRO BENTO KIKAGIL · PREÇO 200 MIL · DISCRIÇÃO · 1 QUARTO · 1 SALA · 1 COZINHA COM ARMÁRIOS · WC · CONDIÇÕES · MUSAICADO TETO PLACA CANALIZADA PAREDES ESTU…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-10 11:38:00",
+      "localizacao": "MORRO BENTO KIKAGIL",
+      "preco": "200 MIL",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "ESTOU NA CASA CORRE"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -1605,5 +1619,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 116
+  "total": 117
 }
