@@ -1,20 +1,20 @@
 {
   "schema": "hyperbrain.teams.digest.v1",
-  "generated_at": "2026-12-10T10:07:23.976Z",
+  "generated_at": "2026-12-10T10:12:44.659Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-10"
   },
   "counts": {
-    "raw": 89,
-    "unique": 75,
+    "raw": 90,
+    "unique": 76,
     "threads": 19,
     "high": 4,
     "medium": 5,
     "low": 10
   },
   "intents": {
-    "context": 42,
+    "context": 43,
     "action": 7,
     "noise": 9,
     "meeting": 6,
@@ -141,6 +141,29 @@
       ]
     },
     {
+      "id": "meeting:weekly-meeting-mkt-telcables-south-africa",
+      "name": "Weekly Meeting | MKT & TelCables South Africa",
+      "type": "meeting",
+      "messages": 6,
+      "participants": [
+        "Alisha Badassy",
+        "Attention",
+        "Fireflies.ai Notetaker Rick",
+        "Rosema",
+        "Seshni Moodaly"
+      ],
+      "first_seen": "2026-11-26 17:58",
+      "last_seen": "2026-12-10 12:08",
+      "intents": {
+        "system": 1,
+        "meeting": 2,
+        "context": 3
+      },
+      "value": "medium",
+      "summary": "Reunião semanal cancelada (fev. 2027).",
+      "actions": []
+    },
+    {
       "id": "meeting:marketing-sprint-planning-meetings",
       "name": "Marketing | Sprint Planning Meetings",
       "type": "meeting",
@@ -160,28 +183,6 @@
       },
       "value": "medium",
       "summary": "Sprint planning cancelado; pastas do SharePoint reorganizadas.",
-      "actions": []
-    },
-    {
-      "id": "meeting:weekly-meeting-mkt-telcables-south-africa",
-      "name": "Weekly Meeting | MKT & TelCables South Africa",
-      "type": "meeting",
-      "messages": 5,
-      "participants": [
-        "Attention",
-        "Fireflies.ai Notetaker Rick",
-        "Rosema",
-        "Seshni Moodaly"
-      ],
-      "first_seen": "2026-11-26 17:58",
-      "last_seen": "2026-12-10 11:38",
-      "intents": {
-        "system": 1,
-        "meeting": 2,
-        "context": 2
-      },
-      "value": "medium",
-      "summary": "Reunião semanal cancelada (fev. 2027).",
       "actions": []
     },
     {
