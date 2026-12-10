@@ -1,15 +1,15 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-10T14:08:54.305Z",
+  "generated_at": "2026-12-10T16:08:25.759Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-10"
   },
-  "total": 76,
+  "total": 77,
   "counts": {
     "webinar": 4,
     "evento": 12,
-    "seguranca": 9,
+    "seguranca": 10,
     "noticia": 37,
     "produto": 6,
     "outro": 8
@@ -238,6 +238,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "WiFi NOW — April 19-21 2027: WWC is back - with more wireless insights & more reasons to join! ⏎ Now covering Wi-Fi, UWB, Bluetooth, & emerging wireless tech - don't miss it. ⏎ Wi-Fi NOW Announcement ⏎ View this email in your browser ⏎ WWC is back - with more wireless insights & more reasons to join! ⏎ The next era of wireless innovation is taking shape: AI is transforming how networks are designed, managed, and experienced. Wi-Fi 8 is bringing a new focus on reliability and performance, while UWB, Wi-Fi HaLow, and Bluetooth are creating new opportunities across personal devices as well as industry. ⏎ N…"
+    },
+    {
+      "subcategory": "seguranca",
+      "type": "Segurança",
+      "topic": "Every Proof That Kills Encryption, Ranked",
+      "body": "",
+      "date": "2026-12-10",
+      "at": "17:03",
+      "platform": "YouTube",
+      "source": "Better Stack",
+      "app": "YouTube",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Better Stack — Every Proof That Kills Encryption, Ranked"
     },
     {
       "subcategory": "seguranca",
