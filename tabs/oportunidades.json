@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 96,
+    "compra": 97,
     "venda": 27
   },
-  "generated_at": "2026-12-10T11:39:36Z",
+  "generated_at": "2026-12-10T11:45:01Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "📷 NEGÓCIO RÁPIDO · °Suzuki Jimmy all Grip Novo · °Motor: selado · °Caixa: Automática · °Ac: Gela perfeitamente · °Série de matricula: LDA · °kilometragem: 9 mkm · °Pintura: origem · °Interior Impecável · ⛽ Combustível: G…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-10 12:42:00",
+      "localizacao": "Benfica Talatona minha casa",
+      "preco": "22.500.000",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Preço: 22.500.000 negociável"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -1703,5 +1717,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 123
+  "total": 124
 }
