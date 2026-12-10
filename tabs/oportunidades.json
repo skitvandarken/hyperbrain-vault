@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 95,
+    "compra": 96,
     "venda": 27
   },
-  "generated_at": "2026-12-10T11:28:32Z",
+  "generated_at": "2026-12-10T11:39:36Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "📷 Vende-se esta viatura Toyota Yaris motor de tampinha trabalha no relógio caixa cancelada ar condicionado manutenção carro nunca sofreu embate localizado Calemba dois 2.999.000.00 negociável choco Šokota não Cliente 150…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-10 12:38:00",
+      "localizacao": "Calemba dois 2.999.000.00 negociável choco Šokot",
+      "preco": "2.999.000",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Vende-se esta viatura Toyota Yaris motor de tampinha trabalha no relógio caixa cancelada a…"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -1689,5 +1703,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 122
+  "total": 123
 }

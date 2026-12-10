@@ -1,18 +1,18 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-10T09:40:30.381Z",
+  "generated_at": "2026-12-10T11:39:26.156Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-10"
   },
-  "total": 72,
+  "total": 73,
   "counts": {
     "webinar": 4,
     "evento": 12,
     "seguranca": 9,
     "noticia": 35,
     "produto": 6,
-    "outro": 6
+    "outro": 7
   },
   "items": [
     {
@@ -938,6 +938,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Better Stack — Herdr Desktop Keeps Your Agents Running When Your Laptop Sleeps"
+    },
+    {
+      "subcategory": "outro",
+      "type": "Outro",
+      "topic": "GITEX 2026: robots down for the count, an abundance of AI, and 200 selfies.",
+      "body": "GITEX is as spectacular and as packed as ever – and this year it’s bigger still. It’s one of the most important events on the global tech-business calendar, and we wouldn’t miss it…",
+      "date": "2026-12-10",
+      "at": "12:38",
+      "platform": "LinkedIn",
+      "source": "Eugene Kaspersky",
+      "app": "LinkedIn",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Eugene Kaspersky publicou — * GITEX 2026: robots down for the count, an abundance of AI, and 200 selfies. * ⏎ GITEX is as spectacular and as packed as ever – and this year it’s bigger still. It’s one of the most important events on the global tech-business calendar, and we wouldn’t miss it for the world. ⏎ Everywhere you turn, it’s AI, AI, and more AI, and there are plenty of humanoid robots too doing all sorts of increasingly impressive human-resembling (and also human-impossible!) things. Curiously, some occasionally lie around as if waiting for the knockout counter. Are they taking a breather?... ⏎ Cybersecurity has…"
     },
     {
       "subcategory": "outro",
