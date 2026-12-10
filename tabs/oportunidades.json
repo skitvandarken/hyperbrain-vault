@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 98,
+    "compra": 99,
     "venda": 27
   },
-  "generated_at": "2026-12-10T11:50:36Z",
+  "generated_at": "2026-12-10T12:57:36Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "938325738",
+      "descricao": "📷 ASUS ZenBook Duo Screen · #Estado Perfeito ·. · #CPU · Intel Core i7 10th Geração (i7-10510U ) · Frequência 2.30GHz @Turbo 4.90GHz · Núcleos: 4 / Processadores Lógicos: 8 ·. · #Armazenamento · ✅SSD NVMe 512GB · ✅RAM 16…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-10 13:56:00",
+      "localizacao": "",
+      "preco": "885.000kz",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "SSD NVMe 512GB"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -1731,5 +1745,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 125
+  "total": 126
 }
