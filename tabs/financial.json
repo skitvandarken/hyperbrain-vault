@@ -1,13 +1,21 @@
 {
   "schema": "hyperbrain.tab.financial.v1",
-  "generated_at": "2026-12-10T11:50:25.724Z",
+  "generated_at": "2026-12-10T14:41:53.815Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-10"
   },
-  "total": 62,
+  "total": 63,
   "latest_day": "2026-12-10",
   "items": [
+    {
+      "date": "2026-12-10",
+      "at": "15:41",
+      "app": "Gmail",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Host2Africa — Factura do Cliente | Customer Invoice ⏎ Caro(a) SPACEALL COMERCIO E PREST DE SERVIÇOS (SPACEALL), ⏎ A sua factura foi gerada na segunda-feira dia 10/12/2026. ⏎ O seu método de pagamento é: Pagamentos AC (Referência Multicaixa) ⏎ Para visualizar ou gerar a referência de pagamento Multicaixa clique aqui: Visualizar/Gerar Referência de Pagamento Multicaixa ⏎ Factura #4452 ⏎ Items da factura ⏎ Revendedor Silver - fluxo-host.com (09/01/2027 - 08/02/2027) AOA7.990,00 AOA ⏎ ------------------------------------------------------ ⏎ Sub-total: AOA7.990,00 AOA ⏎ 14.00% IVA: AOA0,00 AOA ⏎ Crédito: AOA0…"
+    },
     {
       "date": "2026-12-10",
       "at": "12:48",

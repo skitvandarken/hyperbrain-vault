@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 99,
+    "compra": 100,
     "venda": 27
   },
-  "generated_at": "2026-12-10T12:57:36Z",
+  "generated_at": "2026-12-10T14:41:59Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "SUÍTE VASTA PODES ADAPTAR COMO T1 INDIVIDUAL · ARRENDA-SE SUÍTE SUPER VASTA COM COZINHA · ATT: PODE SE ADAPTAR COMO T1 · LOCAL MORRO BENTO LADO OPOSTO DA IMETRO · PREÇO: 100 MIL 6 MESES · QUARTO · WC · COZINHA · LADRILHA…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-10 15:39:00",
+      "localizacao": "MORRO BENTO LADO OPOSTO DA IMETRO",
+      "preco": "100 MIL",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "SUÍTE VASTA PODES ADAPTAR COMO T1 INDIVIDUAL"
+    },
     {
       "categoria": "compra",
       "contato": "938325738",
@@ -1745,5 +1759,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 126
+  "total": 127
 }
