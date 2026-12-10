@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 101,
+    "compra": 102,
     "venda": 27
   },
-  "generated_at": "2026-12-10T14:47:30Z",
+  "generated_at": "2026-12-10T15:09:32Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "📷 📱 iPhone 12 Pro (128GB) · ✅ Tudo operacional · 🔒 Nunca aberto · 🔋 Saúde da bateria: 88% · 💾 Armazenamento:128GB · 💰 Preço: 335.000 Kz · 🔄 Troca disponível · @all",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-10 16:07:00",
+      "localizacao": "",
+      "preco": "335.000 Kz",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "iPhone 12 Pro (128GB)"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -1773,5 +1787,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 128
+  "total": 129
 }
