@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 92,
+    "compra": 93,
     "venda": 27
   },
-  "generated_at": "2026-12-10T10:45:28Z",
+  "generated_at": "2026-12-10T11:00:15Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "🎥 Em Arrendamento: T1 Vasto Privado · 📍Morro Bento/Unidade das FAA · Comodidade: · 1-Quarto · 1-Sala Vasta · 1-Cozinha Americana · 1-Quintal toda pavimentada · Condições: · Ladrilhada · Teto placa · 1-Terraço · Água da r…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-10 11:58:00",
+      "localizacao": "Morro Bento/Unidade das FAA",
+      "preco": "130.000",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Em Arrendamento: T1 Vasto Privado"
+    },
     {
       "categoria": "compra",
       "contato": "+244 932547742",
@@ -1647,5 +1661,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 119
+  "total": 120
 }
