@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 93,
+    "compra": 94,
     "venda": 27
   },
-  "generated_at": "2026-12-10T11:00:15Z",
+  "generated_at": "2026-12-10T11:07:09Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "🎥 Arrenda-se está moradia tipologia T-1. Localização Morro-Bento kicagil, beira estrada ( asfalto). · Preço: 60 mil kzs mês. · Detalhes: · (1)- Quarto (Suite) · (1)- Sala · (1) pequena cozinha adaptada com balcão. · Cond…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-10 12:04:00",
+      "localizacao": "Morro-Bento kicagil, beira estrada ( asfalto)",
+      "preco": "60 mil kz",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Arrenda-se está moradia tipologia T-1. Localização Morro-Bento kicagil, beira estrada ( as…"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -1661,5 +1675,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 120
+  "total": 121
 }
