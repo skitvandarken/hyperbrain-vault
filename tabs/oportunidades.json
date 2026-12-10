@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 102,
+    "compra": 103,
     "venda": 27
   },
-  "generated_at": "2026-12-10T15:09:32Z",
+  "generated_at": "2026-12-10T17:52:28Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "📷 iPhone 11 Pro Max📲 · Estado: Semi Novo🆕 · Capacidade: 64GB💾 · Face ID: OFF❎ · Bateria: 100%🔋 · Valor: 220.000kz💰 · VISOR NOVO LIMPO🆕",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-10 18:50:00",
+      "localizacao": "",
+      "preco": "220.000kz",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "iPhone 11 Pro Max📲"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -1787,5 +1801,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 129
+  "total": 130
 }
