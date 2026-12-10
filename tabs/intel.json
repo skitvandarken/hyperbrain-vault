@@ -1,16 +1,16 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-10T16:13:55.491Z",
+  "generated_at": "2026-12-10T16:35:55.460Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-10"
   },
-  "total": 79,
+  "total": 80,
   "counts": {
     "webinar": 4,
     "evento": 13,
     "seguranca": 10,
-    "noticia": 38,
+    "noticia": 39,
     "produto": 6,
     "outro": 8
   },
@@ -392,6 +392,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Eugene Kaspersky publicou — * On the benefits of total distrust – or a farewell to corporate VPN * ⏎ Corporate VPN is a technology of great historical importance: it’s what first made remote work a normal part of working life. The peak came during covid: without VPNs, mass remote-working simply wouldn’t have taken off. ⏎ But mass adoption also exposed the model’s limitations. By its very nature, a VPN doesn’t give the user access to a specific service; instead, it hands them the keys to an entire network or subnet. From there, the all-too-familiar fun begins: vulnerable gateways, stolen credentials, sprawling exceptions…"
+    },
+    {
+      "subcategory": "noticia",
+      "type": "Notícia",
+      "topic": "This Proof Could Kill Bitcoin and Your SSH Keys #openai #cryptography #ai",
+      "body": "",
+      "date": "2026-12-10",
+      "at": "17:33",
+      "platform": "YouTube",
+      "source": "Better Stack",
+      "app": "YouTube",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Better Stack — This Proof Could Kill Bitcoin and Your SSH Keys #openai #cryptography #ai"
     },
     {
       "subcategory": "noticia",
