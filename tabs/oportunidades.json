@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 97,
+    "compra": 98,
     "venda": 27
   },
-  "generated_at": "2026-12-10T11:45:01Z",
+  "generated_at": "2026-12-10T11:50:36Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "📷 Mullas intermediações · Vem buscar teu · AMARRO CORREEE · Kia picanto 1.2 · Motor seco trabalha no · Caixa automática · Teto panorâmico · Att o carro anda normalmente Caixa tem mais força na retaguarda · Preço: 2.700.0…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-10 12:46:00",
+      "localizacao": "golf 2 banco BIC",
+      "preco": "2.700.000.00",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Att o carro anda normalmente Caixa tem mais força na retaguarda"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -1717,5 +1731,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 124
+  "total": 125
 }
