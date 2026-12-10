@@ -1,18 +1,18 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-10T12:48:12.893Z",
+  "generated_at": "2026-12-10T14:08:54.305Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-10"
   },
-  "total": 75,
+  "total": 76,
   "counts": {
     "webinar": 4,
     "evento": 12,
     "seguranca": 9,
     "noticia": 37,
     "produto": 6,
-    "outro": 7
+    "outro": 8
   },
   "items": [
     {
@@ -966,6 +966,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Better Stack — Herdr Desktop Keeps Your Agents Running When Your Laptop Sleeps"
+    },
+    {
+      "subcategory": "outro",
+      "type": "Outro",
+      "topic": "A year ago today, Australia kicked kids off social media – but they’re still there",
+      "body": "Exactly a year ago, Australia’s world-first ban on social media for kids under 16 came into effect. The whole world was watching with bated breath. The result? (Drumroll): the kids…",
+      "date": "2026-12-10",
+      "at": "15:05",
+      "platform": "LinkedIn",
+      "source": "Eugene Kaspersky",
+      "app": "LinkedIn",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Eugene Kaspersky publicou — * A year ago today, Australia kicked kids off social media – but they’re still there * ⏎ Exactly a year ago, Australia’s world-first ban on social media for kids under 16 came into effect. The whole world was watching with bated breath. The result? (Drumroll): the kids are… still on social media. And on several platforms their numbers have actually gone up! ⏎ Yes, millions of accounts were banned – but the kids found their way back in. Here’s how they got past AI-powered selfie-based age checks: ⏎ ✅ They used photos of their parents; ⏎ ✅ They wore masquerade or Guy Fawkes masks; ⏎ ✅ They held…"
     },
     {
       "subcategory": "outro",
