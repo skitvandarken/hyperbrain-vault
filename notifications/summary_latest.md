@@ -1,21 +1,28 @@
-## [2026-12-10 11:57] Resumo do Ciclo
+## [2026-12-10 14:58] Resumo do Ciclo
+
 
 ### Crítico / Ação Necessária
-- 2 chamadas não atendidas de contacto familiar; confirmar necessidade de retorno.
-- Lembretes de ação hoje: inscrições ADS 2026/DevFest Luanda e Imersão IA para Empreendedores; bilhetes Workshop de Engenharia (Digital.ao).
-- Pedido urgente em grupo empresarial: necessidade de técnico para montagem de AC no próprio dia.
-- Pedido em grupo familiar: reenvio de histórico de conversas após perda de dados.
+- Duas chamadas não atendidas de familiar (Filipa Irmã); confirmar e devolver o contacto.
+- Inscrições com prazo hoje: ADS 2026/DevFest Luanda, Imersão IA para Empreendedores e bilhetes do Workshop de Engenharia (Digital.ao).
+- Pedido urgente de montagem de AC para o próprio dia, lançado em grupo empresarial.
+- Pedido familiar para reenviar histórico de conversas após perda de dados.
+- NDA em circulação com parceiro (perevanzex) já acusado como recebido; confirmar assinatura e arquivo.
+- Duas falhas de entrega de email (Mail Delivery System) devolvidas ao remetente; validar endereços.
 
 ### Movimentos Financeiros & Pagamentos
-_(nada a assinalar)_
+- Multicaixa: transferência entre cartões de 3.000,00 Kz concluída com sucesso (10/12).
 
 ### Operacional & Negócio
-- Deploys de produção (spaceallcorp/tceu, GitHub): 2 execuções concluídas com sucesso.
-- Reunião MKT & TelCables South Africa (Teams): alerta sobre ataques ao setor bancário; pendente envio de lista à coordenação até amanhã.
+- GitHub: dois deploys de produção bem-sucedidos em spaceallcorp/tceu (Secure Angular Deploy with Firebase – prod).
+- Reunião MKT & TelCables South Africa: alerta de ataques ao setor bancário; lista a enviar à coordenação até amanhã (Alisha Badassy).
+- Aprovações de redes sociais (Walter Fernandes): conceito de balanço 2027, vídeo 2 e vídeo para encontro de quadros; Rebeca Monteiro aguarda resposta sobre conteúdo TC.
+- Suporte AngolanVPN: vários pedidos de assistência por email a aguardar triagem.
+- Mercado ativo nos grupos de negócio (viaturas e imóveis); procura urgente de Suzuki até ~6M Kz.
 
 ### Ruído / Informativo (Agrupado)
-- Gmail (7): newsletters e convites (Microsoft AI Cloud Partner, Wi-Fi NOW, Milesight IoT).
-- WhatsApp Business (23 em grupos): anúncios de arrendamento/venda e partilhas promocionais ou sociais.
-- Outlook (1): newsletter sobre segurança pós-quântica.
-- Mensagens (1): promoção de oficina automóvel.
-- YouTube (1): alerta de estreia de vídeo musical.
+- Gmail (~16 newsletters): Microsoft Ignite, Wi-Fi NOW e Milesight IoT; ex. novos benefícios AI para parceiros.
+- WhatsApp Business — SÓ BUSINESS (13) e VUM PAAH (~23): classificados de imóveis/viaturas e partilhas; ex. T1 a 60 mil Kz.
+- Outros grupos WhatsApp (~8): partilhas sociais/música e promoção do Sílica ERP.
+- Outlook (3): BrightTALK, talk Ubuntu perdida/on-demand.
+- Mensagens (1): promoção de oficina SOGEPOWER. LinkedIn (1): GITEX 2026.
+- YouTube (3): estreias/vídeos musicais. Pinterest (2), SimpleX (1), Fotos (2): atividade de conta e memórias.
