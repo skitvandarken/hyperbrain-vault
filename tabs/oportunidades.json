@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 94,
+    "compra": 95,
     "venda": 27
   },
-  "generated_at": "2026-12-10T11:07:09Z",
+  "generated_at": "2026-12-10T11:28:32Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "Suzuki alto dos novos · 48mil km percorrido · Motor Selado · Caixa Manual selada · Série A · Preço 7.699.000 Negociável · Pintura de origem · Ac gela · Documento em ordem · Carro sem voltas · Chegou pagou e levou · *carr…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-10 12:26:00",
+      "localizacao": "",
+      "preco": "7.699.000",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Preço 7.699.000 Negociável"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -1675,5 +1689,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 121
+  "total": 122
 }
