@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.tab.acsa.v1",
-  "generated_at": "2026-12-11T18:22:05.595Z",
+  "generated_at": "2026-12-11T18:25:07.591Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-11"
@@ -20,12 +20,9 @@
         "teams"
       ],
       "title": "REDES SOCIAIS | Aprovações",
-      "summary": "Campanha para subsidiárias: alinhar documento, critérios de percentagem e posts.",
+      "summary": "Na mesma Vamos publicar o postal feito por nós. vão perceber a diferença e usarem o nosso.",
       "value": "high",
-      "action": {
-        "title": "Preparar documento de alinhamento",
-        "owner": "team"
-      },
+      "action": null,
       "date": "2026-12-11",
       "time": "20:05",
       "timestamp": "2026-12-11 20:05",
@@ -47,10 +44,10 @@
         "teams"
       ],
       "title": "Alinhamento MKT - Digital & Estratégia - Vertical",
-      "summary": "Revisão de criativos (normas de marca, CTA, idioma) e governação de pedidos.",
+      "summary": "Por outra, os outros pontos que foram abordados, eu não fiz muitas anotações, se vocês poderem partilhar uma ATA síntese, aqui mesmo pelo chat ou por e-mail, seria bom pra ficar re",
       "value": "high",
       "action": {
-        "title": "Formalizar pedidos por e-mail",
+        "title": "Por outra, os outros pontos que foram abordados, eu não fiz muitas anotações, se vocês poderem partilhar uma ATA síntese…",
         "owner": "team"
       },
       "date": "2026-12-09",
@@ -95,7 +92,7 @@
         "teams"
       ],
       "title": "Chrystal Singh",
-      "summary": "Pedido externo: vídeo de parceiro para publicar noutro fórum.",
+      "summary": "Please can you share that partner video with me, I want to get another forum to post it to their database",
       "value": "high",
       "action": {
         "title": "Partilhar vídeo de parceiro",
@@ -118,7 +115,7 @@
         "teams"
       ],
       "title": "AFRICACOM 2026 - COMM",
-      "summary": "Pedido de documento interno sobre o acervo de material para Claúdio Gomes.",
+      "summary": "precisamos criar um documento interno para ser entregue ao Claúdio Gomes, reportando as dificuldades que temos em ter um acervo do material que é produzido por nós (Gabinete de Com",
       "value": "high",
       "action": {
         "title": "Criar documento interno",
@@ -143,7 +140,7 @@
         "outlook"
       ],
       "title": "Marketing | Sprint Planning Meetings",
-      "summary": "Sprint planning cancelado; pastas do SharePoint reorganizadas.",
+      "summary": "Samuel Carvalho por favor reenvia-me este video",
       "value": "medium",
       "action": null,
       "date": "2026-12-11",
@@ -186,7 +183,7 @@
         "outlook"
       ],
       "title": "Weekly Meeting | MKT & TelCables South Africa",
-      "summary": "Reunião semanal cancelada (fev. 2027).",
+      "summary": "All good from my side. I will provide Brigida with the list by tomorrow",
       "value": "medium",
       "action": null,
       "date": "2026-12-10",
@@ -246,7 +243,7 @@
         "teams"
       ],
       "title": "AC Angola",
-      "summary": "Caminhada ao pôr do sol cancelada.",
+      "summary": "Emerson Tiago bom dia. Gostaria de saber sobre esta questão?",
       "value": "medium",
       "action": null,
       "date": "2026-12-03",
@@ -268,7 +265,7 @@
         "outlook"
       ],
       "title": "Weekly Meeting | MKT & TelCables Nigeria",
-      "summary": "Reunião semanal cancelada; ajustar o calendário.",
+      "summary": "Hello, team. Trust you are well. I'll adjust our meetings on your Outlook.",
       "value": "medium",
       "action": null,
       "date": "2026-12-01",
@@ -548,7 +545,7 @@
         "teams"
       ],
       "title": "Amancio Pedro",
-      "summary": "3.400,00",
+      "summary": "Amancio Pedro",
       "value": "low",
       "action": null,
       "date": "2026-12-03",
@@ -584,7 +581,7 @@
         "teams"
       ],
       "title": "Bi-Weekly Meeting | MKT & TelCables Europe",
-      "summary": "Peças de comunicação partilhadas para os perfis, sob o lema Segurança.",
+      "summary": "equipa, espero que se encontrem, abaixo as peças de comunicação para que partilhem em seus perfis, sob o lema de Segurança",
       "value": "low",
       "action": null,
       "date": "2026-11-27",
