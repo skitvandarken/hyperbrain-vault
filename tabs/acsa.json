@@ -1,14 +1,14 @@
 {
   "schema": "hyperbrain.tab.acsa.v1",
-  "generated_at": "2026-12-11T18:10:45.617Z",
+  "generated_at": "2026-12-11T18:22:05.595Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-11"
   },
-  "total": 29,
+  "total": 32,
   "counts": {
     "high": 5,
-    "medium": 13,
+    "medium": 16,
     "low": 11,
     "deduplicated": 5
   },
@@ -320,6 +320,24 @@
       "categoryLabel": "Interno"
     },
     {
+      "id": "outlook:2026-11-23:12:31:[Solicitação de Proposta] Sé cleam - Sebastião José Manuel Dombo Hombe",
+      "source": "outlook",
+      "sources": [
+        "outlook"
+      ],
+      "title": "[Solicitação de Proposta] Sé cleam - Sebastião José Manuel Dombo Hombe",
+      "summary": "SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL Nome do Responsável: Sebastião José Manuel Dombo Hombe Empresa: Sé cleam E-mail Corporativo: sebastiaohombe33@gmail.com T…",
+      "value": "medium",
+      "action": null,
+      "date": "2026-11-23",
+      "time": "12:31",
+      "timestamp": "2026-11-23 12:31",
+      "participants": [],
+      "messages": 0,
+      "sender": "Sebastião Hombe",
+      "categoryLabel": "Negócio"
+    },
+    {
       "id": "outlook:2026-11-23:10:49:ACELERA CLOUD | Nova Candidatura: SPACEALL",
       "source": "outlook",
       "sources": [
@@ -389,6 +407,42 @@
       "participants": [],
       "messages": 0,
       "sender": "Vita Ngombo",
+      "categoryLabel": "Negócio"
+    },
+    {
+      "id": "outlook:2026-11-16:10:27:[Solicitação de Proposta] ACDA - Amadeu",
+      "source": "outlook",
+      "sources": [
+        "outlook"
+      ],
+      "title": "[Solicitação de Proposta] ACDA - Amadeu",
+      "summary": "SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL Nome do Responsável: Amadeu Empresa: ACDA E-mail Corporativo: amadeualmeida@yahoo.com.br Telefone / WhatsApp: 937191548 T…",
+      "value": "medium",
+      "action": null,
+      "date": "2026-11-16",
+      "time": "10:27",
+      "timestamp": "2026-11-16 10:27",
+      "participants": [],
+      "messages": 0,
+      "sender": "Amadeu Mateus",
+      "categoryLabel": "Negócio"
+    },
+    {
+      "id": "outlook:2026-11-16:10:27:[Solicitação de Proposta] Conta própria - Gabriel mucanda",
+      "source": "outlook",
+      "sources": [
+        "outlook"
+      ],
+      "title": "[Solicitação de Proposta] Conta própria - Gabriel mucanda",
+      "summary": "SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL Nome do Responsável: Gabriel mucanda Empresa: Conta própria E-mail Corporativo: Gabrielmucanda97@gmail.com Telefone / Wha…",
+      "value": "medium",
+      "action": null,
+      "date": "2026-11-16",
+      "time": "10:27",
+      "timestamp": "2026-11-16 10:27",
+      "participants": [],
+      "messages": 0,
+      "sender": "Jumaragabriela Idalina",
       "categoryLabel": "Negócio"
     },
     {

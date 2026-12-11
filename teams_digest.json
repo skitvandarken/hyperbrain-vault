@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.teams.digest.v1",
-  "generated_at": "2026-12-11T18:20:06.526Z",
+  "generated_at": "2026-12-11T18:24:25.649Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-11"
@@ -50,14 +50,8 @@
         "action": 2
       },
       "value": "high",
-      "summary": "Campanha para subsidiárias: alinhar documento, critérios de percentagem e posts.",
-      "actions": [
-        {
-          "title": "Preparar documento de alinhamento",
-          "owner": "team",
-          "status": "open"
-        }
-      ]
+      "summary": "Na mesma Vamos publicar o postal feito por nós. vão perceber a diferença e usarem o nosso.",
+      "actions": []
     },
     {
       "id": "channel:alinhamento-mkt-digital-estrategia-vertical",
@@ -81,10 +75,10 @@
         "action": 3
       },
       "value": "high",
-      "summary": "Revisão de criativos (normas de marca, CTA, idioma) e governação de pedidos.",
+      "summary": "Por outra, os outros pontos que foram abordados, eu não fiz muitas anotações, se vocês poderem partilhar uma ATA síntese, aqui mesmo pelo chat ou por e-mail, seria bom pra ficar re",
       "actions": [
         {
-          "title": "Formalizar pedidos por e-mail",
+          "title": "Por outra, os outros pontos que foram abordados, eu não fiz muitas anotações, se vocês poderem partilhar uma ATA síntese…",
           "owner": "team",
           "status": "open"
         }
@@ -106,7 +100,7 @@
         "context": 1
       },
       "value": "high",
-      "summary": "Pedido externo: vídeo de parceiro para publicar noutro fórum.",
+      "summary": "Please can you share that partner video with me, I want to get another forum to post it to their database",
       "actions": [
         {
           "title": "Partilhar vídeo de parceiro",
@@ -131,7 +125,7 @@
         "action": 1
       },
       "value": "high",
-      "summary": "Pedido de documento interno sobre o acervo de material para Claúdio Gomes.",
+      "summary": "precisamos criar um documento interno para ser entregue ao Claúdio Gomes, reportando as dificuldades que temos em ter um acervo do material que é produzido por nós (Gabinete de Com",
       "actions": [
         {
           "title": "Criar documento interno",
@@ -160,7 +154,7 @@
         "context": 5
       },
       "value": "medium",
-      "summary": "Sprint planning cancelado; pastas do SharePoint reorganizadas.",
+      "summary": "Samuel Carvalho por favor reenvia-me este video",
       "actions": []
     },
     {
@@ -183,7 +177,7 @@
         "context": 3
       },
       "value": "medium",
-      "summary": "Reunião semanal cancelada (fev. 2027).",
+      "summary": "All good from my side. I will provide Brigida with the list by tomorrow",
       "actions": []
     },
     {
@@ -203,7 +197,7 @@
         "meeting": 2
       },
       "value": "medium",
-      "summary": "Reunião semanal cancelada; ajustar o calendário.",
+      "summary": "Hello, team. Trust you are well. I'll adjust our meetings on your Outlook.",
       "actions": []
     },
     {
@@ -222,7 +216,7 @@
         "context": 2
       },
       "value": "medium",
-      "summary": "Caminhada ao pôr do sol cancelada.",
+      "summary": "Emerson Tiago bom dia. Gostaria de saber sobre esta questão?",
       "actions": []
     },
     {
@@ -335,7 +329,7 @@
         "context": 1
       },
       "value": "low",
-      "summary": "3.400,00",
+      "summary": "Amancio Pedro",
       "actions": []
     },
     {
@@ -367,7 +361,7 @@
         "context": 1
       },
       "value": "low",
-      "summary": "Peças de comunicação partilhadas para os perfis, sob o lema Segurança.",
+      "summary": "equipa, espero que se encontrem, abaixo as peças de comunicação para que partilhem em seus perfis, sob o lema de Segurança",
       "actions": []
     },
     {
