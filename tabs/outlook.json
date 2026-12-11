@@ -1,14 +1,14 @@
 {
   "schema": "hyperbrain.tab.outlook.v1",
-  "generated_at": "2026-12-10T09:40:30.717Z",
+  "generated_at": "2026-12-11T18:10:45.611Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-10"
+    "to": "2026-12-11"
   },
-  "total": 17,
+  "total": 18,
   "counts": {
     "acao": 3,
-    "agenda": 5,
+    "agenda": 6,
     "negocio": 4,
     "oficial": 1,
     "operacional": 4
@@ -55,6 +55,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "SME Serviço de Migração e Estrangeiros — Passaporte Emitido SMEO1711260731600 ⏎ Caro(a) Utente, O passaporte #AO2691813 está pronto para ser levantado em Marginal. Serviço de Migração e Estrangeiros Pela Legalidade e Pela Integridade. Modelo 2026.15"
+    },
+    {
+      "subcategory": "agenda",
+      "type": "Agenda",
+      "topic": "Convite AC Sangano: Natal Meninos de Sangano",
+      "body": "Atenciosamente / Best Regards Talentos Humanos Gestão de Talentos | Angola Cables | mob: recursoshumanos@angolacables.co.ao https://www.angolacables.co.ao | AS 37468 Antes de impri…",
+      "date": "2026-12-11",
+      "at": "16:23",
+      "platform": "Email",
+      "source": "Talentos Humanos",
+      "app": "Outlook",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Talentos Humanos — Convite AC Sangano: Natal Meninos de Sangano ⏎ Atenciosamente / Best Regards Talentos Humanos Gestão de Talentos | Angola Cables | mob: recursoshumanos@angolacables.co.ao https://www.angolacables.co.ao | AS 37468 Antes de imprimir esta mensagem, pense no meio ambiente. | Please consider th"
     },
     {
       "subcategory": "agenda",

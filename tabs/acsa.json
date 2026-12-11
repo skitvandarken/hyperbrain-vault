@@ -1,15 +1,15 @@
 {
   "schema": "hyperbrain.tab.acsa.v1",
-  "generated_at": "2026-12-10T12:32:21.708Z",
+  "generated_at": "2026-12-11T18:10:45.617Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-10"
+    "to": "2026-12-11"
   },
-  "total": 27,
+  "total": 29,
   "counts": {
     "high": 5,
-    "medium": 12,
-    "low": 10,
+    "medium": 13,
+    "low": 11,
     "deduplicated": 5
   },
   "items": [
@@ -26,9 +26,9 @@
         "title": "Preparar documento de alinhamento",
         "owner": "team"
       },
-      "date": "2026-12-10",
-      "time": "14:30",
-      "timestamp": "2026-12-10 14:30",
+      "date": "2026-12-11",
+      "time": "20:05",
+      "timestamp": "2026-12-11 20:05",
       "participants": [
         "Joel Oliveira",
         "José Kayesse",
@@ -36,7 +36,7 @@
         "Samuel Carvalho",
         "Walter Fernandes"
       ],
-      "messages": 20,
+      "messages": 25,
       "sender": "",
       "categoryLabel": "Ação"
     },
@@ -136,6 +136,49 @@
       "categoryLabel": "Ação"
     },
     {
+      "id": "teams:meeting:marketing-sprint-planning-meetings",
+      "source": "teams",
+      "sources": [
+        "teams",
+        "outlook"
+      ],
+      "title": "Marketing | Sprint Planning Meetings",
+      "summary": "Sprint planning cancelado; pastas do SharePoint reorganizadas.",
+      "value": "medium",
+      "action": null,
+      "date": "2026-12-11",
+      "time": "17:23",
+      "timestamp": "2026-12-11 17:23",
+      "participants": [
+        "Joel Oliveira",
+        "Rebeca Monteiro",
+        "Rosema",
+        "Rosema Matias",
+        "Samuel Carvalho"
+      ],
+      "messages": 8,
+      "sender": "",
+      "categoryLabel": "Reunião"
+    },
+    {
+      "id": "outlook:2026-12-11:16:23:Convite AC Sangano: Natal Meninos de Sangano",
+      "source": "outlook",
+      "sources": [
+        "outlook"
+      ],
+      "title": "Convite AC Sangano: Natal Meninos de Sangano",
+      "summary": "Atenciosamente / Best Regards Talentos Humanos Gestão de Talentos | Angola Cables | mob: recursoshumanos@angolacables.co.ao https://www.angolacables.co.ao | AS 37468 Antes de impri…",
+      "value": "medium",
+      "action": null,
+      "date": "2026-12-11",
+      "time": "16:23",
+      "timestamp": "2026-12-11 16:23",
+      "participants": [],
+      "messages": 0,
+      "sender": "Talentos Humanos",
+      "categoryLabel": "Agenda"
+    },
+    {
       "id": "teams:meeting:weekly-meeting-mkt-telcables-south-africa",
       "source": "teams",
       "sources": [
@@ -155,30 +198,6 @@
         "Fireflies.ai Notetaker Rick",
         "Rosema",
         "Seshni Moodaly"
-      ],
-      "messages": 6,
-      "sender": "",
-      "categoryLabel": "Reunião"
-    },
-    {
-      "id": "teams:meeting:marketing-sprint-planning-meetings",
-      "source": "teams",
-      "sources": [
-        "teams",
-        "outlook"
-      ],
-      "title": "Marketing | Sprint Planning Meetings",
-      "summary": "Sprint planning cancelado; pastas do SharePoint reorganizadas.",
-      "value": "medium",
-      "action": null,
-      "date": "2026-12-07",
-      "time": "18:11",
-      "timestamp": "2026-12-07 18:11",
-      "participants": [
-        "Rebeca Monteiro",
-        "Rosema",
-        "Rosema Matias",
-        "Samuel Carvalho"
       ],
       "messages": 6,
       "sender": "",
@@ -371,6 +390,24 @@
       "messages": 0,
       "sender": "Vita Ngombo",
       "categoryLabel": "Negócio"
+    },
+    {
+      "id": "teams:channel:samuel-c-mencionou-o-em-marketing-sprint-planning-meetings",
+      "source": "teams",
+      "sources": [
+        "teams"
+      ],
+      "title": "Samuel C. mencionou-o em Marketing | Sprint Planning Meetings",
+      "summary": "Lukeba Jorge ⏎ https://pq.akcin.net/?r=fede3716e5f203b2 ⏎ Hoje não existe nenhum computador quântico capaz de quebrar esta criptografia, e para já só daqui a 10 anos . Ninguém cons",
+      "value": "low",
+      "action": null,
+      "date": "2026-12-11",
+      "time": "17:23",
+      "timestamp": "2026-12-11 17:23",
+      "participants": [],
+      "messages": 1,
+      "sender": "",
+      "categoryLabel": "Contexto"
     },
     {
       "id": "teams:channel:sessao-quinzenal-marketing-did",

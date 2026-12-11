@@ -1,18 +1,18 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-10T16:35:55.460Z",
+  "generated_at": "2026-12-11T18:10:45.480Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-10"
+    "to": "2026-12-11"
   },
-  "total": 80,
+  "total": 82,
   "counts": {
     "webinar": 4,
     "evento": 13,
     "seguranca": 10,
     "noticia": 39,
     "produto": 6,
-    "outro": 8
+    "outro": 10
   },
   "items": [
     {
@@ -452,20 +452,6 @@
     {
       "subcategory": "noticia",
       "type": "Notícia",
-      "topic": "Knowledge Brief: Transforming Wi-Fi network design with AI | Understanding ambient IoT | intelligent residential gateways",
-      "body": "Explore Hamina’s AI Wi-Fi design, the Ambient IoT standards landscape, and the three pillars of intelligent residential gateways. Weekly Knowledge Brief: AI Wi-Fi design, Ambient I…",
-      "date": "2026-12-09",
-      "at": "17:41",
-      "platform": "Email",
-      "source": "WiFi NOW",
-      "app": "Gmail",
-      "tag": "GERAL",
-      "title": "",
-      "text": "WiFi NOW — Knowledge Brief: Transforming Wi-Fi network design with AI | Understanding ambient IoT | intelligent residential gateways ⏎ Explore Hamina’s AI Wi-Fi design, the Ambient IoT standards landscape, and the three pillars of intelligent residential gateways. ⏎ Weekly Knowledge Brief: ⏎ AI Wi-Fi design, Ambient IoT, and intelligent residential gateways ⏎ December 5, 2026 ⏎ [EXPERT INSIGHTS] ⏎ Hamina Wireless: How AI is transforming enterprise Wi-Fi network design ⏎ Hamina Wireless uses AI to model buildings, plan capacity, place access points, and route cables. Founder Jussi Kiviniemi explains how…"
-    },
-    {
-      "subcategory": "noticia",
-      "type": "Notícia",
       "topic": "Wi-Fi News: Record WLAN revenues for 3Q26 | Weekly roundup | WiFi NOW Awards finalists announced!",
       "body": "Wi-Fi 7 tops half of indoor AP shipments, plus eero, OpenWiFi and HaLow news. WiFi NOW Weekly Newsletter Wednesday, December 9, 2026 Record WLAN revenue, weekly roundup, and WiFi N…",
       "date": "2026-12-09",
@@ -476,6 +462,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Wi-Fi NOW — Wi-Fi News: Record WLAN revenues for 3Q26 | Weekly roundup | WiFi NOW Awards finalists announced! ⏎ Wi-Fi 7 tops half of indoor AP shipments, plus eero, OpenWiFi and HaLow news. ⏎ WiFi NOW Weekly Newsletter ⏎ View this email in your browser ⏎ Wednesday, December 9, 2026 ⏎ Record WLAN revenue, weekly roundup, and WiFi NOW Awards finalists ⏎ [RESEARCH & ANALYSIS] ⏎ Enterprise WLAN market sets quarterly revenue record as Wi-Fi 7 tops 50% of indoor AP shipments, Dell’Oro says ⏎ Dell’Oro Group says enterprise WLAN revenue hit a record in Q3 2026 as Wi-Fi 7 accounted for more than half of indoor ac…"
+    },
+    {
+      "subcategory": "noticia",
+      "type": "Notícia",
+      "topic": "Knowledge Brief: Transforming Wi-Fi network design with AI | Understanding ambient IoT | intelligent residential gateways",
+      "body": "Explore Hamina’s AI Wi-Fi design, the Ambient IoT standards landscape, and the three pillars of intelligent residential gateways. Weekly Knowledge Brief: AI Wi-Fi design, Ambient I…",
+      "date": "2026-12-09",
+      "at": "17:41",
+      "platform": "Email",
+      "source": "WiFi NOW",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "WiFi NOW — Knowledge Brief: Transforming Wi-Fi network design with AI | Understanding ambient IoT | intelligent residential gateways ⏎ Explore Hamina’s AI Wi-Fi design, the Ambient IoT standards landscape, and the three pillars of intelligent residential gateways. ⏎ Weekly Knowledge Brief: ⏎ AI Wi-Fi design, Ambient IoT, and intelligent residential gateways ⏎ December 5, 2026 ⏎ [EXPERT INSIGHTS] ⏎ Hamina Wireless: How AI is transforming enterprise Wi-Fi network design ⏎ Hamina Wireless uses AI to model buildings, plan capacity, place access points, and route cables. Founder Jussi Kiviniemi explains how…"
     },
     {
       "subcategory": "noticia",
@@ -1022,6 +1022,34 @@
       "tag": "GERAL",
       "title": "",
       "text": "Better Stack — Herdr Desktop Keeps Your Agents Running When Your Laptop Sleeps"
+    },
+    {
+      "subcategory": "outro",
+      "type": "Outro",
+      "topic": "Only AI can stop AI.",
+      "body": "Eugene Kaspersky made that case on the Cyber Stage at GITEX GLOBAL in Dubai today, in his talk \"Keeping Up with the Speed of LAIght\". He named three ways AI changes the risk for a …",
+      "date": "2026-12-11",
+      "at": "16:23",
+      "platform": "LinkedIn",
+      "source": "Eugene Kaspersky compartilhou",
+      "app": "LinkedIn",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Eugene Kaspersky compartilhou — Only AI can stop AI. ⏎ Eugene Kaspersky made that case on the Cyber Stage at GITEX GLOBAL in Dubai today, in his talk \"Keeping Up with the Speed of LAIght\". ⏎ He named three ways AI changes the risk for a business. ⏎ 1. AI as a cyberweapon. ⏎ 2. AI as a target, when attackers turn a company's own AI against it. ⏎ 3. AI as an insider threat, when a company trusts AI completely and an agent does the damage on its own. ⏎ His answers: defense as automated as the attack, one control point between a company's AI agents and external language models, and a clear view of how much autonomy each agent h…"
+    },
+    {
+      "subcategory": "outro",
+      "type": "Outro",
+      "topic": "Data Quality: The Hidden Risk Behind Your Customer-Facing AI",
+      "body": "AI shapes how customers receive product recommendations, are served and under... Hi Lukeba. Here’s this week’s top tech webinars. 12-11-26 Data Quality: The Hidden Risk Behind Your…",
+      "date": "2026-12-11",
+      "at": "16:23",
+      "platform": "Email",
+      "source": "BrightTALK",
+      "app": "Outlook",
+      "tag": "GERAL",
+      "title": "",
+      "text": "BrightTALK — Data Quality: The Hidden Risk Behind Your Customer-Facing AI ⏎ AI shapes how customers receive product recommendations, are served and under... Hi Lukeba. Here’s this week’s top tech webinars. 12-11-26 Data Quality: The Hidden Risk Behind Your Customer-Facing AI Ram Bala, PhD, Associate Professor of A"
     },
     {
       "subcategory": "outro",

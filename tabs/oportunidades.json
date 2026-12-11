@@ -1,10 +1,23 @@
 {
   "counts": {
-    "compra": 103,
+    "compra": 104,
     "venda": 27
   },
-  "generated_at": "2026-12-10T17:52:28Z",
+  "generated_at": "2026-12-11T18:10:51Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "Ofertas de $0,99 com frete grátis! · A gente facilita suas compras · Veja as ofertas ·. ·. · -45% · 18.119,41 Kz ·. ·. · -18% · 41.913,57 Kz ·. ·. · -36% · 25.730,00 Kz ·. ·. · -19% · 32.942,36 Kz ·. ·. · -55% · 30.807,4…",
+      "fonte": "Gmail",
+      "horario": "2026-12-11 18:39:00",
+      "localizacao": "",
+      "preco": "771.966,31 Kz",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Ofertas de $0,99 com frete grátis!"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -1801,5 +1814,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 130
+  "total": 131
 }

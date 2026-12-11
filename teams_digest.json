@@ -1,23 +1,23 @@
 {
   "schema": "hyperbrain.teams.digest.v1",
-  "generated_at": "2026-12-11T13:22:30.098Z",
+  "generated_at": "2026-12-11T18:10:45.031Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-10"
+    "to": "2026-12-11"
   },
   "counts": {
-    "raw": 93,
-    "unique": 79,
-    "threads": 19,
+    "raw": 101,
+    "unique": 87,
+    "threads": 20,
     "high": 4,
     "medium": 5,
-    "low": 10
+    "low": 11
   },
   "intents": {
-    "context": 46,
+    "context": 53,
+    "meeting": 7,
     "action": 7,
     "noise": 9,
-    "meeting": 6,
     "announcement": 6,
     "system": 3,
     "decision": 2
@@ -33,7 +33,7 @@
       "id": "channel:redes-sociais-aprovacoes",
       "name": "REDES SOCIAIS | Aprovações",
       "type": "channel",
-      "messages": 20,
+      "messages": 25,
       "participants": [
         "Joel Oliveira",
         "José Kayesse",
@@ -42,9 +42,9 @@
         "Walter Fernandes"
       ],
       "first_seen": "2026-11-16 11:27",
-      "last_seen": "2026-12-10 14:30",
+      "last_seen": "2026-12-11 20:05",
       "intents": {
-        "context": 14,
+        "context": 19,
         "announcement": 3,
         "decision": 1,
         "action": 2
@@ -141,6 +141,29 @@
       ]
     },
     {
+      "id": "meeting:marketing-sprint-planning-meetings",
+      "name": "Marketing | Sprint Planning Meetings",
+      "type": "meeting",
+      "messages": 8,
+      "participants": [
+        "Joel Oliveira",
+        "Rebeca Monteiro",
+        "Rosema",
+        "Rosema Matias",
+        "Samuel Carvalho"
+      ],
+      "first_seen": "2026-11-27 15:02",
+      "last_seen": "2026-12-11 17:23",
+      "intents": {
+        "announcement": 1,
+        "meeting": 2,
+        "context": 5
+      },
+      "value": "medium",
+      "summary": "Sprint planning cancelado; pastas do SharePoint reorganizadas.",
+      "actions": []
+    },
+    {
       "id": "meeting:weekly-meeting-mkt-telcables-south-africa",
       "name": "Weekly Meeting | MKT & TelCables South Africa",
       "type": "meeting",
@@ -161,28 +184,6 @@
       },
       "value": "medium",
       "summary": "Reunião semanal cancelada (fev. 2027).",
-      "actions": []
-    },
-    {
-      "id": "meeting:marketing-sprint-planning-meetings",
-      "name": "Marketing | Sprint Planning Meetings",
-      "type": "meeting",
-      "messages": 6,
-      "participants": [
-        "Rebeca Monteiro",
-        "Rosema",
-        "Rosema Matias",
-        "Samuel Carvalho"
-      ],
-      "first_seen": "2026-11-27 15:02",
-      "last_seen": "2026-12-07 18:11",
-      "intents": {
-        "announcement": 1,
-        "meeting": 1,
-        "context": 4
-      },
-      "value": "medium",
-      "summary": "Sprint planning cancelado; pastas do SharePoint reorganizadas.",
       "actions": []
     },
     {
@@ -256,6 +257,21 @@
       },
       "value": "low",
       "summary": "Conversa informal; sem ação.",
+      "actions": []
+    },
+    {
+      "id": "channel:samuel-c-mencionou-o-em-marketing-sprint-planning-meetings",
+      "name": "Samuel C. mencionou-o em Marketing | Sprint Planning Meetings",
+      "type": "channel",
+      "messages": 1,
+      "participants": [],
+      "first_seen": "2026-12-11 17:23",
+      "last_seen": "2026-12-11 17:23",
+      "intents": {
+        "context": 1
+      },
+      "value": "low",
+      "summary": "Lukeba Jorge ⏎ https://pq.akcin.net/?r=fede3716e5f203b2 ⏎ Hoje não existe nenhum computador quântico capaz de quebrar esta criptografia, e para já só daqui a 10 anos . Ninguém cons",
       "actions": []
     },
     {
