@@ -1,7 +1,7 @@
 {
   "schema": "hyperbrain.calendar.events.v1",
-  "generated_at": "2026-12-10T20:52:04.730Z",
-  "total": 315,
+  "generated_at": "2026-12-11T08:36:11.874Z",
+  "total": 316,
   "calendars": [
     {
       "id": "pt.ao#holiday@group.v.calendar.google.com",
@@ -3210,6 +3210,32 @@
       "recurrence": [],
       "recurrence_label": "",
       "updated": "2026-12-02T18:29:37.785Z"
+    },
+    {
+      "key": "fluxodigital2017@gmail.com::gof8fa2ud0vbnpbcc1qsmclqe4",
+      "id": "gof8fa2ud0vbnpbcc1qsmclqe4",
+      "calendar_id": "fluxodigital2017@gmail.com",
+      "calendar_name": "fluxodigital2017@gmail.com",
+      "summary": "Exposição: CDC Angola – 35 Anos de Criação, Resistência e Liberdade Artística",
+      "description": "Exposição retrospectiva e imersiva comemorativa do 35.º aniversário da Companhia de Dança Contemporânea de Angola (CDC Angola), revisitando três décadas e meia de criação, resistência e liberdade artística. · 📅 Período: Patente até 31 de j…",
+      "location": "Palácio de Ferro, Luanda, Angola",
+      "start": "2026-12-11",
+      "end": "2027-02-01",
+      "date": "2026-12-11",
+      "time": "",
+      "end_date": "2027-01-31",
+      "end_time": "",
+      "all_day": true,
+      "status": "confirmed",
+      "html_link": "https://www.google.com/calendar/event?eid=Z29mOGZhMnVkMHZibnBiY2MxcXNtY2xxZTQgZmx1eG9kaWdpdGFsMjAxN0Bt",
+      "meet_link": "",
+      "organizer": "fluxodigital2017@gmail.com",
+      "attendees": [],
+      "attendees_count": 0,
+      "recurring": false,
+      "recurrence": [],
+      "recurrence_label": "",
+      "updated": "2026-12-11T07:38:56.463Z"
     },
     {
       "key": "fluxodigital2017@gmail.com::fctls88eca1sigqgf3rdg9vvro",
