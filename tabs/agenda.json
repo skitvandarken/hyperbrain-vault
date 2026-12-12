@@ -1,7 +1,7 @@
 {
   "schema": "hyperbrain.tab.agenda.v1",
-  "generated_at": "2026-12-11T08:36:11.876Z",
-  "reference_day": "2026-12-11",
+  "generated_at": "2026-12-12T02:25:34.049Z",
+  "reference_day": "2026-12-12",
   "calendars": [
     {
       "id": "pt.ao#holiday@group.v.calendar.google.com",
@@ -14,9 +14,9 @@
   ],
   "total": 316,
   "counts": {
-    "today": 5,
-    "upcoming": 120,
-    "past": 191,
+    "today": 9,
+    "upcoming": 114,
+    "past": 193,
     "recurring": 4
   },
   "items": [
@@ -75,33 +75,6 @@
       "bucket": "today"
     },
     {
-      "key": "fluxodigital2017@gmail.com::7j2qsafrtncc65pu6mn66upjj4",
-      "id": "7j2qsafrtncc65pu6mn66upjj4",
-      "calendar_id": "fluxodigital2017@gmail.com",
-      "calendar_name": "fluxodigital2017@gmail.com",
-      "summary": "1.º Workshop Temático sobre Direitos Humanos – Sessão 3 (Univ. Lusíada & Mosaiko)",
-      "description": "3.ª sessão do 1.º Workshop Temático sobre Direitos Humanos promovido pela Faculdade de Direito e Relações Internacionais (FDRI) da Universidade Lusíada de Angola em parceria com o Mosaiko, abordando cidadania, voto e direitos na era digital…",
-      "location": "Universidade Lusíada de Angola, Luanda, Angola",
-      "start": "2026-12-11T09:00:00+01:00",
-      "end": "2026-12-11T12:00:00+01:00",
-      "date": "2026-12-11",
-      "time": "09:00",
-      "end_date": "2026-12-11",
-      "end_time": "12:00",
-      "all_day": false,
-      "status": "confirmed",
-      "html_link": "https://www.google.com/calendar/event?eid=N2oycXNhZnJ0bmNjNjVwdTZtbjY2dXBqajQgZmx1eG9kaWdpdGFsMjAxN0Bt",
-      "meet_link": "",
-      "organizer": "fluxodigital2017@gmail.com",
-      "attendees": [],
-      "attendees_count": 0,
-      "recurring": false,
-      "recurrence": [],
-      "recurrence_label": "",
-      "updated": "2026-12-02T18:29:37.785Z",
-      "bucket": "today"
-    },
-    {
       "key": "fluxodigital2017@gmail.com::tqdvsna72e4teol22bfdunp240",
       "id": "tqdvsna72e4teol22bfdunp240",
       "calendar_id": "fluxodigital2017@gmail.com",
@@ -129,33 +102,6 @@
       "bucket": "today"
     },
     {
-      "key": "fluxodigital2017@gmail.com::2k1q3d5q18efia3gdc02ilcb14",
-      "id": "2k1q3d5q18efia3gdc02ilcb14",
-      "calendar_id": "fluxodigital2017@gmail.com",
-      "calendar_name": "fluxodigital2017@gmail.com",
-      "summary": "Lembrete: Agendar Visita ao Estúdio – NESR Art Foundation",
-      "description": "Lembrete para contactar a NESR Art Foundation e agendar uma visita ao estúdio da exposição de Eneida Tavares e Jamil Parasol (aberta ao público até 31 de janeiro de 2027). · • Contactos: +244 940 559 609 | info@nesrartfoundation.com · • Fon…",
-      "location": "NESR Art Foundation, Rua Luís Mota Feo, Nº 3, 1.º andar, Luanda, Angola",
-      "start": "2026-12-11T10:00:00+01:00",
-      "end": "2026-12-11T10:15:00+01:00",
-      "date": "2026-12-11",
-      "time": "10:00",
-      "end_date": "2026-12-11",
-      "end_time": "10:15",
-      "all_day": false,
-      "status": "confirmed",
-      "html_link": "https://www.google.com/calendar/event?eid=MmsxcTNkNXExOGVmaWEzZ2RjMDJpbGNiMTQgZmx1eG9kaWdpdGFsMjAxN0Bt",
-      "meet_link": "",
-      "organizer": "fluxodigital2017@gmail.com",
-      "attendees": [],
-      "attendees_count": 0,
-      "recurring": false,
-      "recurrence": [],
-      "recurrence_label": "",
-      "updated": "2026-12-10T20:45:35.720Z",
-      "bucket": "today"
-    },
-    {
       "key": "fluxodigital2017@gmail.com::e1avcsavrk6fbvvfb34e388b4s",
       "id": "e1avcsavrk6fbvvfb34e388b4s",
       "calendar_id": "fluxodigital2017@gmail.com",
@@ -180,7 +126,7 @@
       "recurrence": [],
       "recurrence_label": "",
       "updated": "2026-12-02T22:42:18.535Z",
-      "bucket": "upcoming"
+      "bucket": "today"
     },
     {
       "key": "fluxodigital2017@gmail.com::0813bh88ua02cp4tuenppau10k",
@@ -207,7 +153,7 @@
       "recurrence": [],
       "recurrence_label": "",
       "updated": "2026-12-01T05:13:24.865Z",
-      "bucket": "upcoming"
+      "bucket": "today"
     },
     {
       "key": "fluxodigital2017@gmail.com::1k0rl500p29o6ueeket36jph30",
@@ -234,7 +180,7 @@
       "recurrence": [],
       "recurrence_label": "",
       "updated": "2026-12-08T05:57:46.847Z",
-      "bucket": "upcoming"
+      "bucket": "today"
     },
     {
       "key": "fluxodigital2017@gmail.com::m359gt1ceii73q0ej6c2o7ucqg",
@@ -261,7 +207,7 @@
       "recurrence": [],
       "recurrence_label": "",
       "updated": "2026-12-04T07:33:30.056Z",
-      "bucket": "upcoming"
+      "bucket": "today"
     },
     {
       "key": "fluxodigital2017@gmail.com::rjmcmdn1bnjs1vf2dfga1s6srg",
@@ -288,7 +234,7 @@
       "recurrence": [],
       "recurrence_label": "",
       "updated": "2026-12-03T07:58:44.623Z",
-      "bucket": "upcoming"
+      "bucket": "today"
     },
     {
       "key": "fluxodigital2017@gmail.com::et8jb66c5l1u2ht1p3e46slvv4",
@@ -315,7 +261,7 @@
       "recurrence": [],
       "recurrence_label": "",
       "updated": "2026-12-02T22:42:18.973Z",
-      "bucket": "upcoming"
+      "bucket": "today"
     },
     {
       "key": "fluxodigital2017@gmail.com::b0016dsjuf99vjt07iuhfbe088",
@@ -3394,6 +3340,60 @@
       "recurrence_label": "",
       "updated": "2026-01-02T11:57:38.265Z",
       "bucket": "upcoming"
+    },
+    {
+      "key": "fluxodigital2017@gmail.com::2k1q3d5q18efia3gdc02ilcb14",
+      "id": "2k1q3d5q18efia3gdc02ilcb14",
+      "calendar_id": "fluxodigital2017@gmail.com",
+      "calendar_name": "fluxodigital2017@gmail.com",
+      "summary": "Lembrete: Agendar Visita ao Estúdio – NESR Art Foundation",
+      "description": "Lembrete para contactar a NESR Art Foundation e agendar uma visita ao estúdio da exposição de Eneida Tavares e Jamil Parasol (aberta ao público até 31 de janeiro de 2027). · • Contactos: +244 940 559 609 | info@nesrartfoundation.com · • Fon…",
+      "location": "NESR Art Foundation, Rua Luís Mota Feo, Nº 3, 1.º andar, Luanda, Angola",
+      "start": "2026-12-11T10:00:00+01:00",
+      "end": "2026-12-11T10:15:00+01:00",
+      "date": "2026-12-11",
+      "time": "10:00",
+      "end_date": "2026-12-11",
+      "end_time": "10:15",
+      "all_day": false,
+      "status": "confirmed",
+      "html_link": "https://www.google.com/calendar/event?eid=MmsxcTNkNXExOGVmaWEzZ2RjMDJpbGNiMTQgZmx1eG9kaWdpdGFsMjAxN0Bt",
+      "meet_link": "",
+      "organizer": "fluxodigital2017@gmail.com",
+      "attendees": [],
+      "attendees_count": 0,
+      "recurring": false,
+      "recurrence": [],
+      "recurrence_label": "",
+      "updated": "2026-12-10T20:45:35.720Z",
+      "bucket": "past"
+    },
+    {
+      "key": "fluxodigital2017@gmail.com::7j2qsafrtncc65pu6mn66upjj4",
+      "id": "7j2qsafrtncc65pu6mn66upjj4",
+      "calendar_id": "fluxodigital2017@gmail.com",
+      "calendar_name": "fluxodigital2017@gmail.com",
+      "summary": "1.º Workshop Temático sobre Direitos Humanos – Sessão 3 (Univ. Lusíada & Mosaiko)",
+      "description": "3.ª sessão do 1.º Workshop Temático sobre Direitos Humanos promovido pela Faculdade de Direito e Relações Internacionais (FDRI) da Universidade Lusíada de Angola em parceria com o Mosaiko, abordando cidadania, voto e direitos na era digital…",
+      "location": "Universidade Lusíada de Angola, Luanda, Angola",
+      "start": "2026-12-11T09:00:00+01:00",
+      "end": "2026-12-11T12:00:00+01:00",
+      "date": "2026-12-11",
+      "time": "09:00",
+      "end_date": "2026-12-11",
+      "end_time": "12:00",
+      "all_day": false,
+      "status": "confirmed",
+      "html_link": "https://www.google.com/calendar/event?eid=N2oycXNhZnJ0bmNjNjVwdTZtbjY2dXBqajQgZmx1eG9kaWdpdGFsMjAxN0Bt",
+      "meet_link": "",
+      "organizer": "fluxodigital2017@gmail.com",
+      "attendees": [],
+      "attendees_count": 0,
+      "recurring": false,
+      "recurrence": [],
+      "recurrence_label": "",
+      "updated": "2026-12-02T18:29:37.785Z",
+      "bucket": "past"
     },
     {
       "key": "fluxodigital2017@gmail.com::fctls88eca1sigqgf3rdg9vvro",
