@@ -1,15 +1,15 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-13T23:05:28.978Z",
+  "generated_at": "2026-12-13T23:15:28.917Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-14"
   },
-  "total": 84,
+  "total": 85,
   "counts": {
     "webinar": 4,
     "evento": 13,
-    "seguranca": 11,
+    "seguranca": 12,
     "noticia": 40,
     "produto": 6,
     "outro": 10
@@ -252,6 +252,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "WiFi NOW — April 19-21 2027: WWC is back - with more wireless insights & more reasons to join! ⏎ Now covering Wi-Fi, UWB, Bluetooth, & emerging wireless tech - don't miss it. ⏎ Wi-Fi NOW Announcement ⏎ View this email in your browser ⏎ WWC is back - with more wireless insights & more reasons to join! ⏎ The next era of wireless innovation is taking shape: AI is transforming how networks are designed, managed, and experienced. Wi-Fi 8 is bringing a new focus on reliability and performance, while UWB, Wi-Fi HaLow, and Bluetooth are creating new opportunities across personal devices as well as industry. ⏎ N…"
+    },
+    {
+      "subcategory": "seguranca",
+      "type": "Segurança",
+      "topic": "[skitvandarken] A security advisory on webpack-dev-middleware affects at least one of your repositories",
+      "body": "webpack-dev-middleware vulnerable to Path Traversal via non-slash-terminated publicPath High severity webpack-dev-middleware CVE-2026-76844 View all alerts Affected Repositories sk…",
+      "date": "2026-12-14",
+      "at": "00:14",
+      "platform": "Email",
+      "source": "GitHub",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "GitHub — [skitvandarken] A security advisory on webpack-dev-middleware affects at least one of your repositories ⏎ webpack-dev-middleware vulnerable to Path Traversal via non-slash-terminated publicPath ⏎ High severity ⏎ webpack-dev-middleware ⏎ CVE-2026-76844 ⏎ View all alerts ⏎ Affected Repositories ⏎ skitvandarken/acablesa ⏎ package-lock.json"
     },
     {
       "subcategory": "seguranca",
