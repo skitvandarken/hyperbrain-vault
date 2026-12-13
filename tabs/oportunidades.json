@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 104,
+    "compra": 105,
     "venda": 27
   },
-  "generated_at": "2026-12-11T18:10:51Z",
+  "generated_at": "2026-12-13T16:55:34Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "924186445",
+      "descricao": "📷 TEMOS PARA SI ESTE TERRENO LOCALIZADO NO SUMBE (Cuanza Sul ), A BEIRA MAR* ·.Area total de 1.5 hectar (Um hectar e meio) ·.Documentos em ordem a serem analisados no terreno( incluindo o direito de superficie ) · 📍Local…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-13 17:51:00",
+      "localizacao": "NO SUMBE (Cuanza Sul ), A BEIRA MAR*",
+      "preco": "20.000.000.00 Kz",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "TEMOS PARA SI ESTE TERRENO LOCALIZADO NO SUMBE (Cuanza Sul ), A BEIRA MAR*"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -1814,5 +1828,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 131
+  "total": 132
 }
