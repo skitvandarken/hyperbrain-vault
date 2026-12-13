@@ -1,13 +1,21 @@
 {
   "schema": "hyperbrain.tab.financial.v1",
-  "generated_at": "2026-12-13T15:20:28.863Z",
+  "generated_at": "2026-12-13T17:25:29.140Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-13"
   },
-  "total": 70,
+  "total": 71,
   "latest_day": "2026-12-13",
   "items": [
+    {
+      "date": "2026-12-13",
+      "at": "18:21",
+      "app": "Gmail",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Host2Africa — Terceiro Lembrete de Factura Vencida | Third Invoice Overdue Notice ⏎ Caro(a) SPACEALL COMERCIO E PREST DE SERVIÇOS (SPACEALL), ⏎ Este é o terceiro e último lembrete de que sua factura nº. 4213 que foi gerada em 30/10/2026 está vencida. A falta de pagamento resultará na suspensão da conta. ⏎ Sua forma de pagamento é: Pagamentos AC (Referência Multicaixa) ⏎ Para visualizar ou gerar a referência de pagamento Multicaixa clique aqui: Visualizar/Gerar Referência de Pagamento Multicaixa ⏎ Factura: 4213 ⏎ Saldo devido: AOA14.000,00 AOA ⏎ Data de vencimento: 29/11/2026 ⏎ Você pode acessar sua área de…"
+    },
     {
       "date": "2026-12-13",
       "at": "16:17",
