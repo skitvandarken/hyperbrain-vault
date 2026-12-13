@@ -1,18 +1,75 @@
 {
   "schema": "hyperbrain.tab.comms.v1",
-  "generated_at": "2026-12-11T18:10:45.690Z",
+  "generated_at": "2026-12-13T15:10:29.372Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-11"
+    "to": "2026-12-13"
   },
-  "total": 14,
+  "total": 15,
   "counts": {
-    "followups": 12,
+    "followups": 13,
     "followups_profissional": 2,
-    "followups_pessoal": 10,
+    "followups_pessoal": 11,
     "memory": 2
   },
   "followups": [
+    {
+      "id": "followup:wilson-intermediario",
+      "contact": "Wilson Intermediário",
+      "aliases": [
+        "Wilson Intermediário"
+      ],
+      "phone": "+244 922 143 872",
+      "scope": "profissional",
+      "attempts": 2,
+      "channels": [
+        "SMS",
+        "Telefone"
+      ],
+      "last_date": "2026-12-13",
+      "last_time": "16:09",
+      "timestamp": "2026-12-13 16:09",
+      "note": "Chamada não atendida",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "time": "16:09",
+          "channel": "Telefone",
+          "summary": "Chamada não atendida"
+        },
+        {
+          "date": "2026-12-01",
+          "time": "10:05",
+          "channel": "SMS",
+          "summary": "Chamada perdida (aviso SMS)"
+        }
+      ]
+    },
+    {
+      "id": "followup:anastacia-cunhada",
+      "contact": "Anastácia Cunhada",
+      "aliases": [
+        "Anastácia Cunhada"
+      ],
+      "phone": "",
+      "scope": "pessoal",
+      "attempts": 1,
+      "channels": [
+        "Telefone"
+      ],
+      "last_date": "2026-12-13",
+      "last_time": "16:09",
+      "timestamp": "2026-12-13 16:09",
+      "note": "Chamada não atendida",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "time": "16:09",
+          "channel": "Telefone",
+          "summary": "Chamada não atendida"
+        }
+      ]
+    },
     {
       "id": "followup:filipa-irma",
       "contact": "Filipa Irmã",
@@ -141,32 +198,6 @@
           "time": "13:10",
           "channel": "SMS",
           "summary": "SMS: «Muito obrigada»"
-        }
-      ]
-    },
-    {
-      "id": "followup:wilson-intermediario",
-      "contact": "Wilson Intermediário",
-      "aliases": [
-        "Wilson Intermediário"
-      ],
-      "phone": "+244 922 143 872",
-      "scope": "profissional",
-      "attempts": 1,
-      "channels": [
-        "SMS",
-        "Telefone"
-      ],
-      "last_date": "2026-12-01",
-      "last_time": "10:05",
-      "timestamp": "2026-12-01 10:05",
-      "note": "Chamada perdida (aviso SMS)",
-      "history": [
-        {
-          "date": "2026-12-01",
-          "time": "10:05",
-          "channel": "SMS",
-          "summary": "Chamada perdida (aviso SMS)"
         }
       ]
     },

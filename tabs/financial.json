@@ -1,13 +1,37 @@
 {
   "schema": "hyperbrain.tab.financial.v1",
-  "generated_at": "2026-12-11T18:10:45.307Z",
+  "generated_at": "2026-12-13T15:10:28.833Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-11"
+    "to": "2026-12-13"
   },
-  "total": 65,
-  "latest_day": "2026-12-10",
+  "total": 68,
+  "latest_day": "2026-12-13",
   "items": [
+    {
+      "date": "2026-12-13",
+      "at": "16:09",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Compra — Veja aqui o detalhe da sua compra"
+    },
+    {
+      "date": "2026-12-13",
+      "at": "16:09",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Transferência Express — Transferência de 5.000,00 (Kz) efetuada com sucesso"
+    },
+    {
+      "date": "2026-12-13",
+      "at": "16:09",
+      "app": "WhatsApp Business",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Universo Sílica — O que leva no Plano Sílica ERP Ouro? Arraste para o lado. 👉 ⏎ ▪️ Facturação certificada pela AGT, com factura electrónica ⏎ ▪️ Contabilidade, Sílica RH e Sílica CRM de bónus ⏎ ▪️ Formação, suporte técnico e utilizadores ilimitados ⏎ ▪️ Garantia de devolução: 30 dias no anual, 10 no mensal ⏎ 399.990 Kz por ano ou 49.990 Kz por mês. Bónus para pagamentos até 31 de Dezembro. 🎁 ⏎ 👉 Clique no link e veja o Plano Sílica ERP Ouro. ⏎ 🎄 Ou comente «NATAL» e enviamos-lhe o link por mensagem. ⏎ #NatalDoSilica #SilicaERP #FacturaElectronica #Contabilidade #Angola _(atualização)_"
+    },
     {
       "date": "2026-12-10",
       "at": "18:54",
