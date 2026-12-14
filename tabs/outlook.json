@@ -1,15 +1,15 @@
 {
   "schema": "hyperbrain.tab.outlook.v1",
-  "generated_at": "2026-12-14T20:10:29.486Z",
+  "generated_at": "2026-12-14T21:05:29.466Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-14"
   },
-  "total": 37,
+  "total": 38,
   "counts": {
     "acao": 3,
     "agenda": 8,
-    "negocio": 16,
+    "negocio": 17,
     "oficial": 2,
     "operacional": 8
   },
@@ -167,6 +167,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Weekly Meeting | MKT & TelCables Nigeria — 10:00 - 11:00 ⏎ Reunião do Microsoft Teams"
+    },
+    {
+      "subcategory": "negocio",
+      "type": "Negócio",
+      "topic": "Proposta de BrandBook",
+      "body": "Olá, Obrigado pelo feedback ao Brand Book e pela partilha do Convite Estratégico. Confirmo o meu interesse em participar no Capital Aberto da SPACEALL, na categoria Comunicação, Ma…",
+      "date": "2026-12-14",
+      "at": "22:01",
+      "platform": "Email",
+      "source": "José kayesse",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "José kayesse — Re: Proposta de BrandBook ⏎ Olá, ⏎ Obrigado pelo feedback ao Brand Book e pela partilha do Convite Estratégico. ⏎ Confirmo o meu interesse em participar no Capital Aberto da SPACEALL, na categoria Comunicação, Marca & Marketing B2B, através de contribuição em espécie. ⏎ Tomei nota dos ajustes técnicos e vou incorporá-los na próxima versão: ⏎ reforçar que a vextn é 100% software, sem equipamento edge nas instalações do cliente; ⏎ destacar a faturação em kwanzas como argumento local; ⏎ ter em conta a operação em Portugal. ⏎ Vou submeter a fatura do trabalho realizado até aqui. Proponho que esse…"
     },
     {
       "subcategory": "negocio",
@@ -424,15 +438,15 @@
       "subcategory": "operacional",
       "type": "Interno",
       "topic": "Fwd: NDA - NON DISCLOSURE AGREEMENT - ASSINAR",
-      "body": "Saudações prezados recebido De: SPACEALL <contact@spaceall.net> Para: <albertopereira@perevanzex.com> Data: quinta, 10 dez. 2026 10:47:06 +0100 Assunto: Fwd: NDA - NON DISCLOSURE A…",
-      "date": "2026-12-10",
-      "at": "12:48",
+      "body": "Fora isso ainda tem pontos em amarelo que precisam ser esclarecidos ---- On segunda, 14 dez. 2026 12:28:14 +0100 SPACEALL, Lda <contact@spaceall.net> wrote ---- > O Acordo foi emit…",
+      "date": "2026-12-14",
+      "at": "22:01",
       "platform": "Email",
       "source": "Alberto pereira",
       "app": "Gmail",
       "tag": "GERAL",
       "title": "",
-      "text": "Alberto pereira — Re: Fwd: NDA - NON DISCLOSURE AGREEMENT - ASSINAR ⏎ Saudações prezados ⏎ recebido ⏎ De: SPACEALL <contact@spaceall.net> ⏎ Para: <albertopereira@perevanzex.com> ⏎ Data: quinta, 10 dez. 2026 10:47:06 +0100 ⏎ Assunto: Fwd: NDA - NON DISCLOSURE AGREEMENT - ASSINAR ⏎ > ⏎ > ⏎ > ⏎ > -------- Forwarded Message -------- ⏎ > Subject: ⏎ > Re: NDA - NON DISCLOSURE AGREEMENT - ASSINAR ⏎ > Date: ⏎ > Tue, 8 Dec 2026 15:54:44 +0000 ⏎ > From: ⏎ > SPACEALL <contact@spaceall.net> ⏎ > To: ⏎ > altbertopereira@perevanzex.com ⏎ > CC: ⏎ > lukeba.jorge@spaceall.net <lukeba.jorge@spaceall.net> ⏎ > ⏎ > ⏎ > Segue o anex…"
+      "text": "Alberto pereira — Re: Fwd: NDA - NON DISCLOSURE AGREEMENT - ASSINAR ⏎ Fora isso ainda tem pontos em amarelo que precisam ser esclarecidos ⏎ ---- On segunda, 14 dez. 2026 12:28:14 +0100 SPACEALL, Lda <contact@spaceall.net> wrote ---- ⏎ > O Acordo foi emitido pela nossa equipa de Legal e Compliance (PL - Legal ⏎ > Services) e enviado como modelo base para ser lido, posteriormente ⏎ > preenchido com os dados finais (vossos) e assinado e 2 vias. ⏎ > ⏎ > ⏎ > A 2026-12-14 11:34, Alberto pereira escreveu: ⏎ > > Saudações, prezados. ⏎ > > ⏎ > > Depois de uma revisão cuidadosa, preciso que alguns pontos sejam ⏎ > > esc…"
     },
     {
       "subcategory": "operacional",

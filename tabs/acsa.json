@@ -1,14 +1,14 @@
 {
   "schema": "hyperbrain.tab.acsa.v1",
-  "generated_at": "2026-12-14T20:05:31.479Z",
+  "generated_at": "2026-12-14T21:05:29.473Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-14"
   },
-  "total": 33,
+  "total": 34,
   "counts": {
     "high": 5,
-    "medium": 16,
+    "medium": 17,
     "low": 12,
     "deduplicated": 5
   },
@@ -159,6 +159,24 @@
       "messages": 9,
       "sender": "",
       "categoryLabel": "Reunião"
+    },
+    {
+      "id": "outlook:2026-12-14:22:01:Proposta de BrandBook",
+      "source": "outlook",
+      "sources": [
+        "outlook"
+      ],
+      "title": "Proposta de BrandBook",
+      "summary": "Olá, Obrigado pelo feedback ao Brand Book e pela partilha do Convite Estratégico. Confirmo o meu interesse em participar no Capital Aberto da SPACEALL, na categoria Comunicação, Ma…",
+      "value": "medium",
+      "action": null,
+      "date": "2026-12-14",
+      "time": "22:01",
+      "timestamp": "2026-12-14 22:01",
+      "participants": [],
+      "messages": 0,
+      "sender": "José kayesse",
+      "categoryLabel": "Negócio"
     },
     {
       "id": "outlook:2026-12-11:16:23:Convite AC Sangano: Natal Meninos de Sangano",
