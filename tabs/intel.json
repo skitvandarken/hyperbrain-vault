@@ -1,18 +1,18 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-14T20:05:31.072Z",
+  "generated_at": "2026-12-14T20:10:29.269Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-14"
   },
-  "total": 86,
+  "total": 87,
   "counts": {
     "webinar": 4,
     "evento": 13,
     "seguranca": 13,
     "noticia": 40,
     "produto": 6,
-    "outro": 10
+    "outro": 11
   },
   "items": [
     {
@@ -1078,6 +1078,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Better Stack — Herdr Desktop Keeps Your Agents Running When Your Laptop Sleeps"
+    },
+    {
+      "subcategory": "outro",
+      "type": "Outro",
+      "topic": "Who will win the 2026 WiFi NOW Awards? Find out Tuesday December 22!",
+      "body": "The Wi-Fi industry's most coveted awards - and most glamorous award show - are back. Wi-Fi NOW Special Events LIVE STREAM TUESDAY DECEMBER 22 @7 PM CET Who will win the 2026 WiFi N…",
+      "date": "2026-12-14",
+      "at": "21:05",
+      "platform": "Email",
+      "source": "Wi-Fi NOW",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Wi-Fi NOW — Who will win the 2026 WiFi NOW Awards? Find out Tuesday December 22! ⏎ The Wi-Fi industry's most coveted awards - and most glamorous award show - are back. ⏎ Wi-Fi NOW Special Events ⏎ View this email in your browser ⏎ LIVE STREAM TUESDAY DECEMBER 22 @7 PM CET ⏎ Who will win the 2026 WiFi NOW Awards? ⏎ Find out at our Awards Gala 2025 ⏎ All our winners will be revealed - join the celebrations! ⏎ This will be our eleventh annual WiFi NOW Awards Gala and a return to our tried and true Christmas award show tradition. As always, hosts Veronika Bukac and Claus Hetting will reveal the winners and a…"
     },
     {
       "subcategory": "outro",

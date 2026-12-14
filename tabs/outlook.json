@@ -1,15 +1,15 @@
 {
   "schema": "hyperbrain.tab.outlook.v1",
-  "generated_at": "2026-12-13T23:05:29.164Z",
+  "generated_at": "2026-12-14T20:10:29.486Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-14"
   },
-  "total": 36,
+  "total": 37,
   "counts": {
     "acao": 3,
     "agenda": 8,
-    "negocio": 15,
+    "negocio": 16,
     "oficial": 2,
     "operacional": 8
   },
@@ -167,6 +167,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Weekly Meeting | MKT & TelCables Nigeria — 10:00 - 11:00 ⏎ Reunião do Microsoft Teams"
+    },
+    {
+      "subcategory": "negocio",
+      "type": "Negócio",
+      "topic": "Proposta de BrandBook",
+      "body": "Analisámos o Brand Book da vextn com toda a atenção e queremos dar-vos os parabéns. O trabalho está muito bem estruturado, o benchmark com a Megaport faz todo o sentido e a direção…",
+      "date": "2026-12-14",
+      "at": "21:05",
+      "platform": "Email",
+      "source": "SPACEALL Lda",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "SPACEALL Lda — Re: Proposta de BrandBook ⏎ Analisámos o Brand Book da vextn com toda a atenção e queremos dar-vos os parabéns. O trabalho está muito bem estruturado, o benchmark com a Megaport faz todo o sentido e a direção visual está alinhada com o posicionamento institucional que pretendemos. Há apenas dois pequenos ajustes técnicos a alinhar posteriormente (reforçar que a vextn é 100% software, sem equipamento edge nas instalações do cliente, e tratar a faturação em kwanzas como um argumento local, dado que estamos também a estruturar operação em Portugal). ⏎ Respondendo diretamente ao vosso interesse e…"
     },
     {
       "subcategory": "negocio",
