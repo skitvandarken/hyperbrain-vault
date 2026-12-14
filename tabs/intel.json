@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-13T23:15:28.917Z",
+  "generated_at": "2026-12-14T06:50:28.771Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-14"
@@ -256,6 +256,20 @@
     {
       "subcategory": "seguranca",
       "type": "Segurança",
+      "topic": "Someone Built Claude Code, but for Hacking",
+      "body": "",
+      "date": "2026-12-14",
+      "at": "07:47",
+      "platform": "YouTube",
+      "source": "Better Stack",
+      "app": "YouTube",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Better Stack — Someone Built Claude Code, but for Hacking _(atualização)_"
+    },
+    {
+      "subcategory": "seguranca",
+      "type": "Segurança",
       "topic": "[skitvandarken] A security advisory on webpack-dev-middleware affects at least one of your repositories",
       "body": "webpack-dev-middleware vulnerable to Path Traversal via non-slash-terminated publicPath High severity webpack-dev-middleware CVE-2026-76844 View all alerts Affected Repositories sk…",
       "date": "2026-12-14",
@@ -266,20 +280,6 @@
       "tag": "GERAL",
       "title": "",
       "text": "GitHub — [skitvandarken] A security advisory on webpack-dev-middleware affects at least one of your repositories ⏎ webpack-dev-middleware vulnerable to Path Traversal via non-slash-terminated publicPath ⏎ High severity ⏎ webpack-dev-middleware ⏎ CVE-2026-76844 ⏎ View all alerts ⏎ Affected Repositories ⏎ skitvandarken/acablesa ⏎ package-lock.json"
-    },
-    {
-      "subcategory": "seguranca",
-      "type": "Segurança",
-      "topic": "Someone Built Claude Code, but for Hacking",
-      "body": "",
-      "date": "2026-12-14",
-      "at": "00:02",
-      "platform": "YouTube",
-      "source": "Better Stack",
-      "app": "YouTube",
-      "tag": "GERAL",
-      "title": "",
-      "text": "Better Stack — Someone Built Claude Code, but for Hacking _(atualização)_"
     },
     {
       "subcategory": "seguranca",

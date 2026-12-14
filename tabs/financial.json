@@ -1,13 +1,21 @@
 {
   "schema": "hyperbrain.tab.financial.v1",
-  "generated_at": "2026-12-14T05:35:28.488Z",
+  "generated_at": "2026-12-14T06:50:28.663Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-14"
   },
-  "total": 79,
+  "total": 80,
   "latest_day": "2026-12-14",
   "items": [
+    {
+      "date": "2026-12-14",
+      "at": "07:47",
+      "app": "Mensagens",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Africell — O seu pacote de Afrinet_3.25GB_3D_1400kz expirou agora. marca *123*1# para activar um novo pacote e carrega via Multicaixa Express. _(atualização)_"
+    },
     {
       "date": "2026-12-14",
       "at": "06:30",
