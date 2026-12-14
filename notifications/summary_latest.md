@@ -1,21 +1,23 @@
-## [2026-12-14 04:01] Resumo do Ciclo
+## [2026-12-14 07:02] Resumo do Ciclo
 
 
 ### Crítico / Ação Necessária
-- Vulnerabilidade de severidade alta (CVE-2026-76844, path traversal) em webpack-dev-middleware afeta um repositório próprio via package-lock.json; exige atualização e validação.
-- Recebida nova versão do business case VEXTN (3 cenários × 3 opções de colocation, tranches, P&L, cash flow, valuation); requer revisão e resposta.
-- Chave de API CARTO emitida para a SPACEALL; deve ser guardada em cofre e configurada nos serviços antes do uso.
+- Vulnerabilidade alta (path traversal, CVE-2026-76844) em dependência de dev afeta repositório próprio; atualizar e validar.
+- Pacote de dados móvel expirou; renovar para restabelecer conectividade.
+- Business case VEXTN atualizado (3 cenários × 3 opções de colocation) recebido; rever e decidir próximos passos.
+- Chave de API de mapas emitida; guardar em cofre seguro e configurar nos serviços antes de uso.
 
 ### Movimentos Financeiros & Pagamentos
-- As 2 linhas [FINANCEIRO] são o mesmo thread do business case VEXTN, sem montante, moeda ou destino indicados — nenhum pagamento a registar.
-- Sem outros movimentos financeiros no log.
+- Operador móvel → conta móvel: pacote de dados 3,25 GB/3 dias, 1.400 KZ; estado expirado, renovação pendente.
+- 3 notificações [FINANCEIRO] do thread VEXTN: confirmação de receção do business case; sem montante, moeda ou transferência.
 
 ### Operacional & Negócio
-- Business case VEXTN atualizado por augusto.gomes@quanto.ao: PDF, PPT e ZIP com relatórios Power BI e Excel de suporte, com três cenários e pricing/valuation — em análise.
-- Basemaps CARTO ativado para a SPACEALL Technologies, com limite gratuito de 1M pedidos/mês para uso comercial.
-- Circulam ofertas comerciais no grupo WhatsApp: Suzuki Celeiro a 3.499.000 Kz (Zango 3, negociável) e mascote em ouro a 600.000 Kz — a avaliar.
+- Parceiro externo enviou versão atualizada do business case VEXTN (PDF, PPT, ZIP com BI/Excel; cenários, tranches, P&L, pricing, valuation); receção confirmada.
+- API de mapas ativada para uso comercial (limite 1M pedidos/mês); pendente configuração segura.
+- Grupo comercial WhatsApp: ofertas de viatura (3.499.000 KZ, negociável) e joia em ouro (600.000 KZ) para avaliação.
 
 ### Ruído / Informativo (Agrupado)
-- Gmail: ~9 entradas, sobretudo resumos de mensagens novas (16/15/11/9) e avisos automáticos — ex.: atualização de contagem de inbox.
-- WhatsApp Business: 7 entradas de envio de fotos/produtos num grupo de negócios — ex.: envio de fotos diversas.
-- YouTube: 3 entradas de conteúdo de vídeo (podcast, série) — ex.: transmissão de podcast ao vivo.
+- Gmail: 5 atualizações de contagem de mensagens novas (ex.: 16 novas).
+- WhatsApp Business: 5 envios de fotos/produtos em grupo comercial (ex.: foto de produto).
+- YouTube: 4 notificações de vídeos/transmissões (ex.: transmissão ao vivo).
+- Pinterest: 1 sugestão de conteúdo (ex.: jaquetas de couro).
