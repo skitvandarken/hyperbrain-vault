@@ -1,23 +1,27 @@
-## [2026-12-14 07:02] Resumo do Ciclo
+## [2026-12-14 10:02] Resumo do Ciclo
 
 
 ### Crítico / Ação Necessária
-- Vulnerabilidade alta (path traversal, CVE-2026-76844) em dependência de dev afeta repositório próprio; atualizar e validar.
-- Pacote de dados móvel expirou; renovar para restabelecer conectividade.
-- Business case VEXTN atualizado (3 cenários × 3 opções de colocation) recebido; rever e decidir próximos passos.
-- Chave de API de mapas emitida; guardar em cofre seguro e configurar nos serviços antes de uso.
+- Vulnerabilidade alta (path traversal) em dependência de desenvolvimento afeta repositório próprio; atualizar e validar correção.
+- Pacote de dados móveis expirado; renovar para restabelecer conectividade.
+- Business case VEXTN atualizado recebido (3 cenários × 3 opções de colocation); rever e decidir próximos passos.
+- Chave de API de mapas recebida por email; guardar em cofre seguro e configurar antes de uso.
 
 ### Movimentos Financeiros & Pagamentos
-- Operador móvel → conta móvel: pacote de dados 3,25 GB/3 dias, 1.400 KZ; estado expirado, renovação pendente.
-- 3 notificações [FINANCEIRO] do thread VEXTN: confirmação de receção do business case; sem montante, moeda ou transferência.
+- Operador móvel → conta pré-paga: pacote de dados 3,25 GB/3 dias por 1.400 KZ; estado expirado (2 alertas), renovação pendente.
+- Thread VEXTN (3 notificações [FINANCEIRO]): confirmação de receção do business case atualizado; sem montante, moeda ou transferência indicada.
 
 ### Operacional & Negócio
-- Parceiro externo enviou versão atualizada do business case VEXTN (PDF, PPT, ZIP com BI/Excel; cenários, tranches, P&L, pricing, valuation); receção confirmada.
-- API de mapas ativada para uso comercial (limite 1M pedidos/mês); pendente configuração segura.
-- Grupo comercial WhatsApp: ofertas de viatura (3.499.000 KZ, negociável) e joia em ouro (600.000 KZ) para avaliação.
+- Parceiro externo: versão atualizada do business case VEXTN (PDF, PPT e ZIP com BI/Excel; cenários, tranches, P&L, cash flow, pricing, valuation); receção confirmada.
+- Serviço de mapas: API ativada para uso comercial (limite 1M pedidos/mês); configuração segura pendente.
+- Grupos comerciais (WhatsApp): ofertas de viaturas e artigo em ouro publicadas; sem ação imediata identificada.
+- Canal comercial (WhatsApp): promoção de upgrade de plano ERP com bónus e prazo até fim de dezembro.
 
 ### Ruído / Informativo (Agrupado)
-- Gmail: 5 atualizações de contagem de mensagens novas (ex.: 16 novas).
-- WhatsApp Business: 5 envios de fotos/produtos em grupo comercial (ex.: foto de produto).
-- YouTube: 4 notificações de vídeos/transmissões (ex.: transmissão ao vivo).
-- Pinterest: 1 sugestão de conteúdo (ex.: jaquetas de couro).
+- Gmail: 7 atualizações de contagem de mensagens novas (ex.: 16 novas).
+- WhatsApp Business: 20 notificações restantes em grupos (fotos, links, produtos e mensagens sociais; ex.: partilha de fotos).
+- YouTube: 10 notificações de vídeos/transmissões, com repetições (ex.: transmissão ao vivo).
+- SimpleX: 2 mensagens com links partilhados.
+- Relógio: 2 alertas de alarme previsto (repetição).
+- Tempo: 2 atualizações meteorológicas locais (repetição).
+- Pinterest: 1 sugestão de conteúdo (ex.: vestuário).
