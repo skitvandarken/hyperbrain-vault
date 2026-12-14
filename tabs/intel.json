@@ -1,15 +1,15 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-14T06:50:28.771Z",
+  "generated_at": "2026-12-14T20:05:31.072Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-14"
   },
-  "total": 85,
+  "total": 86,
   "counts": {
     "webinar": 4,
     "evento": 13,
-    "seguranca": 12,
+    "seguranca": 13,
     "noticia": 40,
     "produto": 6,
     "outro": 10
@@ -256,6 +256,20 @@
     {
       "subcategory": "seguranca",
       "type": "Segurança",
+      "topic": "~522,000 new pieces of malware. Every single day",
+      "body": "We’ve been crunching the numbers for our traditional year-end roundup, and here’s one that’s stood out. Our products caught an average of around 522,000 new malicious files per day…",
+      "date": "2026-12-14",
+      "at": "21:03",
+      "platform": "LinkedIn",
+      "source": "Eugene Kaspersky",
+      "app": "LinkedIn",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Eugene Kaspersky publicou — * ~522,000 new pieces of malware. Every single day * ⏎ We’ve been crunching the numbers for our traditional year-end roundup, and here’s one that’s stood out. Our products caught an average of around 522,000 new malicious files per day. That works out at nearly 22,000 per hour, 360+ a minute, or ~6 every second. And the number keeps going up – by 4.4% over the past year, to be precise. ⏎ So what else did we reel in? ⏎ 🔺 Attacks involving all sorts of digital nasties masquerading as popular AI tools tripled in just a year. There’s no better bait than hype, and scammers know it only too well.…"
+    },
+    {
+      "subcategory": "seguranca",
+      "type": "Segurança",
       "topic": "Someone Built Claude Code, but for Hacking",
       "body": "",
       "date": "2026-12-14",
@@ -425,15 +439,15 @@
       "subcategory": "noticia",
       "type": "Notícia",
       "topic": "Wi-Fi News: Record WLAN revenues for 3Q26 | Weekly roundup | WiFi NOW Awards finalists announced!",
-      "body": "Wi-Fi 7 tops half of indoor AP shipments, plus eero, OpenWiFi and HaLow news. WiFi NOW Weekly Newsletter Wednesday, December 9, 2026 Record WLAN revenue, weekly roundup, and WiFi N…",
-      "date": "2026-12-13",
-      "at": "16:17",
+      "body": "WiFi NOW Weekly Newsletter Wednesday, December 9, 2026 Record WLAN revenue, weekly roundup, and WiFi NOW Awards finalists ** Dell’Oro Group chart of enterprise WLAN quarterly reven…",
+      "date": "2026-12-14",
+      "at": "21:03",
       "platform": "Email",
       "source": "Wi-Fi NOW",
-      "app": "Gmail",
+      "app": "Thunderbird",
       "tag": "GERAL",
       "title": "",
-      "text": "Wi-Fi NOW — Wi-Fi News: Record WLAN revenues for 3Q26 | Weekly roundup | WiFi NOW Awards finalists announced! ⏎ Wi-Fi 7 tops half of indoor AP shipments, plus eero, OpenWiFi and HaLow news. ⏎ WiFi NOW Weekly Newsletter ⏎ View this email in your browser ⏎ Wednesday, December 9, 2026 ⏎ Record WLAN revenue, weekly roundup, and WiFi NOW Awards finalists ⏎ [RESEARCH & ANALYSIS] ⏎ Enterprise WLAN market sets quarterly revenue record as Wi-Fi 7 tops 50% of indoor AP shipments, Dell’Oro says ⏎ Dell’Oro Group says enterprise WLAN revenue hit a record in Q3 2026 as Wi-Fi 7 accounted for more than half of indoor ac…"
+      "text": "Wi-Fi NOW — Wi-Fi News: Record WLAN revenues for 3Q26 | Weekly roundup | WiFi NOW Awards finalists announced! ⏎ WiFi NOW Weekly Newsletter View this email in your browser ... Wednesday, December 9, 2026 Record WLAN revenue, weekly roundup, and WiFi NOW Awards finalists ** Dell’Oro Group chart of enterprise WLAN quarterly revenue [RESEARCH & ANALYSIS] Enterprise WLAN market sets quarterly revenue record as Wi-Fi 7 tops 50% of indoor AP shipments, Dell’Oro says Dell’Oro Group says enterprise WLAN revenue hit a record in Q3 2026 as Wi-Fi 7 accounted for more than half of indoor access point shipments. ** Re…"
     },
     {
       "subcategory": "noticia",

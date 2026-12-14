@@ -1,10 +1,38 @@
 {
   "counts": {
-    "compra": 106,
+    "compra": 108,
     "venda": 27
   },
-  "generated_at": "2026-12-14T00:20:36Z",
+  "generated_at": "2026-12-14T20:05:39Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "🔥 AIRPODS PRO 2ª GERAÇÃO À VENDA! 🔥 · 🎧 Som de alta qualidade 🔇 Cancelamento ativo de ruído ✨ · Design moderno e confortável 🔋 Excelente experiência de utilização 📦 Produto na caixa · 💰25.000,00 · Stock limitado.",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-14 21:03:00",
+      "localizacao": "",
+      "preco": "25.000",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "AIRPODS PRO 2ª GERAÇÃO À VENDA! 🔥"
+    },
+    {
+      "categoria": "compra",
+      "contato": "923078803",
+      "descricao": "ARRENDAMENTO: · •QUARTO SUÍTE MOBILADO,CLIMATIZADO DISPONÍVEL NA CENTRALIDADE DO KILAMBA · QUARTEIRÃO: C · ANDAR: 2⁰ · PREÇO: 85.000,00 A0A · EDIFÍCIO: CURTO · O QUARTO POSSUÍ: · •Cama King com duas gavetas, e colchão or…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-14 21:03:00",
+      "localizacao": "KILAMBA",
+      "preco": "85.000,00",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "ARRENDAMENTO:"
+    },
     {
       "categoria": "compra",
       "contato": "931130735",
@@ -1842,5 +1870,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 133
+  "total": 135
 }

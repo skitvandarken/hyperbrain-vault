@@ -1,20 +1,20 @@
 {
   "schema": "hyperbrain.teams.digest.v1",
-  "generated_at": "2026-12-14T20:00:18.379Z",
+  "generated_at": "2026-12-14T20:05:29.654Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-11"
+    "to": "2026-12-14"
   },
   "counts": {
-    "raw": 101,
-    "unique": 87,
-    "threads": 20,
+    "raw": 104,
+    "unique": 90,
+    "threads": 21,
     "high": 4,
     "medium": 5,
-    "low": 11
+    "low": 12
   },
   "intents": {
-    "context": 53,
+    "context": 56,
     "meeting": 7,
     "action": 7,
     "noise": 9,
@@ -33,7 +33,7 @@
       "id": "channel:redes-sociais-aprovacoes",
       "name": "REDES SOCIAIS | Aprovações",
       "type": "channel",
-      "messages": 25,
+      "messages": 26,
       "participants": [
         "Joel Oliveira",
         "José Kayesse",
@@ -42,16 +42,22 @@
         "Walter Fernandes"
       ],
       "first_seen": "2026-11-16 11:27",
-      "last_seen": "2026-12-11 20:05",
+      "last_seen": "2026-12-14 22:03",
       "intents": {
-        "context": 19,
+        "context": 20,
         "announcement": 3,
         "decision": 1,
         "action": 2
       },
       "value": "high",
-      "summary": "Na mesma Vamos publicar o postal feito por nós. vão perceber a diferença e usarem o nosso.",
-      "actions": []
+      "summary": "Samuel Carvalho vou enviar agora a maquete",
+      "actions": [
+        {
+          "title": "Samuel Carvalho vou enviar agora a maquete",
+          "owner": "me",
+          "status": "open"
+        }
+      ]
     },
     {
       "id": "channel:alinhamento-mkt-digital-estrategia-vertical",
@@ -138,7 +144,7 @@
       "id": "meeting:marketing-sprint-planning-meetings",
       "name": "Marketing | Sprint Planning Meetings",
       "type": "meeting",
-      "messages": 8,
+      "messages": 9,
       "participants": [
         "Joel Oliveira",
         "Rebeca Monteiro",
@@ -147,14 +153,14 @@
         "Samuel Carvalho"
       ],
       "first_seen": "2026-11-27 15:02",
-      "last_seen": "2026-12-11 17:23",
+      "last_seen": "2026-12-14 22:03",
       "intents": {
         "announcement": 1,
         "meeting": 2,
-        "context": 5
+        "context": 6
       },
       "value": "medium",
-      "summary": "Samuel Carvalho por favor reenvia-me este video",
+      "summary": "Todos Reorganizei algumas pastas em nosso sharepoint do ano de 2026. Tanto para visualizar melhor quanto para retirar duplicados. Avisando para não pensarem que apaguei algo. Só es",
       "actions": []
     },
     {
@@ -251,6 +257,23 @@
       },
       "value": "low",
       "summary": "Conversa informal; sem ação.",
+      "actions": []
+    },
+    {
+      "id": "channel:jose-kayesse-published-news",
+      "name": "José Kayesse published news",
+      "type": "channel",
+      "messages": 1,
+      "participants": [
+        "Intranet"
+      ],
+      "first_seen": "2026-12-14 22:03",
+      "last_seen": "2026-12-14 22:03",
+      "intents": {
+        "context": 1
+      },
+      "value": "low",
+      "summary": "José Kayesse published news",
       "actions": []
     },
     {

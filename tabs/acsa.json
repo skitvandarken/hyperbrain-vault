@@ -1,15 +1,15 @@
 {
   "schema": "hyperbrain.tab.acsa.v1",
-  "generated_at": "2026-12-13T23:05:29.174Z",
+  "generated_at": "2026-12-14T20:05:31.479Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-14"
   },
-  "total": 32,
+  "total": 33,
   "counts": {
     "high": 5,
     "medium": 16,
-    "low": 11,
+    "low": 12,
     "deduplicated": 5
   },
   "items": [
@@ -20,12 +20,15 @@
         "teams"
       ],
       "title": "REDES SOCIAIS | Aprovações",
-      "summary": "Na mesma Vamos publicar o postal feito por nós. vão perceber a diferença e usarem o nosso.",
+      "summary": "Samuel Carvalho vou enviar agora a maquete",
       "value": "high",
-      "action": null,
-      "date": "2026-12-11",
-      "time": "20:05",
-      "timestamp": "2026-12-11 20:05",
+      "action": {
+        "title": "Samuel Carvalho vou enviar agora a maquete",
+        "owner": "me"
+      },
+      "date": "2026-12-14",
+      "time": "22:03",
+      "timestamp": "2026-12-14 22:03",
       "participants": [
         "Joel Oliveira",
         "José Kayesse",
@@ -33,7 +36,7 @@
         "Samuel Carvalho",
         "Walter Fernandes"
       ],
-      "messages": 25,
+      "messages": 26,
       "sender": "",
       "categoryLabel": "Ação"
     },
@@ -140,12 +143,12 @@
         "outlook"
       ],
       "title": "Marketing | Sprint Planning Meetings",
-      "summary": "Samuel Carvalho por favor reenvia-me este video",
+      "summary": "Todos Reorganizei algumas pastas em nosso sharepoint do ano de 2026. Tanto para visualizar melhor quanto para retirar duplicados. Avisando para não pensarem que apaguei algo. Só es",
       "value": "medium",
       "action": null,
-      "date": "2026-12-11",
-      "time": "17:23",
-      "timestamp": "2026-12-11 17:23",
+      "date": "2026-12-14",
+      "time": "22:03",
+      "timestamp": "2026-12-14 22:03",
       "participants": [
         "Joel Oliveira",
         "Rebeca Monteiro",
@@ -153,7 +156,7 @@
         "Rosema Matias",
         "Samuel Carvalho"
       ],
-      "messages": 8,
+      "messages": 9,
       "sender": "",
       "categoryLabel": "Reunião"
     },
@@ -441,6 +444,26 @@
       "messages": 0,
       "sender": "Jumaragabriela Idalina",
       "categoryLabel": "Negócio"
+    },
+    {
+      "id": "teams:channel:jose-kayesse-published-news",
+      "source": "teams",
+      "sources": [
+        "teams"
+      ],
+      "title": "José Kayesse published news",
+      "summary": "José Kayesse published news",
+      "value": "low",
+      "action": null,
+      "date": "2026-12-14",
+      "time": "22:03",
+      "timestamp": "2026-12-14 22:03",
+      "participants": [
+        "Intranet"
+      ],
+      "messages": 1,
+      "sender": "",
+      "categoryLabel": "Contexto"
     },
     {
       "id": "teams:channel:samuel-c-mencionou-o-em-marketing-sprint-planning-meetings",
