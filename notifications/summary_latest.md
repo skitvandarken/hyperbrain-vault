@@ -1,17 +1,21 @@
-## [2026-12-14 01:15] Resumo do Ciclo
+## [2026-12-14 04:01] Resumo do Ciclo
+
 
 ### Crítico / Ação Necessária
-_(nada a assinalar)_
+- Vulnerabilidade de severidade alta (CVE-2026-76844, path traversal) em webpack-dev-middleware afeta um repositório próprio via package-lock.json; exige atualização e validação.
+- Recebida nova versão do business case VEXTN (3 cenários × 3 opções de colocation, tranches, P&L, cash flow, valuation); requer revisão e resposta.
+- Chave de API CARTO emitida para a SPACEALL; deve ser guardada em cofre e configurada nos serviços antes do uso.
 
 ### Movimentos Financeiros & Pagamentos
-_(nada a assinalar)_
+- As 2 linhas [FINANCEIRO] são o mesmo thread do business case VEXTN, sem montante, moeda ou destino indicados — nenhum pagamento a registar.
+- Sem outros movimentos financeiros no log.
 
 ### Operacional & Negócio
-- 01:00 [Gmail] 16 mensagens novas _(atualização)_
-- 01:00 [Gmail] support-basemaps — Your CARTO Basemaps API key ⏎ Your CARTO Basemaps API key ⏎ Hello SPACEALL TECHNOLOGIES, ⏎ Here is your API key, and where it goes. ⏎ Your API key ⏎ cb1_5pss_1_ea9db93f11d4bfd5eb3231e0 ⏎ Raster (PNG)…
-- 01:02 [Gmail] 15 mensagens novas _(atualização)_
-- 01:14 [Gmail] GitHub — [skitvandarken] A security advisory on webpack-dev-middleware affects at least one of your repositories ⏎ webpack-dev-middleware vulnerable to Path Traversal via non-slash-terminated publicPath ⏎ High severity…
+- Business case VEXTN atualizado por augusto.gomes@quanto.ao: PDF, PPT e ZIP com relatórios Power BI e Excel de suporte, com três cenários e pricing/valuation — em análise.
+- Basemaps CARTO ativado para a SPACEALL Technologies, com limite gratuito de 1M pedidos/mês para uso comercial.
+- Circulam ofertas comerciais no grupo WhatsApp: Suzuki Celeiro a 3.499.000 Kz (Zango 3, negociável) e mascote em ouro a 600.000 Kz — a avaliar.
 
 ### Ruído / Informativo (Agrupado)
-- WhatsApp Business: 4 notificação(ões) — ex.: VUM PAAH BUSINESS 🖥⌨️🖱 (775 mensagens) — ~ ferro angola: 📷 Enviou 7 fotos
-- YouTube: 1 notificação(ões) — ex.: Better Stack — Someone Built Claude Code, but for Hacking
+- Gmail: ~9 entradas, sobretudo resumos de mensagens novas (16/15/11/9) e avisos automáticos — ex.: atualização de contagem de inbox.
+- WhatsApp Business: 7 entradas de envio de fotos/produtos num grupo de negócios — ex.: envio de fotos diversas.
+- YouTube: 3 entradas de conteúdo de vídeo (podcast, série) — ex.: transmissão de podcast ao vivo.
