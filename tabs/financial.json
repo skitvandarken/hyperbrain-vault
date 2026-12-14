@@ -1,13 +1,29 @@
 {
   "schema": "hyperbrain.tab.financial.v1",
-  "generated_at": "2026-12-13T23:05:28.792Z",
+  "generated_at": "2026-12-14T00:25:28.527Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-14"
   },
-  "total": 75,
-  "latest_day": "2026-12-13",
+  "total": 77,
+  "latest_day": "2026-12-14",
   "items": [
+    {
+      "date": "2026-12-14",
+      "at": "01:20",
+      "app": "Gmail",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "augusto.gomes@quanto.ao — Re: BUSINESS CASE - VEXTN para APLICAÇÃO DE BUSINESS INTELLIGENCE ⏎ Muito bem recebido. Daremos tratamento. ⏎ On 12/14/26 00:12, augusto.gomes@quanto.ao wrote: ⏎ > ⏎ > Saudações Lukeba, ⏎ > ⏎ > Segue a versão actualizada do business plan da VEXTN, que substitui a que enviei na sexta-feira. Em anexo estão o PDF, o PowerPoint e um ficheiro ZIP com os relatórios em Power BI e os ficheiros Excel que os alimentam. ⏎ > ⏎ > O QUE ESTÁ INCLUÍDO ⏎ > Plano de negócio: três cenários (conservador, base e optimista) cruzados com as três opções de colocation, tranches do investidor, P&L, cash flow, pricing… _(atualização)_"
+    },
+    {
+      "date": "2026-12-14",
+      "at": "01:20",
+      "app": "Gmail",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "SPACEALL, augusto.gomes@quanto.ao, SPACEALL — BUSINESS CASE - VEXTN para APLICAÇÃO DE BUSINESS INTELLIGENCE ⏎ Muito bem recebido. Daremos tratamento. ⏎ On 12/14/26 00:12, augusto.gomes@quanto.ao wrote: ⏎ > ⏎ > Saudações Lukeba, ⏎ > ⏎ > Segue a versão actualizada do business plan da VEXTN, que substitui a que enviei na sexta-feira. Em anexo estão o PDF, o PowerPoint e um ficheiro ZIP com os relatórios em Power BI e os ficheiros Excel que os alimentam. ⏎ > ⏎ > O QUE ESTÁ INCLUÍDO ⏎ > Plano de negócio: três cenários (conservador, base e optimista) cruzados com as três opções de colocation, tranches do investidor, P&L, cash flow, pricing, va… _(atualização)_"
+    },
     {
       "date": "2026-12-13",
       "at": "23:04",
