@@ -1,17 +1,17 @@
 {
   "schema": "hyperbrain.tab.outlook.v1",
-  "generated_at": "2026-12-15T04:30:29.722Z",
+  "generated_at": "2026-12-15T14:50:09.221Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-15"
   },
-  "total": 38,
+  "total": 41,
   "counts": {
     "acao": 3,
-    "agenda": 8,
-    "negocio": 17,
+    "agenda": 9,
+    "negocio": 18,
     "oficial": 2,
-    "operacional": 8
+    "operacional": 9
   },
   "items": [
     {
@@ -55,6 +55,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "SME Serviço de Migração e Estrangeiros — Passaporte Emitido SMEO1711260731600 ⏎ Caro(a) Utente, O passaporte #AO2691813 está pronto para ser levantado em Marginal. Serviço de Migração e Estrangeiros Pela Legalidade e Pela Integridade. Modelo 2026.15"
+    },
+    {
+      "subcategory": "agenda",
+      "type": "Agenda",
+      "topic": "COMUNICADO: Entrada em Vigor do Código de Conduta das Reuniões | COMMUNICATION: Effective Date of the Code of Conduct for Meetings",
+      "body": "Caros colegas No âmbito do reforço da governança corporativa e da melhoria da eficiência das reuniões, informamos que a Comissão Executiva (CE) aprovou o seguinte normativo: Código…",
+      "date": "2026-12-15",
+      "at": "15:47",
+      "platform": "Email",
+      "source": "Normativos Internos",
+      "app": "Outlook",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Normativos Internos — COMUNICADO: Entrada em Vigor do Código de Conduta das Reuniões | COMMUNICATION: Effective Date of the Code of Conduct for Meetings ⏎ Caros colegas No âmbito do reforço da governança corporativa e da melhoria da eficiência das reuniões, informamos que a Comissão Executiva (CE) aprovou o seguinte normativo: Código de Conduta das Reuniões — para consultar e efectuar o download, cl"
     },
     {
       "subcategory": "agenda",
@@ -167,6 +181,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Weekly Meeting | MKT & TelCables Nigeria — 10:00 - 11:00 ⏎ Reunião do Microsoft Teams"
+    },
+    {
+      "subcategory": "negocio",
+      "type": "Negócio",
+      "topic": "Proposta de BrandBook",
+      "body": "Analisámos o Brand Book da vextn com toda a atenção e queremos dar-vos os parabéns. O trabalho está muito bem estruturado, o benchmark com a Megaport faz todo o sentido e a direção…",
+      "date": "2026-12-15",
+      "at": "15:47",
+      "platform": "Email",
+      "source": "SPACEALL, Lda",
+      "app": "Thunderbird",
+      "tag": "GERAL",
+      "title": "",
+      "text": "SPACEALL, Lda — Re: Proposta de BrandBook ⏎ Analisámos o Brand Book da vextn com toda a atenção e queremos dar-vos os parabéns. O trabalho está muito bem estruturado, o benchmark com a Megaport faz todo o sentido e a direção visual está alinhada com o posicionamento institucional que pretendemos. Há apenas dois pequenos ajustes técnicos a alinhar posteriormente (reforçar que a vextn é 100% software, sem equipamento _edge_ nas instalações do cliente, e tratar a faturação em kwanzas como um argumento local, dado que estamos também a estruturar operaçã… _(atualização)_"
     },
     {
       "subcategory": "negocio",
@@ -433,6 +461,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "SME Serviço de Migração e Estrangeiros — Passaporte Entregue SMEO1711260731600 ⏎ Caro(a) Utente, O pedido SMEO1711260731600 está concluído. O passaporte #AO2691813 foi levantado. Serviço de Migração e Estrangeiros Pela Legalidade e Pela Integridade. Modelo 2026.15"
+    },
+    {
+      "subcategory": "operacional",
+      "type": "Interno",
+      "topic": "Comunicado: Feriado Nacional na África do Sul | Notice: Public Holiday in South Africa",
+      "body": "Comunicado - Feriado na África do Sul Prezados(as) Colegas, Cordiais Saudações. O Gabinete de Capital Humano informa que, por ocasião do dia da reconciliação nacional, assinalado a…",
+      "date": "2026-12-15",
+      "at": "15:47",
+      "platform": "Email",
+      "source": "Talentos Humanos",
+      "app": "Outlook",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Talentos Humanos — Comunicado: Feriado Nacional na África do Sul | Notice: Public Holiday in South Africa ⏎ Comunicado - Feriado na África do Sul Prezados(as) Colegas, Cordiais Saudações. O Gabinete de Capital Humano informa que, por ocasião do dia da reconciliação nacional, assinalado a 16 de Dezembro de 2026, as actividades laborais estarão"
     },
     {
       "subcategory": "operacional",
