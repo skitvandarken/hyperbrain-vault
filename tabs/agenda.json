@@ -1,7 +1,7 @@
 {
   "schema": "hyperbrain.tab.agenda.v1",
-  "generated_at": "2026-12-14T20:45:33.669Z",
-  "reference_day": "2026-12-14",
+  "generated_at": "2026-12-15T04:30:33.871Z",
+  "reference_day": "2026-12-15",
   "calendars": [
     {
       "id": "pt.ao#holiday@group.v.calendar.google.com",
@@ -14,9 +14,9 @@
   ],
   "total": 322,
   "counts": {
-    "today": 5,
-    "upcoming": 116,
-    "past": 201,
+    "today": 7,
+    "upcoming": 112,
+    "past": 203,
     "recurring": 4
   },
   "items": [
@@ -102,60 +102,6 @@
       "bucket": "today"
     },
     {
-      "key": "fluxodigital2017@gmail.com::ti09svmda7f7264p0bfgog1rg4",
-      "id": "ti09svmda7f7264p0bfgog1rg4",
-      "calendar_id": "fluxodigital2017@gmail.com",
-      "calendar_name": "fluxodigital2017@gmail.com",
-      "summary": "Prazo Final: Bolsas de Estudo Internas Camões / INAGBE 2026/2027 (CTEM)",
-      "description": "Último dia para submissão online (1.ª fase, até às 23h59) das candidaturas às 4 bolsas de estudo internas de Licenciatura (2026/2027) atribuídas pelo Camões – Instituto da Cooperação e da Língua, I.P. (CICL) em parceria com o INAGBE (Cooper…",
-      "location": "Online (Portal INAGBE – Angola)",
-      "start": "2026-12-14T09:00:00+01:00",
-      "end": "2026-12-14T17:00:00+01:00",
-      "date": "2026-12-14",
-      "time": "09:00",
-      "end_date": "2026-12-14",
-      "end_time": "17:00",
-      "all_day": false,
-      "status": "confirmed",
-      "html_link": "https://www.google.com/calendar/event?eid=dGkwOXN2bWRhN2Y3MjY0cDBiZmdvZzFyZzQgZmx1eG9kaWdpdGFsMjAxN0Bt",
-      "meet_link": "",
-      "organizer": "fluxodigital2017@gmail.com",
-      "attendees": [],
-      "attendees_count": 0,
-      "recurring": false,
-      "recurrence": [],
-      "recurrence_label": "",
-      "updated": "2026-12-08T05:57:46.975Z",
-      "bucket": "today"
-    },
-    {
-      "key": "fluxodigital2017@gmail.com::a5tkk88oc09tkr174i1sjp0dvs",
-      "id": "a5tkk88oc09tkr174i1sjp0dvs",
-      "calendar_id": "fluxodigital2017@gmail.com",
-      "calendar_name": "fluxodigital2017@gmail.com",
-      "summary": "Lembrete: Reservas Obrigatórias – Camões CCP Luanda (16 e 17 Dez)",
-      "description": "Lembrete antecipado (48h antes) para efetuar a reserva obrigatória dos eventos no Camões – Centro Cultural Português em Luanda: · • 16 Dez (10h00): Natal Arco-Íris (Teatro) · • 17 Dez (18h00): Últimas Piadas do Ano (Humor) · Contactos: +244…",
-      "location": "Camões – Centro Cultural Português em Luanda, Avenida de Portugal, 50, Luanda, Angola",
-      "start": "2026-12-14T10:00:00+01:00",
-      "end": "2026-12-14T10:15:00+01:00",
-      "date": "2026-12-14",
-      "time": "10:00",
-      "end_date": "2026-12-14",
-      "end_time": "10:15",
-      "all_day": false,
-      "status": "confirmed",
-      "html_link": "https://www.google.com/calendar/event?eid=YTV0a2s4OG9jMDl0a3IxNzRpMXNqcDBkdnMgZmx1eG9kaWdpdGFsMjAxN0Bt",
-      "meet_link": "",
-      "organizer": "fluxodigital2017@gmail.com",
-      "attendees": [],
-      "attendees_count": 0,
-      "recurring": false,
-      "recurrence": [],
-      "recurrence_label": "",
-      "updated": "2026-12-08T02:42:59.940Z",
-      "bucket": "today"
-    },
-    {
       "key": "fluxodigital2017@gmail.com::pt2lbtl30a9dbm301lh3bp9574",
       "id": "pt2lbtl30a9dbm301lh3bp9574",
       "calendar_id": "fluxodigital2017@gmail.com",
@@ -180,7 +126,7 @@
       "recurrence": [],
       "recurrence_label": "",
       "updated": "2026-12-14T20:44:21.478Z",
-      "bucket": "upcoming"
+      "bucket": "today"
     },
     {
       "key": "fluxodigital2017@gmail.com::ku56uf2nplidkmdtqafbnli80g",
@@ -207,7 +153,7 @@
       "recurrence": [],
       "recurrence_label": "",
       "updated": "2026-12-04T05:36:14.185Z",
-      "bucket": "upcoming"
+      "bucket": "today"
     },
     {
       "key": "fluxodigital2017@gmail.com::fl9tgsmfgnrea0490htt7m6b2g",
@@ -234,7 +180,7 @@
       "recurrence": [],
       "recurrence_label": "",
       "updated": "2026-12-06T08:20:49.714Z",
-      "bucket": "upcoming"
+      "bucket": "today"
     },
     {
       "key": "fluxodigital2017@gmail.com::o693e6qvd43pd2kju3t5tqvlig",
@@ -261,7 +207,7 @@
       "recurrence": [],
       "recurrence_label": "",
       "updated": "2026-12-10T06:27:30.537Z",
-      "bucket": "upcoming"
+      "bucket": "today"
     },
     {
       "key": "fluxodigital2017@gmail.com::bmvfeb4pqjsa42cl24licdh69o",
@@ -3286,6 +3232,60 @@
       "recurrence_label": "",
       "updated": "2026-01-02T11:57:38.265Z",
       "bucket": "upcoming"
+    },
+    {
+      "key": "fluxodigital2017@gmail.com::a5tkk88oc09tkr174i1sjp0dvs",
+      "id": "a5tkk88oc09tkr174i1sjp0dvs",
+      "calendar_id": "fluxodigital2017@gmail.com",
+      "calendar_name": "fluxodigital2017@gmail.com",
+      "summary": "Lembrete: Reservas Obrigatórias – Camões CCP Luanda (16 e 17 Dez)",
+      "description": "Lembrete antecipado (48h antes) para efetuar a reserva obrigatória dos eventos no Camões – Centro Cultural Português em Luanda: · • 16 Dez (10h00): Natal Arco-Íris (Teatro) · • 17 Dez (18h00): Últimas Piadas do Ano (Humor) · Contactos: +244…",
+      "location": "Camões – Centro Cultural Português em Luanda, Avenida de Portugal, 50, Luanda, Angola",
+      "start": "2026-12-14T10:00:00+01:00",
+      "end": "2026-12-14T10:15:00+01:00",
+      "date": "2026-12-14",
+      "time": "10:00",
+      "end_date": "2026-12-14",
+      "end_time": "10:15",
+      "all_day": false,
+      "status": "confirmed",
+      "html_link": "https://www.google.com/calendar/event?eid=YTV0a2s4OG9jMDl0a3IxNzRpMXNqcDBkdnMgZmx1eG9kaWdpdGFsMjAxN0Bt",
+      "meet_link": "",
+      "organizer": "fluxodigital2017@gmail.com",
+      "attendees": [],
+      "attendees_count": 0,
+      "recurring": false,
+      "recurrence": [],
+      "recurrence_label": "",
+      "updated": "2026-12-08T02:42:59.940Z",
+      "bucket": "past"
+    },
+    {
+      "key": "fluxodigital2017@gmail.com::ti09svmda7f7264p0bfgog1rg4",
+      "id": "ti09svmda7f7264p0bfgog1rg4",
+      "calendar_id": "fluxodigital2017@gmail.com",
+      "calendar_name": "fluxodigital2017@gmail.com",
+      "summary": "Prazo Final: Bolsas de Estudo Internas Camões / INAGBE 2026/2027 (CTEM)",
+      "description": "Último dia para submissão online (1.ª fase, até às 23h59) das candidaturas às 4 bolsas de estudo internas de Licenciatura (2026/2027) atribuídas pelo Camões – Instituto da Cooperação e da Língua, I.P. (CICL) em parceria com o INAGBE (Cooper…",
+      "location": "Online (Portal INAGBE – Angola)",
+      "start": "2026-12-14T09:00:00+01:00",
+      "end": "2026-12-14T17:00:00+01:00",
+      "date": "2026-12-14",
+      "time": "09:00",
+      "end_date": "2026-12-14",
+      "end_time": "17:00",
+      "all_day": false,
+      "status": "confirmed",
+      "html_link": "https://www.google.com/calendar/event?eid=dGkwOXN2bWRhN2Y3MjY0cDBiZmdvZzFyZzQgZmx1eG9kaWdpdGFsMjAxN0Bt",
+      "meet_link": "",
+      "organizer": "fluxodigital2017@gmail.com",
+      "attendees": [],
+      "attendees_count": 0,
+      "recurring": false,
+      "recurrence": [],
+      "recurrence_label": "",
+      "updated": "2026-12-08T05:57:46.975Z",
+      "bucket": "past"
     },
     {
       "key": "fluxodigital2017@gmail.com::snqndvk749j6d0irtfg0r9p15o",
