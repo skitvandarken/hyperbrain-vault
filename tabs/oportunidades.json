@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 108,
+    "compra": 109,
     "venda": 27
   },
-  "generated_at": "2026-12-14T20:05:39Z",
+  "generated_at": "2026-12-15T05:45:35Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "+244940313324",
+      "descricao": "DIREITO · *TOYOTA PRADO LUANDA DÁ SORTE · LIMPO* · ⛽GASÓLEO · MOTOR selado 5L · manual · 7 LUGARES · AC OFF · *134 000 klm · PREÇO: 4.500.000 00 KZ NEGOCIÁVEL · GPS: CACUACO · SOU DIREITO · Cliente molha 150 mil · Liga+2…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-15 06:44:00",
+      "localizacao": "CACUACO",
+      "preco": "4.500.000",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "PREÇO: 4.500.000 00 KZ NEGOCIÁVEL"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -1870,5 +1884,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 135
+  "total": 136
 }
