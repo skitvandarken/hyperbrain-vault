@@ -1,13 +1,13 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-15T04:30:29.468Z",
+  "generated_at": "2026-12-15T15:50:29.244Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-15"
   },
-  "total": 87,
+  "total": 88,
   "counts": {
-    "webinar": 4,
+    "webinar": 5,
     "evento": 13,
     "seguranca": 13,
     "noticia": 40,
@@ -15,6 +15,20 @@
     "outro": 11
   },
   "items": [
+    {
+      "subcategory": "webinar",
+      "type": "Webinar",
+      "topic": "Join our AirLink Year-End Channel Webinar on Jan. 19",
+      "body": "Save your seats before the holidays ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ …",
+      "date": "2026-12-15",
+      "at": "16:49",
+      "platform": "Email",
+      "source": "Hieu Duong",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Hieu Duong — Join our AirLink Year-End Channel Webinar on Jan. 19 ⏎ Save your seats before the holidays ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­…"
+    },
     {
       "subcategory": "webinar",
       "type": "Webinar",
