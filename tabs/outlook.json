@@ -1,15 +1,15 @@
 {
   "schema": "hyperbrain.tab.outlook.v1",
-  "generated_at": "2026-12-15T14:50:09.221Z",
+  "generated_at": "2026-12-15T16:00:29.786Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-15"
   },
-  "total": 41,
+  "total": 42,
   "counts": {
     "acao": 3,
     "agenda": 9,
-    "negocio": 18,
+    "negocio": 19,
     "oficial": 2,
     "operacional": 9
   },
@@ -181,6 +181,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Weekly Meeting | MKT & TelCables Nigeria — 10:00 - 11:00 ⏎ Reunião do Microsoft Teams"
+    },
+    {
+      "subcategory": "negocio",
+      "type": "Negócio",
+      "topic": "[Solicitação de Proposta] Coelho Alfa - NIF: 00994960LA049",
+      "body": "SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL Nome do Responsável: Bartolomeu Empresa: Coelho Alfa NIF da Empresa: 00994960LA049 E-mail Corporativo: bartolomeucoelho55…",
+      "date": "2026-12-15",
+      "at": "16:55",
+      "platform": "Email",
+      "source": "Bartolomeu Coelho",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Bartolomeu Coelho — [Solicitação de Proposta] Coelho Alfa - NIF: 00994960LA049 ⏎ SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL ⏎ Nome do Responsável: Bartolomeu ⏎ Empresa: Coelho Alfa ⏎ NIF da Empresa: 00994960LA049 ⏎ E-mail Corporativo: bartolomeucoelho55@.com ⏎ Telefone / WhatsApp: 957956035 ⏎ Topologia de Ligação: Ponto A (Angola) ↔ Ponto B (no Estrangeiro) ⏎ Segmento de Indústria: Provedor de Serviços ⏎ Enviado via AngolanVPN Enterprise App"
     },
     {
       "subcategory": "negocio",
