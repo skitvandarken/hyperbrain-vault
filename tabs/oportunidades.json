@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 109,
+    "compra": 110,
     "venda": 29
   },
-  "generated_at": "2026-12-15T15:55:36Z",
+  "generated_at": "2026-12-15T17:10:35Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "Cliente aflita solicita apartamento para arrendar no sequele não importa o bloco · Plafon:150mil anual ou semestral tanto faz",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-15 18:09:00",
+      "localizacao": "",
+      "preco": "150mil",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Cliente aflita solicita apartamento para arrendar no sequele não importa o bloco"
+    },
     {
       "categoria": "venda",
       "contato": "957956035",
@@ -1910,5 +1924,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 138
+  "total": 139
 }
