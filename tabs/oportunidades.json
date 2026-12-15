@@ -1,10 +1,23 @@
 {
   "counts": {
     "compra": 109,
-    "venda": 28
+    "venda": 29
   },
-  "generated_at": "2026-12-15T15:50:34Z",
+  "generated_at": "2026-12-15T15:55:36Z",
   "oportunidades": [
+    {
+      "categoria": "venda",
+      "contato": "957956035",
+      "descricao": "[Solicitação de Proposta] Coelho Alfa - NIF: 00994960LA049 · SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL · Nome do Responsável: Bartolomeu · Empresa: Coelho Alfa · NIF da Empresa: 00994960LA049 · E-mail Co…",
+      "fonte": "Gmail",
+      "horario": "2026-12-15 16:55:00",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Solicitação de Proposta] Coelho Alfa - NIF: 00994960LA049"
+    },
     {
       "categoria": "venda",
       "contato": "957956035",
@@ -1897,5 +1910,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 137
+  "total": 138
 }
