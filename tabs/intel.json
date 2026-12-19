@@ -1,14 +1,14 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-19T23:00:28.867Z",
+  "generated_at": "2026-12-19T23:10:28.841Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-20"
   },
-  "total": 93,
+  "total": 94,
   "counts": {
     "webinar": 5,
-    "evento": 13,
+    "evento": 14,
     "seguranca": 14,
     "noticia": 42,
     "produto": 7,
@@ -84,6 +84,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Milesight IoT Team — Join Our Webinar: Explore New Possibilities in Retail Analytics ⏎ Learn how to go beyond basic people counting and bring greater value to your retail solutions. ⏎ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏"
+    },
+    {
+      "subcategory": "evento",
+      "type": "Conferência",
+      "topic": "17/12, 18:00 – 20/12, 23:59",
+      "body": "Papaya Creative Studio (Rua dos Coqueiros) / Cine Geração / Mbawa Concept, Luanda, Angola",
+      "date": "2026-12-20",
+      "at": "00:10",
+      "platform": "Agenda",
+      "source": "Agenda",
+      "app": "Calendário",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Luanda Creative Summit 2026 (2.ª Edição) — 17/12, 18:00 – 20/12, 23:59 ⏎ Papaya Creative Studio (Rua dos Coqueiros) / Cine Geração / Mbawa Concept, Luanda, Angola"
     },
     {
       "subcategory": "evento",
