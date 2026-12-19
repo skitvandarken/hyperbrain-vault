@@ -1,18 +1,18 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-15T15:50:29.244Z",
+  "generated_at": "2026-12-19T13:20:31.174Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-15"
+    "to": "2026-12-19"
   },
-  "total": 88,
+  "total": 92,
   "counts": {
     "webinar": 5,
     "evento": 13,
-    "seguranca": 13,
-    "noticia": 40,
+    "seguranca": 14,
+    "noticia": 42,
     "produto": 6,
-    "outro": 11
+    "outro": 12
   },
   "items": [
     {
@@ -270,6 +270,20 @@
     {
       "subcategory": "seguranca",
       "type": "Segurança",
+      "topic": "Responda a novos ataques autónomos e ao futuro risco criptográfico",
+      "body": "O que estamos a fazer atualmente e as medidas que pode tomar hoje Os ataques autónomos são uma realidade. Não se restrinja à aplicação de patches. Os atacantes estão a usar agentes…",
+      "date": "2026-12-19",
+      "at": "14:12",
+      "platform": "Email",
+      "source": "Microsoft Security",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Microsoft Security — Responda a novos ataques autónomos e ao futuro risco criptográfico ⏎ O que estamos a fazer atualmente e as medidas que pode tomar hoje ⏎ Está a ter problemas com a visualização deste e-mail? | Ver como uma página Web ⏎ Os ataques autónomos são uma realidade. Não se restrinja à aplicação de patches. ⏎ Os atacantes estão a usar agentes para explorar vulnerabilidades críticas do ASP.NET e do IIS. As atualizações reduzem a lacuna, mas os atacantes podem manter o acesso que já garantiram. Veja o que pode fazer. ⏎ Obtenha a orientação para o cliente ⏎ Conter ataques potenciados por IA e limitar o r…"
+    },
+    {
+      "subcategory": "seguranca",
+      "type": "Segurança",
       "topic": "~522,000 new pieces of malware. Every single day",
       "body": "We’ve been crunching the numbers for our traditional year-end roundup, and here’s one that’s stood out. Our products caught an average of around 522,000 new malicious files per day…",
       "date": "2026-12-14",
@@ -448,6 +462,34 @@
       "tag": "GERAL",
       "title": "",
       "text": "Eugene Kaspersky publicou — * On the benefits of total distrust – or a farewell to corporate VPN * ⏎ Corporate VPN is a technology of great historical importance: it’s what first made remote work a normal part of working life. The peak came during covid: without VPNs, mass remote-working simply wouldn’t have taken off. ⏎ But mass adoption also exposed the model’s limitations. By its very nature, a VPN doesn’t give the user access to a specific service; instead, it hands them the keys to an entire network or subnet. From there, the all-too-familiar fun begins: vulnerable gateways, stolen credentials, sprawling exceptions…"
+    },
+    {
+      "subcategory": "noticia",
+      "type": "Notícia",
+      "topic": "Wi-Fi News: Ultimate carrier Wi-Fi reference guide by Enea | Weekly roundup | New Wi-Fi HaLow Tech Guide released",
+      "body": "Wi-Fi 7 tops half of indoor AP shipments, plus eero, OpenWiFi and HaLow news. WiFi NOW Weekly Newsletter Wednesday, December 16, 2026 Enea's SP Wi-Fi reference report, weekly round…",
+      "date": "2026-12-19",
+      "at": "14:12",
+      "platform": "Email",
+      "source": "Wi-Fi NOW",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Wi-Fi NOW — Wi-Fi News: Ultimate carrier Wi-Fi reference guide by Enea | Weekly roundup | New Wi-Fi HaLow Tech Guide released ⏎ Wi-Fi 7 tops half of indoor AP shipments, plus eero, OpenWiFi and HaLow news. ⏎ WiFi NOW Weekly Newsletter ⏎ View this email in your browser ⏎ Wednesday, December 16, 2026 ⏎ Enea's SP Wi-Fi reference report, weekly roundup, our brand new Wi-Fi HaLow Tech Guide ⏎ [INDUSTRY LEADERS] ⏎ Report by Enea: The ultimate service provider Wi-Fi reference guide featuring 12 case stories ⏎ Enea has created the definitive guide for any service provider interested in implementing professionall…"
+    },
+    {
+      "subcategory": "noticia",
+      "type": "Notícia",
+      "topic": "Knowledge Brief: How Plume improves home Wi-Fi reliability before Wi-Fi 8",
+      "body": "Plus: Why the connected home needs more than Wi-Fi, and the silicon behind Ambient IoT. Weekly Knowledge Brief: How Plume improves home Wi-Fi reliability, more on intelligent gatew…",
+      "date": "2026-12-19",
+      "at": "14:12",
+      "platform": "Email",
+      "source": "WiFi NOW",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "WiFi NOW — Knowledge Brief: How Plume improves home Wi-Fi reliability before Wi-Fi 8 ⏎ Plus: Why the connected home needs more than Wi-Fi, and the silicon behind Ambient IoT. ⏎ Weekly Knowledge Brief: ⏎ How Plume improves home Wi-Fi reliability, more on intelligent gateways & ambient IoT ⏎ December 18, 2026 ⏎ [EXPERT INSIGHT] ⏎ How Plume improves home Wi-Fi reliability before Wi-Fi 8 ⏎ Plume’s Miguel Vicario explains how software can improve roaming and mesh performance on Wi-Fi 7 networks. We look at Plume’s benchmarks and what they could mean for home Wi-Fi reliability. ⏎ Read more here. ⏎ [TECHNOLOGY…"
     },
     {
       "subcategory": "noticia",
@@ -1092,6 +1134,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Better Stack — Herdr Desktop Keeps Your Agents Running When Your Laptop Sleeps"
+    },
+    {
+      "subcategory": "outro",
+      "type": "Outro",
+      "topic": "Join the celebrations this Tuesday: Who will win the 2026 WiFi NOW Awards?",
+      "body": "The Wi-Fi industry's most coveted awards - and most glamorous award show - are back. Wi-Fi NOW Special Events LIVE STREAM TUESDAY DECEMBER 22 @7 PM CET Who will win the 2026 WiFi N…",
+      "date": "2026-12-19",
+      "at": "14:12",
+      "platform": "Email",
+      "source": "Wi-Fi NOW",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Wi-Fi NOW — Join the celebrations this Tuesday: Who will win the 2026 WiFi NOW Awards? ⏎ The Wi-Fi industry's most coveted awards - and most glamorous award show - are back. ⏎ Wi-Fi NOW Special Events ⏎ View this email in your browser ⏎ LIVE STREAM TUESDAY DECEMBER 22 @7 PM CET ⏎ Who will win the 2026 WiFi NOW Awards? ⏎ Find out at our Awards Gala 2025 ⏎ All our winners will be revealed - join the celebrations! ⏎ This will be our eleventh annual WiFi NOW Awards Gala and a return to our tried and true Christmas award show tradition. As always, hosts Veronika Bukac and Claus Hetting will reveal the winners…"
     },
     {
       "subcategory": "outro",
