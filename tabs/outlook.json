@@ -1,17 +1,17 @@
 {
   "schema": "hyperbrain.tab.outlook.v1",
-  "generated_at": "2026-12-19T13:20:31.318Z",
+  "generated_at": "2026-12-19T21:35:22.405Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-19"
   },
-  "total": 42,
+  "total": 44,
   "counts": {
     "acao": 3,
     "agenda": 9,
-    "negocio": 19,
+    "negocio": 20,
     "oficial": 2,
-    "operacional": 9
+    "operacional": 10
   },
   "items": [
     {
@@ -181,6 +181,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Weekly Meeting | MKT & TelCables Nigeria — 10:00 - 11:00 ⏎ Reunião do Microsoft Teams"
+    },
+    {
+      "subcategory": "negocio",
+      "type": "Negócio",
+      "topic": "[Solicitação de Proposta] DJ - NIF: 007932950LA043",
+      "body": "SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL Nome do Responsável: Sunda Antônio Empresa: DJ NIF da Empresa: 007932950LA043 E-mail Corporativo: djbrunostraga51@gmail.c…",
+      "date": "2026-12-19",
+      "at": "22:25",
+      "platform": "Email",
+      "source": "Djbruno Straga",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Djbruno Straga — [Solicitação de Proposta] DJ - NIF: 007932950LA043 ⏎ SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL ⏎ Nome do Responsável: Sunda Antônio ⏎ Empresa: DJ ⏎ NIF da Empresa: 007932950LA043 ⏎ E-mail Corporativo: djbrunostraga51@gmail.co ⏎ Telefone / WhatsApp: 956281876 ⏎ Topologia de Ligação: Ponto A (Angola) ↔ Ponto B (em Angola) ⏎ Segmento de Indústria: Comércio & Retalho ⏎ Enviado via AngolanVPN Enterprise App"
     },
     {
       "subcategory": "negocio",
@@ -475,6 +489,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "SME Serviço de Migração e Estrangeiros — Passaporte Entregue SMEO1711260731600 ⏎ Caro(a) Utente, O pedido SMEO1711260731600 está concluído. O passaporte #AO2691813 foi levantado. Serviço de Migração e Estrangeiros Pela Legalidade e Pela Integridade. Modelo 2026.15"
+    },
+    {
+      "subcategory": "operacional",
+      "type": "Interno",
+      "topic": "Itens vendendo rápido: Weiliang Audio Factory Direct 3204 Chassi totalmente em ...",
+      "body": "Eletrônicos em destaque aqui . Em alta 149.346,82 Kz . . Em alta 69.922,32 Kz . . Em alta 72.975,41 Kz Mais . . . 23.926,91 Kz . . . 41.581,71 Kz . . -20% 109.214,22 Kz . . -36% 25…",
+      "date": "2026-12-19",
+      "at": "22:25",
+      "platform": "Email",
+      "source": "AliExpress",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "AliExpress — Itens vendendo rápido: Weiliang Audio Factory Direct 3204 Chassi totalmente em ... ⏎ Eletrônicos em destaque aqui ⏎ . ⏎ Em alta ⏎ 149.346,82 Kz ⏎ . ⏎ . ⏎ Em alta ⏎ 69.922,32 Kz ⏎ . ⏎ . ⏎ Em alta ⏎ 72.975,41 Kz ⏎ Mais ⏎ . ⏎ . ⏎ . ⏎ 23.926,91 Kz ⏎ . ⏎ . ⏎ . ⏎ 41.581,71 Kz ⏎ . ⏎ . ⏎ -20% ⏎ 109.214,22 Kz ⏎ . ⏎ . ⏎ -36% ⏎ 25.674,69 Kz ⏎ . ⏎ . ⏎ -50% ⏎ 51.117,08 Kz ⏎ . ⏎ . ⏎ . ⏎ 33.097,23 Kz ⏎ . ⏎ . ⏎ -50% ⏎ 10.044,21 Kz ⏎ . ⏎ . ⏎ -54% ⏎ 31.249,89 Kz ⏎ . ⏎ . ⏎ -57% ⏎ 35.198,99 Kz ⏎ . ⏎ . ⏎ -14% ⏎ 190.674,11 Kz ⏎ . ⏎ . ⏎ -4% ⏎ 37.521,99 Kz ⏎ . ⏎ . ⏎ -25% ⏎ 151.514,95 Kz ⏎ . ⏎ . ⏎ -25% ⏎ 34.269,79 Kz…"
     },
     {
       "subcategory": "operacional",

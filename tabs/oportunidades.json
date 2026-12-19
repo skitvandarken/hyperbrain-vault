@@ -1,10 +1,36 @@
 {
   "counts": {
     "compra": 111,
-    "venda": 29
+    "venda": 31
   },
-  "generated_at": "2026-12-19T19:50:35Z",
+  "generated_at": "2026-12-19T21:35:32Z",
   "oportunidades": [
+    {
+      "categoria": "venda",
+      "contato": "956281876",
+      "descricao": "[Solici…] DJ - NIF: 007932950LA043 · SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL · Nome do Responsável: Sunda Antônio · Empresa: DJ · NIF da Empresa: 007932950LA043 · E-mail Corporativo: djbrunostraga51@gm…",
+      "fonte": "Gmail",
+      "horario": "2026-12-19 22:33:00",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Solici…] DJ - NIF: 007932950LA043"
+    },
+    {
+      "categoria": "venda",
+      "contato": "956281876",
+      "descricao": "[Solicitação de Proposta] DJ - NIF: 007932950LA043 · SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL · Nome do Responsável: Sunda Antônio · Empresa: DJ · NIF da Empresa: 007932950LA043 · E-mail Corporativo: dj…",
+      "fonte": "Gmail",
+      "horario": "2026-12-19 22:25:00",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Solicitação de Proposta] DJ - NIF: 007932950LA043"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -1938,5 +1964,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 140
+  "total": 142
 }
