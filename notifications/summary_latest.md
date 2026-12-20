@@ -1,19 +1,30 @@
-## [2026-12-20 01:16] Resumo do Ciclo
-
+## [2026-12-20 13:38] Resumo do Ciclo
 
 ### Crítico / Ação Necessária
-- Contacto via WhatsApp Business questiona o estado do website; resposta/diagnóstico pendente.
+- Contacto via WhatsApp Business reportou problema no website; diagnóstico/resposta pendente.
+- Deploy GitHub falhou (spaceallcorp/acsa, tentativa #2, branch mvp); verificar causa e corrigir.
+- Armazenamento Google no limite: Gmail, Fotos e Drive em risco de interrupção; libertar espaço.
+- Chamada não atendida (número omitido) sem retorno registado.
 
 ### Movimentos Financeiros & Pagamentos
-_(nada a assinalar)_
+- Transferência Express Multicaixa: 3.100,00 Kz, efetuada com sucesso.
+- Compra Multicaixa: detalhe/valor não indicado na notificação.
+- Transferência Express Multicaixa: 12.500,00 Kz, efetuada com sucesso.
 
 ### Operacional & Negócio
-- Gabinete de Marketing (Angola Cables): montagem prevista apenas para o final do dia; confirmar conclusão.
-- Agenda: Luanda Creative Summit 2026 e Expo-Jovem 2026 (Luanda) terminam hoje (20/12).
-- Africell: 50% do pacote de dados consumido; disponível recarga de 5 GB por 1.000 Kz na app.
+- Propostas Spaceall: 2 pedidos de interligação privada recebidos por email (comércio/retalho e provedor de serviços; âmbito nacional e internacional).
+- Suporte AngolanVPN: 2 pedidos por email, incluindo dificuldade de utilização reportada.
+- Angola Cables (Marketing): montagem prevista para final do dia; confirmar execução.
+- Eventos em Luanda terminam hoje (20/12): Luanda Creative Summit 2026 e Expo-Jovem 2026.
+- Messenger: pedido recebido para aquisição de PC (portátil/desktop); responder.
+- Full Cycle: Imersão IA for Devs começa amanhã; confirmar participação/inscrição.
 
 ### Ruído / Informativo (Agrupado)
-- Sistema Android (17): avisos repetidos de consumo de dados móveis (9,86–10,04 GB); ex.: "Utilizou 10,04 GB de dados".
-- WhatsApp Business (3): atualizações em grupos (promo de podcast, anúncio de arrendamento T1, confirmação de espetáculo).
-- SimpleX (3): mensagens no grupo hackliberty.org sobre temas gerais e segurança Linux; ex.: "study about Linux security and hardening".
-- YouTube (1): recomendação de vídeo curto.
+- Sistema Android (50+): alertas repetidos de consumo de dados móveis (9,86–11,90 GB).
+- WhatsApp Business (20+): atualizações de grupos (anúncios, podcast, links); ex.: listagens no grupo SÓ BUSINESS.
+- SimpleX (4): mensagens gerais no grupo hackliberty.org.
+- YouTube (4): recomendações de vídeos.
+- LinkedIn (4): notificações de reações/atualizações de rede.
+- Africell (2): 50% do pacote de dados consumido; oferta de recarga 5 GB na app.
+- Meta AI/Transferências (5): imagem editada e downloads concluídos.
+- Outros (Instagram, Pinterest, Buitanda, Fotos, CapCut, Yango, Tempo, Bem-estar Digital): informativos diversos.
