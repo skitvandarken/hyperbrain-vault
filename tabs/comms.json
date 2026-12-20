@@ -1,18 +1,43 @@
 {
   "schema": "hyperbrain.tab.comms.v1",
-  "generated_at": "2026-12-19T23:00:29.228Z",
+  "generated_at": "2026-12-20T09:45:17.825Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-20"
   },
-  "total": 15,
+  "total": 16,
   "counts": {
-    "followups": 13,
+    "followups": 14,
     "followups_profissional": 2,
-    "followups_pessoal": 11,
+    "followups_pessoal": 12,
     "memory": 2
   },
   "followups": [
+    {
+      "id": "followup:244-951-503-206",
+      "contact": "+244 951 503 206",
+      "aliases": [
+        "+244 951 503 206"
+      ],
+      "phone": "",
+      "scope": "pessoal",
+      "attempts": 1,
+      "channels": [
+        "Telefone"
+      ],
+      "last_date": "2026-12-20",
+      "last_time": "10:36",
+      "timestamp": "2026-12-20 10:36",
+      "note": "Chamada não atendida",
+      "history": [
+        {
+          "date": "2026-12-20",
+          "time": "10:36",
+          "channel": "Telefone",
+          "summary": "Chamada não atendida"
+        }
+      ]
+    },
     {
       "id": "followup:wilson-intermediario",
       "contact": "Wilson Intermediário",
