@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 112,
+    "compra": 113,
     "venda": 33
   },
-  "generated_at": "2026-12-20T21:15:34Z",
+  "generated_at": "2026-12-20T21:35:24Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "Boa Noite · Att: Quem Chegar Primeiro Paga 💸 · Pra amanhã temos em Arrendamento: T2 · 📍 Morro Bento/Lado Oposto Da Igreja Universal · Comodidade: · 2-Quartos · 1-Sala · Cozinha adaptável na Sala · 1-Wc fora Privada · Con…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-20 22:33:00",
+      "localizacao": "Morro Bento/Lado Oposto Da Igreja Universal",
+      "preco": "90.009",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Pra amanhã temos em Arrendamento: T2"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -2004,5 +2018,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 145
+  "total": 146
 }
