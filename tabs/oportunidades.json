@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 111,
+    "compra": 112,
     "venda": 33
   },
-  "generated_at": "2026-12-20T18:40:00Z",
+  "generated_at": "2026-12-20T21:15:34Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "DESPONIVEL PARA ARRENDAMENTO · APARTAMENTO TIPOLOGIA T3 SO PARTILHA A ENTRADA · BREVE DESCRIÇÃO DO IMÓVEL: · 1-SALA · 3- QUARTOS · 1- COZINHA · 2- WC DE APOIO · 1-VARANDA · LOCALIZAÇÃO: MORRO BENTO NOS ARREDORES DO CONDO…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-20 22:11:00",
+      "localizacao": "MORRO BENTO NOS ARREDORES DO CONDOMÍNIO DAS MANGUERIN",
+      "preco": "180.000 KZ",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "DESPONIVEL PARA ARRENDAMENTO"
+    },
     {
       "categoria": "venda",
       "contato": "956281876",
@@ -1990,5 +2004,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 144
+  "total": 145
 }
