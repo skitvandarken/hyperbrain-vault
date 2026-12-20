@@ -1,18 +1,18 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-19T23:10:28.841Z",
+  "generated_at": "2026-12-20T18:45:18.819Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-20"
   },
-  "total": 94,
+  "total": 95,
   "counts": {
     "webinar": 5,
     "evento": 14,
     "seguranca": 14,
     "noticia": 42,
     "produto": 7,
-    "outro": 12
+    "outro": 13
   },
   "items": [
     {
@@ -1162,6 +1162,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Better Stack — Herdr Desktop Keeps Your Agents Running When Your Laptop Sleeps"
+    },
+    {
+      "subcategory": "outro",
+      "type": "Outro",
+      "topic": "WiFi NOW World Congress 2027 is open for business!",
+      "body": "Wi-Fi NOW Event Announcement [WiFi NOW World Congress 2027] We're open for business! Participate in the world's most comprehensive wireless conference Explore our program & practic…",
+      "date": "2026-12-20",
+      "at": "19:25",
+      "platform": "Email",
+      "source": "Wi-Fi NOW",
+      "app": "Thunderbird",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Wi-Fi NOW — WiFi NOW World Congress 2027 is open for business! ⏎ Wi-Fi NOW Event Announcement View this email in your browser ... [WiFi NOW World Congress 2027] We're open for business! Participate in the world's most comprehensive wireless conference Explore our program & practical information Dear - Are you ready to experience the wireless industry's most unique & highest value event? WWC spends six focused half-days exploring the Rise of Intelligent Connectivity and Beyond - including how current and emerging tech work together with AI to create unprecedented busines… _(atualização)_"
     },
     {
       "subcategory": "outro",
