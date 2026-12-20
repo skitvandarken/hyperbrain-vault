@@ -1,15 +1,15 @@
 {
   "schema": "hyperbrain.tab.formacao.v1",
-  "generated_at": "2026-12-19T23:00:29.084Z",
+  "generated_at": "2026-12-20T12:40:19.092Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-20"
   },
-  "total": 15,
+  "total": 16,
   "counts": {
     "curso": 7,
     "bolsa": 4,
-    "webinar": 3,
+    "webinar": 4,
     "evento": 1
   },
   "items": [
@@ -166,6 +166,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "[Alerta 24h] Prazo Final: Bolsa Sir Cyril Taylor para Jovens Líderes Africanos 2027 — 10:00 ⏎ Online (AFS Youth Assembly / Suíça)"
+    },
+    {
+      "subcategory": "webinar",
+      "type": "Aula ao Vivo",
+      "topic": "COMEÇA AMANHÃ: Última Imersão IA for Devs do ano!",
+      "body": "Me diz uma coisa: você sabe como delegar grande parte da implementação à IA sem perder o controle sobre a arquitetura, os testes e a qualidade do código? Nesta edição, você vai ver…",
+      "date": "2026-12-20",
+      "at": "13:37",
+      "platform": "Zoom",
+      "source": "Imersão FullCycle",
+      "app": "WhatsApp Business",
+      "tag": "GERAL",
+      "title": "",
+      "text": "#17 Imersão FullCycle (33 mensagens) — 📣 Mencionou o seu nome: ~ Equipe Full Cycle: 🚨 COMEÇA AMANHÃ: Última Imersão IA for Devs do ano! ⏎ Me diz uma coisa: você sabe como delegar grande parte da implementação à IA sem perder o controle sobre a arquitetura, os testes e a qualidade do código? ⏎ Nesta edição, você vai ver, na prática, como estruturar um workflow de desenvolvimento com IA da especificação ao merge. ⏎ Serão dois dias de Imersão, 100% gratuitos e ao vivo via Zoom. ⏎ Ainda dá tempo de participar. Bora? 👇 ⏎ https://fcycle.co/20-12-imersao-ia-for-devs _(atualização)_"
     },
     {
       "subcategory": "webinar",
