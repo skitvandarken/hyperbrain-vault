@@ -1,21 +1,25 @@
-## [2026-12-21 06:12] Resumo do Ciclo
+## [2026-12-21 09:36] Resumo do Ciclo
 
 
 ### Crítico / Ação Necessária
-- Armazenamento Google (Fotos/Gmail/Drive) no limite; risco de interrupção de email e cópias de segurança — libertar espaço.
-- Contacto interno reportou possível anomalia no website via WhatsApp; diagnosticar e responder.
-- Renovação automática Afrinet 5GB (7d) agendada para 2026-12-28 04:15 com débito de 2.000 Kz; confirmar ou desativar.
+- Armazenamento Google (Fotos/Gmail/Drive) a esgotar; risco de interromper emails e cópias de segurança — libertar espaço.
+- Contacto questionou o estado do website por mensagem; diagnosticar a anomalia e responder.
+- Renovação automática do plano 5GB/7d em 2026-12-28 04:15 com débito de 2.000 Kz — confirmar ou cancelar.
 
 ### Movimentos Financeiros & Pagamentos
-- Africell: subscrição Afrinet 5GB (7 dias), renovação automática ativa para 2026-12-28 04:15; débito previsto 2.000 Kz do saldo.
+- Africell: subscrição de dados 5GB (7 dias), 2.000 Kz, renovação automática ativa para 2026-12-28 04:15; débito previsto no saldo.
 
 ### Operacional & Negócio
-- GitHub: deploys concluídos com sucesso — acsa (Firebase, mvp, 3 execuções) e vextn-portal (landing, 3 execuções).
+- GitHub: deploys concluídos com sucesso em acsa (Angular/Firebase, mvp) e vextn-portal (landing page), múltiplas execuções.
 
 ### Ruído / Informativo (Agrupado)
-- WhatsApp Business (13): mensagens em grupos/comunidades; ex.: GDG Luanda, anúncio de prémio de app CAA, info sobre vistos/embaixadas.
-- YouTube (3): recomendações de vídeos; ex.: The WTF Zone, Basically Homeless.
-- Instagram (3): curtidas em post/story; ex.: novas curtidas no story.
-- Mensagens (1): confirmação de receção de pacote de dados Africell.
-- Messenger (1): mensagem de agradecimento de contacto.
-- Meta AI (1): sugestão de conteúdo de vídeo.
+- WhatsApp Business (19): conversas de grupo; ex.: GDG Luanda, app de CAA premiada, vistos, Vextn.
+- YouTube (3): vídeos recomendados; ex.: The WTF Zone e SteamOS vs vírus.
+- Instagram (3): curtidas em post e stories; ex.: novas curtidas no story.
+- Relógio (2): alertas de alarme; ex.: pedido para desligar alarme.
+- Mensagens (1): confirmação de receção de pacote de dados.
+- Messenger (1): agradecimento de contacto.
+- Meta AI (1): sugestão de vídeo gerado a partir de foto.
+- Captura Samsung (1): captura de ecrã guardada.
+- SimpleX (1): mensagem sobre temas esotéricos.
+- Tempo (1): previsão de muito nublado, 29–31 °C em Quilamba Quiaxi.
