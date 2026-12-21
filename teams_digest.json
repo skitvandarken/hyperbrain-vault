@@ -1,20 +1,20 @@
 {
   "schema": "hyperbrain.teams.digest.v1",
-  "generated_at": "2026-12-21T08:45:06.574Z",
+  "generated_at": "2026-12-21T08:50:13.030Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-14"
+    "to": "2026-12-21"
   },
   "counts": {
-    "raw": 104,
-    "unique": 90,
-    "threads": 21,
+    "raw": 105,
+    "unique": 91,
+    "threads": 22,
     "high": 4,
     "medium": 5,
-    "low": 12
+    "low": 13
   },
   "intents": {
-    "context": 56,
+    "context": 57,
     "meeting": 7,
     "action": 7,
     "noise": 9,
@@ -257,6 +257,23 @@
       },
       "value": "low",
       "summary": "Conversa informal; sem ação.",
+      "actions": []
+    },
+    {
+      "id": "channel:despertai",
+      "name": "DespertAI",
+      "type": "channel",
+      "messages": 1,
+      "participants": [
+        "David JOAO"
+      ],
+      "first_seen": "2026-12-21 10:48",
+      "last_seen": "2026-12-21 10:48",
+      "intents": {
+        "context": 1
+      },
+      "value": "low",
+      "summary": "DespertAI",
       "actions": []
     },
     {
