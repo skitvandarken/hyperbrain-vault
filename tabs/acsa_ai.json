@@ -1,0 +1,357 @@
+{
+  "schema": "hyperbrain.tab.acsa_ai.v1",
+  "generated_at": "2026-12-21T19:52:54.263Z",
+  "source_generated_at": "2026-12-21T19:50:28.694Z",
+  "overview": "Hoje fechou-se a semana com a reorganização das pastas SharePoint 2026 comunicada no Sprint Planning, que exige validar links e duplicados removidos. Mantêm-se pendentes e bloqueantes a maquete das redes sociais (prometida a 14/12), a ATA síntese do alinhamento MKT Digital e o documento interno para o Claúdio Gomes na AFRICACOM. O alerta de levantamento de passaporte de 23/11 está encerrado pela confirmação de 01/12 e não exige ação.",
+  "top_actions": [
+    {
+      "id": "teams:channel:redes-sociais-aprovacoes",
+      "action": "Fechar aprovações das redes sociais pendentes da maquete",
+      "why": "Maquete prometida a 14/12 sem entrega confirmada bloqueia publicações agendadas",
+      "owner": "equipa"
+    },
+    {
+      "id": "teams:channel:alinhamento-mkt-digital-estrategia-vertical",
+      "action": "Obter e distribuir ATA síntese do alinhamento MKT Digital",
+      "why": "Decisões da reunião de 09/12 ficaram sem registo e bloqueiam seguimentos",
+      "owner": "equipa"
+    },
+    {
+      "id": "teams:channel:africacom-2026-comm",
+      "action": "Criar e entregar documento interno ao Claúdio Gomes",
+      "why": "Reporte das dificuldades do acervo pendente desde 23/11 para stakeholder externo",
+      "owner": "equipa"
+    }
+  ],
+  "stats": {
+    "total": 36,
+    "analyzed": 36,
+    "reused": 0
+  },
+  "items": {
+    "teams:channel:redes-sociais-aprovacoes": {
+      "hash": "4a364bddeff68cbd",
+      "insight": "Canal de aprovações de redes sociais com 26 mensagens e cinco participantes; Samuel Carvalho comprometeu-se a enviar a maquete a 14/12 às 22:03, sem confirmação de receção registada.",
+      "why": "A maquete pendente trava o circuito de aprovações e pode atrasar publicações agendadas.",
+      "next_action": "Confirmar com Samuel Carvalho se a maquete já foi enviada e fechar aprovações em aberto.",
+      "owner": "equipa",
+      "priority": "alta",
+      "confidence": "media"
+    },
+    "teams:channel:alinhamento-mkt-digital-estrategia-vertical": {
+      "hash": "7d07358d4fe81c7c",
+      "insight": "Reunião de alinhamento MKT Digital e Estratégia Vertical (09/12, 16 mensagens) deixou pontos sem anotações; foi pedida uma ATA síntese por chat ou e-mail e não há registo de envio.",
+      "why": "Sem ATA, decisões e tarefas da reunião ficam sem registo e podem bloquear seguimentos.",
+      "next_action": "Solicitar aos participantes que partilhem a ATA síntese por chat ou e-mail.",
+      "owner": "equipa",
+      "priority": "alta",
+      "confidence": "media"
+    },
+    "outlook:2026-11-23:15:25:Passaporte pronto para levantamento": {
+      "hash": "be31c4d73e5936a3",
+      "insight": "Aviso de 23/11 para levantamento de passaporte no SME em Marginal; a confirmação oficial de 01/12/2026 indica o levantamento já concluído, encerrando a pendência.",
+      "why": "Pendência resolvida; nova deslocação ao SME seria redundante.",
+      "next_action": "Nenhuma; arquivar o aviso de levantamento.",
+      "owner": "—",
+      "priority": "baixa",
+      "confidence": "alta"
+    },
+    "teams:dm:chrystal-singh": {
+      "hash": "183d5746fb3ce3dd",
+      "insight": "Chrystal Singh pede, desde 23/11, o vídeo de parceiro para o colocar na base de dados de outro fórum; redistribuição externa de material de parceiro carece de verificação.",
+      "why": "Partilhar material de parceiro com terceiros sem confirmação pode violar direitos de utilização.",
+      "next_action": "Confirmar com o parceiro se o vídeo pode ser redistribuído antes de enviar a Chrystal Singh.",
+      "owner": "tu",
+      "priority": "media",
+      "confidence": "media"
+    },
+    "teams:channel:africacom-2026-comm": {
+      "hash": "8966c0092bebc4e3",
+      "insight": "Pendente desde 23/11 a criação de documento interno para entregar ao Claúdio Gomes, reportando as dificuldades em manter o acervo do material produzido pelo Gabinete de Comunicação.",
+      "why": "Documento bloqueia a entrega formal ao Claúdio Gomes e a resolução das dificuldades do acervo.",
+      "next_action": "Criar e entregar o documento interno ao Claúdio Gomes com o reporte das dificuldades do acervo.",
+      "owner": "equipa",
+      "priority": "alta",
+      "confidence": "media"
+    },
+    "teams:meeting:marketing-sprint-planning-meetings": {
+      "hash": "41fa3f47af550227",
+      "insight": "Hoje (21/12), no Sprint Planning, foi comunicada a reorganização das pastas SharePoint 2026 com remoção de duplicados e aviso de que nada foi apagado; 12 mensagens, cinco participantes.",
+      "why": "Reorganização pode quebrar links partilhados e gerar confusão sobre ficheiros movidos ou eliminados.",
+      "next_action": "Validar com a equipa se links e acessos às pastas reorganizadas continuam funcionais.",
+      "owner": "equipa",
+      "priority": "media",
+      "confidence": "media"
+    },
+    "outlook:2026-12-14:22:01:Proposta de BrandBook": {
+      "hash": "69fa0d040e042a2c",
+      "insight": "A 14/12 foi agradecido o feedback ao Brand Book e confirmado interesse em participar no Capital Aberto da SPACEALL, categoria Comunicação; sem ação registada desde então.",
+      "why": "Participação pode exigir inscrição formal ou próximos passos com prazos ainda não comunicados.",
+      "next_action": "Acompanhar com a SPACEALL a formalização da participação em Capital Aberto.",
+      "owner": "equipa",
+      "priority": "media",
+      "confidence": "media"
+    },
+    "outlook:2026-12-11:16:23:Convite AC Sangano: Natal Meninos de Sangano": {
+      "hash": "2dcb1b0011ee8060",
+      "insight": "Convite da Talentos Humanos para o Natal dos Meninos de Sangano recebido a 11/12; sem confirmação de presença registada.",
+      "why": "Evento natalício pode exigir resposta e logística com prazos internos.",
+      "next_action": "Confirmar presença e logística com Talentos Humanos antes do evento.",
+      "owner": "equipa",
+      "priority": "media",
+      "confidence": "media"
+    },
+    "teams:meeting:weekly-meeting-mkt-telcables-south-africa": {
+      "hash": "ce6d64c0cf86dcab",
+      "insight": "Na reunião semanal MKT e TelCables South Africa (10/12) ficou prometida a entrega de uma lista a Brigida até ao dia seguinte; seis mensagens, com nota automática do Fireflies.",
+      "why": "Compromisso verbal com data implícita pode não ter sido cumprido ou registado.",
+      "next_action": "Confirmar com Brigida se a lista prometida chegou dentro do prazo.",
+      "owner": "equipa",
+      "priority": "media",
+      "confidence": "media"
+    },
+    "outlook:2026-12-07:11:29:IaaS | ENC: Pedido de contacto: África Subsaariana": {
+      "hash": "d46761396c9b8690",
+      "insight": "A 07/12, Vita Miguel, Gestor de Produtos IaaS, assumiu o seguimento do pedido de contacto África Subsaariana; sem registo de conclusão.",
+      "why": "Seguimento já tem dono; duplicar contactos ao cliente gera ruído e atrasos.",
+      "next_action": "Acompanhar com Vita Miguel o estado do seguimento antes de nova abordagem.",
+      "owner": "equipa",
+      "priority": "media",
+      "confidence": "alta"
+    },
+    "outlook:2026-12-04:17:58:AUDITORIA EXTERNA (EXTERNAL AUDIT) | CERTIFICAÇÕES (CERTIFICATIONS) | SGI (IMS) | 2026 - RESULTADO (RESULT)!": {
+      "hash": "20c7257cf132737b",
+      "insight": "Divulgado a 04/12 o resultado da auditoria externa SGI 2026, certificações; o resumo disponível não permite confirmar o teor do resultado.",
+      "why": "Resultado de auditoria pode impor ações corretivas com prazos não registados na conversa.",
+      "next_action": "Ler o resultado da auditoria e identificar ações corretivas e responsáveis.",
+      "owner": "equipa",
+      "priority": "media",
+      "confidence": "media"
+    },
+    "teams:channel:ac-angola": {
+      "hash": "4d5e317d56346ff3",
+      "insight": "No canal AC Angola, desde 03/12, há uma questão pendente dirigida a Emerson Tiago, com três mensagens e sem resposta registada.",
+      "why": "Pergunta sem resposta no canal pode bloquear anúncio ou decisão da equipa.",
+      "next_action": "Reencaminhar a questão a Emerson Tiago ou responder no canal AC Angola.",
+      "owner": "equipa",
+      "priority": "media",
+      "confidence": "media"
+    },
+    "teams:meeting:weekly-meeting-mkt-telcables-nigeria": {
+      "hash": "568c158b92335e4f",
+      "insight": "A 01/12, na reunião semanal MKT e TelCables Nigeria, foi anunciado o ajuste das reuniões no Outlook da equipa; sem confirmação de calendário atualizado.",
+      "why": "Reuniões não ajustadas geram conflitos e faltas.",
+      "next_action": "Verificar no Outlook se as reuniões ajustadas estão refletidas e sem conflitos.",
+      "owner": "tu",
+      "priority": "media",
+      "confidence": "media"
+    },
+    "outlook:2026-11-30:09:14:SSI Plano de Prevenção | Dezembro - 2026 | Prevention plan of December - 2026": {
+      "hash": "546c9cf3e7952f04",
+      "insight": "Plano de prevenção de dezembro/2026 distribuído a 30/11 com responsáveis, datas de 27/11 a 11/12 e backups indicados; janelas já decorridas.",
+      "why": "Escalas com datas passadas exigem verificação de execução e de cobertura por backups.",
+      "next_action": "Confirmar com SSI o cumprimento das escalas de prevenção de dezembro.",
+      "owner": "equipa",
+      "priority": "media",
+      "confidence": "media"
+    },
+    "outlook:2026-11-23:13:19:SGI (IMS) | CERTIFICAÇÕES (CERTIFICATIONS) | 2026 - AGENDA (SCHEDULE) | SAIBA MAIS (LEARN MORE)!": {
+      "hash": "9d3df53e4fb66bcb",
+      "insight": "Agenda SGI 2026 de certificações divulgada a 23/11 com convite a saber mais; comunicação informativa sem ação registada.",
+      "why": "Agenda pode conter prazos de certificação relevantes para o SGI.",
+      "next_action": "Nenhuma; consultar a agenda se aplicável.",
+      "owner": "—",
+      "priority": "baixa",
+      "confidence": "alta"
+    },
+    "outlook:2026-11-23:12:31:[Solicitação de Proposta] Sé cleam - Sebastião José Manuel Dombo Hombe": {
+      "hash": "7edfd278ce994107",
+      "insight": "Solicitação de proposta de interligação privada SPACEALL da Sé cleam, responsável Sebastião José Manuel Dombo Hombe, recebida a 23/11; sem registo de resposta.",
+      "why": "Proposta sem resposta pode perder o cliente para a concorrência.",
+      "next_action": "Confirmar com a equipa comercial o estado da resposta à Sé cleam.",
+      "owner": "equipa",
+      "priority": "media",
+      "confidence": "media"
+    },
+    "outlook:2026-11-23:10:49:ACELERA CLOUD | Nova Candidatura: SPACEALL": {
+      "hash": "4009818211a4ed0a",
+      "insight": "Nova candidatura ACELERA CLOUD SPACEALL dirigida a Lukeba Jorge a 23/11; sem ação registada desde então.",
+      "why": "Candidatura sem avaliação pode atrasar o programa ACELERA CLOUD.",
+      "next_action": "Avaliar a candidatura SPACEALL e dar seguimento no programa.",
+      "owner": "tu",
+      "priority": "media",
+      "confidence": "media"
+    },
+    "outlook:2026-11-23:10:41:Comunicado Interno | Reforço Urgente dos Procedimentos de Segurança e Utilização Responsável de Energia – Instalações Rosalinda": {
+      "hash": "a8d38569dd837428",
+      "insight": "Comunicado interno urgente de 23/11 reforça procedimentos de segurança e uso responsável de energia nas instalações Rosalinda; sem registo de confirmação de divulgação às equipas.",
+      "why": "Comunicado urgente com impacto direto na operação das instalações.",
+      "next_action": "Confirmar que o comunicado chegou às equipas das instalações Rosalinda.",
+      "owner": "equipa",
+      "priority": "media",
+      "confidence": "alta"
+    },
+    "outlook:2026-11-23:10:03:ACELERA CLOUD | Nova Candidatura:": {
+      "hash": "a06bbecc85046ca3",
+      "insight": "Reencaminhado a 23/11 um ACELERA CLOUD cuja mensagem original data de 29/04/2026; candidatura antiga sem ação registada.",
+      "why": "Mensagem antiga pode já ter sido tratada; risco de duplicação de resposta.",
+      "next_action": "Verificar se a candidatura original já foi respondida antes de nova ação.",
+      "owner": "equipa",
+      "priority": "baixa",
+      "confidence": "media"
+    },
+    "outlook:2026-11-23:10:03:Pedido de contacto: África Subsaariana": {
+      "hash": "d04a1f4d8ed8bca1",
+      "insight": "Pedido de contacto África Subsaariana: receção acusada a 23/11 com compromisso de tratamento devido; sem registo de conclusão.",
+      "why": "Contacto já tem tratamento em curso; duplicar gera ruído com o cliente.",
+      "next_action": "Acompanhar o tratamento prometido sem nova abordagem ao cliente.",
+      "owner": "equipa",
+      "priority": "media",
+      "confidence": "alta"
+    },
+    "outlook:2026-11-16:10:27:[Solicitação de Proposta] ACDA - Amadeu": {
+      "hash": "e6164a6a2595376b",
+      "insight": "Solicitação de proposta de interligação privada SPACEALL da ACDA, responsável Amadeu, recebida a 16/11; sem registo de resposta.",
+      "why": "Proposta antiga sem resposta pode ter perdido o cliente.",
+      "next_action": "Confirmar estado da resposta à ACDA com a equipa comercial.",
+      "owner": "equipa",
+      "priority": "baixa",
+      "confidence": "media"
+    },
+    "outlook:2026-11-16:10:27:[Solicitação de Proposta] Conta própria - Gabriel mucanda": {
+      "hash": "8ccce46a06ed1383",
+      "insight": "Solicitação de proposta de interligação privada SPACEALL de Gabriel mucanda, conta própria, recebida a 16/11; sem registo de resposta.",
+      "why": "Proposta antiga sem resposta pode ter perdido o cliente.",
+      "next_action": "Confirmar estado da resposta a Gabriel mucanda com a equipa comercial.",
+      "owner": "equipa",
+      "priority": "baixa",
+      "confidence": "media"
+    },
+    "teams:channel:djamila-matias": {
+      "hash": "390dc107b398c843",
+      "insight": "Canal Djamila Matias com uma mensagem e sem conteúdo registado; ruído, sem ação.",
+      "why": "Notificação sem conteúdo acionável.",
+      "next_action": "Nenhuma; arquivar.",
+      "owner": "—",
+      "priority": "baixa",
+      "confidence": "alta"
+    },
+    "teams:channel:despertai": {
+      "hash": "a89ba2d3ebd1e2ab",
+      "insight": "Canal DespertAI com duas mensagens de David JOAO sem conteúdo acionável; ruído.",
+      "why": "Troca sem pendências registadas.",
+      "next_action": "Nenhuma; arquivar.",
+      "owner": "—",
+      "priority": "baixa",
+      "confidence": "alta"
+    },
+    "teams:channel:jose-kayesse-published-news": {
+      "hash": "18f6682256c5f745",
+      "insight": "Notificação de publicação de notícia por José Kayesse na Intranet; informativa, sem ação.",
+      "why": "Registo informativo sem solicitação.",
+      "next_action": "Nenhuma; arquivar.",
+      "owner": "—",
+      "priority": "baixa",
+      "confidence": "alta"
+    },
+    "teams:channel:samuel-c-mencionou-o-em-marketing-sprint-planning-meetings": {
+      "hash": "f6acbcd06a7cc683",
+      "insight": "Menção de Samuel C. com link externo sobre criptografia quântica e alegação de segurança a 10 anos; link não verificado.",
+      "why": "Links externos em menções podem redirecionar para conteúdo não autorizado.",
+      "next_action": "Não abrir o link sem verificar origem; confirmar contexto com Samuel C.",
+      "owner": "tu",
+      "priority": "baixa",
+      "confidence": "media"
+    },
+    "teams:channel:sessao-quinzenal-marketing-did": {
+      "hash": "fd27b6d8cef792dc",
+      "insight": "José Kayesse recomendou ver um vídeo no site da Cloud, versões de 1 e 5 minutos, na sessão quinzenal Marketing e DID; recomendação sem ação obrigatória.",
+      "why": "Conteúdo recomendado pode apoiar campanhas em curso; sem urgência.",
+      "next_action": "Ver o vídeo se relevante para a campanha em curso.",
+      "owner": "equipa",
+      "priority": "baixa",
+      "confidence": "media"
+    },
+    "teams:channel:rosema-fez-uma-atualizacao-jan-29-2025-10-00-11": {
+      "hash": "a7a0043900c2bdea",
+      "insight": "Atualização de agenda da Bi-Weekly Meeting MKT e TelCables Nigeria com título com data de jan. 2025 e participante 00; registo inconsistente, ruído.",
+      "why": "Registo com dados desencontrados pode confundir o calendário.",
+      "next_action": "Nenhuma; validar registo se necessário.",
+      "owner": "—",
+      "priority": "baixa",
+      "confidence": "alta"
+    },
+    "teams:dm:marcos-stefan": {
+      "hash": "7b791f23b48fcf74",
+      "insight": "Troca informal com Marcos Stefan, cinco mensagens, sem pendências registadas; conversa sem ação.",
+      "why": "Sem solicitações nem compromissos identificados.",
+      "next_action": "Nenhuma; arquivar.",
+      "owner": "—",
+      "priority": "baixa",
+      "confidence": "alta"
+    },
+    "teams:channel:amancio-p-reagiu-a-sua-mensagem-em-conversa": {
+      "hash": "7b9ed9dc4a75d6a1",
+      "insight": "Reação de Amancio P. a mensagem em conversa; notificação sem ação.",
+      "why": "Apenas reação, sem pedido registado.",
+      "next_action": "Nenhuma; arquivar.",
+      "owner": "—",
+      "priority": "baixa",
+      "confidence": "alta"
+    },
+    "teams:channel:amancio-pedro": {
+      "hash": "c7ee9553531874f3",
+      "insight": "Canal Amancio Pedro com uma mensagem sem conteúdo registado; ruído.",
+      "why": "Notificação sem conteúdo acionável.",
+      "next_action": "Nenhuma; arquivar.",
+      "owner": "—",
+      "priority": "baixa",
+      "confidence": "alta"
+    },
+    "outlook:2026-12-01:10:38:Passaporte levantado": {
+      "hash": "376755202dee3808",
+      "insight": "Confirmação oficial de 01/12: passaporte levantado e pedido concluído; encerra a pendência do aviso de 23/11.",
+      "why": "Registo conclusivo; evita nova deslocação ao SME.",
+      "next_action": "Nenhuma; registo concluído.",
+      "owner": "—",
+      "priority": "baixa",
+      "confidence": "alta"
+    },
+    "teams:meeting:bi-weekly-meeting-mkt-telcables-europe": {
+      "hash": "36e01f14f5a366fb",
+      "insight": "José Kayesse enviou peças de comunicação para partilha nos perfis da equipa sob o lema de Segurança (27/11); sem confirmação de partilha.",
+      "why": "Peças não partilhadas perdem alcance da campanha de Segurança.",
+      "next_action": "Partilhar as peças nos perfis ou confirmar quem já o fez.",
+      "owner": "equipa",
+      "priority": "baixa",
+      "confidence": "media"
+    },
+    "teams:dm:edvaldo-e-lukeba": {
+      "hash": "5c2be76880116682",
+      "insight": "Conversa entre Edvaldo e Lukeba sem conteúdo acionável; ruído.",
+      "why": "Sem solicitações nem compromissos identificados.",
+      "next_action": "Nenhuma; arquivar.",
+      "owner": "—",
+      "priority": "baixa",
+      "confidence": "alta"
+    },
+    "teams:channel:workshop-sobre-antissuborno-e-corrupcao": {
+      "hash": "753bfa2204d57be0",
+      "insight": "Workshop sobre antissuborno e corrupção concluído; comentário de encerramento sem ações registadas.",
+      "why": "Registo de conclusão sem pedidos pendentes.",
+      "next_action": "Nenhuma; arquivar registo de conclusão.",
+      "owner": "—",
+      "priority": "baixa",
+      "confidence": "alta"
+    },
+    "teams:dm:jose-kayesse": {
+      "hash": "1baab65aea0bc484",
+      "insight": "Partilha de link do LinkedIn com José Kayesse; sem ação registada.",
+      "why": "Troca sem solicitação identificada.",
+      "next_action": "Nenhuma; arquivar.",
+      "owner": "—",
+      "priority": "baixa",
+      "confidence": "alta"
+    }
+  }
+}

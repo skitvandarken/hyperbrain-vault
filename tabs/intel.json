@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-20T23:30:18.972Z",
+  "generated_at": "2026-12-21T19:50:28.210Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-21"
@@ -480,6 +480,20 @@
     {
       "subcategory": "noticia",
       "type": "Notícia",
+      "topic": "Knowledge Brief: How Plume improves home Wi-Fi reliability before Wi-Fi 8",
+      "body": "Plus: Why the connected home needs more than Wi-Fi, and the silicon behind Ambient IoT. Weekly Knowledge Brief: How Plume improves home Wi-Fi reliability, more on intelligent gatew…",
+      "date": "2026-12-21",
+      "at": "20:30",
+      "platform": "Email",
+      "source": "WiFi NOW",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "WiFi NOW — Knowledge Brief: How Plume improves home Wi-Fi reliability before Wi-Fi 8 ⏎ Plus: Why the connected home needs more than Wi-Fi, and the silicon behind Ambient IoT. ⏎ Weekly Knowledge Brief: ⏎ How Plume improves home Wi-Fi reliability, more on intelligent gateways & ambient IoT ⏎ December 18, 2026 ⏎ [EXPERT INSIGHT] ⏎ How Plume improves home Wi-Fi reliability before Wi-Fi 8 ⏎ Plume’s Miguel Vicario explains how software can improve roaming and mesh performance on Wi-Fi 7 networks. We look at Plume’s benchmarks and what they could mean for home Wi-Fi reliability. ⏎ Read more here. ⏎ [TECHNOLOGY…"
+    },
+    {
+      "subcategory": "noticia",
+      "type": "Notícia",
       "topic": "Wi-Fi News: Ultimate carrier Wi-Fi reference guide by Enea | Weekly roundup | New Wi-Fi HaLow Tech Guide released",
       "body": "Wi-Fi 7 tops half of indoor AP shipments, plus eero, OpenWiFi and HaLow news. WiFi NOW Weekly Newsletter Wednesday, December 16, 2026 Enea's SP Wi-Fi reference report, weekly round…",
       "date": "2026-12-19",
@@ -490,20 +504,6 @@
       "tag": "GERAL",
       "title": "",
       "text": "Wi-Fi NOW — Wi-Fi News: Ultimate carrier Wi-Fi reference guide by Enea | Weekly roundup | New Wi-Fi HaLow Tech Guide released ⏎ Wi-Fi 7 tops half of indoor AP shipments, plus eero, OpenWiFi and HaLow news. ⏎ WiFi NOW Weekly Newsletter ⏎ View this email in your browser ⏎ Wednesday, December 16, 2026 ⏎ Enea's SP Wi-Fi reference report, weekly roundup, our brand new Wi-Fi HaLow Tech Guide ⏎ [INDUSTRY LEADERS] ⏎ Report by Enea: The ultimate service provider Wi-Fi reference guide featuring 12 case stories ⏎ Enea has created the definitive guide for any service provider interested in implementing professionall…"
-    },
-    {
-      "subcategory": "noticia",
-      "type": "Notícia",
-      "topic": "Knowledge Brief: How Plume improves home Wi-Fi reliability before Wi-Fi 8",
-      "body": "Plus: Why the connected home needs more than Wi-Fi, and the silicon behind Ambient IoT. Weekly Knowledge Brief: How Plume improves home Wi-Fi reliability, more on intelligent gatew…",
-      "date": "2026-12-19",
-      "at": "14:12",
-      "platform": "Email",
-      "source": "WiFi NOW",
-      "app": "Gmail",
-      "tag": "GERAL",
-      "title": "",
-      "text": "WiFi NOW — Knowledge Brief: How Plume improves home Wi-Fi reliability before Wi-Fi 8 ⏎ Plus: Why the connected home needs more than Wi-Fi, and the silicon behind Ambient IoT. ⏎ Weekly Knowledge Brief: ⏎ How Plume improves home Wi-Fi reliability, more on intelligent gateways & ambient IoT ⏎ December 18, 2026 ⏎ [EXPERT INSIGHT] ⏎ How Plume improves home Wi-Fi reliability before Wi-Fi 8 ⏎ Plume’s Miguel Vicario explains how software can improve roaming and mesh performance on Wi-Fi 7 networks. We look at Plume’s benchmarks and what they could mean for home Wi-Fi reliability. ⏎ Read more here. ⏎ [TECHNOLOGY…"
     },
     {
       "subcategory": "noticia",

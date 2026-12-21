@@ -1,20 +1,20 @@
 {
   "schema": "hyperbrain.teams.digest.v1",
-  "generated_at": "2026-12-21T19:29:21.586Z",
+  "generated_at": "2026-12-21T19:50:27.197Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-21"
   },
   "counts": {
-    "raw": 110,
-    "unique": 95,
-    "threads": 22,
+    "raw": 112,
+    "unique": 97,
+    "threads": 23,
     "high": 4,
     "medium": 5,
-    "low": 13
+    "low": 14
   },
   "intents": {
-    "context": 60,
+    "context": 62,
     "meeting": 8,
     "action": 7,
     "noise": 9,
@@ -144,7 +144,7 @@
       "id": "meeting:marketing-sprint-planning-meetings",
       "name": "Marketing | Sprint Planning Meetings",
       "type": "meeting",
-      "messages": 11,
+      "messages": 12,
       "participants": [
         "Joel Oliveira",
         "Rebeca Monteiro",
@@ -154,11 +154,11 @@
         "Walter Fernandes"
       ],
       "first_seen": "2026-11-27 15:02",
-      "last_seen": "2026-12-21 18:58",
+      "last_seen": "2026-12-21 21:30",
       "intents": {
         "announcement": 1,
         "meeting": 2,
-        "context": 8
+        "context": 9
       },
       "value": "medium",
       "summary": "Todos Reorganizei algumas pastas em nosso sharepoint do ano de 2026. Tanto para visualizar melhor quanto para retirar duplicados. Avisando para não pensarem que apaguei algo. Só es",
@@ -275,6 +275,21 @@
       },
       "value": "low",
       "summary": "DespertAI",
+      "actions": []
+    },
+    {
+      "id": "channel:djamila-matias",
+      "name": "Djamila Matias",
+      "type": "channel",
+      "messages": 1,
+      "participants": [],
+      "first_seen": "2026-12-21 21:30",
+      "last_seen": "2026-12-21 21:30",
+      "intents": {
+        "context": 1
+      },
+      "value": "low",
+      "summary": "Djamila Matias",
       "actions": []
     },
     {
