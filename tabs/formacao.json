@@ -1,9 +1,9 @@
 {
   "schema": "hyperbrain.tab.formacao.v1",
-  "generated_at": "2026-12-21T19:50:28.545Z",
+  "generated_at": "2026-12-21T23:55:27.165Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-21"
+    "to": "2026-12-22"
   },
   "total": 17,
   "counts": {
@@ -172,14 +172,14 @@
       "type": "Aula ao Vivo",
       "topic": "HOJE, às 19h: As 3 habilidades que os devs devem dominar em 2027.",
       "body": "Quando você delega a implementação de uma feature para a IA, em que momento define o plano, os critérios de revisão e os testes? Na aula de hoje, vamos mostrar por que a revisão co…",
-      "date": "2026-12-21",
-      "at": "20:50",
+      "date": "2026-12-22",
+      "at": "00:50",
       "platform": "Zoom",
       "source": "Imersão FullCycle",
       "app": "WhatsApp Business",
       "tag": "GERAL",
       "title": "",
-      "text": "#17 Imersão FullCycle (35 mensagens) — 📣 Mencionou o seu nome: ~ Equipe Full Cycle: 🔥 HOJE, às 19h: As 3 habilidades que os devs devem dominar em 2027. ⏎ Quando você delega a implementação de uma feature para a IA, em que momento define o plano, os critérios de revisão e os testes? ⏎ Na aula de hoje, vamos mostrar por que a revisão começa antes mesmo da implementação e como evitar que o volume de PRs gerados por agentes se torne um gargalo no seu workflow. ⏎ Participe ao vivo pelo Zoom 👇 ⏎ https://fcycle.co/ia-for-devs-dia1 _(atualização)_"
+      "text": "#17 Imersão FullCycle (38 mensagens) — 📣 Mencionou o seu nome: ~ Equipe Full Cycle: 🔥 HOJE, às 19h: As 3 habilidades que os devs devem dominar em 2027. ⏎ Quando você delega a implementação de uma feature para a IA, em que momento define o plano, os critérios de revisão e os testes? ⏎ Na aula de hoje, vamos mostrar por que a revisão começa antes mesmo da implementação e como evitar que o volume de PRs gerados por agentes se torne um gargalo no seu workflow. ⏎ Participe ao vivo pelo Zoom 👇 ⏎ https://fcycle.co/ia-for-devs-dia1 _(atualização)_"
     },
     {
       "subcategory": "webinar",
