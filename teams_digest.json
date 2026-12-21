@@ -1,20 +1,20 @@
 {
   "schema": "hyperbrain.teams.digest.v1",
-  "generated_at": "2026-12-21T16:50:27.871Z",
+  "generated_at": "2026-12-21T16:55:26.589Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-21"
   },
   "counts": {
-    "raw": 107,
-    "unique": 93,
+    "raw": 108,
+    "unique": 94,
     "threads": 22,
     "high": 4,
     "medium": 5,
     "low": 13
   },
   "intents": {
-    "context": 58,
+    "context": 59,
     "meeting": 8,
     "action": 7,
     "noise": 9,
@@ -144,23 +144,24 @@
       "id": "meeting:marketing-sprint-planning-meetings",
       "name": "Marketing | Sprint Planning Meetings",
       "type": "meeting",
-      "messages": 9,
+      "messages": 10,
       "participants": [
         "Joel Oliveira",
         "Rebeca Monteiro",
         "Rosema",
         "Rosema Matias",
-        "Samuel Carvalho"
+        "Samuel Carvalho",
+        "Walter Fernandes"
       ],
       "first_seen": "2026-11-27 15:02",
-      "last_seen": "2026-12-14 22:03",
+      "last_seen": "2026-12-21 18:52",
       "intents": {
         "announcement": 1,
         "meeting": 2,
-        "context": 6
+        "context": 7
       },
       "value": "medium",
-      "summary": "Todos Reorganizei algumas pastas em nosso sharepoint do ano de 2026. Tanto para visualizar melhor quanto para retirar duplicados. Avisando para não pensarem que apaguei algo. Só es",
+      "summary": "Vejam esta proposta para o email marketing",
       "actions": []
     },
     {
