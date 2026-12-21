@@ -1,10 +1,38 @@
 {
   "counts": {
-    "compra": 115,
+    "compra": 117,
     "venda": 33
   },
-  "generated_at": "2026-12-21T14:40:23Z",
+  "generated_at": "2026-12-21T21:50:33Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "*ARRENDA -SE ESSE APARTAMENTO TIPOLOGIA T2 JÁ CLIMATIZADO 🏠 *✅ · LOCALIZAÇÃO:📍 MORRO BENTO LADO APOSTO DO HOTEL HAGATA NA UNIDADE MILITAR 🚏 🚦 📍 · 2.QUARTOS UM DOS QUARTO É SUITE 🛏️ · 1- UMA SALA · 1- UMA COZINHA · 1-W.C.…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-21 22:48:00",
+      "localizacao": "MORRO BENTO LADO APOSTO DO HOTEL HAGATA NA UNIDADE MI",
+      "preco": "270 MIL",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "ARRENDA -SE ESSE APARTAMENTO TIPOLOGIA T2 JÁ CLIMATIZADO 🏠 *✅"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "ARRENDA-SE ESTÁ T2 DENTRO DE UM RESIDENCIAL LOCALIZADO NO TALATONA POR DE TRÁS DO CONDOMÍNIO CAJUEIRO. · 2 QUARTOS SUÍTES · 1 SALA · 1 COZINHA · 1 WC DE APOIO · ALPENDRE / ESTACIONAMENTO / MOSAICADO / TECTO FALSO / ÁGUA…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-21 22:46:00",
+      "localizacao": "TALATONA POR DE TRÁS DO CONDOMÍNIO CAJUEIRO",
+      "preco": "90MIL",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "ARRENDA-SE ESTÁ T2 DENTRO DE UM RESIDENCIAL LOCALIZADO NO TALATONA POR DE TRÁS DO CONDOMÍN…"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -2046,5 +2074,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 148
+  "total": 150
 }
