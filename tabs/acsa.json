@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.tab.acsa.v1",
-  "generated_at": "2026-12-21T16:55:27.594Z",
+  "generated_at": "2026-12-21T17:00:28.400Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-21"
@@ -143,12 +143,12 @@
         "outlook"
       ],
       "title": "Marketing | Sprint Planning Meetings",
-      "summary": "Vejam esta proposta para o email marketing",
+      "summary": "Todos Reorganizei algumas pastas em nosso sharepoint do ano de 2026. Tanto para visualizar melhor quanto para retirar duplicados. Avisando para não pensarem que apaguei algo. Só es",
       "value": "medium",
       "action": null,
       "date": "2026-12-21",
-      "time": "18:52",
-      "timestamp": "2026-12-21 18:52",
+      "time": "18:58",
+      "timestamp": "2026-12-21 18:58",
       "participants": [
         "Joel Oliveira",
         "Rebeca Monteiro",
@@ -157,7 +157,7 @@
         "Samuel Carvalho",
         "Walter Fernandes"
       ],
-      "messages": 10,
+      "messages": 11,
       "sender": "",
       "categoryLabel": "Reunião"
     },
