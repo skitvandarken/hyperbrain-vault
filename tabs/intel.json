@@ -1,16 +1,16 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-21T19:50:28.210Z",
+  "generated_at": "2026-12-21T22:15:28.102Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-21"
   },
-  "total": 95,
+  "total": 96,
   "counts": {
     "webinar": 5,
     "evento": 14,
     "seguranca": 14,
-    "noticia": 42,
+    "noticia": 43,
     "produto": 7,
     "outro": 13
   },
@@ -476,6 +476,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Eugene Kaspersky publicou — * On the benefits of total distrust – or a farewell to corporate VPN * ⏎ Corporate VPN is a technology of great historical importance: it’s what first made remote work a normal part of working life. The peak came during covid: without VPNs, mass remote-working simply wouldn’t have taken off. ⏎ But mass adoption also exposed the model’s limitations. By its very nature, a VPN doesn’t give the user access to a specific service; instead, it hands them the keys to an entire network or subnet. From there, the all-too-familiar fun begins: vulnerable gateways, stolen credentials, sprawling exceptions…"
+    },
+    {
+      "subcategory": "noticia",
+      "type": "Notícia",
+      "topic": "devs are so bad at naming things (PART 2)",
+      "body": "",
+      "date": "2026-12-21",
+      "at": "23:12",
+      "platform": "YouTube",
+      "source": "ForrestKnight",
+      "app": "YouTube",
+      "tag": "GERAL",
+      "title": "",
+      "text": "ForrestKnight — devs are so bad at naming things (PART 2)"
     },
     {
       "subcategory": "noticia",
