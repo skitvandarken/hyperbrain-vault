@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 114,
+    "compra": 115,
     "venda": 33
   },
-  "generated_at": "2026-12-21T14:20:37Z",
+  "generated_at": "2026-12-21T14:40:23Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "ARRENDA-SE MORADIA PRIVADA T4 MOBILADA · MORRO BENTO RUA DO SKY BAR 1 MINUTO DA ESTRADA · PREÇO:500 MIL NEGOCIÁVEL ANUAL OU 8 MESES · T-4 · 4 Quartos uma suíte · 2 salas estar e jantar · Cozinha com armário · 2 wcs de ap…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-21 15:40:00",
+      "localizacao": "MORRO BENTO RUA DO SKY BAR 1 MINUTO DA ESTRADA",
+      "preco": "500 MIL",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "ARRENDA-SE MORADIA PRIVADA T4 MOBILADA"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -2032,5 +2046,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 147
+  "total": 148
 }
