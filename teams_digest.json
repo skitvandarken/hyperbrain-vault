@@ -1,20 +1,20 @@
 {
   "schema": "hyperbrain.teams.digest.v1",
-  "generated_at": "2026-12-21T09:00:26.495Z",
+  "generated_at": "2026-12-21T09:20:27.277Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-21"
   },
   "counts": {
-    "raw": 105,
-    "unique": 91,
+    "raw": 106,
+    "unique": 92,
     "threads": 22,
     "high": 4,
     "medium": 5,
     "low": 13
   },
   "intents": {
-    "context": 57,
+    "context": 58,
     "meeting": 7,
     "action": 7,
     "noise": 9,
@@ -263,14 +263,14 @@
       "id": "channel:despertai",
       "name": "DespertAI",
       "type": "channel",
-      "messages": 1,
+      "messages": 2,
       "participants": [
         "David JOAO"
       ],
       "first_seen": "2026-12-21 10:48",
-      "last_seen": "2026-12-21 10:48",
+      "last_seen": "2026-12-21 11:06",
       "intents": {
-        "context": 1
+        "context": 2
       },
       "value": "low",
       "summary": "DespertAI",
