@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 118,
+    "compra": 119,
     "venda": 33
   },
-  "generated_at": "2026-12-22T10:05:44Z",
+  "generated_at": "2026-12-22T10:15:42Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "🏡 OPORTUNIDADE DE ARRENDAMENTO – APARTAMENTO T1 NA NOVA VIDA! · 📍 Localização: Nova Vida, Paragem da Escola, dentro de um residencial organizado. · 💰 Preço: 100.000 Kz (negociável). · 🏠 Características do imóvel: · - 1 Q…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-22 11:15:00",
+      "localizacao": "Nova Vida, Paragem da Escola, dentro de um resid",
+      "preco": "100.000 Kz",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "OPORTUNIDADE DE ARRENDAMENTO – APARTAMENTO T1 NA NOVA VIDA!"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -2088,5 +2102,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 151
+  "total": 152
 }
