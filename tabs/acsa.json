@@ -1,15 +1,15 @@
 {
   "schema": "hyperbrain.tab.acsa.v1",
-  "generated_at": "2026-12-22T13:50:29.865Z",
+  "generated_at": "2026-12-22T14:40:28.274Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-22"
   },
-  "total": 36,
+  "total": 37,
   "counts": {
     "high": 5,
     "medium": 17,
-    "low": 14,
+    "low": 15,
     "deduplicated": 5
   },
   "items": [
@@ -466,6 +466,26 @@
       "messages": 0,
       "sender": "Jumaragabriela Idalina",
       "categoryLabel": "Negócio"
+    },
+    {
+      "id": "teams:channel:website-despertai",
+      "source": "teams",
+      "sources": [
+        "teams"
+      ],
+      "title": "Website DespertaI",
+      "summary": "Website DespertaI",
+      "value": "low",
+      "action": null,
+      "date": "2026-12-22",
+      "time": "16:38",
+      "timestamp": "2026-12-22 16:38",
+      "participants": [
+        "Rosema Matias"
+      ],
+      "messages": 1,
+      "sender": "",
+      "categoryLabel": "Contexto"
     },
     {
       "id": "teams:channel:djamila-matias",

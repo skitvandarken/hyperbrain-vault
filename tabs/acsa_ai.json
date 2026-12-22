@@ -1,20 +1,13 @@
 {
   "schema": "hyperbrain.tab.acsa_ai.v1",
-  "generated_at": "2026-12-22T14:30:41.056Z",
-  "source_generated_at": "2026-12-22T13:50:29.865Z",
-  "overview": "Na aprovação de redes sociais, Samuel Carvalho anunciou o envio da maquete às 15:48, após 31 mensagens trocadas entre cinco participantes. O bloqueio está na verificação e aprovação da maquete, que ainda não foi validada. Exige decisão agora: confirmar receção, revisar e dar aprovação ou devolver com alterações.",
-  "top_actions": [
-    {
-      "id": "teams:channel:redes-sociais-aprovacoes",
-      "action": "Confirmar receção da maquete e fechar a aprovação",
-      "why": "A maquete foi anunciada como enviada agora; sem validação o trabalho de redes sociais não avança.",
-      "owner": "equipa"
-    }
-  ],
+  "generated_at": "2026-12-22T14:40:40.523Z",
+  "source_generated_at": "2026-12-22T14:40:28.274Z",
+  "overview": "Só entrou uma atividade de baixo valor: o canal «Website DespertaI», com uma única mensagem e sem conteúdo para além do título. Não há mudança concreta, bloqueio ou decisão pendente; nada exige ação imediata.",
+  "top_actions": [],
   "stats": {
-    "total": 36,
+    "total": 37,
     "analyzed": 1,
-    "reused": 35
+    "reused": 36
   },
   "items": {
     "teams:channel:redes-sociais-aprovacoes": {
@@ -340,6 +333,15 @@
       "owner": "—",
       "priority": "baixa",
       "confidence": "alta"
+    },
+    "teams:channel:website-despertai": {
+      "hash": "0d13381292a91324",
+      "insight": "Apenas o título do canal «Website DespertaI» foi recebido, sem conteúdo que identifique trabalho, pedido ou decisão; é ruído sem ação extraível.",
+      "why": "Valor baixo, uma única mensagem e nenhuma ação associada: não há facto novo nem bloqueio identificável.",
+      "next_action": "Ignorar por agora; reavaliar apenas se chegarem mensagens com pedido concreto.",
+      "owner": "—",
+      "priority": "baixa",
+      "confidence": "baixa"
     }
   }
 }

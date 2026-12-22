@@ -1,20 +1,20 @@
 {
   "schema": "hyperbrain.teams.digest.v1",
-  "generated_at": "2026-12-22T14:35:27.272Z",
+  "generated_at": "2026-12-22T14:40:27.439Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-22"
   },
   "counts": {
-    "raw": 122,
-    "unique": 104,
-    "threads": 23,
+    "raw": 123,
+    "unique": 105,
+    "threads": 24,
     "high": 4,
     "medium": 5,
-    "low": 14
+    "low": 15
   },
   "intents": {
-    "context": 69,
+    "context": 70,
     "system": 3,
     "meeting": 8,
     "action": 7,
@@ -293,6 +293,23 @@
       },
       "value": "low",
       "summary": "Atividade genérica do Teams.",
+      "actions": []
+    },
+    {
+      "id": "channel:website-despertai",
+      "name": "Website DespertaI",
+      "type": "channel",
+      "messages": 1,
+      "participants": [
+        "Rosema Matias"
+      ],
+      "first_seen": "2026-12-22 16:38",
+      "last_seen": "2026-12-22 16:38",
+      "intents": {
+        "context": 1
+      },
+      "value": "low",
+      "summary": "Website DespertaI",
       "actions": []
     },
     {
