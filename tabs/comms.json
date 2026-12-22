@@ -1,18 +1,43 @@
 {
   "schema": "hyperbrain.tab.comms.v1",
-  "generated_at": "2026-12-21T23:55:27.266Z",
+  "generated_at": "2026-12-22T15:50:28.199Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-22"
   },
-  "total": 16,
+  "total": 17,
   "counts": {
-    "followups": 14,
+    "followups": 15,
     "followups_profissional": 2,
-    "followups_pessoal": 12,
+    "followups_pessoal": 13,
     "memory": 2
   },
   "followups": [
+    {
+      "id": "followup:estrela",
+      "contact": "Estrela",
+      "aliases": [
+        "Estrela"
+      ],
+      "phone": "",
+      "scope": "pessoal",
+      "attempts": 1,
+      "channels": [
+        "Telefone"
+      ],
+      "last_date": "2026-12-22",
+      "last_time": "16:46",
+      "timestamp": "2026-12-22 16:46",
+      "note": "Chamada não atendida",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "time": "16:46",
+          "channel": "Telefone",
+          "summary": "Chamada não atendida"
+        }
+      ]
+    },
     {
       "id": "followup:244-951-503-206",
       "contact": "+244 951 503 206",
