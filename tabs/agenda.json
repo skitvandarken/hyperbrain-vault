@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.tab.agenda.v1",
-  "generated_at": "2026-12-22T00:45:30.059Z",
+  "generated_at": "2026-12-22T04:05:31.364Z",
   "reference_day": "2026-12-22",
   "calendars": [
     {
@@ -12,10 +12,10 @@
       "name": "fluxodigital2017@gmail.com"
     }
   ],
-  "total": 338,
+  "total": 340,
   "counts": {
     "today": 5,
-    "upcoming": 105,
+    "upcoming": 107,
     "past": 228,
     "recurring": 4
   },
@@ -1044,6 +1044,60 @@
       "recurrence": [],
       "recurrence_label": "",
       "updated": "2024-05-17T18:08:32.650Z",
+      "bucket": "upcoming"
+    },
+    {
+      "key": "fluxodigital2017@gmail.com::r2frivpaej66mdr0rcq2536n84",
+      "id": "r2frivpaej66mdr0rcq2536n84",
+      "calendar_id": "fluxodigital2017@gmail.com",
+      "calendar_name": "fluxodigital2017@gmail.com",
+      "summary": "[Alerta 48h] FETRANS 2027: Confirmar Inscrição e Horários",
+      "description": "Lembrete antecipado (48h antes): Confirmar inscrição/bilhetes e horários oficiais para a 1.ª edição da FETRANS 2027 (28 a 30 de Maio de 2027, Shopping Popular, Estrada Direita da Camama, Luanda). · • Portal Oficial / Inscrições: https://fei…",
+      "location": "Shopping Popular, Estrada Direita da Camama, Luanda, Angola",
+      "start": "2027-05-26T09:00:00+01:00",
+      "end": "2027-05-26T09:30:00+01:00",
+      "date": "2027-05-26",
+      "time": "09:00",
+      "end_date": "2027-05-26",
+      "end_time": "09:30",
+      "all_day": false,
+      "status": "confirmed",
+      "html_link": "https://www.google.com/calendar/event?eid=cjJmcml2cGFlajY2bWRyMHJjcTI1MzZuODQgZmx1eG9kaWdpdGFsMjAxN0Bt",
+      "meet_link": "",
+      "organizer": "fluxodigital2017@gmail.com",
+      "attendees": [],
+      "attendees_count": 0,
+      "recurring": false,
+      "recurrence": [],
+      "recurrence_label": "",
+      "updated": "2026-12-22T02:44:32.159Z",
+      "bucket": "upcoming"
+    },
+    {
+      "key": "fluxodigital2017@gmail.com::vied2b7vmpm880io5q7f0n2j9k",
+      "id": "vied2b7vmpm880io5q7f0n2j9k",
+      "calendar_id": "fluxodigital2017@gmail.com",
+      "calendar_name": "fluxodigital2017@gmail.com",
+      "summary": "FETRANS 2027: Feira de Transportes e Negócios (1.ª Edição)",
+      "description": "1.ª edição da FETRANS 2027 – Feira de Transportes e Negócios, promovida pela MENTE NOVA, reunindo mais de 2.000 empresas nacionais e internacionais (incluindo Brasil, Quénia, Portugal e Moçambique) dos sectores de transportes, logística, mo…",
+      "location": "Shopping Popular, Estrada Direita da Camama, Luanda, Angola",
+      "start": "2027-05-28T09:00:00+01:00",
+      "end": "2027-05-30T18:00:00+01:00",
+      "date": "2027-05-28",
+      "time": "09:00",
+      "end_date": "2027-05-30",
+      "end_time": "18:00",
+      "all_day": false,
+      "status": "confirmed",
+      "html_link": "https://www.google.com/calendar/event?eid=dmllZDJiN3ZtcG04ODBpbzVxN2YwbjJqOWsgZmx1eG9kaWdpdGFsMjAxN0Bt",
+      "meet_link": "",
+      "organizer": "fluxodigital2017@gmail.com",
+      "attendees": [],
+      "attendees_count": 0,
+      "recurring": false,
+      "recurrence": [],
+      "recurrence_label": "",
+      "updated": "2026-12-22T02:44:32.003Z",
       "bucket": "upcoming"
     },
     {
