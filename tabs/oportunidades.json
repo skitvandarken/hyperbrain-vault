@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 120,
+    "compra": 121,
     "venda": 33
   },
-  "generated_at": "2026-12-22T11:00:43Z",
+  "generated_at": "2026-12-22T11:20:40Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "🎥 Em Arrendamento: T2 Privada · 📍Gamek à direita minutos ao asfalto · Comida de: · 2-Quartos normais · 1-Sala · 1-Wc · 1-Marquise · Condições: · Teto normal · Ladrilhada · Água da rede · Zona de fácil acesso · Cobertura…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-22 12:17:00",
+      "localizacao": "Gamek à direita minutos ao asfalto",
+      "preco": "70.000",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Em Arrendamento: T2 Privada"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -2116,5 +2130,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 153
+  "total": 154
 }
