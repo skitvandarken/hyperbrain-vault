@@ -1,18 +1,18 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-22T08:57:01.307Z",
+  "generated_at": "2026-12-22T13:15:27.279Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-22"
   },
-  "total": 96,
+  "total": 97,
   "counts": {
     "webinar": 5,
     "evento": 14,
     "seguranca": 14,
     "noticia": 43,
     "produto": 7,
-    "outro": 13
+    "outro": 14
   },
   "items": [
     {
@@ -1176,6 +1176,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Better Stack — Herdr Desktop Keeps Your Agents Running When Your Laptop Sleeps"
+    },
+    {
+      "subcategory": "outro",
+      "type": "Outro",
+      "topic": "When AI Agents Act: The Customer Identity Challenge for Banks and Fintechs",
+      "body": "AI agents are changing how financial institutions serve customers, making it ... Hi Lukeba. Here’s this week’s top tech webinars. 12-22-26 When AI Agents Act: The Customer Identity…",
+      "date": "2026-12-22",
+      "at": "14:13",
+      "platform": "Email",
+      "source": "BrightTALK",
+      "app": "Outlook",
+      "tag": "GERAL",
+      "title": "",
+      "text": "BrightTALK — When AI Agents Act: The Customer Identity Challenge for Banks and Fintechs ⏎ AI agents are changing how financial institutions serve customers, making it ... Hi Lukeba. Here’s this week’s top tech webinars. 12-22-26 When AI Agents Act: The Customer Identity Challenge for Banks and Fintechs David Januchowski, Princi"
     },
     {
       "subcategory": "outro",
