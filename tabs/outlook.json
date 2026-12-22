@@ -1,17 +1,17 @@
 {
   "schema": "hyperbrain.tab.outlook.v1",
-  "generated_at": "2026-12-21T23:55:27.214Z",
+  "generated_at": "2026-12-22T09:00:27.467Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-22"
   },
-  "total": 44,
+  "total": 46,
   "counts": {
     "acao": 3,
-    "agenda": 9,
+    "agenda": 10,
     "negocio": 20,
     "oficial": 2,
-    "operacional": 10
+    "operacional": 11
   },
   "items": [
     {
@@ -55,6 +55,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "SME Serviço de Migração e Estrangeiros — Passaporte Emitido SMEO1711260731600 ⏎ Caro(a) Utente, O passaporte #AO2691813 está pronto para ser levantado em Marginal. Serviço de Migração e Estrangeiros Pela Legalidade e Pela Integridade. Modelo 2026.15"
+    },
+    {
+      "subcategory": "agenda",
+      "type": "Agenda",
+      "topic": "David João atribuiu-lhe uma tarefa: Reunião concertação Hotel + Trust Builders",
+      "body": "David João atribuiu-lhe a tarefa «Reunião concertação Hotel + Trust Builders» em DespertaI, até 29 de Dezembro de 2026. madeforever Backoffice privé Nova tarefa Olá. David João atr…",
+      "date": "2026-12-22",
+      "at": "09:59",
+      "platform": "Email",
+      "source": "madeforever",
+      "app": "Outlook",
+      "tag": "GERAL",
+      "title": "",
+      "text": "madeforever — David João atribuiu-lhe uma tarefa: Reunião concertação Hotel + Trust Builders ⏎ David João atribuiu-lhe a tarefa «Reunião concertação Hotel + Trust Builders» em DespertaI, até 29 de Dezembro de 2026. ͏ ͏ ͏ ͏ madeforever Backoffice privé Nova tarefa Olá. David João atribuiu-lhe uma tarefa. A tarefa está no seu trabalho,"
     },
     {
       "subcategory": "agenda",
@@ -489,6 +503,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "SME Serviço de Migração e Estrangeiros — Passaporte Entregue SMEO1711260731600 ⏎ Caro(a) Utente, O pedido SMEO1711260731600 está concluído. O passaporte #AO2691813 foi levantado. Serviço de Migração e Estrangeiros Pela Legalidade e Pela Integridade. Modelo 2026.15"
+    },
+    {
+      "subcategory": "operacional",
+      "type": "Interno",
+      "topic": "Comunicado - Feriado na Nigéria | Notice - Public Holiday in Nigeria",
+      "body": "Comunicado - Feriado na Nigéria Prezados(as) Colegas, Considerando que sexta-feira, 25 de Dezembro de 2026 (Natal) e segunda-feira, 28 de Dezembro de 2026 (Boxing Day - Feriado de …",
+      "date": "2026-12-22",
+      "at": "09:59",
+      "platform": "Email",
+      "source": "Talentos Humanos",
+      "app": "Outlook",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Talentos Humanos — Comunicado - Feriado na Nigéria | Notice - Public Holiday in Nigeria ⏎ Comunicado - Feriado na Nigéria Prezados(as) Colegas, Considerando que sexta-feira, 25 de Dezembro de 2026 (Natal) e segunda-feira, 28 de Dezembro de 2026 (Boxing Day - Feriado de Substituição) são feriados nacionais na Nigéria, o Gabinete d"
     },
     {
       "subcategory": "operacional",

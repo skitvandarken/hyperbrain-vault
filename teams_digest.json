@@ -1,20 +1,20 @@
 {
   "schema": "hyperbrain.teams.digest.v1",
-  "generated_at": "2026-12-22T08:56:59.711Z",
+  "generated_at": "2026-12-22T09:00:26.625Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-21"
+    "to": "2026-12-22"
   },
   "counts": {
-    "raw": 112,
-    "unique": 97,
+    "raw": 113,
+    "unique": 98,
     "threads": 23,
     "high": 4,
     "medium": 5,
     "low": 14
   },
   "intents": {
-    "context": 62,
+    "context": 63,
     "meeting": 8,
     "action": 7,
     "noise": 9,
@@ -188,6 +188,26 @@
       "actions": []
     },
     {
+      "id": "channel:ac-angola",
+      "name": "AC Angola",
+      "type": "channel",
+      "messages": 4,
+      "participants": [
+        "Crisalda Dava",
+        "Joao Massuquinina",
+        "Joel Oliveira"
+      ],
+      "first_seen": "2026-11-26 17:58",
+      "last_seen": "2026-12-22 10:59",
+      "intents": {
+        "announcement": 1,
+        "context": 3
+      },
+      "value": "medium",
+      "summary": "colegas Alguém encontrou o meu passe e cartão de acesso no Auditório, 6.º andar? Agradeço que me informe. Obrigada.",
+      "actions": []
+    },
+    {
       "id": "meeting:weekly-meeting-mkt-telcables-nigeria",
       "name": "Weekly Meeting | MKT & TelCables Nigeria",
       "type": "meeting",
@@ -205,25 +225,6 @@
       },
       "value": "medium",
       "summary": "Hello, team. Trust you are well. I'll adjust our meetings on your Outlook.",
-      "actions": []
-    },
-    {
-      "id": "channel:ac-angola",
-      "name": "AC Angola",
-      "type": "channel",
-      "messages": 3,
-      "participants": [
-        "Joao Massuquinina",
-        "Joel Oliveira"
-      ],
-      "first_seen": "2026-11-26 17:58",
-      "last_seen": "2026-12-03 14:42",
-      "intents": {
-        "announcement": 1,
-        "context": 2
-      },
-      "value": "medium",
-      "summary": "Emerson Tiago bom dia. Gostaria de saber sobre esta questão?",
       "actions": []
     },
     {

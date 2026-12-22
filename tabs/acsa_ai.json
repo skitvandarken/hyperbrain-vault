@@ -1,32 +1,20 @@
 {
   "schema": "hyperbrain.tab.acsa_ai.v1",
-  "generated_at": "2026-12-21T19:52:54.263Z",
-  "source_generated_at": "2026-12-21T19:50:28.694Z",
-  "overview": "Hoje fechou-se a semana com a reorganização das pastas SharePoint 2026 comunicada no Sprint Planning, que exige validar links e duplicados removidos. Mantêm-se pendentes e bloqueantes a maquete das redes sociais (prometida a 14/12), a ATA síntese do alinhamento MKT Digital e o documento interno para o Claúdio Gomes na AFRICACOM. O alerta de levantamento de passaporte de 23/11 está encerrado pela confirmação de 01/12 e não exige ação.",
+  "generated_at": "2026-12-22T09:01:07.611Z",
+  "source_generated_at": "2026-12-22T09:00:27.476Z",
+  "overview": "A única atividade recente é um pedido interno no canal AC Angola sobre um passe e um cartão de acesso perdidos no Auditório, no 6.º andar, sem decisão ou ação registada. Não há bloqueio técnico ou comercial, mas o cartão perdido exige confirmação rápida e, se não for recuperado, desativação junto da segurança. O canal precisa de resposta para fechar o assunto.",
   "top_actions": [
     {
-      "id": "teams:channel:redes-sociais-aprovacoes",
-      "action": "Fechar aprovações das redes sociais pendentes da maquete",
-      "why": "Maquete prometida a 14/12 sem entrega confirmada bloqueia publicações agendadas",
-      "owner": "equipa"
-    },
-    {
-      "id": "teams:channel:alinhamento-mkt-digital-estrategia-vertical",
-      "action": "Obter e distribuir ATA síntese do alinhamento MKT Digital",
-      "why": "Decisões da reunião de 09/12 ficaram sem registo e bloqueiam seguimentos",
-      "owner": "equipa"
-    },
-    {
-      "id": "teams:channel:africacom-2026-comm",
-      "action": "Criar e entregar documento interno ao Claúdio Gomes",
-      "why": "Reporte das dificuldades do acervo pendente desde 23/11 para stakeholder externo",
+      "id": "teams:channel:ac-angola",
+      "action": "Verificar se o passe e o cartão foram encontrados no Auditório (6.º andar) e responder à Crisalda Dava; se não aparecerem, pedir à segurança",
+      "why": "Cartão de acesso perdido sem ação registada; risco para o controlo de acessos.",
       "owner": "equipa"
     }
   ],
   "stats": {
     "total": 36,
-    "analyzed": 36,
-    "reused": 0
+    "analyzed": 1,
+    "reused": 35
   },
   "items": {
     "teams:channel:redes-sociais-aprovacoes": {
@@ -129,13 +117,13 @@
       "confidence": "media"
     },
     "teams:channel:ac-angola": {
-      "hash": "4d5e317d56346ff3",
-      "insight": "No canal AC Angola, desde 03/12, há uma questão pendente dirigida a Emerson Tiago, com três mensagens e sem resposta registada.",
-      "why": "Pergunta sem resposta no canal pode bloquear anúncio ou decisão da equipa.",
-      "next_action": "Reencaminhar a questão a Emerson Tiago ou responder no canal AC Angola.",
+      "hash": "9433c4aeaac2be12",
+      "insight": "Pedido no canal AC Angola para localizar passe e cartão de acesso perdidos no Auditório (6.º andar); 4 mensagens e nenhuma ação registada. Assunto administrativo/de segurança, sem bloqueio operacional.",
+      "why": "Sem plano de ação registado; um cartão de acesso perdido pode comprometer o controlo de acessos se não for desativado.",
+      "next_action": "Confirmar no Auditório se o passe apareceu e responder à Crisalda; se não, pedir desativação do cartão à segurança.",
       "owner": "equipa",
       "priority": "media",
-      "confidence": "media"
+      "confidence": "alta"
     },
     "teams:meeting:weekly-meeting-mkt-telcables-nigeria": {
       "hash": "568c158b92335e4f",

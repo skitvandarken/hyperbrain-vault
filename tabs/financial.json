@@ -1,13 +1,29 @@
 {
   "schema": "hyperbrain.tab.financial.v1",
-  "generated_at": "2026-12-21T23:55:26.890Z",
+  "generated_at": "2026-12-22T09:00:27.040Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-22"
   },
-  "total": 102,
-  "latest_day": "2026-12-21",
+  "total": 104,
+  "latest_day": "2026-12-22",
   "items": [
+    {
+      "date": "2026-12-22",
+      "at": "09:59",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Compra — Veja aqui o detalhe da sua compra"
+    },
+    {
+      "date": "2026-12-22",
+      "at": "09:59",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Transferência Express — Transferência de 1.000,00 (Kz) efetuada com sucesso"
+    },
     {
       "date": "2026-12-21",
       "at": "20:30",
