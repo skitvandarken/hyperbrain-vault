@@ -1,14 +1,14 @@
 {
   "schema": "hyperbrain.tab.acsa_ai.v1",
-  "generated_at": "2026-12-22T09:55:45.572Z",
-  "source_generated_at": "2026-12-22T09:55:28.001Z",
-  "overview": "No canal de aprovações de redes sociais, Samuel Carvalho sinalizou o envio imediato da maquete, mas o canal já acumula 27 mensagens, o que indica uma discussão longa sem decisão fechada. O que exige decisão agora é confirmar a chegada da maquete e recolher a aprovação dos restantes participantes.",
+  "generated_at": "2026-12-22T10:00:51.651Z",
+  "source_generated_at": "2026-12-22T10:00:27.198Z",
+  "overview": "A única atividade recente é a aprovação de redes sociais: Samuel Carvalho anunciou o envio imediato da maquete numa thread com 29 mensagens. A decisão agora é confirmar a receção e aprovar ou devolver a maquete, sem assumir que o envio já ocorreu.",
   "top_actions": [
     {
       "id": "teams:channel:redes-sociais-aprovacoes",
-      "action": "Confirmar a maquete no canal e fechar a aprovação",
-      "why": "A aprovação está pendente do envio da maquete",
-      "owner": "tu"
+      "action": "Confirmar a receção da maquete e fechar a aprovação",
+      "why": "O envio foi anunciado, mas não há confirmação de entrega nem decisão registada.",
+      "owner": "equipa"
     }
   ],
   "stats": {
@@ -18,13 +18,13 @@
   },
   "items": {
     "teams:channel:redes-sociais-aprovacoes": {
-      "hash": "4b3e00b472da10d2",
-      "insight": "Samuel Carvalho indicou que ia enviar a maquete; com 27 mensagens no canal, a aprovação fica bloqueada até a maquete chegar e ser revista pelos restantes participantes.",
-      "why": "Sem a maquete disponível no canal, a decisão de aprovação não avança e o trabalho dos restantes participantes fica retido.",
-      "next_action": "Confirmar a receção da maquete e recolher a aprovação dos participantes",
-      "owner": "tu",
+      "hash": "5ddcfeb4a8f95c2e",
+      "insight": "A aprovação está dependente de um envio anunciado: Samuel Carvalho disse que ia enviar a maquete, mas a atividade termina sem confirmação de receção ou decisão.",
+      "why": "Sem maquete recebida e aprovada, a aprovação de redes sociais não fecha.",
+      "next_action": "Confirmar a receção e registrar aprovação ou alterações na thread.",
+      "owner": "equipa",
       "priority": "alta",
-      "confidence": "media"
+      "confidence": "alta"
     },
     "teams:channel:alinhamento-mkt-digital-estrategia-vertical": {
       "hash": "7d07358d4fe81c7c",
