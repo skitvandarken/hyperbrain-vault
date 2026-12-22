@@ -1,17 +1,17 @@
 {
   "schema": "hyperbrain.tab.outlook.v1",
-  "generated_at": "2026-12-22T10:30:27.953Z",
+  "generated_at": "2026-12-22T16:50:27.862Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-22"
   },
-  "total": 47,
+  "total": 48,
   "counts": {
     "acao": 3,
     "agenda": 11,
     "negocio": 20,
     "oficial": 2,
-    "operacional": 11
+    "operacional": 12
   },
   "items": [
     {
@@ -517,6 +517,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "SME Serviço de Migração e Estrangeiros — Passaporte Entregue SMEO1711260731600 ⏎ Caro(a) Utente, O pedido SMEO1711260731600 está concluído. O passaporte #AO2691813 foi levantado. Serviço de Migração e Estrangeiros Pela Legalidade e Pela Integridade. Modelo 2026.15"
+    },
+    {
+      "subcategory": "operacional",
+      "type": "Interno",
+      "topic": "go4ai.io - Sugestão de melhorias site + Comunicação com Plano de acções",
+      "body": "Boa tarde, Team. Espero que estejam bem. Mais um evento à porta e, gostaria de voltar a este tema - tanto do ponto de vista do produto, como do ponto de vista do website. Pela magn…",
+      "date": "2026-12-22",
+      "at": "17:46",
+      "platform": "Email",
+      "source": "Rosema Matias",
+      "app": "Outlook",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Rosema Matias — RE: go4ai.io - Sugestão de melhorias site + Comunicação com Plano de acções ⏎ Boa tarde, Team. Espero que estejam bem. Mais um evento à porta e, gostaria de voltar a este tema - tanto do ponto de vista do produto, como do ponto de vista do website. Pela magnitude do destaque que pretendemos dar ao GO4AI, no DespertaI, é de ext"
     },
     {
       "subcategory": "operacional",

@@ -1,14 +1,14 @@
 {
   "schema": "hyperbrain.tab.acsa.v1",
-  "generated_at": "2026-12-22T15:30:27.868Z",
+  "generated_at": "2026-12-22T16:50:27.867Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-22"
   },
-  "total": 37,
+  "total": 38,
   "counts": {
     "high": 5,
-    "medium": 18,
+    "medium": 19,
     "low": 14,
     "deduplicated": 5
   },
@@ -135,6 +135,24 @@
       "messages": 3,
       "sender": "",
       "categoryLabel": "Ação"
+    },
+    {
+      "id": "outlook:2026-12-22:17:46:go4ai.io - Sugestão de melhorias site + Comunicação com Plano de acções",
+      "source": "outlook",
+      "sources": [
+        "outlook"
+      ],
+      "title": "go4ai.io - Sugestão de melhorias site + Comunicação com Plano de acções",
+      "summary": "Boa tarde, Team. Espero que estejam bem. Mais um evento à porta e, gostaria de voltar a este tema - tanto do ponto de vista do produto, como do ponto de vista do website. Pela magn…",
+      "value": "medium",
+      "action": null,
+      "date": "2026-12-22",
+      "time": "17:46",
+      "timestamp": "2026-12-22 17:46",
+      "participants": [],
+      "messages": 0,
+      "sender": "Rosema Matias",
+      "categoryLabel": "Interno"
     },
     {
       "id": "teams:channel:website-despertai",
