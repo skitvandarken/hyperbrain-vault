@@ -1,20 +1,33 @@
 {
   "schema": "hyperbrain.tab.acsa_ai.v1",
-  "generated_at": "2026-12-22T15:40:53.343Z",
-  "source_generated_at": "2026-12-22T15:30:27.868Z",
-  "overview": "O canal de Teams «Website DespertaI» registou nova atividade às 17:26 de 22/12, com 3 mensagens trocadas entre José Kayesse e Rosema Matias, mas sem qualquer ação, decisão ou prazo extraído. Não há matéria urgente nem bloqueio identificável a partir do conteúdo disponível; resta confirmar se a troca produziu algum encargo concreto.",
-  "top_actions": [],
+  "generated_at": "2026-12-22T17:20:41.034Z",
+  "source_generated_at": "2026-12-22T17:20:28.381Z",
+  "overview": "Três atividades recentes: um canal de aprovações de redes sociais com 32 mensagens e movimento às 19:00, um pedido por email sobre o site go4ai.io que aponta para um evento iminente, e um canal de Website TelCables Europe com apenas 2 mensagens de contexto sobre o relatório de DDoS 2026. O que exige decisão agora é o volume de aprovações por resolver nas redes sociais e o retorno que o remetente de go4ai.io espera antes do próximo evento.",
+  "top_actions": [
+    {
+      "id": "teams:channel:redes-sociais-aprovacoes",
+      "action": "Verificar pendências de aprovação no canal e fechar as que estão à espera",
+      "why": "32 mensagens acumuladas desde as 19:00 indicam fluxo de aprovações por resolver",
+      "owner": "equipa"
+    },
+    {
+      "id": "outlook:2026-12-22:17:46:go4ai.io - Sugestão de melhorias site + Comunicação com Plano de acções",
+      "action": "Ler o pedido, validar as melhorias sugeridas e responder com plano de acções",
+      "why": "O remetente sinaliza um evento à porta e pede resposta sobre produto e website",
+      "owner": "tu"
+    }
+  ],
   "stats": {
-    "total": 37,
-    "analyzed": 1,
+    "total": 39,
+    "analyzed": 3,
     "reused": 36
   },
   "items": {
     "teams:channel:redes-sociais-aprovacoes": {
-      "hash": "253a498e02b0d03d",
-      "insight": "Samuel Carvalho anunciou o envio imediato da maquete após 31 mensagens entre cinco participantes. A aprovação ainda não está fechada, pelo que é o único ponto que impede o avanço da publicação.",
-      "why": "A maquete foi anunciada como enviada agora; sem apreciação e aprovação dos restantes participantes o fluxo fica parado.",
-      "next_action": "Receber a maquete, comentar alterações e dar aprovação explícita no canal.",
+      "hash": "7310b2b253e9a015",
+      "insight": "Canal com 32 mensagens concentradas às 19:00 e valor alto: há decisões de aprovação de redes sociais em curso que podem bloquear publicações se não forem fechadas.",
+      "why": "Volume elevado de mensagens e valor 'high' sinalizam aprovações pendentes com impacto direto na publicação.",
+      "next_action": "Rever os pedidos de aprovação mais recentes, confirmar o que está pendente e despachar.",
       "owner": "equipa",
       "priority": "alta",
       "confidence": "media"
@@ -339,6 +352,24 @@
       "insight": "Três mensagens recentes entre José Kayesse e Rosema Matias no canal «Website DespertaI», classificadas essencialmente como contexto e ruído; não há pedido, decisão ou entrega identificados no registo.",
       "why": "O resumo disponível reproduz apenas o nome do canal e não permite inferir compromissos ou prazos; tratar como conversa sem ação seria perder tempo.",
       "next_action": "Pedir aos participantes um registo curto de conclusões ou decisões saídas da troca, se existirem.",
+      "owner": "—",
+      "priority": "baixa",
+      "confidence": "alta"
+    },
+    "outlook:2026-12-22:17:46:go4ai.io - Sugestão de melhorias site + Comunicação com Plano de acções": {
+      "hash": "4fe01ed087f5fdf3",
+      "insight": "Pedido de 17:46 com sugestões de melhoria do site go4ai.io e pedido explícito de comunicação com plano de acções antes de um evento próximo.",
+      "why": "O remetente refere um evento iminente e retoma o tema produto/website, esperando resposta estruturada.",
+      "next_action": "Abrir o email, identificar as melhorias concretas e responder com plano de acções e prazos.",
+      "owner": "tu",
+      "priority": "media",
+      "confidence": "media"
+    },
+    "teams:channel:rgp-website-telcables-europe": {
+      "hash": "6fb7e5951c60c419",
+      "insight": "Apenas 2 mensagens de partilha do relatório de Cybersecurity Europe/Portugal (DDoS 2026); conteúdo informativo, sem pedido de ação.",
+      "why": "Baixo volume e natureza de divulgação indicam contexto, não uma decisão a tomar.",
+      "next_action": "Sem ação imediata; arquivar como contexto ou partilhar internamente se relevante.",
       "owner": "—",
       "priority": "baixa",
       "confidence": "alta"
