@@ -1,12 +1,12 @@
 {
   "schema": "hyperbrain.teams.digest.v1",
-  "generated_at": "2026-12-22T14:00:33.155Z",
+  "generated_at": "2026-12-22T14:05:27.303Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-22"
   },
   "counts": {
-    "raw": 121,
+    "raw": 122,
     "unique": 104,
     "threads": 23,
     "high": 4,
@@ -15,15 +15,15 @@
   },
   "intents": {
     "context": 69,
+    "system": 3,
     "meeting": 8,
     "action": 7,
     "noise": 9,
     "announcement": 6,
-    "system": 3,
     "decision": 2
   },
   "noise": {
-    "duplicates": 17,
+    "duplicates": 18,
     "greetings": 2,
     "acks": 7,
     "system": 3
@@ -281,6 +281,21 @@
       "actions": []
     },
     {
+      "id": "system:activity",
+      "name": "Atividade genérica",
+      "type": "system",
+      "messages": 1,
+      "participants": [],
+      "first_seen": "2026-12-22 16:00",
+      "last_seen": "2026-12-22 16:00",
+      "intents": {
+        "system": 1
+      },
+      "value": "low",
+      "summary": "Atividade genérica do Teams.",
+      "actions": []
+    },
+    {
       "id": "channel:djamila-matias",
       "name": "Djamila Matias",
       "type": "channel",
@@ -389,21 +404,6 @@
       },
       "value": "low",
       "summary": "Amancio Pedro",
-      "actions": []
-    },
-    {
-      "id": "system:activity",
-      "name": "Atividade genérica",
-      "type": "system",
-      "messages": 1,
-      "participants": [],
-      "first_seen": "2026-12-01 15:48",
-      "last_seen": "2026-12-01 15:48",
-      "intents": {
-        "system": 1
-      },
-      "value": "low",
-      "summary": "Atividade genérica do Teams.",
       "actions": []
     },
     {
