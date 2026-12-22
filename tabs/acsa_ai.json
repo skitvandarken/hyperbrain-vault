@@ -1,8 +1,8 @@
 {
   "schema": "hyperbrain.tab.acsa_ai.v1",
-  "generated_at": "2026-12-22T14:40:40.523Z",
-  "source_generated_at": "2026-12-22T14:40:28.274Z",
-  "overview": "Só entrou uma atividade de baixo valor: o canal «Website DespertaI», com uma única mensagem e sem conteúdo para além do título. Não há mudança concreta, bloqueio ou decisão pendente; nada exige ação imediata.",
+  "generated_at": "2026-12-22T15:40:53.343Z",
+  "source_generated_at": "2026-12-22T15:30:27.868Z",
+  "overview": "O canal de Teams «Website DespertaI» registou nova atividade às 17:26 de 22/12, com 3 mensagens trocadas entre José Kayesse e Rosema Matias, mas sem qualquer ação, decisão ou prazo extraído. Não há matéria urgente nem bloqueio identificável a partir do conteúdo disponível; resta confirmar se a troca produziu algum encargo concreto.",
   "top_actions": [],
   "stats": {
     "total": 37,
@@ -335,13 +335,13 @@
       "confidence": "alta"
     },
     "teams:channel:website-despertai": {
-      "hash": "0d13381292a91324",
-      "insight": "Apenas o título do canal «Website DespertaI» foi recebido, sem conteúdo que identifique trabalho, pedido ou decisão; é ruído sem ação extraível.",
-      "why": "Valor baixo, uma única mensagem e nenhuma ação associada: não há facto novo nem bloqueio identificável.",
-      "next_action": "Ignorar por agora; reavaliar apenas se chegarem mensagens com pedido concreto.",
+      "hash": "f327ca03a59909dd",
+      "insight": "Três mensagens recentes entre José Kayesse e Rosema Matias no canal «Website DespertaI», classificadas essencialmente como contexto e ruído; não há pedido, decisão ou entrega identificados no registo.",
+      "why": "O resumo disponível reproduz apenas o nome do canal e não permite inferir compromissos ou prazos; tratar como conversa sem ação seria perder tempo.",
+      "next_action": "Pedir aos participantes um registo curto de conclusões ou decisões saídas da troca, se existirem.",
       "owner": "—",
       "priority": "baixa",
-      "confidence": "baixa"
+      "confidence": "alta"
     }
   }
 }
