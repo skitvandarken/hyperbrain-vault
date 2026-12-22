@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.tab.formacao.v1",
-  "generated_at": "2026-12-22T12:30:04.563Z",
+  "generated_at": "2026-12-22T12:35:04.276Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-22"
@@ -173,13 +173,13 @@
       "topic": "Hoje é o grande dia! Nosso último encontro ao vivo do ano!",
       "body": "Você vai ver, na prática, como funciona um workflow de desenvolvimento com IA da especificação ao merge, e entender onde entra a revisão humana nesse processo. A ideia é que você s…",
       "date": "2026-12-22",
-      "at": "13:29",
+      "at": "13:33",
       "platform": "Zoom",
-      "source": "Imersão FullCycle",
+      "source": "Semana do arquiteto FC",
       "app": "WhatsApp Business",
       "tag": "GERAL",
       "title": "",
-      "text": "#17 Imersão FullCycle (39 mensagens) — 📣 Mencionou o seu nome: ~ Equipe Full Cycle: 🔥 Hoje é o grande dia! Nosso último encontro ao vivo do ano! ⏎ Você vai ver, na prática, como funciona um workflow de desenvolvimento com IA da especificação ao merge, e entender onde entra a revisão humana nesse processo. ⏎ A ideia é que você saia dessa aula sabendo o que precisa evoluir no seu workflow e com um plano de estudos pra se preparar para 2027. ⏎ A gente se encontra às 19h, no Zoom! ⏎ Já salva o link da aula 👇 ⏎ https://fcycle.co/ia-for-devs-dia2 _(atualização)_"
+      "text": "#26 Semana do arquiteto FC (216 mensagens) — 📣 Mencionou o seu nome: ~ Equipe Full Cycle: 🔥 Hoje é o grande dia! Nosso último encontro ao vivo do ano! ⏎ Você vai ver, na prática, como funciona um workflow de desenvolvimento com IA da especificação ao merge, e entender onde entra a revisão humana nesse processo. ⏎ A ideia é que você saia dessa aula sabendo o que precisa evoluir no seu workflow e com um plano de estudos pra se preparar para 2027. ⏎ A gente se encontra às 19h, no Zoom! ⏎ Já salva o link da aula 👇 ⏎ https://fcycle.co/ia-for-devs-dia2 _(atualização)_"
     },
     {
       "subcategory": "webinar",
