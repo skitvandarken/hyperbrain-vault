@@ -1,20 +1,20 @@
 {
   "schema": "hyperbrain.teams.digest.v1",
-  "generated_at": "2026-12-22T09:20:26.714Z",
+  "generated_at": "2026-12-22T09:25:26.815Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-22"
   },
   "counts": {
-    "raw": 113,
-    "unique": 98,
+    "raw": 114,
+    "unique": 99,
     "threads": 23,
     "high": 4,
     "medium": 5,
     "low": 14
   },
   "intents": {
-    "context": 63,
+    "context": 64,
     "meeting": 8,
     "action": 7,
     "noise": 9,
@@ -191,20 +191,21 @@
       "id": "channel:ac-angola",
       "name": "AC Angola",
       "type": "channel",
-      "messages": 4,
+      "messages": 5,
       "participants": [
         "Crisalda Dava",
         "Joao Massuquinina",
-        "Joel Oliveira"
+        "Joel Oliveira",
+        "Nuno Silva"
       ],
       "first_seen": "2026-11-26 17:58",
-      "last_seen": "2026-12-22 10:59",
+      "last_seen": "2026-12-22 11:21",
       "intents": {
         "announcement": 1,
-        "context": 3
+        "context": 4
       },
       "value": "medium",
-      "summary": "colegas Alguém encontrou o meu passe e cartão de acesso no Auditório, 6.º andar? Agradeço que me informe. Obrigada.",
+      "summary": "colegas! Relativamente à caminhada ao Pôr do Sol, anteriormente comunicada e cuja realização havia sido reagendada para o dia 04/12, venho, por este meio, informar que a mesma foi",
       "actions": []
     },
     {

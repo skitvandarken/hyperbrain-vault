@@ -1,16 +1,9 @@
 {
   "schema": "hyperbrain.tab.acsa_ai.v1",
-  "generated_at": "2026-12-22T09:01:07.611Z",
-  "source_generated_at": "2026-12-22T09:00:27.476Z",
-  "overview": "A única atividade recente é um pedido interno no canal AC Angola sobre um passe e um cartão de acesso perdidos no Auditório, no 6.º andar, sem decisão ou ação registada. Não há bloqueio técnico ou comercial, mas o cartão perdido exige confirmação rápida e, se não for recuperado, desativação junto da segurança. O canal precisa de resposta para fechar o assunto.",
-  "top_actions": [
-    {
-      "id": "teams:channel:ac-angola",
-      "action": "Verificar se o passe e o cartão foram encontrados no Auditório (6.º andar) e responder à Crisalda Dava; se não aparecerem, pedir à segurança",
-      "why": "Cartão de acesso perdido sem ação registada; risco para o controlo de acessos.",
-      "owner": "equipa"
-    }
-  ],
+  "generated_at": "2026-12-22T09:25:42.025Z",
+  "source_generated_at": "2026-12-22T09:25:27.372Z",
+  "overview": "A única atividade recente é um anúncio do canal AC Angola sobre a caminhada ao Pôr do Sol, anteriormente reagendada para 04/12, com uma nova atualização do seu estado. O conteúdo não identifica pedidos, bloqueios, prazos ou decisões operacionais. Não há ação imediata a tomar.",
+  "top_actions": [],
   "stats": {
     "total": 36,
     "analyzed": 1,
@@ -117,12 +110,12 @@
       "confidence": "media"
     },
     "teams:channel:ac-angola": {
-      "hash": "9433c4aeaac2be12",
-      "insight": "Pedido no canal AC Angola para localizar passe e cartão de acesso perdidos no Auditório (6.º andar); 4 mensagens e nenhuma ação registada. Assunto administrativo/de segurança, sem bloqueio operacional.",
-      "why": "Sem plano de ação registado; um cartão de acesso perdido pode comprometer o controlo de acessos se não for desativado.",
-      "next_action": "Confirmar no Auditório se o passe apareceu e responder à Crisalda; se não, pedir desativação do cartão à segurança.",
-      "owner": "equipa",
-      "priority": "media",
+      "hash": "c0701d780d07fb4c",
+      "insight": "Anúncio social sobre a caminhada ao Pôr do Sol, antes reagendada para 04/12; a mensagem apenas comunica uma atualização e não contém pedido, bloqueio ou decisão operacional.",
+      "why": "É um anúncio recreativo sem impacto nas operações ou na tomada de decisão.",
+      "next_action": "Nenhuma ação necessária; arquivar como informação.",
+      "owner": "—",
+      "priority": "baixa",
       "confidence": "alta"
     },
     "teams:meeting:weekly-meeting-mkt-telcables-nigeria": {
