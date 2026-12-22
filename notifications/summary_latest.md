@@ -1,29 +1,33 @@
-## [2026-12-22 07:23] Resumo do Ciclo
+## [2026-12-22 10:03] Resumo do Ciclo
 
 ### Crítico / Ação Necessária
-- 01:50 [Instagram] Edson Huberto Van-Dúnem Luís Rosário (15,9 mil seguidores) — O story expira em 19 horas _(atualização)_
-- 01:50 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO (3 mensagens) — J-MC aka Congo Records Congo Records: 🔗 CONVERSA COM ORIGON NO PODCAST VIVA A ARTE 190ª ED… (youtu.be) _(atualização)_
-- 01:50 [WhatsApp Business] Hip Hop Interno Bruto — ~ MITE JOÃO: 🔗 We Here it's going Down (youtube.com) _(atualização)_
-- 02:43 [Discord] Unixverse #📢-announcements — iCantLinux: Hi @everyone, ⏎ following TB's decision to step down, @Damian has expressed his willingness to step up and take on additional responsibilities. ⏎ As part of this transition, Dam…
+- Prazo final do Sado Island Galaxy Art Festival 2027 (Japão) às 07:00, sinalizado em Agenda e Calendário; requer decisão/ação.
 
 ### Movimentos Financeiros & Pagamentos
-_(nada a assinalar)_
+- Compra por Multicaixa sem montante nem estabelecimento divulgados; detalhe pendente de consulta.
+- Transferência Express por Multicaixa de 1.000,00 Kz, efetuada com sucesso (destino não indicado).
 
 ### Operacional & Negócio
-- 01:50 [Outlook] Pinterest — Fluxodigital, o teu gosto é de outro nível ⏎ Ver mais Este e-mail foi útil? Sim Não Centro de ajuda · Política de privacidade · Termos e condições · Cancelar inscrição de e-mails como este Pinterest. Inc · 6… _(atualização)_
-- 01:50 [WhatsApp Business] #17 Imersão FullCycle (38 mensagens) — 📣 Mencionou o seu nome: ~ Equipe Full Cycle: 🔥 HOJE, às 19h: As 3 habilidades que os devs devem dominar em 2027. ⏎ Quando você delega a implementação de uma feature para a IA, em… _(atualização)_
-- 01:50 [WhatsApp Business] #26 Semana do arquiteto FC (215 mensagens) — 📣 Mencionou o seu nome: ~ Equipe Full Cycle: 🔥 HOJE, às 19h: As 3 habilidades que os devs devem dominar em 2027. ⏎ Quando você delega a implementação de uma feature para a… _(atualização)_
-- 03:01 [Outlook] AC Notificação — Feliz Aniversário, Vítor Hugo Henriques de Pinho ! ⏎ Atenciosamente / Best Regards AC Notificação | mob: ac.notificacao@angolacables.co.ao https://www.angolacables.com | AS 37468 Antes de imprimir esta…
-- 06:01 [Outlook] AC Notificação — Feliz Aniversário, Vítor Hugo Henriques de Pinho ! ⏎ Atenciosamente / Best Regards AC Notificação | mob: ac.notificacao@angolacables.co.ao https://www.angolacables.com | AS 37468 Antes de imprimir esta… _(atualização)_
+- madeforever/DespertaI: convite de equipa e duas tarefas atribuídas (comité do evento; concertação Hotel + Trust Builders), com prazo até 29/12.
+- FullCycle (WhatsApp Business): aula ao vivo hoje às 19h sobre IA e revisão de PRs, com menções ao nome nos grupos #17 Imersão e #26 Semana do Arquiteto (4 alertas).
+- Gabinete de Marketing - AC (WhatsApp Business): 3 atualizações do grupo, incluindo breve agradecimento de representante da ACSA (26 mensagens).
+- AC Angola (Teams/Outlook): colega pede ajuda para localizar credencial de acesso extraviada no Auditório, 6.º andar (2 alertas).
+- Tasks: lembrete «Meta Água» para reservar 5.000 Kz/semana destinados à compra de reservatório/tanque.
 
 ### Ruído / Informativo (Agrupado)
-- YouTube: 8 notificação(ões) — ex.: ForrestKnight — devs are so bad at naming things (PART 2)
-- WhatsApp Business: 3 notificação(ões) — ex.: vextn (21 mensagens) — Pedro AFRICELL NOVO: ① Enviou um vídeo de visualização única
-- CapCut: 2 notificação(ões) — ex.: Seleção diária do CapCut 📮 — Teleprompter丨 Mais de 100.000 pessoas já experimentaram este recurso!
-- Instagram: 2 notificação(ões) — ex.: skitvandarken — 29 notificações perdidas
-- SimpleX: 2 notificação(ões) — ex.: hackliberty.org — sure
-- Mensagens: 1 notificação(ões) — ex.: Africell — Esgotaste 50% do teu pacote (Afrinet_5GB_7D_New). Aproveita 5GB por apenas 1.000 Kz, exclusivo na…
-- Pinterest: 1 notificação(ões) — ex.: Acertaste em cheio, Fluxodigital
-- Tempo: 1 notificação(ões) — ex.: Maianga | Chuva — É possível que chova esta manhã
-- Meta AI: 1 notificação(ões) — ex.: Para ti — 8 empresas contratando para trabalho remoto pago
-- Messenger: 1 notificação(ões) — ex.: Cerebelo Cerebelo Capitango — Cerebelo respondeu à tua história: Roc Marci porra
+- YouTube: 13 notificações — ex.: vídeo sobre erro PCIe fatal num servidor R640 (homelab).
+- WhatsApp Business: 12 notificações — ex.: grupo SÓ BUSINESS com centenas de mensagens e fotos.
+- Outlook: 6 notificações — ex.: e-mail do Pinterest com sugestões de pesquisa; comunicado de feriado na Nigéria a 25 e 28/12.
+- SimpleX: 5 notificações — ex.: mensagens curtas do contacto hackliberty.org.
+- Gmail: 5 notificações — ex.: avisos de novas mensagens e convite para gala de prémios Wi-Fi NOW.
+- Instagram: 4 notificações — ex.: story a expirar de perfil de música independente.
+- LinkedIn: 4 notificações — ex.: comentário e nova notificação de contacto profissional.
+- Tempo: 3 notificações — ex.: previsão de aguaceiros em Maianga, 28–30 °C.
+- Messenger: 2 notificações — ex.: resposta a história e mensagem de familiar.
+- CapCut: 2 notificações — ex.: seleção diária de teleprompter e modelo viral.
+- Mensagens: 1 notificação — ex.: operadora avisa consumo de 50% do pacote de dados.
+- Pinterest: 1 notificação — ex.: "Acertaste em cheio, Fluxodigital".
+- Discord: 1 notificação — ex.: anúncio de mudança de liderança e recrutamento de moderadores no Unixverse.
+- Meta AI: 1 notificação — ex.: lista de 8 empresas a contratar para trabalho remoto.
+- Fotos: 1 notificação — ex.: lembrete "Bons momentos".
+- Relógio: 1 notificação — ex.: pedido para desligar alarme previsto.
