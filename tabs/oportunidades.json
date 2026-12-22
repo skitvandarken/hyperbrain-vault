@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 121,
+    "compra": 122,
     "venda": 33
   },
-  "generated_at": "2026-12-22T11:20:40Z",
+  "generated_at": "2026-12-22T11:30:36Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "Arrenda-se este apartamento na 21 de janeiro sentido gamek na entrada do banco bca · 2 quartos · 1 sala · 1 cuzinha · 1 wc · Preço 140 mil · Taxa 4 mil · Comisao na parte do cliente · Carro para na porta esta canalizada…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-22 12:29:00",
+      "localizacao": "gamek na entrada do banco bca",
+      "preco": "140 mil",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Arrenda-se este apartamento na 21 de janeiro sentido gamek na entrada do banco bca"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -2130,5 +2144,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 154
+  "total": 155
 }
