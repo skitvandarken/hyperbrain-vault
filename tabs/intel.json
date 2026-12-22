@@ -1,16 +1,16 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-22T13:15:27.279Z",
+  "generated_at": "2026-12-22T17:55:26.656Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-22"
   },
-  "total": 97,
+  "total": 100,
   "counts": {
     "webinar": 5,
     "evento": 14,
-    "seguranca": 14,
-    "noticia": 43,
+    "seguranca": 16,
+    "noticia": 44,
     "produto": 7,
     "outro": 14
   },
@@ -284,6 +284,34 @@
     {
       "subcategory": "seguranca",
       "type": "Segurança",
+      "topic": "[skitvandarken/hyperbrain-vault] CARTO Basemaps API Key exposed on GitHub",
+      "body": "GitGuardian has detected the following CARTO Basemaps API Key exposed within your GitHub account. Details - Secret type: CARTO Basemaps API Key - Repository: skitvandarken/hyperbra…",
+      "date": "2026-12-22",
+      "at": "18:52",
+      "platform": "Email",
+      "source": "GitGuardian",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "GitGuardian — [skitvandarken/hyperbrain-vault] CARTO Basemaps API Key exposed on GitHub ⏎ GitGuardian has detected the following CARTO Basemaps API Key exposed within your GitHub account. ⏎ Details ⏎ - Secret type: CARTO Basemaps API Key ⏎ - Repository: skitvandarken/hyperbrain-vault ⏎ - Pushed date: December 14th 2026, 16:21:43 UTC ⏎ Fix this secret leak ⏎ Read our guide to remediate an exposed secret. ⏎ GitGuardian is the credential layer security platform for the DevOps generation, trusted by 700,000 developers worldwide. ⏎ Unsubscribe from these alerts. ⏎ unsubscribe"
+    },
+    {
+      "subcategory": "seguranca",
+      "type": "Segurança",
+      "topic": "[skitvandarken] A security advisory on tar affects at least one of your repositories",
+      "body": "node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS High severity tar CVE-2026-140119 View all alerts Affected Reposito…",
+      "date": "2026-12-22",
+      "at": "18:52",
+      "platform": "Email",
+      "source": "GitHub",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "GitHub — [skitvandarken] A security advisory on tar affects at least one of your repositories ⏎ node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS ⏎ High severity ⏎ tar ⏎ CVE-2026-140119 ⏎ View all alerts ⏎ Affected Repositories ⏎ skitvandarken/acablesa ⏎ package-lock.json"
+    },
+    {
+      "subcategory": "seguranca",
+      "type": "Segurança",
       "topic": "Responda a novos ataques autónomos e ao futuro risco criptográfico",
       "body": "O que estamos a fazer atualmente e as medidas que pode tomar hoje Os ataques autónomos são uma realidade. Não se restrinja à aplicação de patches. Os atacantes estão a usar agentes…",
       "date": "2026-12-19",
@@ -476,6 +504,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Eugene Kaspersky publicou — * On the benefits of total distrust – or a farewell to corporate VPN * ⏎ Corporate VPN is a technology of great historical importance: it’s what first made remote work a normal part of working life. The peak came during covid: without VPNs, mass remote-working simply wouldn’t have taken off. ⏎ But mass adoption also exposed the model’s limitations. By its very nature, a VPN doesn’t give the user access to a specific service; instead, it hands them the keys to an entire network or subnet. From there, the all-too-familiar fun begins: vulnerable gateways, stolen credentials, sprawling exceptions…"
+    },
+    {
+      "subcategory": "noticia",
+      "type": "Notícia",
+      "topic": "[GitHub] Devin.ai Integration is requesting updated permissions",
+      "body": "Updated Permissions Request The GitHub App Devin.ai Integration is requesting additional access to your organization. Hello there! You’re receiving this email because the GitHub Ap…",
+      "date": "2026-12-22",
+      "at": "18:52",
+      "platform": "Email",
+      "source": "GitHub",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "GitHub — [GitHub] Devin.ai Integration is requesting updated permissions ⏎ Updated Permissions Request ⏎ The GitHub App Devin.ai Integration is requesting additional access to your organization. ⏎ Hello there! ⏎ You’re receiving this email because the GitHub App Devin.ai Integration, which is currently installed on your spaceallcorp organization, has updated its permissions and is requesting additional access. ⏎ Review permission request to accept or ignore this change ⏎ You may choose to ignore this request. If you do, Devin.ai Integration will retain its current permissions. ⏎ You can view pending r…"
     },
     {
       "subcategory": "noticia",

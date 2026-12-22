@@ -1,17 +1,17 @@
 {
   "schema": "hyperbrain.tab.outlook.v1",
-  "generated_at": "2026-12-22T16:50:27.862Z",
+  "generated_at": "2026-12-22T17:55:27.140Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-22"
   },
-  "total": 48,
+  "total": 49,
   "counts": {
     "acao": 3,
     "agenda": 11,
     "negocio": 20,
     "oficial": 2,
-    "operacional": 12
+    "operacional": 13
   },
   "items": [
     {
@@ -517,6 +517,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "SME Serviço de Migração e Estrangeiros — Passaporte Entregue SMEO1711260731600 ⏎ Caro(a) Utente, O pedido SMEO1711260731600 está concluído. O passaporte #AO2691813 foi levantado. Serviço de Migração e Estrangeiros Pela Legalidade e Pela Integridade. Modelo 2026.15"
+    },
+    {
+      "subcategory": "operacional",
+      "type": "Interno",
+      "topic": "[GitHub] Devin.ai Integration is requesting updated permissions",
+      "body": "Updated Permissions Request The GitHub App Devin.ai Integration is requesting additional access to your organization. Hello there! You’re receiving this email because the GitHub Ap…",
+      "date": "2026-12-22",
+      "at": "18:52",
+      "platform": "Email",
+      "source": "GitHub",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "GitHub — [GitHub] Devin.ai Integration is requesting updated permissions ⏎ Updated Permissions Request ⏎ The GitHub App Devin.ai Integration is requesting additional access to your organization. ⏎ Hello there! ⏎ You’re receiving this email because the GitHub App Devin.ai Integration, which is currently installed on your spaceallcorp organization, has updated its permissions and is requesting additional access. ⏎ Review permission request to accept or ignore this change ⏎ You may choose to ignore this request. If you do, Devin.ai Integration will retain its current permissions. ⏎ You can view pending r…"
     },
     {
       "subcategory": "operacional",
