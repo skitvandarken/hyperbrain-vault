@@ -1,18 +1,43 @@
 {
   "schema": "hyperbrain.tab.comms.v1",
-  "generated_at": "2026-12-22T15:50:28.199Z",
+  "generated_at": "2026-12-22T16:15:28.762Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-22"
   },
-  "total": 17,
+  "total": 18,
   "counts": {
-    "followups": 15,
+    "followups": 16,
     "followups_profissional": 2,
-    "followups_pessoal": 13,
+    "followups_pessoal": 14,
     "memory": 2
   },
   "followups": [
+    {
+      "id": "followup:estrela-joaquim",
+      "contact": "Estrela Joaquim",
+      "aliases": [
+        "Estrela Joaquim"
+      ],
+      "phone": "",
+      "scope": "pessoal",
+      "attempts": 1,
+      "channels": [
+        "Telefone"
+      ],
+      "last_date": "2026-12-22",
+      "last_time": "17:14",
+      "timestamp": "2026-12-22 17:14",
+      "note": "Chamada não atendida",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "time": "17:14",
+          "channel": "Telefone",
+          "summary": "Chamada não atendida"
+        }
+      ]
+    },
     {
       "id": "followup:estrela",
       "contact": "Estrela",
