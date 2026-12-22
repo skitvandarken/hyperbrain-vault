@@ -1,9 +1,16 @@
 {
   "schema": "hyperbrain.tab.acsa_ai.v1",
-  "generated_at": "2026-12-22T09:25:42.025Z",
-  "source_generated_at": "2026-12-22T09:25:27.372Z",
-  "overview": "A única atividade recente é um anúncio do canal AC Angola sobre a caminhada ao Pôr do Sol, anteriormente reagendada para 04/12, com uma nova atualização do seu estado. O conteúdo não identifica pedidos, bloqueios, prazos ou decisões operacionais. Não há ação imediata a tomar.",
-  "top_actions": [],
+  "generated_at": "2026-12-22T09:55:45.572Z",
+  "source_generated_at": "2026-12-22T09:55:28.001Z",
+  "overview": "No canal de aprovações de redes sociais, Samuel Carvalho sinalizou o envio imediato da maquete, mas o canal já acumula 27 mensagens, o que indica uma discussão longa sem decisão fechada. O que exige decisão agora é confirmar a chegada da maquete e recolher a aprovação dos restantes participantes.",
+  "top_actions": [
+    {
+      "id": "teams:channel:redes-sociais-aprovacoes",
+      "action": "Confirmar a maquete no canal e fechar a aprovação",
+      "why": "A aprovação está pendente do envio da maquete",
+      "owner": "tu"
+    }
+  ],
   "stats": {
     "total": 36,
     "analyzed": 1,
@@ -11,11 +18,11 @@
   },
   "items": {
     "teams:channel:redes-sociais-aprovacoes": {
-      "hash": "4a364bddeff68cbd",
-      "insight": "Canal de aprovações de redes sociais com 26 mensagens e cinco participantes; Samuel Carvalho comprometeu-se a enviar a maquete a 14/12 às 22:03, sem confirmação de receção registada.",
-      "why": "A maquete pendente trava o circuito de aprovações e pode atrasar publicações agendadas.",
-      "next_action": "Confirmar com Samuel Carvalho se a maquete já foi enviada e fechar aprovações em aberto.",
-      "owner": "equipa",
+      "hash": "4b3e00b472da10d2",
+      "insight": "Samuel Carvalho indicou que ia enviar a maquete; com 27 mensagens no canal, a aprovação fica bloqueada até a maquete chegar e ser revista pelos restantes participantes.",
+      "why": "Sem a maquete disponível no canal, a decisão de aprovação não avança e o trabalho dos restantes participantes fica retido.",
+      "next_action": "Confirmar a receção da maquete e recolher a aprovação dos participantes",
+      "owner": "tu",
       "priority": "alta",
       "confidence": "media"
     },

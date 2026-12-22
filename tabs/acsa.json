@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.tab.acsa.v1",
-  "generated_at": "2026-12-22T09:25:27.372Z",
+  "generated_at": "2026-12-22T09:55:28.001Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-22"
@@ -26,9 +26,9 @@
         "title": "Samuel Carvalho vou enviar agora a maquete",
         "owner": "me"
       },
-      "date": "2026-12-14",
-      "time": "22:03",
-      "timestamp": "2026-12-14 22:03",
+      "date": "2026-12-22",
+      "time": "11:51",
+      "timestamp": "2026-12-22 11:51",
       "participants": [
         "Joel Oliveira",
         "José Kayesse",
@@ -36,7 +36,7 @@
         "Samuel Carvalho",
         "Walter Fernandes"
       ],
-      "messages": 26,
+      "messages": 27,
       "sender": "",
       "categoryLabel": "Ação"
     },
