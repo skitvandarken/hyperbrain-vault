@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 117,
+    "compra": 118,
     "venda": 33
   },
-  "generated_at": "2026-12-21T21:50:33Z",
+  "generated_at": "2026-12-22T10:05:44Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "DISPONÍVEL PARA ARRENDAMENTO · TRATA-SE DE UM QUARTO INDIVIDUAL, FECHADO COM ALPENDRE · 2 MINUTOS ATÉ ASFALTO · GPS: MORRO BENTO, RUA DA IMETRO, POR DETRÁS DA LOJA DA STARA · DETALHES DO IMÓVEL · 1- QUARTO · 1-WC DENTRO…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-22 11:05:00",
+      "localizacao": "MORRO BENTO, RUA DA IMETRO, POR DETRÁS DA LOJA DA STA",
+      "preco": "90.000",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "DISPONÍVEL PARA ARRENDAMENTO"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -2074,5 +2088,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 150
+  "total": 151
 }
