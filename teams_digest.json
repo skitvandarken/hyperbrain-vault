@@ -1,23 +1,23 @@
 {
   "schema": "hyperbrain.teams.digest.v1",
-  "generated_at": "2026-12-22T15:25:27.311Z",
+  "generated_at": "2026-12-22T15:30:27.167Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-22"
   },
   "counts": {
-    "raw": 124,
-    "unique": 106,
+    "raw": 125,
+    "unique": 107,
     "threads": 24,
     "high": 4,
-    "medium": 5,
-    "low": 15
+    "medium": 6,
+    "low": 14
   },
   "intents": {
     "context": 70,
     "system": 3,
     "noise": 10,
-    "meeting": 8,
+    "meeting": 9,
     "action": 7,
     "announcement": 6,
     "decision": 2
@@ -230,6 +230,26 @@
       "actions": []
     },
     {
+      "id": "channel:website-despertai",
+      "name": "Website DespertaI",
+      "type": "channel",
+      "messages": 3,
+      "participants": [
+        "José Kayesse",
+        "Rosema Matias"
+      ],
+      "first_seen": "2026-12-22 16:38",
+      "last_seen": "2026-12-22 17:26",
+      "intents": {
+        "context": 1,
+        "noise": 1,
+        "meeting": 1
+      },
+      "value": "medium",
+      "summary": "Website DespertaI",
+      "actions": []
+    },
+    {
       "id": "meeting:invite",
       "name": "Convite de reunião",
       "type": "meeting",
@@ -261,25 +281,6 @@
       },
       "value": "low",
       "summary": "Conversa informal; sem ação.",
-      "actions": []
-    },
-    {
-      "id": "channel:website-despertai",
-      "name": "Website DespertaI",
-      "type": "channel",
-      "messages": 2,
-      "participants": [
-        "José Kayesse",
-        "Rosema Matias"
-      ],
-      "first_seen": "2026-12-22 16:38",
-      "last_seen": "2026-12-22 17:24",
-      "intents": {
-        "context": 1,
-        "noise": 1
-      },
-      "value": "low",
-      "summary": "Website DespertaI",
       "actions": []
     },
     {
