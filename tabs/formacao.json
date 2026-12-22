@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.tab.formacao.v1",
-  "generated_at": "2026-12-22T13:45:29.507Z",
+  "generated_at": "2026-12-22T13:50:29.814Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-22"
@@ -173,7 +173,7 @@
       "topic": "Hoje é o grande dia! Nosso último encontro ao vivo do ano!",
       "body": "Você vai ver, na prática, como funciona um workflow de desenvolvimento com IA da especificação ao merge, e entender onde entra a revisão humana nesse processo. A ideia é que você s…",
       "date": "2026-12-22",
-      "at": "14:44",
+      "at": "14:46",
       "platform": "Zoom",
       "source": "Semana do arquiteto FC",
       "app": "WhatsApp Business",

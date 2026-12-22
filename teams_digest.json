@@ -1,20 +1,20 @@
 {
   "schema": "hyperbrain.teams.digest.v1",
-  "generated_at": "2026-12-22T13:45:27.678Z",
+  "generated_at": "2026-12-22T13:50:29.290Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-22"
   },
   "counts": {
-    "raw": 120,
-    "unique": 103,
+    "raw": 121,
+    "unique": 104,
     "threads": 23,
     "high": 4,
     "medium": 5,
     "low": 14
   },
   "intents": {
-    "context": 68,
+    "context": 69,
     "meeting": 8,
     "action": 7,
     "noise": 9,
@@ -33,7 +33,7 @@
       "id": "channel:redes-sociais-aprovacoes",
       "name": "REDES SOCIAIS | Aprovações",
       "type": "channel",
-      "messages": 30,
+      "messages": 31,
       "participants": [
         "Joel Oliveira",
         "José Kayesse",
@@ -43,16 +43,22 @@
         "Walter Fernandes"
       ],
       "first_seen": "2026-11-16 11:27",
-      "last_seen": "2026-12-22 15:39",
+      "last_seen": "2026-12-22 15:48",
       "intents": {
-        "context": 24,
+        "context": 25,
         "announcement": 3,
         "decision": 1,
         "action": 2
       },
       "value": "high",
-      "summary": "Joel Oliveira Aloha, Hawaii! We'll be attending PTC. - VP Wholesale",
-      "actions": []
+      "summary": "Samuel Carvalho vou enviar agora a maquete",
+      "actions": [
+        {
+          "title": "Samuel Carvalho vou enviar agora a maquete",
+          "owner": "me",
+          "status": "open"
+        }
+      ]
     },
     {
       "id": "channel:alinhamento-mkt-digital-estrategia-vertical",
