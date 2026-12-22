@@ -1,20 +1,20 @@
 {
   "schema": "hyperbrain.teams.digest.v1",
-  "generated_at": "2026-12-22T17:00:27.340Z",
+  "generated_at": "2026-12-22T17:05:27.253Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-22"
   },
   "counts": {
-    "raw": 125,
-    "unique": 107,
+    "raw": 126,
+    "unique": 108,
     "threads": 24,
     "high": 4,
     "medium": 6,
     "low": 14
   },
   "intents": {
-    "context": 70,
+    "context": 71,
     "system": 3,
     "noise": 10,
     "meeting": 9,
@@ -33,7 +33,7 @@
       "id": "channel:redes-sociais-aprovacoes",
       "name": "REDES SOCIAIS | Aprovações",
       "type": "channel",
-      "messages": 31,
+      "messages": 32,
       "participants": [
         "Joel Oliveira",
         "José Kayesse",
@@ -43,22 +43,16 @@
         "Walter Fernandes"
       ],
       "first_seen": "2026-11-16 11:27",
-      "last_seen": "2026-12-22 15:48",
+      "last_seen": "2026-12-22 19:00",
       "intents": {
-        "context": 25,
+        "context": 26,
         "announcement": 3,
         "decision": 1,
         "action": 2
       },
       "value": "high",
-      "summary": "Samuel Carvalho vou enviar agora a maquete",
-      "actions": [
-        {
-          "title": "Samuel Carvalho vou enviar agora a maquete",
-          "owner": "me",
-          "status": "open"
-        }
-      ]
+      "summary": "Artur Global Account Director Angola Cables",
+      "actions": []
     },
     {
       "id": "channel:alinhamento-mkt-digital-estrategia-vertical",
