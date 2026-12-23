@@ -1,41 +1,121 @@
-## [2026-12-22 16:02] Resumo do Ciclo
+## [2026-12-23 02:01] Resumo do Ciclo
 
 ### Crítico / Ação Necessária
-- Prazo de definição de preços de convites (empresa/individual) em DespertaI/madeforever vence hoje, 22/12; decisão pendente.
-- Tarefa «Moderadores» em DespertaI/madeforever com prazo até 23/12; definição ainda por resolver.
-- Lembrete «Meta Água» (Tasks) de reservar 5.000 Kz/semana para tanque está atrasado desde ontem.
-- Prazo final (07:00) do Sado Island Galaxy Art Festival 2027 no Japão, registado em Agenda e Calendário.
+- 01:50 [Instagram] Edson Huberto Van-Dúnem Luís Rosário (15,9 mil seguidores) — O story expira em 19 horas _(atualização)_
+- 01:50 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO (3 mensagens) — J-MC aka Congo Records Congo Records: 🔗 CONVERSA COM ORIGON NO PODCAST VIVA A ARTE 190ª ED… (youtu.be) _(atualização)_
+- 01:50 [WhatsApp Business] Hip Hop Interno Bruto — ~ MITE JOÃO: 🔗 We Here it's going Down (youtube.com) _(atualização)_
+- 02:43 [Discord] Unixverse #📢-announcements — iCantLinux: Hi @everyone, ⏎ following TB's decision to step down, @Damian has expressed his willingness to step up and take on additional responsibilities. ⏎ As part of this transition, Dam…
+- 08:30 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO (2 mensagens) — J-MC aka Congo Records Congo Records: 🔗 CONVERSA COM ORIGON NO PODCAST VIVA A ARTE 190ª ED… (youtu.be) _(atualização)_
+- 08:44 [YouTube] Noronetwork — Day 346 - R640 PCIe Fatal Error. I Need Your Help. 😅 #homelab #server #r640 #nvidia #mellanox #pcie
+- 10:59 [Instagram] Eternal Katastrophy — O story expira em 6 horas: "EUROPEAN CD DISTRIBUTION NOW AVAILABLE! 🇪🇺 ⏎ The wait is over! Physical copies of ETERNAL WAR..."
+- 10:59 [YouTube] Noronetwork — Day 346 - R640 PCIe Fatal Error. I Need Your Help. 😅 #homelab #server #r640 #nvidia #mellanox #pcie _(atualização)_
+- 11:51 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO — J-MC aka Congo Records Congo Records: 🔗 CONVERSA COM ORIGON NO PODCAST VIVA A ARTE 190ª ED… (youtu.be) _(atualização)_
+- 12:03 [Instagram] Eternal Katastrophy — O story expira em 6 horas: "EUROPEAN CD DISTRIBUTION NOW AVAILABLE! 🇪🇺 ⏎ The wait is over! Physical copies of ETERNAL WAR..." _(atualização)_
+- 15:44 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO — J-MC aka Congo Records Congo Records: 🔗 CONVERSA COM ORIGON NO PODCAST VIVA A ARTE 190ª ED… (youtu.be) _(atualização)_
+- 15:46 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO — J-MC aka Congo Records Congo Records: 🔗 CONVERSA COM ORIGON NO PODCAST VIVA A ARTE 190ª ED… (youtu.be) _(atualização)_
+- 19:38 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO (2 mensagens) — J-MC aka Congo Records Congo Records: 🔗 ESSAS FORAM AS PALAVRAS DO FLY QUANDO LHE DISSE QU… (youtu.be) _(atualização)_
 
 ### Movimentos Financeiros & Pagamentos
-- Compra via Multicaixa sem montante nem estabelecimento divulgados; detalhe pendente de consulta.
-- Transferência Express de 1.000,00 Kz (Multicaixa) concluída com sucesso, sem destino identificado.
-- Transferência entre cartões de 90.000,00 Kz (Multicaixa) concluída com sucesso, sem origem/destino identificado.
-- Transferência Express de 10.000,00 Kz (Multicaixa) concluída com sucesso, sem destino identificado.
+- 10:59 [Multicaixa] Compra — Veja aqui o detalhe da sua compra
+- 10:59 [Multicaixa] Transferência Express — Transferência de 1.000,00 (Kz) efetuada com sucesso
+- 14:17 [Multicaixa] Transferência entre cartões — Transferência de 90.000,00 (Kz) efetuada com sucesso
+- 14:19 [Multicaixa] Transferência Express — Transferência de 10.000,00 (Kz) efetuada com sucesso
+- 15:44 [Multicaixa] Transferência Express — Transferência de 10.000,00 (Kz) efetuada com sucesso _(atualização)_
+- 15:44 [Multicaixa] Transferência entre cartões — Transferência de 90.000,00 (Kz) efetuada com sucesso _(atualização)_
 
 ### Operacional & Negócio
-- madeforever/DespertaI: David João atribuiu tarefas de comité, concertação Hotel + Trust Builders, teaser e streaming (até 29/12) e captação (até 05/01).
-- madeforever: convite para integrar a equipa no backoffice, válido até 29/12.
-- REDES SOCIAIS | Aprovações (Teams): Samuel Carvalho pediu ligação para o display; José Kayesse confirmou a maior parte; Rosema Matias e Joel Oliveira ajustaram texto sobre a PTC.
-- Teams Website DespertaI: Rosema Matias interpôs «Meus colegas.»; registada nova actividade às 15:00.
-- FullCycle (WhatsApp Business): último encontro ao vivo do ano hoje às 19h sobre workflow de IA e revisão humana de PRs, com menções nos grupos #17 e #26.
-- GitHub: deploy de produção bem-sucedido de spaceallcorp/tceu (Secure Angular Deploy with Firebase) às 12:05.
-- AC Angola (Teams/Outlook/WhatsApp): colega procura passe e cartão extraviados no Auditório; Nuno Silva enviou mensagem e representante agradeceu no Marketing.
-- Talentos Humanos (Outlook): comunicados de feriado em Portugal (25/12) e na Nigéria (25 e 28/12).
+- 01:50 [Outlook] Pinterest — Fluxodigital, o teu gosto é de outro nível ⏎ Ver mais Este e-mail foi útil? Sim Não Centro de ajuda · Política de privacidade · Termos e condições · Cancelar inscrição de e-mails como este Pinterest. Inc · 6… _(atualização)_
+- 01:50 [WhatsApp Business] #17 Imersão FullCycle (38 mensagens) — 📣 Mencionou o seu nome: ~ Equipe Full Cycle: 🔥 HOJE, às 19h: As 3 habilidades que os devs devem dominar em 2027. ⏎ Quando você delega a implementação de uma feature para a IA, em… _(atualização)_
+- 01:50 [WhatsApp Business] #26 Semana do arquiteto FC (215 mensagens) — 📣 Mencionou o seu nome: ~ Equipe Full Cycle: 🔥 HOJE, às 19h: As 3 habilidades que os devs devem dominar em 2027. ⏎ Quando você delega a implementação de uma feature para a… _(atualização)_
+- 03:01 [Outlook] AC Notificação — Feliz Aniversário, Vítor Hugo Henriques de Pinho ! ⏎ Atenciosamente / Best Regards AC Notificação | mob: ac.notificacao@angolacables.co.ao https://www.angolacables.com | AS 37468 Antes de imprimir esta…
+- 06:01 [Outlook] AC Notificação — Feliz Aniversário, Vítor Hugo Henriques de Pinho ! ⏎ Atenciosamente / Best Regards AC Notificação | mob: ac.notificacao@angolacables.co.ao https://www.angolacables.com | AS 37468 Antes de imprimir esta… _(atualização)_
+- 08:28 [Agenda] Prazo Final: Sado Island Galaxy Art Festival 2027 (Japão) — 07:00
+- 08:28 [Calendário] Prazo Final: Sado Island Galaxy Art Festival 2027 (Japão) — 07:00 – 09:00 ⏎ Online (Sado Island Galaxy Art Festival – Japão)
+- 08:30 [LinkedIn] Edvaldo Gomes comentou — Edvaldo comentou uma publicação: Eu fui um pouco dos dois e estou óptimo kkkk
+- 08:30 [Outlook] Pinterest — Olá Fluxodigital! "Vibe De Sereia Do Mar" e outros ⏎ Vibe de sereia do mar Bolo de aniversário feminino Pixel art Ideias de fotos Papel de parede aesthetic Wallpaper azul Fundo preto Decoração artesanal Dese…
+- 08:30 [WhatsApp Business] #17 Imersão FullCycle (38 mensagens) — 📣 Mencionou o seu nome: ~ Equipe Full Cycle: 🔥 HOJE, às 19h: As 3 habilidades que os devs devem dominar em 2027. ⏎ Quando você delega a implementação de uma feature para a IA, em… _(atualização)_
+- 08:30 [WhatsApp Business] #26 Semana do arquiteto FC (215 mensagens) — 📣 Mencionou o seu nome: ~ Equipe Full Cycle: 🔥 HOJE, às 19h: As 3 habilidades que os devs devem dominar em 2027. ⏎ Quando você delega a implementação de uma feature para a… _(atualização)_
+- 09:00 [LinkedIn] Edvaldo Gomes — Você tem uma nova notificação de Edvaldo Gomes. E mais uma atualização.
+- 09:22 [Gmail] 6 mensagens novas _(atualização)_
+- 09:22 [Gmail] 8 mensagens novas _(atualização)_
+- 09:26 [Gmail] Wi-Fi NOW — Join the celebrations this Tuesday: Who will win the 2026 WiFi NOW Awards? ⏎ The Wi-Fi industry's most coveted awards - and most glamorous award show - are back. ⏎ Wi-Fi NOW Special Events ⏎ View this email…
+- 10:59 [Gmail] 8 mensagens novas _(atualização)_
+- 10:59 [Gmail] 6 mensagens novas _(atualização)_
+- 10:59 [LinkedIn] Edvaldo Gomes — Você tem uma nova notificação de Edvaldo Gomes. E mais uma atualização. _(atualização)_
+- 10:59 [LinkedIn] Edvaldo Gomes comentou — Edvaldo comentou uma publicação: Eu fui um pouco dos dois e estou óptimo kkkk _(atualização)_
+- 10:59 [Outlook] madeforever — Mónica Almeida convidou-o para a equipa Mónica Almeida no madeforever ⏎ Mónica Almeida convidou-o para a equipa Mónica Almeida no madeforever, como Membro da equipa. O convite é válido até 29 de Dezembro d…
+- 10:59 [Outlook] Pinterest — Olá Fluxodigital! "Vibe De Sereia Do Mar" e outros ⏎ Vibe de sereia do mar Bolo de aniversário feminino Pixel art Ideias de fotos Papel de parede aesthetic Wallpaper azul Fundo preto Decoração artesanal Dese… _(atualização)_
+- 10:59 [Outlook] Crisalda Dava in Teams — Crisalda Dava sent a message ⏎ Bom dia, colegas Alguém encontrou o meu passe e cartão de acesso no Auditório, 6.º andar? Agradeço que me informe....
+- 10:59 [Outlook] madeforever — David João atribuiu-lhe uma tarefa: Definição do comité do evento ⏎ David João atribuiu-lhe a tarefa «Definição do comité do evento» em DespertaI, até 29 de Dezembro de 2026. ͏ ͏ ͏ ͏ madeforever Backoffice…
+- 10:59 [Outlook] Talentos Humanos — Comunicado - Feriado na Nigéria | Notice - Public Holiday in Nigeria ⏎ Comunicado - Feriado na Nigéria Prezados(as) Colegas, Considerando que sexta-feira, 25 de Dezembro de 2026 (Natal) e segunda-feir…
+- 10:59 [Outlook] madeforever — David João atribuiu-lhe uma tarefa: Reunião concertação Hotel + Trust Builders ⏎ David João atribuiu-lhe a tarefa «Reunião concertação Hotel + Trust Builders» em DespertaI, até 29 de Dezembro de 2026. ͏ ͏…
+- 10:59 [Tasks] Meta Água: Reservar 5.000 Kz/semana para compra de Reservatório/Tanque — De ontem _(atualização)_
+- 10:59 [Teams] AC Angola — Crisalda Dava: Bom dia, colegas Alguém encontrou o meu passe e cartão de acesso no Auditório, 6.º andar? Agradeço que me informe. Obrigada. _(atualização)_
+- 11:21 [Teams] AC Angola — Nuno Silva: Nuno enviou-lhe uma mensagem. _(atualização)_
+- 11:27 [Gmail] 7 mensagens novas _(atualização)_
+- 11:51 [Teams] REDES SOCIAIS | Aprovações — Samuel Carvalho: Conseguiram ? _(atualização)_
+- 11:55 [Teams] REDES SOCIAIS | Aprovações — José Kayesse: Já sim, a maior parte, temos a ver falta o último que é o do display, daqui à pouco ligamos para apresentar-lhe Sam. Bom dia _(atualização)_
+- 11:59 [Teams] REDES SOCIAIS | Aprovações — Samuel Carvalho: sim liguem por favor obrigado _(atualização)_
+- 12:27 [Outlook] madeforever — David João atribuiu-lhe uma tarefa: Moderadores ⏎ David João atribuiu-lhe a tarefa «Moderadores» em DespertaI, até 23 de Dezembro de 2026. ͏ ͏ ͏ ͏ madeforever Backoffice privé Nova tarefa Olá. David João a…
+- 12:27 [Outlook] madeforever — David João atribuiu-lhe uma tarefa: Teaser do Evento ⏎ David João atribuiu-lhe a tarefa «Teaser do Evento» em DespertaI, até 29 de Dezembro de 2026. ͏ ͏ ͏ ͏ madeforever Backoffice privé Nova tarefa Olá. Da…
+- 12:35 [Outlook] madeforever — David João atribuiu-lhe uma tarefa: Equipa de captação para o evento ⏎ David João atribuiu-lhe a tarefa «Equipa de captação para o evento» em DespertaI, até 5 de Janeiro de 2027. ͏ ͏ ͏ ͏ madeforever Backof…
+- 12:37 [Outlook] madeforever — David João atribuiu-lhe uma tarefa: Transmissão para o streaming ⏎ David João atribuiu-lhe a tarefa «Transmissão para o streaming» em DespertaI, até 29 de Dezembro de 2026. ͏ ͏ ͏ ͏ madeforever Backoffice p…
+- 12:59 [Outlook] Talentos Humanos — Feriado em Portugal | Notice - Public Holiday in Portugal ⏎ Comunicado - Feriado em Portugal Prezados(as) Colegas, Considerando que sexta-feira, 25 de Dezembro de 2026 (Natal) é feriado nacional em Po…
+- 13:05 [GitHub] Run succeeded — spaceallcorp/tceu ⏎ 🚀 Secure Angular Deploy with Firebase - prod (ca3f033)
+- 13:41 [Outlook] Pinterest — Fluxodigital, isto encontrou-te ⏎ Quarto de Casal - Antes x Depois Quarto de Casal -... Quarto de Casal - Antes x Depois Ver mais Este e-mail foi útil? Sim Não Centro de ajuda · Política de privacida
+- 14:29 [WhatsApp Business] #17 Imersão FullCycle (39 mensagens) — 📣 Mencionou o seu nome: ~ Equipe Full Cycle: 🔥 Hoje é o grande dia! Nosso último encontro ao vivo do ano! ⏎ Você vai ver, na prática, como funciona um workflow de desenvolvimento… _(atualização)_
+- 14:33 [WhatsApp Business] #26 Semana do arquiteto FC (216 mensagens) — 📣 Mencionou o seu nome: ~ Equipe Full Cycle: 🔥 Hoje é o grande dia! Nosso último encontro ao vivo do ano! ⏎ Você vai ver, na prática, como funciona um workflow de desenvolv… _(atualização)_
+- 15:13 [Outlook] BrightTALK — When AI Agents Act: The Customer Identity Challenge for Banks and Fintechs ⏎ AI agents are changing how financial institutions serve customers, making it ... Hi Lukeba. Here’s this week’s top tech webinars.…
+- 15:39 [Teams] REDES SOCIAIS | Aprovações — Rosema Matias: Joel Oliveira Aloha, Hawaii! We'll be attending PTC. - VP Wholesale _(atualização)_
+- 15:44 [Outlook] madeforever — David João atribuiu-lhe uma tarefa: Moderadores ⏎ David João atribuiu-lhe a tarefa «Moderadores» em DespertaI, até 23 de Dezembro de 2026. ͏ ͏ ͏ ͏ madeforever Backoffice privé Nova tarefa Olá. David João a… _(atualização)_
+- 15:44 [Outlook] madeforever — David João atribuiu-lhe uma tarefa: Transmissão para o streaming ⏎ David João atribuiu-lhe a tarefa «Transmissão para o streaming» em DespertaI, até 29 de Dezembro de 2026. ͏ ͏ ͏ ͏ madeforever Backoffice p… _(atualização)_
+- 15:44 [Outlook] BrightTALK — When AI Agents Act: The Customer Identity Challenge for Banks and Fintechs ⏎ AI agents are changing how financial institutions serve customers, making it ... Hi Lukeba. Here’s this week’s top tech webinars.… _(atualização)_
+- 15:44 [Outlook] Talentos Humanos — Feriado em Portugal | Notice - Public Holiday in Portugal ⏎ Comunicado - Feriado em Portugal Prezados(as) Colegas, Considerando que sexta-feira, 25 de Dezembro de 2026 (Natal) é feriado nacional em Po… _(atualização)_
+- 15:44 [Outlook] madeforever — David João atribuiu-lhe uma tarefa: Equipa de captação para o evento ⏎ David João atribuiu-lhe a tarefa «Equipa de captação para o evento» em DespertaI, até 5 de Janeiro de 2027. ͏ ͏ ͏ ͏ madeforever Backof… _(atualização)_
+- 15:44 [Outlook] madeforever — David João atribuiu-lhe uma tarefa: Teaser do Evento ⏎ David João atribuiu-lhe a tarefa «Teaser do Evento» em DespertaI, até 29 de Dezembro de 2026. ͏ ͏ ͏ ͏ madeforever Backoffice privé Nova tarefa Olá. Da… _(atualização)_
+- 15:44 [Teams] REDES SOCIAIS | Aprovações — Rosema Matias: Joel Oliveira Aloha, Hawaii! We'll be attending PTC. - VP Wholesale _(atualização)_
+- 15:44 [Teams] AC Angola — Nuno Silva: Nuno enviou-lhe uma mensagem. _(atualização)_
+- 15:44 [WhatsApp Business] #26 Semana do arquiteto FC (216 mensagens) — 📣 Mencionou o seu nome: ~ Equipe Full Cycle: 🔥 Hoje é o grande dia! Nosso último encontro ao vivo do ano! ⏎ Você vai ver, na prática, como funciona um workflow de desenvolv… _(atualização)_
+- 15:44 [WhatsApp Business] #17 Imersão FullCycle (39 mensagens) — 📣 Mencionou o seu nome: ~ Equipe Full Cycle: 🔥 Hoje é o grande dia! Nosso último encontro ao vivo do ano! ⏎ Você vai ver, na prática, como funciona um workflow de desenvolvimento… _(atualização)_
+- 15:46 [WhatsApp Business] #26 Semana do arquiteto FC (216 mensagens) — 📣 Mencionou o seu nome: ~ Equipe Full Cycle: 🔥 Hoje é o grande dia! Nosso último encontro ao vivo do ano! ⏎ Você vai ver, na prática, como funciona um workflow de desenvolv… _(atualização)_
+- 15:46 [WhatsApp Business] #17 Imersão FullCycle (39 mensagens) — 📣 Mencionou o seu nome: ~ Equipe Full Cycle: 🔥 Hoje é o grande dia! Nosso último encontro ao vivo do ano! ⏎ Você vai ver, na prática, como funciona um workflow de desenvolvimento… _(atualização)_
+- 15:48 [Teams] REDES SOCIAIS | Aprovações — Joel Oliveira: Ajustado Rosema Matias, Obrigado! _(atualização)_
+- 16:00 [Teams] Há uma nova actividade _(atualização)_
+- 16:08 [Gmail] AliExpress — Your local favorites with no import charges ⏎ Free shipping with fast local delivery ⏎ Explore deals ⏎ . ⏎ . ⏎ 74.259,61 Kz ⏎ . ⏎ . ⏎ . ⏎ 71.155,15 Kz ⏎ . ⏎ . ⏎ . ⏎ 151.983,62 Kz ⏎ . ⏎ . ⏎ -31% ⏎ 145.066,08…
+- 16:08 [Gmail] 8 mensagens novas _(atualização)_
+- 16:38 [Teams] Website DespertaI — Rosema Matias: Meus colegas.
+- 16:42 [Gmail] 9 mensagens novas _(atualização)_
+- 17:24 [Teams] Website DespertaI — José Kayesse: sIM _(atualização)_
+- 17:26 [Teams] Website DespertaI — A reunião do Teams foi iniciada
+- 18:46 [Outlook] Rosema Matias — RE: go4ai.io - Sugestão de melhorias site + Comunicação com Plano de acções ⏎ Boa tarde, Team. Espero que estejam bem. Mais um evento à porta e, gostaria de voltar a este tema - tanto do ponto de vista d…
+- 19:00 [Teams] REDES SOCIAIS | Aprovações — Samuel Carvalho: 📷 Artur Global Account Director Angola Cables _(atualização)_
+- 19:16 [Teams] RGP Website TelCables Europe — Samuel Carvalho: 1o post Portugues : O nosso Relatório CiberSegurança Europa e Portugal: Ataques DDoS 2026 já está disponível para download. Em 2026, os ataques DDoS...
+- 19:18 [Teams] RGP Website TelCables Europe — Samuel Carvalho: Our Cybersecurity Report Europe and Portugal: DDoS Attacks 2026 is now available to download. In 2026, DDoS attacks became more frequent, shorter and harder to tell apart… _(atualização)_
+- 19:42 [Outlook] Pinterest — Fotos Em Cachoeira, Fotos Da Praia e mais ideias para procurar ⏎ @rafamndes Fotos em cachoeira Fotos da praia Papel de parede de ouro Círculo de ouro Terno moderno Homens bem vestidos Ideias destas pesquisas…
+- 19:52 [Gmail] GitHub — [skitvandarken] A security advisory on tar affects at least one of your repositories ⏎ node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS ⏎ High sev…
+- 19:52 [Gmail] Fly.io No Reply — [Fly.io] Your welcome credit has run out ⏎ Your welcome credit has run out ⏎ The welcome credit for your organization Lukeba Jorge has been used up or expired. Add a card and choose a plan to keep goin…
+- 19:52 [Gmail] AliExpress — Já viu isso ⏎ Reserve um momento e explore ⏎ Peças e acessórios de instrumentos ⏎ -10%45.774,18 Kz ⏎ Novo YolanAuto MAX SM6350 TV Box 8 núcleos Andro... ⏎ -31%142.554,81 Kz ⏎ 2026, a mais recente TV Box MEE…
+- 19:52 [Gmail] Vendus Team — Facturação Electrónica AGT - Obrigatoriedade e novas séries para 2027 ⏎ Prepare o seu negócio para a obrigatoriedade da Facturação Electrónica em 2027. Saiba como a activar no Vendus. ⏎ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏…
+- 19:52 [Gmail] The Browser Company — Final reminder: today is the last day you can access Arc ⏎ Access to Arc ends on December 22, 2026 ⏎ Today is the last day ⏎ you can access ⏎ your ⏎ Arc account ⏎ This is a reminder that today is t…
+- 19:52 [Gmail] 9 mensagens novas _(atualização)_
+- 19:52 [Gmail] AliExpress — Local shipping gets your picks to you fast ⏎ Discover local favorites with no import charges ⏎ Explore deals ⏎ . ⏎ . ⏎ 74.259,61 Kz ⏎ . ⏎ . ⏎ . ⏎ 71.155,15 Kz ⏎ . ⏎ . ⏎ . ⏎ 151.983,62 Kz ⏎ . ⏎ . ⏎ -31% ⏎ 14…
+- 19:52 [Gmail] 8 mensagens novas _(atualização)_
+- 19:52 [Gmail] GitHub — [GitHub] Devin.ai Integration is requesting updated permissions ⏎ Updated Permissions Request ⏎ The GitHub App Devin.ai Integration is requesting additional access to your organization. ⏎ Hello there! ⏎ You’re…
 
 ### Ruído / Informativo (Agrupado)
-- WhatsApp Business: 52 — ex.: grupo SÓ BUSINESS com anúncios de arrendamento (T1/T2), fotos e vídeos; grupos de música, vextn e OS AMIGOS.
-- Outlook: 25 — ex.: newsletters do Pinterest, webinar BrightTALK sobre IA em fintech e felicitações de aniversário da AC.
-- YouTube: 18 — ex.: vídeos de paródia, livestream de rap, conteúdo de homelab/DNS e evento da AWS sobre agentes.
-- Instagram: 12 — ex.: reels recebidos, story a expirar de perfil musical e novas curtidas no story.
-- Gmail: 9 — ex.: avisos de novas mensagens, promoções AliExpress e convite para a gala Wi-Fi NOW.
-- Messenger: 7 — ex.: respostas a histórias e lembrete de mensagens de familiares.
-- SimpleX: 5 — ex.: mensagens curtas do contacto hackliberty.org sobre modelos open source.
-- Tempo: 5 — ex.: previsão de aguaceiros, chuva e possíveis trovoadas em Maianga.
-- LinkedIn: 4 — ex.: comentário e nova notificação de contacto profissional.
-- CapCut: 2 — ex.: seleção diária de teleprompter e modelo viral.
-- Pinterest: 2 — ex.: mensagens promocionais personalizadas.
-- Fotos: 2 — ex.: lembrete «Bons momentos» e resumo de fotos.
-- Relógio: 2 — ex.: pedido para desligar alarme previsto.
-- Discord: 1 — ex.: mudança de liderança e recrutamento de moderadores no Unixverse.
-- Mensagens: 1 — ex.: operadora avisa consumo de 50% do pacote de dados.
-- Meta AI: 1 — ex.: lista de 8 empresas a contratar para trabalho remoto.
+- WhatsApp Business: 36 notificação(ões) — ex.: vextn (21 mensagens) — Pedro AFRICELL NOVO: ① Enviou um vídeo de visualização única
+- YouTube: 18 notificação(ões) — ex.: ForrestKnight — devs are so bad at naming things (PART 2)
+- Instagram: 10 notificação(ões) — ex.: skitvandarken — 29 notificações perdidas
+- Tempo: 7 notificação(ões) — ex.: Maianga | Chuva — É possível que chova esta manhã
+- Messenger: 7 notificação(ões) — ex.: Cerebelo Cerebelo Capitango — Cerebelo respondeu à tua história: Roc Marci porra
+- SimpleX: 5 notificação(ões) — ex.: hackliberty.org — sure
+- Fotos: 4 notificação(ões) — ex.: Bons momentos — Ainda bem que isto apareceu
+- Relógio: 4 notificação(ões) — ex.: Desligar o seu alarme previsto?
+- Telefone: 3 notificação(ões) — ex.: Chamada não atendida — Estrela
+- CapCut: 2 notificação(ões) — ex.: Seleção diária do CapCut 📮 — Teleprompter丨 Mais de 100.000 pessoas já experimentaram este recurso!
+- Pinterest: 2 notificação(ões) — ex.: Acertaste em cheio, Fluxodigital
+- Outlook: 2 notificação(ões) — ex.: madeforever — David João atribuiu-lhe uma tarefa: Definição de preços de convites (empresa/Individual ⏎ David…
+- Mensagens: 1 notificação(ões) — ex.: Africell — Esgotaste 50% do teu pacote (Afrinet_5GB_7D_New). Aproveita 5GB por apenas 1.000 Kz, exclusivo na…
+- Meta AI: 1 notificação(ões) — ex.: Para ti — 8 empresas contratando para trabalho remoto pago
+- ChatGPT: 1 notificação(ões) — ex.: O seu 2026, um autocolante de cada vez — Abra o seu conjunto personalizado de autocolantes, inspirado nas gra…
+- Gmail: 1 notificação(ões) — ex.: GitGuardian — [skitvandarken/hyperbrain-vault] CARTO Basemaps API Key exposed on GitHub ⏎ GitGuardian has det…
