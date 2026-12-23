@@ -2,18 +2,18 @@
   "schema": "hyperbrain.tab.infra.v1",
   "live": false,
   "error": "",
-  "fetched_at": "2026-12-23T12:25:10.364Z",
+  "fetched_at": "2026-12-23T12:42:41.080Z",
   "source_url": "http://monitor.spaceall.net:8090",
   "counts": {
     "total": 10,
-    "up": 8,
-    "down": 2,
+    "up": 7,
+    "down": 3,
     "paused": 0,
     "alerts_triggered": 0,
-    "problems": 2,
-    "avg_cpu": 10.6,
-    "avg_mem": 33.7,
-    "max_disk": 90
+    "problems": 3,
+    "avg_cpu": 2.1,
+    "avg_mem": 28,
+    "max_disk": 57.8
   },
   "systems": [
     {
@@ -70,16 +70,16 @@
       "id": "ucbhgn5r3rga8rd",
       "name": "workstation00",
       "host": "10.189.217.1",
-      "status": "up",
-      "health": "danger",
-      "cpu": 67.7,
-      "mem_pct": 72.5,
+      "status": "down",
+      "health": "down",
+      "cpu": 66.7,
+      "mem_pct": 73.9,
       "disk_pct": 90,
-      "temp_c": 55.9,
+      "temp_c": 54.9,
       "bandwidth_mb": 0.01,
-      "uptime_sec": 81766,
+      "uptime_sec": 82127,
       "cores": 12,
-      "load1": 22.09,
+      "load1": 15.35,
       "services_total": 86,
       "services_failed": 1,
       "battery_pct": 100,
@@ -89,7 +89,7 @@
       "containers_count": 0,
       "containers": [],
       "alerts": [],
-      "updated": "2026-12-23 12:24:30.212Z"
+      "updated": "2026-12-23 12:31:35.155Z"
     },
     {
       "id": "sklmwa422erjpg8",
@@ -102,9 +102,9 @@
       "disk_pct": 35,
       "temp_c": 0,
       "bandwidth_mb": 0,
-      "uptime_sec": 11836468,
+      "uptime_sec": 11837548,
       "cores": 2,
-      "load1": 1.29,
+      "load1": 2,
       "services_total": 45,
       "services_failed": 0,
       "battery_pct": -1,
@@ -114,7 +114,7 @@
       "containers_count": 0,
       "containers": [],
       "alerts": [],
-      "updated": "2026-12-23 12:24:19.128Z"
+      "updated": "2026-12-23 12:42:19.136Z"
     },
     {
       "id": "kin02ycvyi3ev40",
@@ -122,14 +122,14 @@
       "host": "10.189.217.1",
       "status": "up",
       "health": "ok",
-      "cpu": 3.6,
-      "mem_pct": 20.1,
+      "cpu": 1.8,
+      "mem_pct": 19.7,
       "disk_pct": 6,
       "temp_c": 0,
       "bandwidth_mb": 0.12,
-      "uptime_sec": 11836487,
+      "uptime_sec": 11837567,
       "cores": 2,
-      "load1": 1.29,
+      "load1": 2,
       "services_total": 45,
       "services_failed": 0,
       "battery_pct": -1,
@@ -139,7 +139,7 @@
       "containers_count": 0,
       "containers": [],
       "alerts": [],
-      "updated": "2026-12-23 12:24:16.897Z"
+      "updated": "2026-12-23 12:42:16.905Z"
     },
     {
       "id": "nib164clazv9uzg",
@@ -147,14 +147,14 @@
       "host": "10.189.217.1",
       "status": "up",
       "health": "ok",
-      "cpu": 1.1,
-      "mem_pct": 30.8,
+      "cpu": 0.9,
+      "mem_pct": 31.2,
       "disk_pct": 6.8,
       "temp_c": 0,
       "bandwidth_mb": 0.12,
-      "uptime_sec": 11836512,
+      "uptime_sec": 11837532,
       "cores": 1,
-      "load1": 1.26,
+      "load1": 2.56,
       "services_total": 45,
       "services_failed": 0,
       "battery_pct": -1,
@@ -164,7 +164,7 @@
       "containers_count": 0,
       "containers": [],
       "alerts": [],
-      "updated": "2026-12-23 12:24:49.251Z"
+      "updated": "2026-12-23 12:41:49.254Z"
     },
     {
       "id": "sy7qsasbfcmjo5u",
@@ -173,13 +173,13 @@
       "status": "up",
       "health": "ok",
       "cpu": 0.1,
-      "mem_pct": 25.8,
+      "mem_pct": 26.2,
       "disk_pct": 5.7,
       "temp_c": 0,
       "bandwidth_mb": 0.12,
-      "uptime_sec": 11836482,
+      "uptime_sec": 11837562,
       "cores": 1,
-      "load1": 1.34,
+      "load1": 1.84,
       "services_total": 46,
       "services_failed": 1,
       "battery_pct": -1,
@@ -189,7 +189,7 @@
       "containers_count": 0,
       "containers": [],
       "alerts": [],
-      "updated": "2026-12-23 12:24:25.097Z"
+      "updated": "2026-12-23 12:42:25.091Z"
     },
     {
       "id": "91nygqz9k7ye24b",
@@ -202,9 +202,9 @@
       "disk_pct": 5.9,
       "temp_c": 0,
       "bandwidth_mb": 0,
-      "uptime_sec": 698410,
+      "uptime_sec": 699430,
       "cores": 2,
-      "load1": 0.9,
+      "load1": 2.28,
       "services_total": 45,
       "services_failed": 0,
       "battery_pct": -1,
@@ -214,7 +214,7 @@
       "containers_count": 0,
       "containers": [],
       "alerts": [],
-      "updated": "2026-12-23 12:25:09.051Z"
+      "updated": "2026-12-23 12:42:09.045Z"
     },
     {
       "id": "6t3amy8skdsgu09",
@@ -222,14 +222,14 @@
       "host": "10.189.217.1",
       "status": "up",
       "health": "ok",
-      "cpu": 9.5,
-      "mem_pct": 55.1,
+      "cpu": 7.9,
+      "mem_pct": 54.2,
       "disk_pct": 49.4,
       "temp_c": 0,
       "bandwidth_mb": 0.36,
-      "uptime_sec": 11836643,
+      "uptime_sec": 11837723,
       "cores": 2,
-      "load1": 1.53,
+      "load1": 1.56,
       "services_total": 73,
       "services_failed": 2,
       "battery_pct": -1,
@@ -239,7 +239,7 @@
       "containers_count": 0,
       "containers": [],
       "alerts": [],
-      "updated": "2026-12-23 12:24:31.623Z"
+      "updated": "2026-12-23 12:42:31.624Z"
     },
     {
       "id": "d9z4jwki1zovo8y",
@@ -247,14 +247,14 @@
       "host": "172.31.1.179",
       "status": "up",
       "health": "ok",
-      "cpu": 2.5,
-      "mem_pct": 58.6,
+      "cpu": 3.5,
+      "mem_pct": 57.9,
       "disk_pct": 57.8,
       "temp_c": 0,
-      "bandwidth_mb": 0,
-      "uptime_sec": 11836925,
+      "bandwidth_mb": 0.01,
+      "uptime_sec": 11837945,
       "cores": 2,
-      "load1": 0.1,
+      "load1": 0.07,
       "services_total": 60,
       "services_failed": 0,
       "battery_pct": -1,
@@ -264,7 +264,7 @@
       "containers_count": 0,
       "containers": [],
       "alerts": [],
-      "updated": "2026-12-23 12:24:46.088Z"
+      "updated": "2026-12-23 12:41:46.093Z"
     }
   ]
 }
