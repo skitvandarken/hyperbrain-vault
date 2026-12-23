@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 122,
+    "compra": 123,
     "venda": 33
   },
-  "generated_at": "2026-12-22T11:30:36Z",
+  "generated_at": "2026-12-23T01:01:15Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "*ARRENDA-SE T-1 DISPONÍVEL TALATONA *CIDADE financeira · PREÇO : DE RENDA 150 MIL KZS Fixo · Com ar condicionado · 📌 1 - Quarto · 📌 1 - Sala bem vasta · 📌 1 - Cozinha na marques · 📌 1 - Wc · *Quintal privado · *Não entra…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-23 02:00:00",
+      "localizacao": "TALATONA *CIDADE financeira",
+      "preco": "DE RENDA 150 MIL KZ",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "ARRENDA-SE T-1 DISPONÍVEL TALATONA *CIDADE financeira"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -2144,5 +2158,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 155
+  "total": 156
 }
