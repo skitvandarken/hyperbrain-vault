@@ -1,12 +1,12 @@
 {
   "schema": "hyperbrain.teams.digest.v1",
-  "generated_at": "2026-12-23T06:33:07.028Z",
+  "generated_at": "2026-12-23T06:35:27.451Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-22"
+    "to": "2026-12-23"
   },
   "counts": {
-    "raw": 128,
+    "raw": 132,
     "unique": 110,
     "threads": 25,
     "high": 4,
@@ -14,16 +14,16 @@
     "low": 15
   },
   "intents": {
-    "context": 73,
-    "system": 3,
     "noise": 10,
     "meeting": 9,
+    "system": 3,
+    "context": 73,
     "action": 7,
     "announcement": 6,
     "decision": 2
   },
   "noise": {
-    "duplicates": 18,
+    "duplicates": 22,
     "greetings": 2,
     "acks": 7,
     "system": 3
@@ -43,7 +43,7 @@
         "Walter Fernandes"
       ],
       "first_seen": "2026-11-16 11:27",
-      "last_seen": "2026-12-22 19:00",
+      "last_seen": "2026-12-23 08:34",
       "intents": {
         "context": 26,
         "announcement": 3,
@@ -233,7 +233,7 @@
         "Rosema Matias"
       ],
       "first_seen": "2026-12-22 16:38",
-      "last_seen": "2026-12-22 17:26",
+      "last_seen": "2026-12-23 08:34",
       "intents": {
         "context": 1,
         "noise": 1,
@@ -317,8 +317,8 @@
       "type": "system",
       "messages": 1,
       "participants": [],
-      "first_seen": "2026-12-22 16:00",
-      "last_seen": "2026-12-22 16:00",
+      "first_seen": "2026-12-23 08:34",
+      "last_seen": "2026-12-23 08:34",
       "intents": {
         "system": 1
       },

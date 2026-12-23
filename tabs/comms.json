@@ -1,16 +1,16 @@
 {
   "schema": "hyperbrain.tab.comms.v1",
-  "generated_at": "2026-12-23T01:01:07.803Z",
+  "generated_at": "2026-12-23T06:35:28.040Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-23"
   },
-  "total": 18,
+  "total": 19,
   "counts": {
     "followups": 16,
     "followups_profissional": 2,
     "followups_pessoal": 14,
-    "memory": 2
+    "memory": 3
   },
   "followups": [
     {
@@ -455,6 +455,22 @@
     }
   ],
   "memory": [
+    {
+      "id": "quote:multicaixa:transferencia-p2p-no-valor-de-50-000-00-kz-o-cod",
+      "kind": "orcamento",
+      "entity": "MULTICAIXA",
+      "title": "Transferencia P2P no valor de 50.000,00 Kz. O codigo 3PRhYv1KoD sera utilizado no MCX Express. 26/SDw73DGk · 50.000,00 Kz",
+      "summary": "Transferencia P2P no valor de 50.000,00 Kz. O codigo 3PRhYv1KoD sera utilizado no MCX Express. 26/SDw73DGk",
+      "amount": "50.000,00 Kz",
+      "reference": "",
+      "status": "Orçamento",
+      "date": "2026-12-23",
+      "time": "07:34",
+      "timeline": [
+        "2026-12-23 07:34 — recebido por SMS"
+      ],
+      "raw": "Transferencia P2P no valor de 50.000,00 Kz. O codigo 3PRhYv1KoD sera utilizado no MCX Express. 26/SDw73DGk"
+    },
     {
       "id": "doc:smeo1711260731600",
       "kind": "documento",

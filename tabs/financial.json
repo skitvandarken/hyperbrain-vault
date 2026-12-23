@@ -1,13 +1,21 @@
 {
   "schema": "hyperbrain.tab.financial.v1",
-  "generated_at": "2026-12-23T01:01:07.140Z",
+  "generated_at": "2026-12-23T06:35:27.681Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-23"
   },
-  "total": 108,
-  "latest_day": "2026-12-22",
+  "total": 109,
+  "latest_day": "2026-12-23",
   "items": [
+    {
+      "date": "2026-12-23",
+      "at": "07:34",
+      "app": "Mensagens",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "MULTICAIXA — Transferencia P2P no valor de 50.000,00 Kz. O codigo 3PRhYv1KoD sera utilizado no MCX Express. 26/SDw73DGk"
+    },
     {
       "date": "2026-12-22",
       "at": "14:44",

@@ -1,34 +1,34 @@
 {
   "schema": "hyperbrain.tab.acsa_ai.v1",
-  "generated_at": "2026-12-22T17:20:41.034Z",
-  "source_generated_at": "2026-12-22T17:20:28.381Z",
-  "overview": "Três atividades recentes: um canal de aprovações de redes sociais com 32 mensagens e movimento às 19:00, um pedido por email sobre o site go4ai.io que aponta para um evento iminente, e um canal de Website TelCables Europe com apenas 2 mensagens de contexto sobre o relatório de DDoS 2026. O que exige decisão agora é o volume de aprovações por resolver nas redes sociais e o retorno que o remetente de go4ai.io espera antes do próximo evento.",
+  "generated_at": "2026-12-23T06:35:51.108Z",
+  "source_generated_at": "2026-12-23T06:35:27.997Z",
+  "overview": "Ambos os canais foram atualizados hoje às 08:34 sem ação registada: REDES SOCIAIS | Aprovações acumula 32 mensagens com valor alto, enquanto Website DespertaI tem apenas 3. O que exige decisão agora é perceber se as aprovações estão paradas à espera de alguém e se o Website DespertaI precisa de agenda ou decisão. Só existem metadados, pelo que a leitura dos fios é o passo seguinte.",
   "top_actions": [
     {
       "id": "teams:channel:redes-sociais-aprovacoes",
-      "action": "Verificar pendências de aprovação no canal e fechar as que estão à espera",
-      "why": "32 mensagens acumuladas desde as 19:00 indicam fluxo de aprovações por resolver",
-      "owner": "equipa"
+      "action": "Ler o fio e desbloquear aprovações pendentes",
+      "why": "32 mensagens num canal de aprovações sem ação registada pode indicar pedidos parados.",
+      "owner": "tu"
     },
     {
-      "id": "outlook:2026-12-22:17:46:go4ai.io - Sugestão de melhorias site + Comunicação com Plano de acções",
-      "action": "Ler o pedido, validar as melhorias sugeridas e responder com plano de acções",
-      "why": "O remetente sinaliza um evento à porta e pede resposta sobre produto e website",
-      "owner": "tu"
+      "id": "teams:channel:website-despertai",
+      "action": "Confirmar pendências e necessidade de agenda",
+      "why": "Canal com 3 mensagens e categoria Reunião, sem decisão formalizada.",
+      "owner": "equipa"
     }
   ],
   "stats": {
     "total": 39,
-    "analyzed": 3,
-    "reused": 36
+    "analyzed": 2,
+    "reused": 37
   },
   "items": {
     "teams:channel:redes-sociais-aprovacoes": {
-      "hash": "7310b2b253e9a015",
-      "insight": "Canal com 32 mensagens concentradas às 19:00 e valor alto: há decisões de aprovação de redes sociais em curso que podem bloquear publicações se não forem fechadas.",
-      "why": "Volume elevado de mensagens e valor 'high' sinalizam aprovações pendentes com impacto direto na publicação.",
-      "next_action": "Rever os pedidos de aprovação mais recentes, confirmar o que está pendente e despachar.",
-      "owner": "equipa",
+      "hash": "74869dcb1d8233d1",
+      "insight": "Canal REDES SOCIAIS | Aprovações com 32 mensagens, valor alto e nenhuma ação registada às 08:34; só há metadados, falta ler o fio para saber o que está bloqueado.",
+      "why": "Volume elevado num canal de aprovações sem decisão registada sugere pedidos à espera de quem aprove.",
+      "next_action": "Ler o fio, listar aprovações pendentes e atribuir decisor.",
+      "owner": "tu",
       "priority": "alta",
       "confidence": "media"
     },
@@ -348,13 +348,13 @@
       "confidence": "alta"
     },
     "teams:channel:website-despertai": {
-      "hash": "f327ca03a59909dd",
-      "insight": "Três mensagens recentes entre José Kayesse e Rosema Matias no canal «Website DespertaI», classificadas essencialmente como contexto e ruído; não há pedido, decisão ou entrega identificados no registo.",
-      "why": "O resumo disponível reproduz apenas o nome do canal e não permite inferir compromissos ou prazos; tratar como conversa sem ação seria perder tempo.",
-      "next_action": "Pedir aos participantes um registo curto de conclusões ou decisões saídas da troca, se existirem.",
-      "owner": "—",
-      "priority": "baixa",
-      "confidence": "alta"
+      "hash": "03877cac8c3d648a",
+      "insight": "Canal Website DespertaI com apenas 3 mensagens às 08:34 e sem ação registada; o volume baixo indica tópico em preparação ou agendamento, sem decisão formalizada.",
+      "why": "Categoria Reunião e tráfego mínimo; com apenas metadados não é possível confirmar se existe pendência.",
+      "next_action": "Verificar o fio e confirmar se a reunião precisa de agenda ou decisão.",
+      "owner": "equipa",
+      "priority": "media",
+      "confidence": "baixa"
     },
     "outlook:2026-12-22:17:46:go4ai.io - Sugestão de melhorias site + Comunicação com Plano de acções": {
       "hash": "4fe01ed087f5fdf3",

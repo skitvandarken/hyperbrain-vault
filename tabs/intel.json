@@ -1,16 +1,16 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-23T01:01:07.378Z",
+  "generated_at": "2026-12-23T06:35:27.822Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-23"
   },
-  "total": 101,
+  "total": 102,
   "counts": {
     "webinar": 5,
     "evento": 14,
     "seguranca": 16,
-    "noticia": 44,
+    "noticia": 45,
     "produto": 7,
     "outro": 15
   },
@@ -504,6 +504,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Eugene Kaspersky publicou — * On the benefits of total distrust – or a farewell to corporate VPN * ⏎ Corporate VPN is a technology of great historical importance: it’s what first made remote work a normal part of working life. The peak came during covid: without VPNs, mass remote-working simply wouldn’t have taken off. ⏎ But mass adoption also exposed the model’s limitations. By its very nature, a VPN doesn’t give the user access to a specific service; instead, it hands them the keys to an entire network or subnet. From there, the all-too-familiar fun begins: vulnerable gateways, stolen credentials, sprawling exceptions…"
+    },
+    {
+      "subcategory": "noticia",
+      "type": "Notícia",
+      "topic": "News you might have missed",
+      "body": "quarta-feira, 23 dez, 2026 Hello Lukeba Jorge Here's some news you might have missed this past week. See all news Intranet Frequently visited NETWORK FREEZE 2026 José Kayesse | 17 …",
+      "date": "2026-12-23",
+      "at": "07:34",
+      "platform": "Email",
+      "source": "SharePoint Online",
+      "app": "Outlook",
+      "tag": "GERAL",
+      "title": "",
+      "text": "SharePoint Online — News you might have missed ⏎ quarta-feira, 23 dez, 2026 Hello Lukeba Jorge Here's some news you might have missed this past week. See all news Intranet Frequently visited NETWORK FREEZE 2026 José Kayesse | 17 dez, 2026 40 views See all news Get"
     },
     {
       "subcategory": "noticia",
