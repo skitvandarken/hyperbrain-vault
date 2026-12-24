@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 123,
+    "compra": 124,
     "venda": 34
   },
-  "generated_at": "2026-12-24T23:20:35Z",
+  "generated_at": "2026-12-24T23:25:33Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "VENDA IMEDIATA · VENDE-SE 4 ANEXOS LIGEIRO BECO · LOCAL MORRO BENTO LADO OPOSTO DA IMETRO · PREÇO:14 MILHÕES NEGOCIÁVEL · ESPAÇO BEM LOCALIZADO PARA INVETIMENTO OU MORADIA · 10 % GARANTIDO · VISITA 4 MIL · INTERVENÇÃO RÁ…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-25 00:20:00",
+      "localizacao": "MORRO BENTO LADO OPOSTO DA IMETRO",
+      "preco": "14 MILHÕES",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "PREÇO:14 MILHÕES NEGOCIÁVEL"
+    },
     {
       "categoria": "venda",
       "contato": "975946108",
@@ -2171,5 +2185,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 157
+  "total": 158
 }
