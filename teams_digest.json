@@ -1,23 +1,23 @@
 {
   "schema": "hyperbrain.teams.digest.v1",
-  "generated_at": "2026-12-23T18:00:21.495Z",
+  "generated_at": "2026-12-24T13:33:18.740Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-23"
+    "to": "2026-12-24"
   },
   "counts": {
-    "raw": 132,
-    "unique": 110,
+    "raw": 133,
+    "unique": 111,
     "threads": 25,
     "high": 4,
     "medium": 6,
     "low": 15
   },
   "intents": {
+    "context": 74,
     "noise": 10,
     "meeting": 9,
     "system": 3,
-    "context": 73,
     "action": 7,
     "announcement": 6,
     "decision": 2
@@ -160,6 +160,28 @@
       "actions": []
     },
     {
+      "id": "channel:ac-angola",
+      "name": "AC Angola",
+      "type": "channel",
+      "messages": 6,
+      "participants": [
+        "Artur Mendes",
+        "Crisalda Dava",
+        "Joao Massuquinina",
+        "Joel Oliveira",
+        "Nuno Silva"
+      ],
+      "first_seen": "2026-11-26 17:58",
+      "last_seen": "2026-12-24 15:25",
+      "intents": {
+        "announcement": 1,
+        "context": 5
+      },
+      "value": "medium",
+      "summary": "Boas festas a toda a família Angola Cables",
+      "actions": []
+    },
+    {
       "id": "meeting:weekly-meeting-mkt-telcables-south-africa",
       "name": "Weekly Meeting | MKT & TelCables South Africa",
       "type": "meeting",
@@ -180,27 +202,6 @@
       },
       "value": "medium",
       "summary": "All good from my side. I will provide Brigida with the list by tomorrow",
-      "actions": []
-    },
-    {
-      "id": "channel:ac-angola",
-      "name": "AC Angola",
-      "type": "channel",
-      "messages": 5,
-      "participants": [
-        "Crisalda Dava",
-        "Joao Massuquinina",
-        "Joel Oliveira",
-        "Nuno Silva"
-      ],
-      "first_seen": "2026-11-26 17:58",
-      "last_seen": "2026-12-22 11:21",
-      "intents": {
-        "announcement": 1,
-        "context": 4
-      },
-      "value": "medium",
-      "summary": "colegas! Relativamente à caminhada ao Pôr do Sol, anteriormente comunicada e cuja realização havia sido reagendada para o dia 04/12, venho, por este meio, informar que a mesma foi",
       "actions": []
     },
     {

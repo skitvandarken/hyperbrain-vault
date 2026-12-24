@@ -1,16 +1,16 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-23T06:35:27.822Z",
+  "generated_at": "2026-12-24T13:33:19.272Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-23"
+    "to": "2026-12-24"
   },
-  "total": 102,
+  "total": 104,
   "counts": {
     "webinar": 5,
     "evento": 14,
-    "seguranca": 16,
-    "noticia": 45,
+    "seguranca": 17,
+    "noticia": 46,
     "produto": 7,
     "outro": 15
   },
@@ -284,6 +284,20 @@
     {
       "subcategory": "seguranca",
       "type": "Segurança",
+      "topic": "Detecting OS vulnerabilities: common problems and how we solved them in Kaspersky Vulnerability Management",
+      "body": "Detecting vulnerabilities may seem straightforward: get the vendor advisory, collect system data, and compare it with the information in the advisory. In practice, each of these th…",
+      "date": "2026-12-24",
+      "at": "14:25",
+      "platform": "LinkedIn",
+      "source": "Eugene Kaspersky",
+      "app": "LinkedIn",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Eugene Kaspersky publicou — Detecting OS vulnerabilities: common problems and how we solved them in Kaspersky Vulnerability Management ⏎ Detecting vulnerabilities may seem straightforward: get the vendor advisory, collect system data, and compare it with the information in the advisory. In practice, each of these three steps can be tricky. ⏎ Different sources use different data models. Vendors interpret the same standard differently. Product names aren’t normalized. Update chains are incomplete. Linux package names may be computed dynamically. Important status information sometimes appears in comments. Standard version…"
+    },
+    {
+      "subcategory": "seguranca",
+      "type": "Segurança",
       "topic": "[skitvandarken/hyperbrain-vault] CARTO Basemaps API Key exposed on GitHub",
       "body": "GitGuardian has detected the following CARTO Basemaps API Key exposed within your GitHub account. Details - Secret type: CARTO Basemaps API Key - Repository: skitvandarken/hyperbra…",
       "date": "2026-12-22",
@@ -504,6 +518,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Eugene Kaspersky publicou — * On the benefits of total distrust – or a farewell to corporate VPN * ⏎ Corporate VPN is a technology of great historical importance: it’s what first made remote work a normal part of working life. The peak came during covid: without VPNs, mass remote-working simply wouldn’t have taken off. ⏎ But mass adoption also exposed the model’s limitations. By its very nature, a VPN doesn’t give the user access to a specific service; instead, it hands them the keys to an entire network or subnet. From there, the all-too-familiar fun begins: vulnerable gateways, stolen credentials, sprawling exceptions…"
+    },
+    {
+      "subcategory": "noticia",
+      "type": "Notícia",
+      "topic": "Wi-Fi News: Japan's upper 6 GHz Wi-Fi | MediaTek remains world's no. 1 Wi-Fi chipset co. | WiFi NOW Awards winners announced",
+      "body": "The most important wireless industry news. Every week, right to your inbox. WiFi NOW Weekly Newsletter Thursday, December 24, 2026 Japan's 6 GHz AFC Wi-Fi, MediaTek leads in Wi-Fi …",
+      "date": "2026-12-24",
+      "at": "14:25",
+      "platform": "Email",
+      "source": "Wi-Fi NOW",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Wi-Fi NOW — Wi-Fi News: Japan's upper 6 GHz Wi-Fi | MediaTek remains world's no. 1 Wi-Fi chipset co. | WiFi NOW Awards winners announced ⏎ The most important wireless industry news. Every week, right to your inbox. ⏎ WiFi NOW Weekly Newsletter ⏎ View this email in your browser ⏎ Thursday, December 24, 2026 ⏎ Japan's 6 GHz AFC Wi-Fi, MediaTek leads in Wi-Fi chips, & WiFI NOW Award winners announced ⏎ [POLICY & REGULATION] ⏎ Big win for Wi-Fi as Japan introduces standard power 6 GHz Wi-Fi with AFC & expands available spectrum to 800 MHz ⏎ The decision – which was announced on December 14 – is a big victory…"
     },
     {
       "subcategory": "noticia",

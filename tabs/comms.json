@@ -1,18 +1,43 @@
 {
   "schema": "hyperbrain.tab.comms.v1",
-  "generated_at": "2026-12-23T06:35:28.040Z",
+  "generated_at": "2026-12-24T13:33:19.668Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-23"
+    "to": "2026-12-24"
   },
-  "total": 19,
+  "total": 20,
   "counts": {
-    "followups": 16,
+    "followups": 17,
     "followups_profissional": 2,
-    "followups_pessoal": 14,
+    "followups_pessoal": 15,
     "memory": 3
   },
   "followups": [
+    {
+      "id": "followup:abesboi",
+      "contact": "Abesboi",
+      "aliases": [
+        "Abesboi"
+      ],
+      "phone": "",
+      "scope": "pessoal",
+      "attempts": 1,
+      "channels": [
+        "SMS"
+      ],
+      "last_date": "2026-12-24",
+      "last_time": "14:25",
+      "timestamp": "2026-12-24 14:25",
+      "note": "SMS: «Certo mano, sabado nas primeiras horas dou um sinal»",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "time": "14:25",
+          "channel": "SMS",
+          "summary": "SMS: «Certo mano, sabado nas primeiras horas dou um sinal»"
+        }
+      ]
+    },
     {
       "id": "followup:estrela-joaquim",
       "contact": "Estrela Joaquim",

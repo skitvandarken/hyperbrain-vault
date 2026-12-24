@@ -1,35 +1,22 @@
-## [2026-12-24 14:33] Resumo do Ciclo
+## [2026-12-24 14:49] Resumo do Ciclo
 
 ### Crítico / Ação Necessária
-- 03:00 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO — J-MC aka Congo Records Congo Records: 🔗 ESSAS FORAM AS PALAVRAS DO FLY QUANDO LHE DISSE QU… (youtu.be) _(atualização)_
+- Prazo final hoje das Bolsas Internas «Professor do Futuro» (INAGBE/Banco Mundial), 09:00–23:59 no portal oficial: decidir submissão.
+- Alerta Microsoft: agentes autónomos a explorar vulnerabilidades ASP.NET/IIS e risco criptográfico; rever orientações de mitigação.
 
 ### Movimentos Financeiros & Pagamentos
-- 08:34 [Mensagens] MULTICAIXA — Transferencia P2P no valor de 50.000,00 Kz. O codigo 3PRhYv1KoD sera utilizado no MCX Express. 26/SDw73DGk
+- Transferência entre cartões via Multicaixa: 50.000,00 Kz, concluída com sucesso (contraparte não identificada no log).
 
 ### Operacional & Negócio
-- 02:48 [Gmail] Wi-Fi NOW — LIVE in 15 minutes: Who will win the 2026 WiFi NOW Awards? ⏎ The Wi-Fi industry's most coveted awards - and most glamorous award show - are back. ⏎ Wi-Fi NOW Special Events ⏎ View this email in your browser…
-- 02:48 [Gmail] Skilling Hub Events — Build your AI Economics and FinOps expertise with Microskilling ⏎ Build what’s next. ⏎ Become a Frontier Firm with Microsoft Partner Skilling. ⏎ As part of the Microsoft Partner Skilling Hub commun…
-- 03:02 [Outlook] AC Notificação — Feliz Aniversário, Dorcas Alfredo Armando Maria ! ⏎ Atenciosamente / Best Regards AC Notificação | mob: ac.notificacao@angolacables.co.ao https://www.angolacables.com | AS 37468 Antes de imprimir esta m…
-- 08:34 [LinkedIn] Artur Mendes compartilhou — O nosso Relatório CiberSegurança Europa e Portugal: Ataques DDoS 2026 já está disponível para download. ⏎ Em 2026, os ataques DDoS tornaram-se mais frequentes, mais curtos e mais difíceis de…
-- 08:34 [Outlook] YWAMEA — Merry Christmas from YWAM EA 🎄 ⏎ Merry Christmas from YWAM EA. The Word became flesh and lived among us. YWAM EA ● CHRISTMAS 2026 MERRY CHRISTMAS Jesus. God with us. Dear friends, Merry Christmas from all of u…
-- 08:34 [Outlook] Pinterest — "Desenhos Fáceis" e outros ⏎ isaque Desenhos fáceis Papel de parede iphone Plano de fundo Tatuagem masculina Hama beads Pixel art Decoração artesanal Wallpaper azul Foto de perfil instagram Ideias de fotos I…
-- 08:34 [Outlook] Pinterest — Fotos Em Cachoeira, Fotos Da Praia e mais ideias para procurar ⏎ @rafamndes Fotos em cachoeira Fotos da praia Papel de parede de ouro Círculo de ouro Terno moderno Homens bem vestidos Ideias destas pesquisas… _(atualização)_
-- 08:34 [Outlook] Pinterest — Fluxodigital, estas ideias são a tua cara ⏎ frases motivacionais e frases e frases de reflexão da vida frases motivacion... frases motivacionais e frases e frases de reflexão da vida Ver mais Este e-mail foi…
-- 08:34 [Outlook] Rosema Matias — RE: go4ai.io - Sugestão de melhorias site + Comunicação com Plano de acções ⏎ Boa tarde, Team. Espero que estejam bem. Mais um evento à porta e, gostaria de voltar a este tema - tanto do ponto de vista d… _(atualização)_
-- 08:34 [Outlook] AC Notificação — Feliz Aniversário, Dorcas Alfredo Armando Maria ! ⏎ Atenciosamente / Best Regards AC Notificação | mob: ac.notificacao@angolacables.co.ao https://www.angolacables.com | AS 37468 Antes de imprimir esta m… _(atualização)_
-- 08:34 [Outlook] Pinterest — Fluxodigital, isto encontrou-te ⏎ Quarto de Casal - Antes x Depois Quarto de Casal -... Quarto de Casal - Antes x Depois Ver mais Este e-mail foi útil? Sim Não Centro de ajuda · Política de privacida _(atualização)_
-- 08:34 [Outlook] madeforever — David João atribuiu-lhe uma tarefa: Publicar o Teaser nas Redes Sociais ⏎ David João atribuiu-lhe a tarefa «Publicar o Teaser nas Redes Sociais» em DespertaI, até 29 de Dezembro de 2026. ͏ ͏ ͏ ͏ madeforeve…
-- 08:34 [Teams] Website DespertaI — José Kayesse: sIM _(atualização)_
-- 08:34 [Teams] Website DespertaI — A reunião do Teams foi iniciada _(atualização)_
-- 08:34 [Teams] Há uma nova actividade _(atualização)_
-- 08:34 [Teams] REDES SOCIAIS | Aprovações — Samuel Carvalho: 📷 Artur Global Account Director Angola Cables _(atualização)_
+- Trabalhos pendentes: contacto via WhatsApp Business fez deslocação de emergência ao Bié para os resolver.
+- Acordo por Mensagens: sinal/retorno prometido para sábado de manhã.
+- Comunicação interna AC Angola (Teams/Outlook): nova mensagem de colega e votos de boas festas.
 
 ### Ruído / Informativo (Agrupado)
-- SimpleX: 4 notificação(ões) — ex.: hackliberty.org — requiring a relay in a p2p network is quite different to simplex in that the p2p network sc…
-- WhatsApp Business: 3 notificação(ões) — ex.: SÓ BUSINESS 💷💸💵 (636 mensagens) — ~ Adef Star Winner: *ARRENDA-SE T-1 DISPONÍVEL TALATONA *CIDADE financei…
-- Pinterest: 3 notificação(ões) — ex.: Fluxodigital, bom demais
-- Mensagens: 2 notificação(ões) — ex.: UNITEL — Terminou o periodo de validade do teu plano de dados. Carrega a tua Net numa loja Unitel, Agente, Mu…
-- YouTube: 2 notificação(ões) — ex.: Robin Recaps — Até no Smiling Friends cara kkkk 🥀#smilingfriends
-- Relógio: 2 notificação(ões) — ex.: Desligar o seu alarme previsto?
-- Outlook: 1 notificação(ões) — ex.: SharePoint Online — News you might have missed ⏎ quarta-feira, 23 dez, 2026 Hello Lukeba Jorge Here's some ne…
-- Tempo: 1 notificação(ões) — ex.: Maianga | Tempestades — É possível que troveje nas próximas horas
+- Gmail (9): 7 de Wi-Fi NOW (gala de prémios, WWC 2027, briefings e newsletters do setor), mais AliExpress e Microsoft Skilling; ex.: convite para a gala.
+- WhatsApp Business (6): grupos com reels, fotos e música e divulgação de MBA em IA; ex.: grupo de negócios a enviar foto.
+- LinkedIn (3): saudação de Natal de empresa parceira, artigo sobre deteção de vulnerabilidades e 5 pesquisas de perfil.
+- YouTube (2): vídeos de animação e música; ex.: curto animado do Adult Swim.
+- Mensagens (1): campanha de Natal da UNITEL.
+- Meta AI (1): 5 notificações novas.
+- Pinterest (1): recomendação personalizada de ideias.

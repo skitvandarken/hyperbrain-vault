@@ -1,18 +1,32 @@
 {
   "schema": "hyperbrain.tab.formacao.v1",
-  "generated_at": "2026-12-23T01:01:07.633Z",
+  "generated_at": "2026-12-24T13:33:19.500Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-23"
+    "to": "2026-12-24"
   },
-  "total": 19,
+  "total": 20,
   "counts": {
     "curso": 8,
-    "bolsa": 4,
+    "bolsa": 5,
     "webinar": 6,
     "evento": 1
   },
   "items": [
+    {
+      "subcategory": "curso",
+      "type": "Curso",
+      "topic": "MBA em Arquitetura Full Cycle",
+      "body": "MBA em Arquitetura Full Cycle — liderança e arquitetura de projetos de grande porte.",
+      "date": "2026-12-24",
+      "at": "14:25",
+      "platform": "WhatsApp Business",
+      "source": "Semana do arquiteto FC",
+      "app": "WhatsApp Business",
+      "tag": "GERAL",
+      "title": "",
+      "text": "#26 Semana do arquiteto FC (221 mensagens) — 📣 Mencionou o seu nome: ~ Equipe Full Cycle: 2027 vai ampliar as possibilidades de quem desenvolve software com IA. 🚀 ⏎ No MBA em Engenharia de Software com IA, você desenvolve mais de 30 projetos práticos para ampliar sua produtividade, construir aplicações de grande porte e dominar a criação e orquestração de agentes. ⏎ E o aprendizado continua mesmo depois da formação: o seu acesso é vitalício às aulas gravadas e suas atualizações. ⏎ 🔥 Aproveite as condições especiais para a próxima turma, com desconto de pré-matrícula e sem taxa de matrícula. ⏎ QUERO MINHA VAGA NO MBA 👇 ⏎ https://fcyc… _(atualização)_"
+    },
     {
       "subcategory": "curso",
       "type": "Curso",
@@ -40,20 +54,6 @@
       "tag": "GERAL",
       "title": "",
       "text": "Lembrete: Bilhetes – Workshop de Engenharia 2026 (Digital.ao) — 11:00 – 11:15 ⏎ Auditório da Digital.ao, Luanda, Angola"
-    },
-    {
-      "subcategory": "curso",
-      "type": "Curso",
-      "topic": "MBA em Arquitetura Full Cycle",
-      "body": "MBA em Arquitetura Full Cycle — liderança e arquitetura de projetos de grande porte.",
-      "date": "2026-12-09",
-      "at": "17:37",
-      "platform": "WhatsApp Business",
-      "source": "Semana do arquiteto FC",
-      "app": "WhatsApp Business",
-      "tag": "GERAL",
-      "title": "",
-      "text": "#26 Semana do arquiteto FC (203 mensagens) — 📣 Mencionou o seu nome: ~ Equipe Full Cycle: 🎯 Qual é a sua meta de carreira para 2027? ⏎ Se a resposta envolve liderar, arquitetar e entregar projetos de grande porte, essa transformação pode começar agora. ⏎ No MBA em Arquitetura Full Cycle, você desenvolve as competências para assumir esse papel e encarar os novos desafios do mercado, com acesso vitalício às aulas e atualizações. ⏎ E o melhor: quem garante a vaga agora entra sem nenhuma taxa de matrícula. Bora? ⏎ Aproveite as condições de pré-matrícula 👇 ⏎ https://fcycle.co/09-12-mba-fc-pre-matricula _(atualização)_"
     },
     {
       "subcategory": "curso",
@@ -124,6 +124,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "#17 Imersão FullCycle (191 mensagens) — 📣 Mencionou o seu nome: ~ Equipe Full Cycle: ✨ Fica o convite: conheça o MBA Eng. Software com IA e garanta o seu acesso vitalício. ⏎ Bora bater um papo com o nosso time. Vamos entender o seu momento e liberar a melhor oferta do ano, sem nenhuma taxa de matrícula. ⏎ 👉 https://fcycle.co/16-11-mba-ia-black-vitalicia"
+    },
+    {
+      "subcategory": "bolsa",
+      "type": "Bolsa",
+      "topic": "Prazo Final: Bolsas Internas «Professor do Futuro» 2026-2027 (INAGBE / Banco Mundial)",
+      "body": "Online (Portal Oficial do INAGBE)",
+      "date": "2026-12-24",
+      "at": "14:25",
+      "platform": "Agenda",
+      "source": "Agenda",
+      "app": "Agenda",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Prazo Final: Bolsas Internas «Professor do Futuro» 2026-2027 (INAGBE / Banco Mundial) — 09:00 ⏎ Online (Portal Oficial do INAGBE)"
     },
     {
       "subcategory": "bolsa",

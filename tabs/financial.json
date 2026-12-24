@@ -1,13 +1,21 @@
 {
   "schema": "hyperbrain.tab.financial.v1",
-  "generated_at": "2026-12-23T06:35:27.681Z",
+  "generated_at": "2026-12-24T13:33:19.064Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-23"
+    "to": "2026-12-24"
   },
-  "total": 109,
-  "latest_day": "2026-12-23",
+  "total": 110,
+  "latest_day": "2026-12-24",
   "items": [
+    {
+      "date": "2026-12-24",
+      "at": "14:25",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Transferência entre cartões — Transferência de 50.000,00 (Kz) efetuada com sucesso"
+    },
     {
       "date": "2026-12-23",
       "at": "07:34",
