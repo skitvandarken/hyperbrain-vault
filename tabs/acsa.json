@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.tab.acsa.v1",
-  "generated_at": "2026-12-24T13:33:19.573Z",
+  "generated_at": "2026-12-24T14:20:30.171Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-24"
@@ -20,12 +20,12 @@
         "teams"
       ],
       "title": "REDES SOCIAIS | Aprovações",
-      "summary": "Artur Global Account Director Angola Cables",
+      "summary": "Caida Ranking: Estamos atualmente na posição 22",
       "value": "high",
       "action": null,
-      "date": "2026-12-23",
-      "time": "08:34",
-      "timestamp": "2026-12-23 08:34",
+      "date": "2026-12-24",
+      "time": "16:19",
+      "timestamp": "2026-12-24 16:19",
       "participants": [
         "Joel Oliveira",
         "José Kayesse",
@@ -34,7 +34,7 @@
         "Samuel Carvalho",
         "Walter Fernandes"
       ],
-      "messages": 32,
+      "messages": 34,
       "sender": "",
       "categoryLabel": "Ação"
     },
@@ -134,26 +134,53 @@
       "categoryLabel": "Ação"
     },
     {
+      "id": "teams:meeting:marketing-sprint-planning-meetings",
+      "source": "teams",
+      "sources": [
+        "teams",
+        "outlook"
+      ],
+      "title": "Marketing | Sprint Planning Meetings",
+      "summary": "Bom dia/boa tarde colegas! Todos Gostaria de desejar um Feliz Natal com os seus. Aproveitem esse momento com seus anti queridos e se doem ao espírito natalino. Gostaria também de a",
+      "value": "medium",
+      "action": null,
+      "date": "2026-12-24",
+      "time": "16:19",
+      "timestamp": "2026-12-24 16:19",
+      "participants": [
+        "Joel Oliveira",
+        "Rebeca Monteiro",
+        "Rosema",
+        "Rosema Matias",
+        "Samuel Carvalho",
+        "Walter Fernandes"
+      ],
+      "messages": 13,
+      "sender": "",
+      "categoryLabel": "Reunião"
+    },
+    {
       "id": "teams:channel:ac-angola",
       "source": "teams",
       "sources": [
         "teams"
       ],
       "title": "AC Angola",
-      "summary": "Boas festas a toda a família Angola Cables",
+      "summary": "colegas! Relativamente à caminhada ao Pôr do Sol, anteriormente comunicada e cuja realização havia sido reagendada para o dia 04/12, venho, por este meio, informar que a mesma foi",
       "value": "medium",
       "action": null,
       "date": "2026-12-24",
-      "time": "15:25",
-      "timestamp": "2026-12-24 15:25",
+      "time": "16:17",
+      "timestamp": "2026-12-24 16:17",
       "participants": [
         "Artur Mendes",
         "Crisalda Dava",
         "Joao Massuquinina",
         "Joel Oliveira",
-        "Nuno Silva"
+        "Nuno Silva",
+        "Olavio Pucuta"
       ],
-      "messages": 6,
+      "messages": 7,
       "sender": "",
       "categoryLabel": "Anúncio"
     },
@@ -195,32 +222,6 @@
       "messages": 0,
       "sender": "Rosema Matias",
       "categoryLabel": "Interno"
-    },
-    {
-      "id": "teams:meeting:marketing-sprint-planning-meetings",
-      "source": "teams",
-      "sources": [
-        "teams",
-        "outlook"
-      ],
-      "title": "Marketing | Sprint Planning Meetings",
-      "summary": "Todos Reorganizei algumas pastas em nosso sharepoint do ano de 2026. Tanto para visualizar melhor quanto para retirar duplicados. Avisando para não pensarem que apaguei algo. Só es",
-      "value": "medium",
-      "action": null,
-      "date": "2026-12-21",
-      "time": "21:30",
-      "timestamp": "2026-12-21 21:30",
-      "participants": [
-        "Joel Oliveira",
-        "Rebeca Monteiro",
-        "Rosema",
-        "Rosema Matias",
-        "Samuel Carvalho",
-        "Walter Fernandes"
-      ],
-      "messages": 12,
-      "sender": "",
-      "categoryLabel": "Reunião"
     },
     {
       "id": "outlook:2026-12-14:22:01:Proposta de BrandBook",

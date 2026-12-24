@@ -1,20 +1,20 @@
 {
   "schema": "hyperbrain.teams.digest.v1",
-  "generated_at": "2026-12-24T14:10:28.454Z",
+  "generated_at": "2026-12-24T14:20:29.360Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-24"
   },
   "counts": {
-    "raw": 133,
-    "unique": 111,
+    "raw": 137,
+    "unique": 115,
     "threads": 25,
     "high": 4,
     "medium": 6,
     "low": 15
   },
   "intents": {
-    "context": 74,
+    "context": 78,
     "noise": 10,
     "meeting": 9,
     "system": 3,
@@ -33,7 +33,7 @@
       "id": "channel:redes-sociais-aprovacoes",
       "name": "REDES SOCIAIS | Aprovações",
       "type": "channel",
-      "messages": 32,
+      "messages": 34,
       "participants": [
         "Joel Oliveira",
         "José Kayesse",
@@ -43,15 +43,15 @@
         "Walter Fernandes"
       ],
       "first_seen": "2026-11-16 11:27",
-      "last_seen": "2026-12-23 08:34",
+      "last_seen": "2026-12-24 16:19",
       "intents": {
-        "context": 26,
+        "context": 28,
         "announcement": 3,
         "decision": 1,
         "action": 2
       },
       "value": "high",
-      "summary": "Artur Global Account Director Angola Cables",
+      "summary": "Caida Ranking: Estamos atualmente na posição 22",
       "actions": []
     },
     {
@@ -139,7 +139,7 @@
       "id": "meeting:marketing-sprint-planning-meetings",
       "name": "Marketing | Sprint Planning Meetings",
       "type": "meeting",
-      "messages": 12,
+      "messages": 13,
       "participants": [
         "Joel Oliveira",
         "Rebeca Monteiro",
@@ -149,36 +149,37 @@
         "Walter Fernandes"
       ],
       "first_seen": "2026-11-27 15:02",
-      "last_seen": "2026-12-21 21:30",
+      "last_seen": "2026-12-24 16:19",
       "intents": {
         "announcement": 1,
         "meeting": 2,
-        "context": 9
+        "context": 10
       },
       "value": "medium",
-      "summary": "Todos Reorganizei algumas pastas em nosso sharepoint do ano de 2026. Tanto para visualizar melhor quanto para retirar duplicados. Avisando para não pensarem que apaguei algo. Só es",
+      "summary": "Bom dia/boa tarde colegas! Todos Gostaria de desejar um Feliz Natal com os seus. Aproveitem esse momento com seus anti queridos e se doem ao espírito natalino. Gostaria também de a",
       "actions": []
     },
     {
       "id": "channel:ac-angola",
       "name": "AC Angola",
       "type": "channel",
-      "messages": 6,
+      "messages": 7,
       "participants": [
         "Artur Mendes",
         "Crisalda Dava",
         "Joao Massuquinina",
         "Joel Oliveira",
-        "Nuno Silva"
+        "Nuno Silva",
+        "Olavio Pucuta"
       ],
       "first_seen": "2026-11-26 17:58",
-      "last_seen": "2026-12-24 15:25",
+      "last_seen": "2026-12-24 16:17",
       "intents": {
         "announcement": 1,
-        "context": 5
+        "context": 6
       },
       "value": "medium",
-      "summary": "Boas festas a toda a família Angola Cables",
+      "summary": "colegas! Relativamente à caminhada ao Pôr do Sol, anteriormente comunicada e cuja realização havia sido reagendada para o dia 04/12, venho, por este meio, informar que a mesma foi",
       "actions": []
     },
     {
