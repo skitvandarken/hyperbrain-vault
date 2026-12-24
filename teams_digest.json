@@ -1,20 +1,20 @@
 {
   "schema": "hyperbrain.teams.digest.v1",
-  "generated_at": "2026-12-24T14:20:29.360Z",
+  "generated_at": "2026-12-24T14:30:28.733Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-24"
   },
   "counts": {
-    "raw": 137,
-    "unique": 115,
+    "raw": 139,
+    "unique": 117,
     "threads": 25,
     "high": 4,
     "medium": 6,
     "low": 15
   },
   "intents": {
-    "context": 78,
+    "context": 80,
     "noise": 10,
     "meeting": 9,
     "system": 3,
@@ -33,7 +33,7 @@
       "id": "channel:redes-sociais-aprovacoes",
       "name": "REDES SOCIAIS | Aprovações",
       "type": "channel",
-      "messages": 34,
+      "messages": 36,
       "participants": [
         "Joel Oliveira",
         "José Kayesse",
@@ -43,16 +43,22 @@
         "Walter Fernandes"
       ],
       "first_seen": "2026-11-16 11:27",
-      "last_seen": "2026-12-24 16:19",
+      "last_seen": "2026-12-24 16:23",
       "intents": {
-        "context": 28,
+        "context": 30,
         "announcement": 3,
         "decision": 1,
         "action": 2
       },
       "value": "high",
-      "summary": "Caida Ranking: Estamos atualmente na posição 22",
-      "actions": []
+      "summary": "Samuel Carvalho vou enviar agora a maquete",
+      "actions": [
+        {
+          "title": "Samuel Carvalho vou enviar agora a maquete",
+          "owner": "me",
+          "status": "open"
+        }
+      ]
     },
     {
       "id": "channel:alinhamento-mkt-digital-estrategia-vertical",

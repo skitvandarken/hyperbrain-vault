@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.tab.acsa.v1",
-  "generated_at": "2026-12-24T14:20:30.171Z",
+  "generated_at": "2026-12-24T14:30:29.491Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-24"
@@ -20,12 +20,15 @@
         "teams"
       ],
       "title": "REDES SOCIAIS | Aprovações",
-      "summary": "Caida Ranking: Estamos atualmente na posição 22",
+      "summary": "Samuel Carvalho vou enviar agora a maquete",
       "value": "high",
-      "action": null,
+      "action": {
+        "title": "Samuel Carvalho vou enviar agora a maquete",
+        "owner": "me"
+      },
       "date": "2026-12-24",
-      "time": "16:19",
-      "timestamp": "2026-12-24 16:19",
+      "time": "16:23",
+      "timestamp": "2026-12-24 16:23",
       "participants": [
         "Joel Oliveira",
         "José Kayesse",
@@ -34,7 +37,7 @@
         "Samuel Carvalho",
         "Walter Fernandes"
       ],
-      "messages": 34,
+      "messages": 36,
       "sender": "",
       "categoryLabel": "Ação"
     },
