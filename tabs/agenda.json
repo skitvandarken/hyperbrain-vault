@@ -1,7 +1,7 @@
 {
   "schema": "hyperbrain.tab.agenda.v1",
-  "generated_at": "2026-12-23T07:10:34.132Z",
-  "reference_day": "2026-12-23",
+  "generated_at": "2026-12-24T15:15:37.313Z",
+  "reference_day": "2026-12-24",
   "calendars": [
     {
       "id": "pt.ao#holiday@group.v.calendar.google.com",
@@ -12,10 +12,10 @@
       "name": "fluxodigital2017@gmail.com"
     }
   ],
-  "total": 347,
+  "total": 349,
   "counts": {
-    "today": 3,
-    "upcoming": 114,
+    "today": 4,
+    "upcoming": 115,
     "past": 230,
     "recurring": 4
   },
@@ -126,7 +126,7 @@
       "recurrence": [],
       "recurrence_label": "",
       "updated": "2026-12-17T05:17:55.702Z",
-      "bucket": "upcoming"
+      "bucket": "today"
     },
     {
       "key": "pt.ao#holiday@group.v.calendar.google.com::20261225_01186be4v9qt6m6e4dk59ouj9s",
@@ -234,6 +234,60 @@
       "recurrence": [],
       "recurrence_label": "",
       "updated": "2026-12-20T05:02:22.205Z",
+      "bucket": "upcoming"
+    },
+    {
+      "key": "fluxodigital2017@gmail.com::fjt73akcemjj6dppakhi724n9c",
+      "id": "fjt73akcemjj6dppakhi724n9c",
+      "calendar_id": "fluxodigital2017@gmail.com",
+      "calendar_name": "fluxodigital2017@gmail.com",
+      "summary": "[Alerta 24h] Prazo Visto/Documentos: Bolsas Argélia (ENSIA) 2026/2027 – INAGBE",
+      "description": "Lembrete antecipado (24h antes do encerramento): Termina amanhã (29 de dezembro de 2026) o prazo para os candidatos admitidos às Bolsas Externas na Argélia 2026/2027 (incl. Escola Nacional de Inteligência Artificial – ENSIA) entregarem os d…",
+      "location": "INAGBE – Rua do MAT, Complexo Administrativo Clássicos de Talatona, Luanda",
+      "start": "2026-12-28T10:00:00+01:00",
+      "end": "2026-12-28T10:30:00+01:00",
+      "date": "2026-12-28",
+      "time": "10:00",
+      "end_date": "2026-12-28",
+      "end_time": "10:30",
+      "all_day": false,
+      "status": "confirmed",
+      "html_link": "https://www.google.com/calendar/event?eid=Zmp0NzNha2NlbWpqNmRwcGFraGk3MjRuOWMgZmx1eG9kaWdpdGFsMjAxN0Bt",
+      "meet_link": "",
+      "organizer": "fluxodigital2017@gmail.com",
+      "attendees": [],
+      "attendees_count": 0,
+      "recurring": false,
+      "recurrence": [],
+      "recurrence_label": "",
+      "updated": "2026-12-23T18:22:57.857Z",
+      "bucket": "upcoming"
+    },
+    {
+      "key": "fluxodigital2017@gmail.com::eiv473jra44msk4dcslos7ttdk",
+      "id": "eiv473jra44msk4dcslos7ttdk",
+      "calendar_id": "fluxodigital2017@gmail.com",
+      "calendar_name": "fluxodigital2017@gmail.com",
+      "summary": "Prazo Final: Entrega de Documentos/Visto – Bolsas Argélia (ENSIA) 2026/2027 (INAGBE)",
+      "description": "Último dia para os candidatos admitidos às Bolsas de Estudo Externas na República Argelina Democrática e Popular 2026/2027 (incluindo a Escola Nacional de Inteligência Artificial – ENSIA) entregarem os documentos de visto de estudante e o p…",
+      "location": "INAGBE – Rua do MAT, Complexo Administrativo Clássicos de Talatona, Luanda",
+      "start": "2026-12-29T08:30:00+01:00",
+      "end": "2026-12-29T16:00:00+01:00",
+      "date": "2026-12-29",
+      "time": "08:30",
+      "end_date": "2026-12-29",
+      "end_time": "16:00",
+      "all_day": false,
+      "status": "confirmed",
+      "html_link": "https://www.google.com/calendar/event?eid=ZWl2NDczanJhNDRtc2s0ZGNzbG9zN3R0ZGsgZmx1eG9kaWdpdGFsMjAxN0Bt",
+      "meet_link": "",
+      "organizer": "fluxodigital2017@gmail.com",
+      "attendees": [],
+      "attendees_count": 0,
+      "recurring": false,
+      "recurrence": [],
+      "recurrence_label": "",
+      "updated": "2026-12-23T18:22:57.970Z",
       "bucket": "upcoming"
     },
     {
