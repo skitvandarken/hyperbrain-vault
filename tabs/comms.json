@@ -1,18 +1,43 @@
 {
   "schema": "hyperbrain.tab.comms.v1",
-  "generated_at": "2026-12-24T13:33:19.668Z",
+  "generated_at": "2026-12-24T17:32:11.976Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-24"
   },
-  "total": 20,
+  "total": 21,
   "counts": {
-    "followups": 17,
+    "followups": 18,
     "followups_profissional": 2,
-    "followups_pessoal": 15,
+    "followups_pessoal": 16,
     "memory": 3
   },
   "followups": [
+    {
+      "id": "followup:hiv-certooo",
+      "contact": "HIV CERTOOO",
+      "aliases": [
+        "HIV CERTOOO"
+      ],
+      "phone": "",
+      "scope": "pessoal",
+      "attempts": 1,
+      "channels": [
+        "Telefone"
+      ],
+      "last_date": "2026-12-24",
+      "last_time": "18:28",
+      "timestamp": "2026-12-24 18:28",
+      "note": "Chamada não atendida",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "time": "18:28",
+          "channel": "Telefone",
+          "summary": "Chamada não atendida"
+        }
+      ]
+    },
     {
       "id": "followup:abesboi",
       "contact": "Abesboi",
