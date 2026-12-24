@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.tab.acsa.v1",
-  "generated_at": "2026-12-24T14:30:29.491Z",
+  "generated_at": "2026-12-24T14:40:29.412Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-24"
@@ -27,8 +27,8 @@
         "owner": "me"
       },
       "date": "2026-12-24",
-      "time": "16:23",
-      "timestamp": "2026-12-24 16:23",
+      "time": "16:35",
+      "timestamp": "2026-12-24 16:35",
       "participants": [
         "Joel Oliveira",
         "José Kayesse",
@@ -37,7 +37,7 @@
         "Samuel Carvalho",
         "Walter Fernandes"
       ],
-      "messages": 36,
+      "messages": 37,
       "sender": "",
       "categoryLabel": "Ação"
     },
