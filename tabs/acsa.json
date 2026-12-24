@@ -1,9 +1,9 @@
 {
   "schema": "hyperbrain.tab.acsa.v1",
-  "generated_at": "2026-12-24T15:50:29.155Z",
+  "generated_at": "2026-12-24T23:20:29.025Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-24"
+    "to": "2026-12-25"
   },
   "total": 39,
   "counts": {

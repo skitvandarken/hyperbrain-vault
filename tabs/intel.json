@@ -1,16 +1,16 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-24T13:33:19.272Z",
+  "generated_at": "2026-12-24T23:20:28.833Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-24"
+    "to": "2026-12-25"
   },
-  "total": 104,
+  "total": 105,
   "counts": {
     "webinar": 5,
     "evento": 14,
     "seguranca": 17,
-    "noticia": 46,
+    "noticia": 47,
     "produto": 7,
     "outro": 15
   },
@@ -518,6 +518,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Eugene Kaspersky publicou — * On the benefits of total distrust – or a farewell to corporate VPN * ⏎ Corporate VPN is a technology of great historical importance: it’s what first made remote work a normal part of working life. The peak came during covid: without VPNs, mass remote-working simply wouldn’t have taken off. ⏎ But mass adoption also exposed the model’s limitations. By its very nature, a VPN doesn’t give the user access to a specific service; instead, it hands them the keys to an entire network or subnet. From there, the all-too-familiar fun begins: vulnerable gateways, stolen credentials, sprawling exceptions…"
+    },
+    {
+      "subcategory": "noticia",
+      "type": "Notícia",
+      "topic": "[Solici…] Ango muzik - NIF: 020519194KN052",
+      "body": "SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL Nome do Responsável: José António Salvador Empresa: Ango muzik NIF da Empresa: 020519194KN052 E-mail Corporativo: tezildo…",
+      "date": "2026-12-25",
+      "at": "00:18",
+      "platform": "Email",
+      "source": "Tezildon News",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Tezildon News — [Solici…] Ango muzik - NIF: 020519194KN052 ⏎ SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL ⏎ Nome do Responsável: José António Salvador ⏎ Empresa: Ango muzik ⏎ NIF da Empresa: 020519194KN052 ⏎ E-mail Corporativo: tezildonn@gmail.co ⏎ Telefone / WhatsApp: 975946108 ⏎ Topologia de Ligação: Ponto A (Angola) ↔ Ponto B (em Angola) ⏎ Segmento de Indústria: Provedor de Serviços ⏎ Enviado via AngolanVPN Enterprise App"
     },
     {
       "subcategory": "noticia",
