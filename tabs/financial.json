@@ -1,13 +1,37 @@
 {
   "schema": "hyperbrain.tab.financial.v1",
-  "generated_at": "2026-12-24T19:30:28.215Z",
+  "generated_at": "2026-12-24T20:20:29.271Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-24"
   },
-  "total": 112,
+  "total": 115,
   "latest_day": "2026-12-24",
   "items": [
+    {
+      "date": "2026-12-24",
+      "at": "21:18",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Pagamento de Serviço — Com valor de 700,00 (Kz) efetuado com sucesso"
+    },
+    {
+      "date": "2026-12-24",
+      "at": "21:14",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Pagamento de Serviço — Com valor de 4.000,00 (Kz) efetuado com sucesso _(atualização)_"
+    },
+    {
+      "date": "2026-12-24",
+      "at": "21:14",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Transferência Bancária — Transferência no valor de 15.240,00 (Kz) efetuada com sucesso _(atualização)_"
+    },
     {
       "date": "2026-12-24",
       "at": "20:28",
