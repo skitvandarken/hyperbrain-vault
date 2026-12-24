@@ -1,18 +1,18 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-24T23:20:28.833Z",
+  "generated_at": "2026-12-24T23:30:26.288Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-25"
   },
-  "total": 105,
+  "total": 108,
   "counts": {
     "webinar": 5,
     "evento": 14,
     "seguranca": 17,
     "noticia": 47,
-    "produto": 7,
-    "outro": 15
+    "produto": 8,
+    "outro": 17
   },
   "items": [
     {
@@ -1180,6 +1180,20 @@
     {
       "subcategory": "produto",
       "type": "Produto",
+      "topic": "Welcome to the Claude Platform",
+      "body": "Get your API key, add credits, and make your first request in a few minutes. ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­…",
+      "date": "2026-12-25",
+      "at": "00:26",
+      "platform": "Email",
+      "source": "Claude Team",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Claude Team — Welcome to the Claude Platform ⏎ Get your API key, add credits, and make your first request in a few minutes. ⏎ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­ ͏ ­…"
+    },
+    {
+      "subcategory": "produto",
+      "type": "Produto",
       "topic": "Zyxel introduces CX3800 series to simplify 100G-ready business networking",
       "body": "December 17, 2026: News from Wi-Fi NOW partners Zyxel introduces CX3800 series to simplify 100G-ready business networking New Layer 3 aggregation switches help businesses and MSPs …",
       "date": "2026-12-19",
@@ -1274,6 +1288,34 @@
       "tag": "GERAL",
       "title": "",
       "text": "Better Stack — Herdr Desktop Keeps Your Agents Running When Your Laptop Sleeps"
+    },
+    {
+      "subcategory": "outro",
+      "type": "Outro",
+      "topic": "https://github.com/skitvandarken/vextn-connect/releases/download/v0.2.4/vextn-connect-amd64.deb",
+      "body": "",
+      "date": "2026-12-25",
+      "at": "00:26",
+      "platform": "Email",
+      "source": "mim",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "mim — https://github.com/skitvandarken/vextn-connect/releases/download/v0.2.4/vextn-connect-amd64.deb"
+    },
+    {
+      "subcategory": "outro",
+      "type": "Outro",
+      "topic": "https://github.com/skitvandarken/vextn-connect/releases/download/v0.2.4/vextn-connect-amd64.deb",
+      "body": "",
+      "date": "2026-12-25",
+      "at": "00:26",
+      "platform": "Email",
+      "source": "Lukeba Jorge",
+      "app": "Outlook",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Lukeba Jorge — https://github.com/skitvandarken/vextn-connect/releases/download/v0.2.4/vextn-connect-amd64.deb"
     },
     {
       "subcategory": "outro",
