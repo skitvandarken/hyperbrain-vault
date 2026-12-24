@@ -1,7 +1,7 @@
 {
   "schema": "hyperbrain.tab.agenda.v1",
-  "generated_at": "2026-12-24T15:15:37.313Z",
-  "reference_day": "2026-12-24",
+  "generated_at": "2026-12-24T23:00:32.333Z",
+  "reference_day": "2026-12-25",
   "calendars": [
     {
       "id": "pt.ao#holiday@group.v.calendar.google.com",
@@ -15,8 +15,8 @@
   "total": 349,
   "counts": {
     "today": 4,
-    "upcoming": 115,
-    "past": 230,
+    "upcoming": 114,
+    "past": 231,
     "recurring": 4
   },
   "items": [
@@ -102,33 +102,6 @@
       "bucket": "today"
     },
     {
-      "key": "fluxodigital2017@gmail.com::ac8mjcsrpjhd708l1g7vflddtc",
-      "id": "ac8mjcsrpjhd708l1g7vflddtc",
-      "calendar_id": "fluxodigital2017@gmail.com",
-      "calendar_name": "fluxodigital2017@gmail.com",
-      "summary": "Prazo Final: Bolsas Internas «Professor do Futuro» 2026-2027 (INAGBE / Banco Mundial)",
-      "description": "Encerramento do período de candidaturas ao Programa de Bolsas de Estudo Interna «Professor do Futuro» 2026-2027 (2.073 vagas patrocinadas pelo Banco Mundial via INAGBE), destinado a cidadãos angolanos até 25 anos (ou 35 anos para candidatos…",
-      "location": "Online (Portal Oficial do INAGBE)",
-      "start": "2026-12-24T09:00:00+01:00",
-      "end": "2026-12-24T23:59:00+01:00",
-      "date": "2026-12-24",
-      "time": "09:00",
-      "end_date": "2026-12-24",
-      "end_time": "23:59",
-      "all_day": false,
-      "status": "confirmed",
-      "html_link": "https://www.google.com/calendar/event?eid=YWM4bWpjc3JwamhkNzA4bDFnN3ZmbGRkdGMgZmx1eG9kaWdpdGFsMjAxN0Bt",
-      "meet_link": "",
-      "organizer": "fluxodigital2017@gmail.com",
-      "attendees": [],
-      "attendees_count": 0,
-      "recurring": false,
-      "recurrence": [],
-      "recurrence_label": "",
-      "updated": "2026-12-17T05:17:55.702Z",
-      "bucket": "today"
-    },
-    {
       "key": "pt.ao#holiday@group.v.calendar.google.com::20261225_01186be4v9qt6m6e4dk59ouj9s",
       "id": "20261225_01186be4v9qt6m6e4dk59ouj9s",
       "calendar_id": "pt.ao#holiday@group.v.calendar.google.com",
@@ -153,7 +126,7 @@
       "recurrence": [],
       "recurrence_label": "",
       "updated": "2024-05-17T18:08:08.219Z",
-      "bucket": "upcoming"
+      "bucket": "today"
     },
     {
       "key": "fluxodigital2017@gmail.com::7n3j750kkpa1oe6v2m0hn8cod4",
@@ -3232,6 +3205,33 @@
       "recurrence_label": "",
       "updated": "2026-01-02T11:57:38.265Z",
       "bucket": "upcoming"
+    },
+    {
+      "key": "fluxodigital2017@gmail.com::ac8mjcsrpjhd708l1g7vflddtc",
+      "id": "ac8mjcsrpjhd708l1g7vflddtc",
+      "calendar_id": "fluxodigital2017@gmail.com",
+      "calendar_name": "fluxodigital2017@gmail.com",
+      "summary": "Prazo Final: Bolsas Internas «Professor do Futuro» 2026-2027 (INAGBE / Banco Mundial)",
+      "description": "Encerramento do período de candidaturas ao Programa de Bolsas de Estudo Interna «Professor do Futuro» 2026-2027 (2.073 vagas patrocinadas pelo Banco Mundial via INAGBE), destinado a cidadãos angolanos até 25 anos (ou 35 anos para candidatos…",
+      "location": "Online (Portal Oficial do INAGBE)",
+      "start": "2026-12-24T09:00:00+01:00",
+      "end": "2026-12-24T23:59:00+01:00",
+      "date": "2026-12-24",
+      "time": "09:00",
+      "end_date": "2026-12-24",
+      "end_time": "23:59",
+      "all_day": false,
+      "status": "confirmed",
+      "html_link": "https://www.google.com/calendar/event?eid=YWM4bWpjc3JwamhkNzA4bDFnN3ZmbGRkdGMgZmx1eG9kaWdpdGFsMjAxN0Bt",
+      "meet_link": "",
+      "organizer": "fluxodigital2017@gmail.com",
+      "attendees": [],
+      "attendees_count": 0,
+      "recurring": false,
+      "recurrence": [],
+      "recurrence_label": "",
+      "updated": "2026-12-17T05:17:55.702Z",
+      "bucket": "past"
     },
     {
       "key": "fluxodigital2017@gmail.com::2cdcllajgsnquv49dtkdh1faj4",
