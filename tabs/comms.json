@@ -1,18 +1,43 @@
 {
   "schema": "hyperbrain.tab.comms.v1",
-  "generated_at": "2026-12-24T17:32:11.976Z",
+  "generated_at": "2026-12-24T18:40:04.658Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-24"
   },
-  "total": 21,
+  "total": 22,
   "counts": {
-    "followups": 18,
+    "followups": 19,
     "followups_profissional": 2,
-    "followups_pessoal": 16,
+    "followups_pessoal": 17,
     "memory": 3
   },
   "followups": [
+    {
+      "id": "followup:943-053-468",
+      "contact": "943 053 468",
+      "aliases": [
+        "943 053 468"
+      ],
+      "phone": "",
+      "scope": "pessoal",
+      "attempts": 1,
+      "channels": [
+        "Telefone"
+      ],
+      "last_date": "2026-12-24",
+      "last_time": "19:38",
+      "timestamp": "2026-12-24 19:38",
+      "note": "Chamada não atendida",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "time": "19:38",
+          "channel": "Telefone",
+          "summary": "Chamada não atendida"
+        }
+      ]
+    },
     {
       "id": "followup:hiv-certooo",
       "contact": "HIV CERTOOO",
