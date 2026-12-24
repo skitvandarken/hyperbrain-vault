@@ -1,36 +1,30 @@
 {
   "schema": "hyperbrain.tab.acsa_ai.v1",
-  "generated_at": "2026-12-23T06:35:51.108Z",
-  "source_generated_at": "2026-12-23T06:35:27.997Z",
-  "overview": "Ambos os canais foram atualizados hoje às 08:34 sem ação registada: REDES SOCIAIS | Aprovações acumula 32 mensagens com valor alto, enquanto Website DespertaI tem apenas 3. O que exige decisão agora é perceber se as aprovações estão paradas à espera de alguém e se o Website DespertaI precisa de agenda ou decisão. Só existem metadados, pelo que a leitura dos fios é o passo seguinte.",
+  "generated_at": "2026-12-24T22:35:46.011Z",
+  "source_generated_at": "2026-12-24T15:50:29.155Z",
+  "overview": "Samuel Carvalho está prestes a enviar a maquete para aprovação nas redes sociais, o que exige revisão imediata. A equipa de Marketing trocou saudações de Natal, sem ação pendente. A caminhada ao Pôr do Sol foi cancelada, não havendo bloqueios.",
   "top_actions": [
     {
       "id": "teams:channel:redes-sociais-aprovacoes",
-      "action": "Ler o fio e desbloquear aprovações pendentes",
-      "why": "32 mensagens num canal de aprovações sem ação registada pode indicar pedidos parados.",
-      "owner": "tu"
-    },
-    {
-      "id": "teams:channel:website-despertai",
-      "action": "Confirmar pendências e necessidade de agenda",
-      "why": "Canal com 3 mensagens e categoria Reunião, sem decisão formalizada.",
+      "action": "Rever e aprovar maquete",
+      "why": "Envio iminente exige decisão",
       "owner": "equipa"
     }
   ],
   "stats": {
     "total": 39,
-    "analyzed": 2,
-    "reused": 37
+    "analyzed": 3,
+    "reused": 36
   },
   "items": {
     "teams:channel:redes-sociais-aprovacoes": {
-      "hash": "74869dcb1d8233d1",
-      "insight": "Canal REDES SOCIAIS | Aprovações com 32 mensagens, valor alto e nenhuma ação registada às 08:34; só há metadados, falta ler o fio para saber o que está bloqueado.",
-      "why": "Volume elevado num canal de aprovações sem decisão registada sugere pedidos à espera de quem aprove.",
-      "next_action": "Ler o fio, listar aprovações pendentes e atribuir decisor.",
-      "owner": "tu",
+      "hash": "bfb5d3331e5263ce",
+      "insight": "Maquete de redes sociais prestes a ser enviada para aprovação; decisão necessária para avançar.",
+      "why": "Samuel Carvalho anunciou envio imediato; aprovação bloqueia publicação.",
+      "next_action": "Rever conteúdo e dar feedback",
+      "owner": "equipa",
       "priority": "alta",
-      "confidence": "media"
+      "confidence": "alta"
     },
     "teams:channel:alinhamento-mkt-digital-estrategia-vertical": {
       "hash": "7d07358d4fe81c7c",
@@ -69,13 +63,13 @@
       "confidence": "media"
     },
     "teams:meeting:marketing-sprint-planning-meetings": {
-      "hash": "41fa3f47af550227",
-      "insight": "Hoje (21/12), no Sprint Planning, foi comunicada a reorganização das pastas SharePoint 2026 com remoção de duplicados e aviso de que nada foi apagado; 12 mensagens, cinco participantes.",
-      "why": "Reorganização pode quebrar links partilhados e gerar confusão sobre ficheiros movidos ou eliminados.",
-      "next_action": "Validar com a equipa se links e acessos às pastas reorganizadas continuam funcionais.",
-      "owner": "equipa",
-      "priority": "media",
-      "confidence": "media"
+      "hash": "3e3124f917c4f6ca",
+      "insight": "Troca de saudações de Natal sem ação pendente; apenas ruído social.",
+      "why": "Mensagens focadas em felicitações, sem discussão operacional.",
+      "next_action": "Nenhuma ação necessária",
+      "owner": "—",
+      "priority": "baixa",
+      "confidence": "alta"
     },
     "outlook:2026-12-14:22:01:Proposta de BrandBook": {
       "hash": "69fa0d040e042a2c",
@@ -123,10 +117,10 @@
       "confidence": "media"
     },
     "teams:channel:ac-angola": {
-      "hash": "c0701d780d07fb4c",
-      "insight": "Anúncio social sobre a caminhada ao Pôr do Sol, antes reagendada para 04/12; a mensagem apenas comunica uma atualização e não contém pedido, bloqueio ou decisão operacional.",
-      "why": "É um anúncio recreativo sem impacto nas operações ou na tomada de decisão.",
-      "next_action": "Nenhuma ação necessária; arquivar como informação.",
+      "hash": "47b5fedb38050007",
+      "insight": "Caminhada ao Pôr do Sol cancelada; não há bloqueios ou ações pendentes.",
+      "why": "Evento reagendado e depois cancelado; comunicação é apenas informativa.",
+      "next_action": "Nenhuma ação necessária",
       "owner": "—",
       "priority": "baixa",
       "confidence": "alta"
