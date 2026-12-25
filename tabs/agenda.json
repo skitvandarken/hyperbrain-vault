@@ -1,8 +1,17 @@
 {
   "schema": "hyperbrain.tab.agenda.v1",
-  "generated_at": "2026-12-25T14:55:28.819Z",
+  "generated_at": "2026-12-25T15:00:31.507Z",
   "reference_day": "2026-12-25",
-  "calendars": [],
+  "calendars": [
+    {
+      "id": "pt.ao#holiday@group.v.calendar.google.com",
+      "name": "Feriados em Angola"
+    },
+    {
+      "id": "fluxodigital2017@gmail.com",
+      "name": "fluxodigital2017@gmail.com"
+    }
+  ],
   "total": 349,
   "counts": {
     "today": 4,
