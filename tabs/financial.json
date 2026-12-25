@@ -1,13 +1,21 @@
 {
   "schema": "hyperbrain.tab.financial.v1",
-  "generated_at": "2026-12-25T14:10:11.834Z",
+  "generated_at": "2026-12-25T18:40:28.155Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-25"
   },
-  "total": 117,
+  "total": 118,
   "latest_day": "2026-12-25",
   "items": [
+    {
+      "date": "2026-12-25",
+      "at": "19:39",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Compra — Veja aqui o detalhe da sua compra"
+    },
     {
       "date": "2026-12-25",
       "at": "15:06",
