@@ -1,7 +1,7 @@
 {
   "schema": "hyperbrain.tab.agenda.v1",
-  "generated_at": "2026-12-25T22:15:25.802Z",
-  "reference_day": "2026-12-25",
+  "generated_at": "2026-12-25T23:00:31.767Z",
+  "reference_day": "2026-12-26",
   "calendars": [
     {
       "id": "pt.ao#holiday@group.v.calendar.google.com",
@@ -14,9 +14,9 @@
   ],
   "total": 349,
   "counts": {
-    "today": 4,
+    "today": 3,
     "upcoming": 114,
-    "past": 231,
+    "past": 232,
     "recurring": 4
   },
   "items": [
@@ -99,33 +99,6 @@
       "recurrence": [],
       "recurrence_label": "",
       "updated": "2026-12-10T20:45:35.692Z",
-      "bucket": "today"
-    },
-    {
-      "key": "pt.ao#holiday@group.v.calendar.google.com::20261225_01186be4v9qt6m6e4dk59ouj9s",
-      "id": "20261225_01186be4v9qt6m6e4dk59ouj9s",
-      "calendar_id": "pt.ao#holiday@group.v.calendar.google.com",
-      "calendar_name": "Feriados em Angola",
-      "summary": "Natal",
-      "description": "Feriado",
-      "location": "",
-      "start": "2026-12-25",
-      "end": "2026-12-26",
-      "date": "2026-12-25",
-      "time": "",
-      "end_date": "2026-12-25",
-      "end_time": "",
-      "all_day": true,
-      "status": "confirmed",
-      "html_link": "https://www.google.com/calendar/event?eid=MjAyNjEyMjVfMDExODZiZTR2OXF0Nm02ZTRkazU5b3VqOXMgcHQuYW8jaG9saWRheUB2",
-      "meet_link": "",
-      "organizer": "Feriados em Angola",
-      "attendees": [],
-      "attendees_count": 0,
-      "recurring": false,
-      "recurrence": [],
-      "recurrence_label": "",
-      "updated": "2024-05-17T18:08:08.219Z",
       "bucket": "today"
     },
     {
@@ -3205,6 +3178,33 @@
       "recurrence_label": "",
       "updated": "2026-01-02T11:57:38.265Z",
       "bucket": "upcoming"
+    },
+    {
+      "key": "pt.ao#holiday@group.v.calendar.google.com::20261225_01186be4v9qt6m6e4dk59ouj9s",
+      "id": "20261225_01186be4v9qt6m6e4dk59ouj9s",
+      "calendar_id": "pt.ao#holiday@group.v.calendar.google.com",
+      "calendar_name": "Feriados em Angola",
+      "summary": "Natal",
+      "description": "Feriado",
+      "location": "",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "date": "2026-12-25",
+      "time": "",
+      "end_date": "2026-12-25",
+      "end_time": "",
+      "all_day": true,
+      "status": "confirmed",
+      "html_link": "https://www.google.com/calendar/event?eid=MjAyNjEyMjVfMDExODZiZTR2OXF0Nm02ZTRkazU5b3VqOXMgcHQuYW8jaG9saWRheUB2",
+      "meet_link": "",
+      "organizer": "Feriados em Angola",
+      "attendees": [],
+      "attendees_count": 0,
+      "recurring": false,
+      "recurrence": [],
+      "recurrence_label": "",
+      "updated": "2024-05-17T18:08:08.219Z",
+      "bucket": "past"
     },
     {
       "key": "fluxodigital2017@gmail.com::ac8mjcsrpjhd708l1g7vflddtc",
