@@ -1,13 +1,21 @@
 {
   "schema": "hyperbrain.tab.financial.v1",
-  "generated_at": "2026-12-24T23:20:28.677Z",
+  "generated_at": "2026-12-25T14:10:11.834Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-25"
   },
-  "total": 116,
-  "latest_day": "2026-12-24",
+  "total": 117,
+  "latest_day": "2026-12-25",
   "items": [
+    {
+      "date": "2026-12-25",
+      "at": "15:06",
+      "app": "LinkedIn",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Eugene Kaspersky publicou — A cross-chain bridge, a logic flaw, and a crypto heist worth over $7 million ⏎ In July 2026, the bridge linking the Verus and Ethereum blockchains came under attack. The twist? The attacker didn’t steal a single key or forge a single signature. They slipped the bridge a signed message that Verus read one way and Ethereum another. ⏎ First came a tiny, perfectly legitimate transfer to establish trust. Then came fabricated proof. And the bridge duly paid out millions no one had ever sent. ⏎ The moral of the story (and this goes well beyond crypto)? A valid signature tells you WHO signed a messag…"
+    },
     {
       "date": "2026-12-24",
       "at": "23:02",

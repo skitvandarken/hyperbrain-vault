@@ -1,15 +1,15 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-25T01:05:28.004Z",
+  "generated_at": "2026-12-25T14:10:12.248Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-25"
   },
-  "total": 109,
+  "total": 110,
   "counts": {
     "webinar": 5,
     "evento": 14,
-    "seguranca": 17,
+    "seguranca": 18,
     "noticia": 47,
     "produto": 8,
     "outro": 18
@@ -280,6 +280,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "WiFi NOW — April 19-21 2027: WWC is back - with more wireless insights & more reasons to join! ⏎ Now covering Wi-Fi, UWB, Bluetooth, & emerging wireless tech - don't miss it. ⏎ Wi-Fi NOW Announcement ⏎ View this email in your browser ⏎ WWC is back - with more wireless insights & more reasons to join! ⏎ The next era of wireless innovation is taking shape: AI is transforming how networks are designed, managed, and experienced. Wi-Fi 8 is bringing a new focus on reliability and performance, while UWB, Wi-Fi HaLow, and Bluetooth are creating new opportunities across personal devices as well as industry. ⏎ N…"
+    },
+    {
+      "subcategory": "seguranca",
+      "type": "Segurança",
+      "topic": "iPhone malware. Again.",
+      "body": "I haven’t been a big fan of Apple products for quite a while now. Why? Well, for one thing, Apple’s ecosystems are closed (and clunky). I’ve also run into the occasional Mac user o…",
+      "date": "2026-12-25",
+      "at": "15:06",
+      "platform": "LinkedIn",
+      "source": "Eugene Kaspersky",
+      "app": "LinkedIn",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Eugene Kaspersky publicou — iPhone malware. Again. ⏎ I haven’t been a big fan of Apple products for quite a while now. Why? Well, for one thing, Apple’s ecosystems are closed (and clunky). I’ve also run into the occasional Mac user online who’s downright militant about how much they love their gadgets. And then there’s Triangulation, of course. ⏎ But there’s no denying Apple’s products are popular, and you don’t get that popular for nothing. I suppose they do have their good points! One that’s been touted for years is the security of iOS. It’s a closed ecosystem, so malware writers have a hard time getting inside. ⏎ And…"
     },
     {
       "subcategory": "seguranca",
