@@ -1,22 +1,24 @@
-## [2026-12-25 07:33] Resumo do Ciclo
+## [2026-12-25 10:01] Resumo do Ciclo
 
 
 ### Crítico / Ação Necessária
-- OpenRouter: nova sessão OAuth não reconhecida (IP angolano) requer verificação de segurança da conta
-- SPACEALL: solicitações de proposta de 3 novos clientes (Ango muzik, Ernesto cervic, Vida Nova Raimundo LDA) aguardam análise e resposta
-- Support tickets AngolanVPN: 3 pedidos de suporte técnico para conexão (Ernesto Gabriel, Abdulay Lay, Ana Ngeve Eliseu)
+- Acesso não reconhecido ao OpenRouter via OAuth em Angola requer verificação imediata e eventual sign out do dispositivo
+- 5 solicitações de proposta da SPACEALL através do AngolanVPN Enterprise App aguardam resposta técnica e comercial
+- Suporte técnico AngolanVPN tem 4 tickets pendentes sobre conexão e funcionamento da aplicação
 
 ### Movimentos Financeiros & Pagamentos
 _(nada a assinalar)_
 
 ### Operacional & Negócio
-- **SPACEALL (Gmail)**: 3 novos leads do AngolanVPN Enterprise App: provedor de serviços, comércio & retalho com solicitações de interligação privada ponto-a-ponto
-- **VEXTN Business Case (Gmail)**: resposta de Augusto com cenário-base conservador (receita 841k USD, EBITDA 465k USD em 2031) e lacunas já tratadas
-- **Desenvolvimento VEXTN (Gmail/Outlook)**: troca de links para download da v0.2.4 e token de configuração para ambiente de controlo
-- **Capacitação (WhatsApp)**: menções da FullCycle sobre MBA Engenharia de Software com IA para 2027 (30+ projetos, acesso vitalício)
+- **SPACEALL**: influxo de leads do AngolanVPN Enterprise App - 5 empresas (provedor de serviços, comércio, medicina natural) solicitam interligação privada ponto-a-ponto em Angola
+- **VEXTN Business Case**: cenário-base conservador apresentado por Augusto, com receita projetada de 841k USD e EBITDA 465k USD em 2031
+- **Desenvolvimento VEXTN**: circulação de artefactos da v0.2.4 entre contas, token de configuração para ambiente de controlo gerado
+- **Capacitação**: múltiplas menções do MBA Engenharia de Software com IA da FullCycle para 2027 com 30+ projetos práticos
+- **Viagem de emergência**: Sr. António deslocou-se ao Bié para resolver trabalhos pendentes
 
 ### Ruído / Informativo (Agrupado)
-- **WhatsApp Business** (7 temas): promoção imobiliária (2), mensagens de Natal da equipa (3), menções de MBA (2), música angolana (1)
-- **Gmail** (8): atualizações de contagem (4), convite Claude Team (1), notificação GitHub (1), emails técnicos (2)
-- **Outlook** (3): repetição de emails sobre VEXTN Connect (links e token)
-- **YouTube** (2): conteúdos humorísticos sci-fi e tutorial técnico sobre CAP Theorem
+- **WhatsApp Business** (9 temas): promoções imobiliárias repetidas (2), mensagens de Natal (3), marketing de cursos (2), música/hiperligações (2)
+- **Gmail** (18): atualizações de contagem (5), emails técnicos (4), suporte AngolanVPN (4), propostas SPACEALL (3), convites (2)
+- **Outlook** (3): troca repetida de emails sobre VEXTN Connect com links e token
+- **YouTube** (4): conteúdos humorísticos (3), tutorial técnico CAP Theorem (1)
+- **Instagram** (3): curtidas em foto e story, mensagem pendente
