@@ -1,10 +1,36 @@
 {
   "counts": {
     "compra": 124,
-    "venda": 35
+    "venda": 37
   },
-  "generated_at": "2026-12-25T01:05:33Z",
+  "generated_at": "2026-12-25T02:05:36Z",
   "oportunidades": [
+    {
+      "categoria": "venda",
+      "contato": "958317502",
+      "descricao": "[Solici…] Consultório de medicina natural Vida Nova Raimundo LDA - NIF: 007396701HO048 · SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL · Nome do Responsável: Raimundo kanguende · Empresa: Consultório de medi…",
+      "fonte": "Gmail",
+      "horario": "2026-12-25 03:02:00",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Solici…] Consultório de medicina natural Vida Nova Raimundo LDA - NIF: 007396701HO048"
+    },
+    {
+      "categoria": "venda",
+      "contato": "943127125",
+      "descricao": "[Solici…] Ernesto cervic - NIF: 54485862 · SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL · Nome do Responsável: Ernesto Gabriel · Empresa: Ernesto cervic · NIF da Empresa: 54485862 · E-mail Corporativo: erne…",
+      "fonte": "Gmail",
+      "horario": "2026-12-25 03:02:00",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Solici…] Ernesto cervic - NIF: 54485862"
+    },
     {
       "categoria": "venda",
       "contato": "943127125",
@@ -2198,5 +2224,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 159
+  "total": 161
 }
