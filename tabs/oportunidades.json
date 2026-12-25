@@ -1,10 +1,23 @@
 {
   "counts": {
     "compra": 124,
-    "venda": 34
+    "venda": 35
   },
-  "generated_at": "2026-12-24T23:25:33Z",
+  "generated_at": "2026-12-25T01:05:33Z",
   "oportunidades": [
+    {
+      "categoria": "venda",
+      "contato": "943127125",
+      "descricao": "[Solicitação de Proposta] Ernesto cervic - NIF: 54485862 · SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL · Nome do Responsável: Ernesto Gabriel · Empresa: Ernesto cervic · NIF da Empresa: 54485862 · E-mail C…",
+      "fonte": "Gmail",
+      "horario": "2026-12-25 02:00:00",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Solicitação de Proposta] Ernesto cervic - NIF: 54485862"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -2185,5 +2198,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 158
+  "total": 159
 }

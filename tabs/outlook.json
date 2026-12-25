@@ -1,15 +1,15 @@
 {
   "schema": "hyperbrain.tab.outlook.v1",
-  "generated_at": "2026-12-24T23:20:29.020Z",
+  "generated_at": "2026-12-25T01:05:28.186Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-25"
   },
-  "total": 49,
+  "total": 50,
   "counts": {
     "acao": 3,
     "agenda": 11,
-    "negocio": 20,
+    "negocio": 21,
     "oficial": 2,
     "operacional": 13
   },
@@ -209,6 +209,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Weekly Meeting | MKT & TelCables Nigeria — 10:00 - 11:00 ⏎ Reunião do Microsoft Teams"
+    },
+    {
+      "subcategory": "negocio",
+      "type": "Negócio",
+      "topic": "[Solicitação de Proposta] Ernesto cervic - NIF: 54485862",
+      "body": "SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL Nome do Responsável: Ernesto Gabriel Empresa: Ernesto cervic NIF da Empresa: 54485862 E-mail Corporativo: ernestogabriel8…",
+      "date": "2026-12-25",
+      "at": "02:00",
+      "platform": "Email",
+      "source": "Ernesto Gabriel",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Ernesto Gabriel — [Solicitação de Proposta] Ernesto cervic - NIF: 54485862 ⏎ SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL ⏎ Nome do Responsável: Ernesto Gabriel ⏎ Empresa: Ernesto cervic ⏎ NIF da Empresa: 54485862 ⏎ E-mail Corporativo: ernestogabriel836@gmail.co ⏎ Telefone / WhatsApp: 943127125 ⏎ Topologia de Ligação: Ponto A (Angola) ↔ Ponto B (em Angola) ⏎ Segmento de Indústria: Comércio & Retalho ⏎ Enviado via AngolanVPN Enterprise App"
     },
     {
       "subcategory": "negocio",

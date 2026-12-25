@@ -1,18 +1,18 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-25T01:00:29.063Z",
+  "generated_at": "2026-12-25T01:05:28.004Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-25"
   },
-  "total": 108,
+  "total": 109,
   "counts": {
     "webinar": 5,
     "evento": 14,
     "seguranca": 17,
     "noticia": 47,
     "produto": 8,
-    "outro": 17
+    "outro": 18
   },
   "items": [
     {
@@ -1288,6 +1288,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Better Stack — Herdr Desktop Keeps Your Agents Running When Your Laptop Sleeps"
+    },
+    {
+      "subcategory": "outro",
+      "type": "Outro",
+      "topic": "https://github.com/skitvandarken/vextn-connect/releases/download/v0.2.4/vextn-connect-setup-amd64.exe",
+      "body": "Lukeba Jorge <fluxodigital2017@gmail.com> escreveu (quinta, 24/12/2026 à(s) 23:25): > > https://github.com/skitvandarken/vextn-connect/releases/download/v0.2.4/vextn-connect-amd64.…",
+      "date": "2026-12-25",
+      "at": "02:00",
+      "platform": "Email",
+      "source": "mim",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "mim — https://github.com/skitvandarken/vextn-connect/releases/download/v0.2.4/vextn-connect-setup-amd64.exe ⏎ Lukeba Jorge <fluxodigital2017@gmail.com> escreveu (quinta, 24/12/2026 à(s) 23:25): ⏎ > ⏎ > https://github.com/skitvandarken/vextn-connect/releases/download/v0.2.4/vextn-connect-amd64.deb _(atualização)_"
     },
     {
       "subcategory": "outro",
