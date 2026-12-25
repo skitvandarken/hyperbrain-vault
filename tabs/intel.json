@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-24T23:30:26.288Z",
+  "generated_at": "2026-12-25T01:00:29.063Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-25"
@@ -1297,11 +1297,11 @@
       "date": "2026-12-25",
       "at": "00:26",
       "platform": "Email",
-      "source": "mim",
-      "app": "Gmail",
+      "source": "Lukeba Jorge",
+      "app": "Outlook",
       "tag": "GERAL",
       "title": "",
-      "text": "mim — https://github.com/skitvandarken/vextn-connect/releases/download/v0.2.4/vextn-connect-amd64.deb"
+      "text": "Lukeba Jorge — https://github.com/skitvandarken/vextn-connect/releases/download/v0.2.4/vextn-connect-amd64.deb"
     },
     {
       "subcategory": "outro",
@@ -1311,11 +1311,11 @@
       "date": "2026-12-25",
       "at": "00:26",
       "platform": "Email",
-      "source": "Lukeba Jorge",
-      "app": "Outlook",
+      "source": "mim",
+      "app": "Gmail",
       "tag": "GERAL",
       "title": "",
-      "text": "Lukeba Jorge — https://github.com/skitvandarken/vextn-connect/releases/download/v0.2.4/vextn-connect-amd64.deb"
+      "text": "mim — https://github.com/skitvandarken/vextn-connect/releases/download/v0.2.4/vextn-connect-amd64.deb"
     },
     {
       "subcategory": "outro",
