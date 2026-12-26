@@ -1,13 +1,29 @@
 {
   "schema": "hyperbrain.tab.financial.v1",
-  "generated_at": "2026-12-25T23:05:28.091Z",
+  "generated_at": "2026-12-26T09:50:15.452Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-26"
   },
-  "total": 119,
-  "latest_day": "2026-12-25",
+  "total": 121,
+  "latest_day": "2026-12-26",
   "items": [
+    {
+      "date": "2026-12-26",
+      "at": "10:45",
+      "app": "Gmail",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Host2Africa — Confirmação de pagamento da factura | Invoice Payment Confirmation ⏎ Caro SPACEALL COMERCIO E PREST DE SERVIÇOS (SPACEALL), ⏎ Este é um recibo de pagamento da Factura 1577 enviada 10/12/2026 ⏎ Revendedor Silver - fluxo-host.com (09/01/2027 - 08/02/2027) AOA7.990,00 AOA ⏎ ------------------------------------------------------ ⏎ Sub-total: AOA7.990,00 AOA ⏎ 14.00% IVA: AOA0,00 AOA ⏎ Crédito: AOA0,00 AOA ⏎ Total: AOA7.990,00 AOA ⏎ Montante: AOA7.990,00 AOA ⏎ Transação #: AC-43d486c3-ae97-4e95-a474-60d82ac8fb0c ⏎ Total pago: AOA7.990,00 AOA ⏎ Remanescente: AOA0,00 AOA ⏎ Estado: Pago ⏎ Poderá…"
+    },
+    {
+      "date": "2026-12-26",
+      "at": "10:45",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Pagamento de Serviço — Com valor de 7.990,00 (Kz) efetuado com sucesso"
+    },
     {
       "date": "2026-12-25",
       "at": "23:14",
