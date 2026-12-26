@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.tab.agenda.v1",
-  "generated_at": "2026-12-26T01:30:31.075Z",
+  "generated_at": "2026-12-26T07:59:56.196Z",
   "reference_day": "2026-12-26",
   "calendars": [
     {
@@ -12,10 +12,10 @@
       "name": "fluxodigital2017@gmail.com"
     }
   ],
-  "total": 349,
+  "total": 351,
   "counts": {
     "today": 3,
-    "upcoming": 114,
+    "upcoming": 116,
     "past": 232,
     "recurring": 4
   },
@@ -882,6 +882,60 @@
       "recurrence": [],
       "recurrence_label": "",
       "updated": "2024-05-17T18:08:32.650Z",
+      "bucket": "upcoming"
+    },
+    {
+      "key": "fluxodigital2017@gmail.com::t32dm1lju5q8crthutg77glk34",
+      "id": "t32dm1lju5q8crthutg77glk34",
+      "calendar_id": "fluxodigital2017@gmail.com",
+      "calendar_name": "fluxodigital2017@gmail.com",
+      "summary": "[Alerta 48h] BankingX Angola 2027 – Cimeira de Transformação Digital Bancária",
+      "description": "Lembrete antecipado (48h antes): A cimeira BankingX Angola 2027 realiza-se a 23 de fevereiro de 2027 (08h30–17h00) no HCTA Hotel, em Luanda. Confirme o seu convite ou passe de delegado junto da organização. · • Organização: Cogent Solutions…",
+      "location": "HCTA Hotel, Luanda, Angola",
+      "start": "2027-02-21T09:00:00+01:00",
+      "end": "2027-02-21T09:30:00+01:00",
+      "date": "2027-02-21",
+      "time": "09:00",
+      "end_date": "2027-02-21",
+      "end_time": "09:30",
+      "all_day": false,
+      "status": "confirmed",
+      "html_link": "https://www.google.com/calendar/event?eid=dDMyZG0xbGp1NXE4Y3J0aHV0Zzc3Z2xrMzQgZmx1eG9kaWdpdGFsMjAxN0Bt",
+      "meet_link": "",
+      "organizer": "fluxodigital2017@gmail.com",
+      "attendees": [],
+      "attendees_count": 0,
+      "recurring": false,
+      "recurrence": [],
+      "recurrence_label": "",
+      "updated": "2026-12-26T05:57:58.706Z",
+      "bucket": "upcoming"
+    },
+    {
+      "key": "fluxodigital2017@gmail.com::qc0fp1shav1he3dj76g5rakjl8",
+      "id": "qc0fp1shav1he3dj76g5rakjl8",
+      "calendar_id": "fluxodigital2017@gmail.com",
+      "calendar_name": "fluxodigital2017@gmail.com",
+      "summary": "BankingX Angola 2027: Cimeira de Transformação Digital do Sector Financeiro",
+      "description": "Conferência de tecnologia bancária e transformação digital do sector financeiro em Angola (10 prioridades tecnológicas, 16 sessões temáticas e networking). · Temas principais: · • Sistemas centrais, cloud e infra-estrutura resiliente · • Ci…",
+      "location": "HCTA Hotel, Luanda, Angola",
+      "start": "2027-02-23T08:30:00+01:00",
+      "end": "2027-02-23T17:00:00+01:00",
+      "date": "2027-02-23",
+      "time": "08:30",
+      "end_date": "2027-02-23",
+      "end_time": "17:00",
+      "all_day": false,
+      "status": "confirmed",
+      "html_link": "https://www.google.com/calendar/event?eid=cWMwZnAxc2hhdjFoZTNkajc2ZzVyYWtqbDggZmx1eG9kaWdpdGFsMjAxN0Bt",
+      "meet_link": "",
+      "organizer": "fluxodigital2017@gmail.com",
+      "attendees": [],
+      "attendees_count": 0,
+      "recurring": false,
+      "recurrence": [],
+      "recurrence_label": "",
+      "updated": "2026-12-26T05:57:58.576Z",
       "bucket": "upcoming"
     },
     {
