@@ -1,22 +1,23 @@
-## [2026-12-26 09:01] Resumo do Ciclo
+## [2026-12-26 10:01] Resumo do Ciclo
 
 
 ### Crítico / Ação Necessária
-- _(nada a assinalar)_
+- Suporte técnico pendente: múltiplos pedidos de cliente Celestino e Elisandro Popula à AngolanVPN para rede "muito fraca" e aumento de frequência.
+- Acesso bloqueado: cliente Mr. Pemba solicita nova senha para o SITE FADEN após saudações de Natal.
 
 ### Movimentos Financeiros & Pagamentos
 - _(nada a assinalar)_
 
 ### Operacional & Negócio
-- **MBA Full Cycle:** Persistência na prospecção de MBA em Engenharia de Software com IA com 30 projetos práticos, condições especiais e acesso vitalício.
-- **Anúncio imobiliário:** Continuação da divulgação de moradia T-2 no Morro-Bento com quintal alpendrado e estacionamento para três viaturas.
-- **Capacitação artística:** Partilha repetida de conteúdo do underground lusófono e homenagem ao Pier Doog no movimento Horrorcore 2.0.
-- **Relacionamento institucional:** Saudação de Natal do Gabinete de Marketing da AC e notificação de aniversário de colaboradora da Angola Cables.
-- **Suporte técnico:** Cliente Celestino reporta rede muito fraca na zona e solicita aumento de frequência à AngolanVPN.
+- **Consolidação de negócio VEXTN:** SPACEALL envia business case atualizado com cenários base, otimista e conservador, receita projetada de 841.968 USD (EBITDA 465.450 USD) até 2031.
+- **Capacitação profissional:** Full Cycle mantém campanha para MBA em Engenharia de Software com IA; Microsoft Partner Skilling Hub oferece microskilling em AI Economics e FinOps.
+- **Suporte técnico & TI:** Aviso do Gmail sobre limite de armazenamento que afetará funcionamento; Microsoft Security alerta para ataques autónomos a ASP.NET/IIS.
+- **Relacionamento institucional:** Continuação de saudações de Natal do Gabinete de Marketing da AC; notificação de aniversário da colaboradora Delcia Cambolo Gomes.
+- **Setor Wi-Fi/ IoT:** Boletins da Wi-Fi NOW e Z-Wave Alliance destacam inovações, premiações e guia técnico para Wi-Fi HaLow.
 
 ### Ruído / Informativo (Agrupado)
-- **Instagram** (35+): Atividade intensa no grupo \"Bomshot’s Soldiers Of Armageddon\" com envio de reels, vídeos, fotos e múltiplas mensagens de conversa.
-- **WhatsApp Business** (1000+): Espalhamento massivo de anúncios imobiliários, conteúdos familiares, discussões sobre hip-hop e actualizações de propostas comerciais.
-- **YouTube** (4+): Conteúdo variado do canal The WTF Zone (weirdcore/horror, sci-fi/comedy) e reflexões do canal O Comando.
-- **Gmail** (3): Reporte de cliente sobre rede fraca e pedido de suporte técnico à AngolanVPN.
-- **Messenger** (2+): Mensagens nos grupos \"HORRORCORE 2.0\" e \"Dogmatismo e Pragmatismo (Ideologia Ektplzmika)\".
+- **Instagram** (40+): Atividade contínua no grupo "Bomshot’s Soldiers Of Armageddon" com partilha de músicas, reels, fotos e voz.
+- **WhatsApp Business** (1500+): Flood de anúncios imobiliários repetidos, links de conteúdo familiar, underground lusófono e discussões de hip-hop.
+- **Gmail** (40+): Newsletter de tecnologia (Wi-Fi NOW, Z-Wave, Microsoft), alertas de segurança e emails de suporte.
+- **YouTube** (6+): Conteúdo variado do The WTF Zone (horror, sci-fi, comédia) e reflexões do O Comando.
+- **Messenger/ SimpleX** (5+): Conversas pessoais e discussões técnicas sobre agents e llamafile.
