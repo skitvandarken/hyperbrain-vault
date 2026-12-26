@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 127,
+    "compra": 128,
     "venda": 37
   },
-  "generated_at": "2026-12-26T10:00:17Z",
+  "generated_at": "2026-12-26T10:30:22Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "FALO COM O DIREITO · ARRENDAMENTO DE UM APARTAMENTO TIPOLOGIA T3 · LOCALIZAÇÃO: MORRO BENTO PARAGEM DAS MULHERES · 3-QUARTOS (2 DELES SUÍTE) · 1- SALA · 1-COZINHA · 1- WC DE APOIO · CONDIÇÕES: · LADRILHADO, TECTO FALÇO,T…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-26 11:25:00",
+      "localizacao": "MORRO BENTO PARAGEM DAS MULHERES",
+      "preco": "170 MIL",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "ARRENDAMENTO DE UM APARTAMENTO TIPOLOGIA T3"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -2266,5 +2280,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 164
+  "total": 165
 }
