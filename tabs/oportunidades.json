@@ -1,10 +1,52 @@
 {
   "counts": {
-    "compra": 124,
+    "compra": 127,
     "venda": 37
   },
-  "generated_at": "2026-12-25T02:05:36Z",
+  "generated_at": "2026-12-26T10:00:17Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "🏠EM ARRENDAMENTO APARTAMENTO T.3 NO ZANGO ZERO VIDA PACÍFICA ZONA1 · 👀O APARTAMENTO ESTÁ NO QUARTO ANDAR · PREÇO 350.000.00 NEGOCIÁVEL COM O PROPRIETÁRIO · 🏠A CASA CONTÉM OS SEGUINTES COMPARTIMENTOS · 1°SALA · 3°QUARTOS…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-26 10:59:00",
+      "localizacao": "",
+      "preco": "350.000.00",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "EM ARRENDAMENTO APARTAMENTO T.3 NO ZANGO ZERO VIDA PACÍFICA ZONA1"
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "COISA BOA NÃO DEMORA · ARRENDA-SE UMA T2 PRIVADO NUMA RUA ASFALTADA NO MORRO BENTO. · 2 QUARTOS SÃO SUÍTES · 1 SALA VASTA · 1 COZINHA · 1 Wc de apoio no quintal. · * CONDIÇÃO: LADRILHADA, TETO PLACA, ESTACIONAMENTO PARA…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-26 10:57:00",
+      "localizacao": "MORRO BENTO",
+      "preco": "300mil KZ",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "ARRENDA-SE UMA T2 PRIVADO NUMA RUA ASFALTADA NO MORRO BENTO."
+    },
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "ARRENDA-SE APARTAMENTO T2 NO RESIDENCIAL CLIMÁTIZADO · LOCALIZADO NO MORRO BENTO IMETRO · PREÇO 300 MIL FIXO REEMBOLSO · DISCRIÇÃO · 2 QUARTOS UM DELES SUÍTE · 1 SALA · COZINHA COM ARMÁRIO · WC · CONDIÇÕES · MUSAICADO TE…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-26 10:55:00",
+      "localizacao": "MORRO BENTO IMETRO",
+      "preco": "300 MIL",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "ARRENDA-SE APARTAMENTO T2 NO RESIDENCIAL CLIMÁTIZADO"
+    },
     {
       "categoria": "venda",
       "contato": "958317502",
@@ -2224,5 +2266,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 161
+  "total": 164
 }
