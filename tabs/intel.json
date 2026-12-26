@@ -1,16 +1,16 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-25T23:05:28.272Z",
+  "generated_at": "2026-12-26T18:35:15.511Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-26"
   },
-  "total": 110,
+  "total": 111,
   "counts": {
     "webinar": 5,
     "evento": 14,
     "seguranca": 18,
-    "noticia": 47,
+    "noticia": 48,
     "produto": 8,
     "outro": 18
   },
@@ -532,6 +532,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Eugene Kaspersky publicou — * On the benefits of total distrust – or a farewell to corporate VPN * ⏎ Corporate VPN is a technology of great historical importance: it’s what first made remote work a normal part of working life. The peak came during covid: without VPNs, mass remote-working simply wouldn’t have taken off. ⏎ But mass adoption also exposed the model’s limitations. By its very nature, a VPN doesn’t give the user access to a specific service; instead, it hands them the keys to an entire network or subnet. From there, the all-too-familiar fun begins: vulnerable gateways, stolen credentials, sprawling exceptions…"
+    },
+    {
+      "subcategory": "noticia",
+      "type": "Notícia",
+      "topic": "Knowledge Brief: What happens when a warehouse robot loses Wi-Fi?",
+      "body": "Plus: Three embedded wireless architectures, and how EasyMesh coordinates whole-home Wi-Fi. DECEMBER 26, 2026 Weekly Knowledge Brief When warehouse robots lose Wi-Fi, more on embed…",
+      "date": "2026-12-26",
+      "at": "19:31",
+      "platform": "Email",
+      "source": "WiFi NOW",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "WiFi NOW — Knowledge Brief: What happens when a warehouse robot loses Wi-Fi? ⏎ Plus: Three embedded wireless architectures, and how EasyMesh coordinates whole-home Wi-Fi. ⏎ View this email in your browser ⏎ DECEMBER 26, 2026 ⏎ Weekly Knowledge Brief ⏎ When warehouse robots lose Wi-Fi, more on embedded wireless & EasyMesh ⏎ [TECHNOLOGY GUIDES] ⏎ Physical AI Part One: What happens when a warehouse robot loses Wi-Fi? ⏎ Physical AI helps machines interpret what their sensors tell them, make decisions, and act. So what happens when a robot turns out of the aisle and loses contact with the fleet manager? Read…"
     },
     {
       "subcategory": "noticia",
