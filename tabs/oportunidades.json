@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 128,
+    "compra": 129,
     "venda": 37
   },
-  "generated_at": "2026-12-26T10:30:22Z",
+  "generated_at": "2026-12-26T10:40:21Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "T4 Em Arrendamento No Morro-Bento Beira Estrada Principal · ATT: 100.000,00 ANUAL TEM ALTERAÇÕES POR CONTA DO PROPRIETÁRIO. · CASO TIVER DÚVIDA QUE PROPRIETÁRIO NÃO MEXER NO IMÓVEL PODE PAGAR 6 MESES OUTROS 6 MESES COLOC…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-26 11:37:00",
+      "localizacao": "Morro-Bento Beira Estrada Principal",
+      "preco": "100.000",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "T4 Em Arrendamento No Morro-Bento Beira Estrada Principal"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -2280,5 +2294,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 165
+  "total": 166
 }
