@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 129,
+    "compra": 130,
     "venda": 37
   },
-  "generated_at": "2026-12-26T10:40:21Z",
+  "generated_at": "2026-12-26T15:20:24Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "ARRENDA-SE ESTA SUÍTE COM COZINHA LOCALIZADO NO MORRO BENTO KIKAGIL · PREÇO 65.000 até 60.000 kz 6 meses · 50. MIL pagamento 10 meses · CONDIÇÕES · MUSAICADO TETO FALSO AGUA DA REDE TANQUE DE ÁGUA QUINTAL 2 CASAS · DESLO…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-26 16:17:00",
+      "localizacao": "MORRO BENTO KIKAGIL",
+      "preco": "65.000",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "ARRENDA-SE ESTA SUÍTE COM COZINHA LOCALIZADO NO MORRO BENTO KIKAGIL"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -2294,5 +2308,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 166
+  "total": 167
 }
