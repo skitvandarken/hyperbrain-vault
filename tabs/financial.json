@@ -1,13 +1,21 @@
 {
   "schema": "hyperbrain.tab.financial.v1",
-  "generated_at": "2026-12-26T09:50:15.452Z",
+  "generated_at": "2026-12-26T12:10:38.799Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-26"
   },
-  "total": 121,
+  "total": 122,
   "latest_day": "2026-12-26",
   "items": [
+    {
+      "date": "2026-12-26",
+      "at": "13:07",
+      "app": "Mensagens",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Africell — Esgotaste 100% do teu pacote (Afrinet_12GB_7D_4000kz). Aproveita descontos na App MyAfricell ou marca *123*1# e usa Multicaixa Express. _(atualização)_"
+    },
     {
       "date": "2026-12-26",
       "at": "10:45",
