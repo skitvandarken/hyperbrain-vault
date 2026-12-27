@@ -1,18 +1,43 @@
 {
   "schema": "hyperbrain.tab.comms.v1",
-  "generated_at": "2026-12-26T23:25:15.607Z",
+  "generated_at": "2026-12-27T16:10:16.474Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-27"
   },
-  "total": 22,
+  "total": 23,
   "counts": {
-    "followups": 19,
+    "followups": 20,
     "followups_profissional": 2,
-    "followups_pessoal": 17,
+    "followups_pessoal": 18,
     "memory": 3
   },
   "followups": [
+    {
+      "id": "followup:956-587-047",
+      "contact": "956 587 047",
+      "aliases": [
+        "956 587 047"
+      ],
+      "phone": "",
+      "scope": "pessoal",
+      "attempts": 1,
+      "channels": [
+        "SMS"
+      ],
+      "last_date": "2026-12-27",
+      "last_time": "17:09",
+      "timestamp": "2026-12-27 17:09",
+      "note": "SMS: «Ja cheguei cota obrigado»",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "time": "17:09",
+          "channel": "SMS",
+          "summary": "SMS: «Ja cheguei cota obrigado»"
+        }
+      ]
+    },
     {
       "id": "followup:943-053-468",
       "contact": "943 053 468",
