@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 131,
+    "compra": 132,
     "venda": 40
   },
-  "generated_at": "2026-12-27T16:35:51Z",
+  "generated_at": "2026-12-27T22:15:33Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "Mencionou todas as pessoas: ~ Adef Star Winner: ARRENDAMENTO DISPONÍVEL T0 · Chão liso está bem localizada no hotel sushaine · - água canalizada com tanque · - luz da rede ·. · - · Modalidade de pagamento: / semestral ·…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-27 23:14:00",
+      "localizacao": "izada no hotel sushaine",
+      "preco": "4000mil",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Mencionou todas as pessoas: ~ Adef Star Winner: ARRENDAMENTO DISPONÍVEL T0"
+    },
     {
       "categoria": "venda",
       "contato": "900985443",
@@ -2361,5 +2375,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 171
+  "total": 172
 }
