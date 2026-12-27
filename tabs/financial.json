@@ -1,13 +1,29 @@
 {
   "schema": "hyperbrain.tab.financial.v1",
-  "generated_at": "2026-12-27T16:20:15.674Z",
+  "generated_at": "2026-12-27T19:05:28.994Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-27"
   },
-  "total": 132,
+  "total": 134,
   "latest_day": "2026-12-27",
   "items": [
+    {
+      "date": "2026-12-27",
+      "at": "20:02",
+      "app": "Mensagens",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "africell — Subscreveste ao Afrinet 5GB (7d) será renovado automaticamente em 2027-01-03 às 20:01. 2000kz será deduzido do teu saldo. Marca *123*2*2# para desativar a renovação automática. _(atualização)_"
+    },
+    {
+      "date": "2026-12-27",
+      "at": "20:02",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Pagamento de Serviço — Com valor de 2.000,00 (Kz) efetuado com sucesso"
+    },
     {
       "date": "2026-12-27",
       "at": "17:17",
