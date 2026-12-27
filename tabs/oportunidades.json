@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 132,
+    "compra": 133,
     "venda": 40
   },
-  "generated_at": "2026-12-27T22:15:33Z",
+  "generated_at": "2026-12-27T23:20:34Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "VENDE SE ESTÁ RESIDÊNCIA ❤️ T3 3.SALA.3.QUARTO 1.QUARTO SUITE E 2.QUARTO 😁 NORMAL. JAULA DE CÃES 🌜 ❤️. 2.CASA DE BANHO 🙈CASA TODA MOSAICADA TETO FALSO 😔ESPAÇO DE 20/30 CASA PRONTO🏢 A MORA 🙂↕️. ÁGUA LUZ DA REDE LOCALIZADO…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-28 00:16:00",
+      "localizacao": "BENFICA KIFICA PRÓXIMO DO BANCO BIC 💯. PREÇO 70 M",
+      "preco": "70 MiLHOES",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "VENDE SE ESTÁ RESIDÊNCIA ❤️ T3 3.SALA .3.QUARTO 1.QUARTO SUITE E 2.QUARTO 😁 NORMAL. JAULA…"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -2375,5 +2389,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 172
+  "total": 173
 }

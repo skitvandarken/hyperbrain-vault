@@ -1,9 +1,9 @@
 {
   "schema": "hyperbrain.tab.formacao.v1",
-  "generated_at": "2026-12-26T23:25:15.501Z",
+  "generated_at": "2026-12-27T23:20:27.772Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-27"
+    "to": "2026-12-28"
   },
   "total": 20,
   "counts": {
