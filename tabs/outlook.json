@@ -1,17 +1,17 @@
 {
   "schema": "hyperbrain.tab.outlook.v1",
-  "generated_at": "2026-12-26T23:25:15.549Z",
+  "generated_at": "2026-12-27T19:40:29.151Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-27"
   },
-  "total": 50,
+  "total": 51,
   "counts": {
     "acao": 3,
     "agenda": 11,
     "negocio": 21,
     "oficial": 2,
-    "operacional": 13
+    "operacional": 14
   },
   "items": [
     {
@@ -531,6 +531,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "SME Serviço de Migração e Estrangeiros — Passaporte Entregue SMEO1711260731600 ⏎ Caro(a) Utente, O pedido SMEO1711260731600 está concluído. O passaporte #AO2691813 foi levantado. Serviço de Migração e Estrangeiros Pela Legalidade e Pela Integridade. Modelo 2026.15"
+    },
+    {
+      "subcategory": "operacional",
+      "type": "Interno",
+      "topic": "Comunicado – Indisponibilidade do Serviço AC Analytics | Notice – AC Analytics Service Unavailability",
+      "body": "Data: 22/12/2026 Hora: 22h45, hora de Luanda (21h45 UTC) Localização: Plataforma AC Analytics A Gestão de Incidentes informa que a plataforma AC Analytics se encontra indisponível …",
+      "date": "2026-12-27",
+      "at": "20:38",
+      "platform": "Email",
+      "source": "Gestão de Incidentes",
+      "app": "Outlook",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Gestão de Incidentes — Comunicado – Indisponibilidade do Serviço AC Analytics | Notice – AC Analytics Service Unavailability ⏎ Data: 22/12/2026 Hora: 22h45, hora de Luanda (21h45 UTC) Localização: Plataforma AC Analytics A Gestão de Incidentes informa que a plataforma AC Analytics se encontra indisponível desde 22/12/2026, às 22h45 (hora de Luanda), na sequência de um incident"
     },
     {
       "subcategory": "operacional",
