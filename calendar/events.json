@@ -1,7 +1,7 @@
 {
   "schema": "hyperbrain.calendar.events.v1",
-  "generated_at": "2026-12-26T21:00:43.547Z",
-  "total": 351,
+  "generated_at": "2026-12-27T15:45:20.494Z",
+  "total": 352,
   "calendars": [
     {
       "id": "pt.ao#holiday@group.v.calendar.google.com",
@@ -3002,6 +3002,32 @@
       "recurrence": [],
       "recurrence_label": "",
       "updated": "2026-12-21T05:20:11.544Z"
+    },
+    {
+      "key": "fluxodigital2017@gmail.com::gr185hg79e9i883q3tjq6v8qkg",
+      "id": "gr185hg79e9i883q3tjq6v8qkg",
+      "calendar_id": "fluxodigital2017@gmail.com",
+      "calendar_name": "fluxodigital2017@gmail.com",
+      "summary": "Grande Concerto «Essência» – Bambila (Entrada Gratuita)",
+      "description": "Grande Concerto «Essência» do cantor gospel Bambila com convidados (Grace Zola, EV Kapacata, Levita Elyon, Mana Catila, Guy Destino e Celsio Mambo). · • Entrada: Gratuita, mediante inscrição na bilheteira (Ingresso.ao) · • Nota sobre horári…",
+      "location": "Shopping Popular, Camama, Luanda, Angola",
+      "start": "2026-12-27T15:30:00+01:00",
+      "end": "2026-12-27T18:30:00+01:00",
+      "date": "2026-12-27",
+      "time": "15:30",
+      "end_date": "2026-12-27",
+      "end_time": "18:30",
+      "all_day": false,
+      "status": "confirmed",
+      "html_link": "https://www.google.com/calendar/event?eid=Z3IxODVoZzc5ZTlpODgzcTN0anE2djhxa2cgZmx1eG9kaWdpdGFsMjAxN0Bt",
+      "meet_link": "",
+      "organizer": "fluxodigital2017@gmail.com",
+      "attendees": [],
+      "attendees_count": 0,
+      "recurring": false,
+      "recurrence": [],
+      "recurrence_label": "",
+      "updated": "2026-12-27T05:30:58.133Z"
     },
     {
       "key": "fluxodigital2017@gmail.com::7n3j750kkpa1oe6v2m0hn8cod4",
