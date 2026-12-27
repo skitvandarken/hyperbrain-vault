@@ -1,7 +1,7 @@
 {
   "schema": "hyperbrain.tab.agenda.v1",
-  "generated_at": "2026-12-27T20:45:34.929Z",
-  "reference_day": "2026-12-27",
+  "generated_at": "2026-12-27T23:00:31.630Z",
+  "reference_day": "2026-12-28",
   "calendars": [
     {
       "id": "pt.ao#holiday@group.v.calendar.google.com",
@@ -14,9 +14,9 @@
   ],
   "total": 352,
   "counts": {
-    "today": 5,
-    "upcoming": 115,
-    "past": 232,
+    "today": 6,
+    "upcoming": 112,
+    "past": 234,
     "recurring": 4
   },
   "items": [
@@ -102,60 +102,6 @@
       "bucket": "today"
     },
     {
-      "key": "fluxodigital2017@gmail.com::7n3j750kkpa1oe6v2m0hn8cod4",
-      "id": "7n3j750kkpa1oe6v2m0hn8cod4",
-      "calendar_id": "fluxodigital2017@gmail.com",
-      "calendar_name": "fluxodigital2017@gmail.com",
-      "summary": "[Alerta 24h] Abertura de Candidaturas: Estágio Mumala 2026–2027 (DW Angola)",
-      "description": "Lembrete antecipado (24h antes): Prepara os documentos em PDF (< 1 MB) para a abertura das candidaturas ao Programa de Estágio Profissional e Comunitário Mumala 2026–2027 (Development Workshop Angola), que decorre em 10 províncias (incluind…",
-      "location": "Online (Portal Oficial Mumala – DW Angola)",
-      "start": "2026-12-27T10:00:00+01:00",
-      "end": "2026-12-27T10:30:00+01:00",
-      "date": "2026-12-27",
-      "time": "10:00",
-      "end_date": "2026-12-27",
-      "end_time": "10:30",
-      "all_day": false,
-      "status": "confirmed",
-      "html_link": "https://www.google.com/calendar/event?eid=N24zajc1MGtrcGExb2U2djJtMGhuOGNvZDQgZmx1eG9kaWdpdGFsMjAxN0Bt",
-      "meet_link": "",
-      "organizer": "fluxodigital2017@gmail.com",
-      "attendees": [],
-      "attendees_count": 0,
-      "recurring": false,
-      "recurrence": [],
-      "recurrence_label": "",
-      "updated": "2026-12-21T05:20:11.120Z",
-      "bucket": "today"
-    },
-    {
-      "key": "fluxodigital2017@gmail.com::gr185hg79e9i883q3tjq6v8qkg",
-      "id": "gr185hg79e9i883q3tjq6v8qkg",
-      "calendar_id": "fluxodigital2017@gmail.com",
-      "calendar_name": "fluxodigital2017@gmail.com",
-      "summary": "Grande Concerto «Essência» – Bambila (Entrada Gratuita)",
-      "description": "Grande Concerto «Essência» do cantor gospel Bambila com convidados (Grace Zola, EV Kapacata, Levita Elyon, Mana Catila, Guy Destino e Celsio Mambo). · • Entrada: Gratuita, mediante inscrição na bilheteira (Ingresso.ao) · • Nota sobre horári…",
-      "location": "Shopping Popular, Camama, Luanda, Angola",
-      "start": "2026-12-27T15:30:00+01:00",
-      "end": "2026-12-27T18:30:00+01:00",
-      "date": "2026-12-27",
-      "time": "15:30",
-      "end_date": "2026-12-27",
-      "end_time": "18:30",
-      "all_day": false,
-      "status": "confirmed",
-      "html_link": "https://www.google.com/calendar/event?eid=Z3IxODVoZzc5ZTlpODgzcTN0anE2djhxa2cgZmx1eG9kaWdpdGFsMjAxN0Bt",
-      "meet_link": "",
-      "organizer": "fluxodigital2017@gmail.com",
-      "attendees": [],
-      "attendees_count": 0,
-      "recurring": false,
-      "recurrence": [],
-      "recurrence_label": "",
-      "updated": "2026-12-27T05:30:58.133Z",
-      "bucket": "today"
-    },
-    {
       "key": "fluxodigital2017@gmail.com::o9ttfkuqbg2o6shl2j0je8b9b4",
       "id": "o9ttfkuqbg2o6shl2j0je8b9b4",
       "calendar_id": "fluxodigital2017@gmail.com",
@@ -180,7 +126,7 @@
       "recurrence": [],
       "recurrence_label": "",
       "updated": "2026-12-21T05:20:11.544Z",
-      "bucket": "upcoming"
+      "bucket": "today"
     },
     {
       "key": "fluxodigital2017@gmail.com::u15p4jcu51g1dimcohbaeb3qgg",
@@ -207,7 +153,7 @@
       "recurrence": [],
       "recurrence_label": "",
       "updated": "2026-12-20T05:02:22.205Z",
-      "bucket": "upcoming"
+      "bucket": "today"
     },
     {
       "key": "fluxodigital2017@gmail.com::fjt73akcemjj6dppakhi724n9c",
@@ -234,7 +180,7 @@
       "recurrence": [],
       "recurrence_label": "",
       "updated": "2026-12-23T18:22:57.857Z",
-      "bucket": "upcoming"
+      "bucket": "today"
     },
     {
       "key": "fluxodigital2017@gmail.com::eiv473jra44msk4dcslos7ttdk",
@@ -3259,6 +3205,60 @@
       "recurrence_label": "",
       "updated": "2026-01-02T11:57:38.265Z",
       "bucket": "upcoming"
+    },
+    {
+      "key": "fluxodigital2017@gmail.com::gr185hg79e9i883q3tjq6v8qkg",
+      "id": "gr185hg79e9i883q3tjq6v8qkg",
+      "calendar_id": "fluxodigital2017@gmail.com",
+      "calendar_name": "fluxodigital2017@gmail.com",
+      "summary": "Grande Concerto «Essência» – Bambila (Entrada Gratuita)",
+      "description": "Grande Concerto «Essência» do cantor gospel Bambila com convidados (Grace Zola, EV Kapacata, Levita Elyon, Mana Catila, Guy Destino e Celsio Mambo). · • Entrada: Gratuita, mediante inscrição na bilheteira (Ingresso.ao) · • Nota sobre horári…",
+      "location": "Shopping Popular, Camama, Luanda, Angola",
+      "start": "2026-12-27T15:30:00+01:00",
+      "end": "2026-12-27T18:30:00+01:00",
+      "date": "2026-12-27",
+      "time": "15:30",
+      "end_date": "2026-12-27",
+      "end_time": "18:30",
+      "all_day": false,
+      "status": "confirmed",
+      "html_link": "https://www.google.com/calendar/event?eid=Z3IxODVoZzc5ZTlpODgzcTN0anE2djhxa2cgZmx1eG9kaWdpdGFsMjAxN0Bt",
+      "meet_link": "",
+      "organizer": "fluxodigital2017@gmail.com",
+      "attendees": [],
+      "attendees_count": 0,
+      "recurring": false,
+      "recurrence": [],
+      "recurrence_label": "",
+      "updated": "2026-12-27T05:30:58.133Z",
+      "bucket": "past"
+    },
+    {
+      "key": "fluxodigital2017@gmail.com::7n3j750kkpa1oe6v2m0hn8cod4",
+      "id": "7n3j750kkpa1oe6v2m0hn8cod4",
+      "calendar_id": "fluxodigital2017@gmail.com",
+      "calendar_name": "fluxodigital2017@gmail.com",
+      "summary": "[Alerta 24h] Abertura de Candidaturas: Estágio Mumala 2026–2027 (DW Angola)",
+      "description": "Lembrete antecipado (24h antes): Prepara os documentos em PDF (< 1 MB) para a abertura das candidaturas ao Programa de Estágio Profissional e Comunitário Mumala 2026–2027 (Development Workshop Angola), que decorre em 10 províncias (incluind…",
+      "location": "Online (Portal Oficial Mumala – DW Angola)",
+      "start": "2026-12-27T10:00:00+01:00",
+      "end": "2026-12-27T10:30:00+01:00",
+      "date": "2026-12-27",
+      "time": "10:00",
+      "end_date": "2026-12-27",
+      "end_time": "10:30",
+      "all_day": false,
+      "status": "confirmed",
+      "html_link": "https://www.google.com/calendar/event?eid=N24zajc1MGtrcGExb2U2djJtMGhuOGNvZDQgZmx1eG9kaWdpdGFsMjAxN0Bt",
+      "meet_link": "",
+      "organizer": "fluxodigital2017@gmail.com",
+      "attendees": [],
+      "attendees_count": 0,
+      "recurring": false,
+      "recurrence": [],
+      "recurrence_label": "",
+      "updated": "2026-12-21T05:20:11.120Z",
+      "bucket": "past"
     },
     {
       "key": "pt.ao#holiday@group.v.calendar.google.com::20261225_01186be4v9qt6m6e4dk59ouj9s",
