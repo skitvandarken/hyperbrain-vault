@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-26T23:25:15.321Z",
+  "generated_at": "2026-12-27T16:50:28.761Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-27"
@@ -536,6 +536,20 @@
     {
       "subcategory": "noticia",
       "type": "Notícia",
+      "topic": "Wi-Fi News: Japan's upper 6 GHz Wi-Fi | MediaTek remains world's no. 1 Wi-Fi chipset co. | WiFi NOW Awards winners announced",
+      "body": "The most important wireless industry news. Every week, right to your inbox. WiFi NOW Weekly Newsletter Thursday, December 24, 2026 Japan's 6 GHz AFC Wi-Fi, MediaTek leads in Wi-Fi …",
+      "date": "2026-12-27",
+      "at": "17:48",
+      "platform": "Email",
+      "source": "Wi-Fi NOW",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Wi-Fi NOW — Wi-Fi News: Japan's upper 6 GHz Wi-Fi | MediaTek remains world's no. 1 Wi-Fi chipset co. | WiFi NOW Awards winners announced ⏎ The most important wireless industry news. Every week, right to your inbox. ⏎ WiFi NOW Weekly Newsletter ⏎ View this email in your browser ⏎ Thursday, December 24, 2026 ⏎ Japan's 6 GHz AFC Wi-Fi, MediaTek leads in Wi-Fi chips, & WiFI NOW Award winners announced ⏎ [POLICY & REGULATION] ⏎ Big win for Wi-Fi as Japan introduces standard power 6 GHz Wi-Fi with AFC & expands available spectrum to 800 MHz ⏎ The decision – which was announced on December 14 – is a big victory…"
+    },
+    {
+      "subcategory": "noticia",
+      "type": "Notícia",
       "topic": "Knowledge Brief: What happens when a warehouse robot loses Wi-Fi?",
       "body": "Plus: Three embedded wireless architectures, and how EasyMesh coordinates whole-home Wi-Fi. DECEMBER 26, 2026 Weekly Knowledge Brief When warehouse robots lose Wi-Fi, more on embed…",
       "date": "2026-12-26",
@@ -560,20 +574,6 @@
       "tag": "GERAL",
       "title": "",
       "text": "Tezildon News — [Solici…] Ango muzik - NIF: 020519194KN052 ⏎ SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL ⏎ Nome do Responsável: José António Salvador ⏎ Empresa: Ango muzik ⏎ NIF da Empresa: 020519194KN052 ⏎ E-mail Corporativo: tezildonn@gmail.co ⏎ Telefone / WhatsApp: 975946108 ⏎ Topologia de Ligação: Ponto A (Angola) ↔ Ponto B (em Angola) ⏎ Segmento de Indústria: Provedor de Serviços ⏎ Enviado via AngolanVPN Enterprise App"
-    },
-    {
-      "subcategory": "noticia",
-      "type": "Notícia",
-      "topic": "Wi-Fi News: Japan's upper 6 GHz Wi-Fi | MediaTek remains world's no. 1 Wi-Fi chipset co. | WiFi NOW Awards winners announced",
-      "body": "The most important wireless industry news. Every week, right to your inbox. WiFi NOW Weekly Newsletter Thursday, December 24, 2026 Japan's 6 GHz AFC Wi-Fi, MediaTek leads in Wi-Fi …",
-      "date": "2026-12-24",
-      "at": "14:25",
-      "platform": "Email",
-      "source": "Wi-Fi NOW",
-      "app": "Gmail",
-      "tag": "GERAL",
-      "title": "",
-      "text": "Wi-Fi NOW — Wi-Fi News: Japan's upper 6 GHz Wi-Fi | MediaTek remains world's no. 1 Wi-Fi chipset co. | WiFi NOW Awards winners announced ⏎ The most important wireless industry news. Every week, right to your inbox. ⏎ WiFi NOW Weekly Newsletter ⏎ View this email in your browser ⏎ Thursday, December 24, 2026 ⏎ Japan's 6 GHz AFC Wi-Fi, MediaTek leads in Wi-Fi chips, & WiFI NOW Award winners announced ⏎ [POLICY & REGULATION] ⏎ Big win for Wi-Fi as Japan introduces standard power 6 GHz Wi-Fi with AFC & expands available spectrum to 800 MHz ⏎ The decision – which was announced on December 14 – is a big victory…"
     },
     {
       "subcategory": "noticia",
