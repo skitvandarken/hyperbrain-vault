@@ -1,4 +1,4 @@
-## [2026-12-27 19:00] Resumo do Ciclo
+## [2026-12-27 22:00] Resumo do Ciclo
 
 ### Crítico / Ação Necessária
 - 01:21 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO (2 mensagens) — J-MC aka Congo Records Congo Records: 🔗 DJEE M É BOM MC MAS NÃO É TUDO AQUILO QUE ELE DIZ … (youtu.be) _(atualização)_
@@ -8,11 +8,21 @@
 - 18:42 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO (2 mensagens) — J-MC aka Congo Records Congo Records: 🔗 CONVERSA COM WILISSI NO PODCAST VIVA A ARTE 191ª E… (youtu.be) _(atualização)_
 - 19:14 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO (2 mensagens) — J-MC aka Congo Records Congo Records: 🔗 CONVERSA COM WILISSI NO PODCAST VIVA A ARTE 191ª E… (youtu.be) _(atualização)_
 - 19:24 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO (2 mensagens) — J-MC aka Congo Records Congo Records: 🔗 CONVERSA COM WILISSI NO PODCAST VIVA A ARTE 191ª E… (youtu.be) _(atualização)_
+- 20:18 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO — J-MC aka Congo Records Congo Records: 🔗 CONVERSA COM WILISSI NO PODCAST VIVA A ARTE 191ª E… (youtu.be) _(atualização)_
+- 21:38 [Outlook] Gestão de Incidentes — Comunicado – Indisponibilidade do Serviço AC Analytics | Notice – AC Analytics Service Unavailability ⏎ Data: 22/12/2026 Hora: 22h45, hora de Luanda (21h45 UTC) Localização: Plataforma AC Analytic…
+- 22:46 [Outlook] Gestão de Incidentes — Comunicado – Indisponibilidade do Serviço AC Analytics | Notice – AC Analytics Service Unavailability ⏎ Data: 22/12/2026 Hora: 22h45, hora de Luanda (21h45 UTC) Localização: Plataforma AC Analytic… _(atualização)_
+- 22:46 [Outlook] Gestão de Incidentes — Comunicado – Indisponibilidade do Serviço GO4AI | Notice – GO4AI Service Unavailability ⏎ Data: 22/12/2026 Hora: 22h45, hora de Luanda (21h45 UTC) Localização: Plataforma GO4AI A Gestão de Inciden…
 
 ### Movimentos Financeiros & Pagamentos
 - 18:09 [Multicaixa] Transferência Bancária — Transferência no valor de 1.000,00 (Kz) efetuada com sucesso
 - 18:09 [Multicaixa] Compra — Veja aqui o detalhe da sua compra
 - 18:17 [Multicaixa] Compra — Veja aqui o detalhe da sua compra
+- 21:02 [Mensagens] africell — Subscreveste ao Afrinet 5GB (7d) será renovado automaticamente em 2027-01-03 às 20:01. 2000kz será deduzido do teu saldo. Marca *123*2*2# para desativar a renovação automática. _(atualização)_
+- 21:02 [Multicaixa] Pagamento de Serviço — Com valor de 2.000,00 (Kz) efetuado com sucesso
+- 22:46 [Mensagens] africell — Subscreveste ao Afrinet 5GB (7d) será renovado automaticamente em 2027-01-03 às 20:01. 2000kz será deduzido do teu saldo. Marca *123*2*2# para desativar a renovação automática. _(atualização)_
+- 22:46 [Multicaixa] Pagamento de Serviço — Com valor de 2.000,00 (Kz) efetuado com sucesso _(atualização)_
+- 22:46 [Multicaixa] Transferência Express — Transferência de 10.000,00 (Kz) efetuada com sucesso
+- 22:46 [Multicaixa] Compra — Veja aqui o detalhe da sua compra
 
 ### Operacional & Negócio
 - 01:21 [LinkedIn] (sem conteúdo)
@@ -56,17 +66,30 @@
 - 19:40 [Gmail] SPACEALL, augusto.gomes@quanto.ao, geral@quanto.ao, SPACEALL, geral@quanto.ao — BUSINESS CASE - VEXTN para APLICAÇÃO DE BUSINESS INTELLIGENCE ⏎ Boa tarde Lukeba, ⏎ Obrigado pela análise. Concordamos com as lacunas e com… _(atualização)_
 - 19:40 [Gmail] Skilling Hub Events — Build your AI Economics and FinOps expertise with Microskilling ⏎ Build what’s next. ⏎ Become a Frontier Firm with Microsoft Partner Skilling. ⏎ As part of the Microsoft Partner Skilling Hub commun… _(atualização)_
 - 19:42 [Gmail] Wi-Fi NOW — Join the celebrations this Tuesday: Who will win the 2026 WiFi NOW Awards? ⏎ The Wi-Fi industry's most coveted awards - and most glamorous award show - are back. ⏎ Wi-Fi NOW Special Events ⏎ View this email… _(atualização)_
+- 21:02 [Mensagens] Africell — Caro cliente, recebeu o valor de 5GB(7D) da Africell. Obrigado. _(atualização)_
+- 21:06 [Gmail] AliExpress — Your local favorites with no import charges ⏎ Discover local favorites with no import charges ⏎ Explore deals ⏎ . ⏎ -19% ⏎ 83.858,50 Kz ⏎ . ⏎ . ⏎ . ⏎ 22.963,59 Kz ⏎ . ⏎ . ⏎ -30% ⏎ 131.779,20 Kz ⏎ . ⏎ . ⏎ -2…
+- 21:06 [Gmail] AliExpress — Local shipping gets your picks to you fast ⏎ Free shipping fast delivery and no import charges ⏎ Explore deals ⏎ . ⏎ -19% ⏎ 83.858,50 Kz ⏎ . ⏎ . ⏎ . ⏎ 22.963,59 Kz ⏎ . ⏎ . ⏎ -30% ⏎ 131.779,20 Kz ⏎ . ⏎ . ⏎ -…
+- 21:06 [Gmail] AliExpress — Nós escolhemos e você decide ⏎ Navegue menos e descubra mais ⏎ RockTek G2 Next Google TV Box Deluxe Netflix Cer... ⏎ -10%153.849,52 Kz ⏎ Adaptador CarPlay Wireless ⏎ -53%96.821,82 Kz ⏎ Rastreador de Voo ADS… _(atualização)_
+- 21:06 [Gmail] AliExpress — Nova rotação acabou de chegar ⏎ Navegue menos e descubra mais ⏎ RockTek G2 Next Google TV Box Deluxe Netflix Cer... ⏎ -10%153.849,52 Kz ⏎ Adaptador CarPlay Wireless ⏎ -53%96.821,82 Kz ⏎ Rastreador de Voo AD… _(atualização)_
+- 21:40 [Outlook] Talentos Humanos — GCH COMUNICA: NOTA DE CONDOLÊNCIA | CONDOLENCE NOTE ⏎ NOTA DE CONDOLÊNCIA Estimados Colaboradores, Cordiais saudações. É com profundo pesar que tomámos conhecimento do falecimento da Sogra do nosso Ad…
+- 22:46 [LinkedIn] Augusto Gomes reagiu — Augusto Gomesachou seu comentário genial.
+- 22:46 [Mensagens] Africell — Caro cliente, recebeu o valor de 5GB(7D) da Africell. Obrigado. _(atualização)_
+- 22:46 [Outlook] Talentos Humanos — GCH COMUNICA: NOTA DE CONDOLÊNCIA | CONDOLENCE NOTE ⏎ NOTA DE CONDOLÊNCIA Estimados Colaboradores, Cordiais saudações. É com profundo pesar que tomámos conhecimento do falecimento da Sogra do nosso Ad… _(atualização)_
 
 ### Ruído / Informativo (Agrupado)
-- WhatsApp Business: 50 notificação(ões) — ex.: SITE FADEN (20 mensagens) — Pedro AFRICELL NOVO: a#L}iiXaV[N8Y8?u ⏎ Feliz Natal!
+- WhatsApp Business: 64 notificação(ões) — ex.: SITE FADEN (20 mensagens) — Pedro AFRICELL NOVO: a#L}iiXaV[N8Y8?u ⏎ Feliz Natal!
 - Instagram: 15 notificação(ões) — ex.: 2+ novas curtidas — No seu story
 - Gmail: 13 notificação(ões) — ex.: Wi-Fi NOW — Wi-Fi News: Japan's upper 6 GHz Wi-Fi | MediaTek remains world's no. 1 Wi-Fi chipset co. | WiFi N…
-- YouTube: 9 notificação(ões) — ex.: A Studio Digital — Alien Abduction - Lincoln Swing Street | A Studio Digital
+- YouTube: 10 notificação(ões) — ex.: A Studio Digital — Alien Abduction - Lincoln Swing Street | A Studio Digital
+- Mensagens: 4 notificação(ões) — ex.: 956 587 047 — Ja cheguei cota obrigado
 - SimpleX: 3 notificação(ões) — ex.: hackliberty.org — What’s the verdict. Is simplex still the way.
-- Mensagens: 3 notificação(ões) — ex.: 956 587 047 — Ja cheguei cota obrigado
+- Captura Samsung: 3 notificação(ões) — ex.: Captura de ecrã guardada — Toque aqui para ver a sua captura de ecrã. ⏎ LinkedIn detetou esta captura de ecrã.
+- Fotos: 2 notificação(ões) — ex.: 📸 — Belas fotos de selfie
 - Messenger: 1 notificação(ões) — ex.: Messenger — Mensagens não lidas de Cerebelo Cerebelo Capitango e outras pessoas
 - Bem-estar Digital: 1 notificação(ões) — ex.: O relatório semanal está pronto — Veja que aplicações utilizou mais na última semana.
 - CapCut: 1 notificação(ões) — ex.: Ferramenta inteligente, edição mais rápida 🤖 — Experimente uma ferramenta inteligente para edições fáceis.
-- Fotos: 1 notificação(ões) — ex.: 📸 — Belas fotos de selfie
 - Tempo: 1 notificação(ões) — ex.: Amanhã — Maianga | Muito nublado. Máx.: 31-33°C, mín.: 25-27°C.
 - Mapa da Corrida: 1 notificação(ões) — ex.: Mapa da Corrida — É hora de Mapa da Corrida. Vamos começar!
+- Calendário: 1 notificação(ões) — ex.: Fecho Diário de Caixa: Reserva Fixa (9.400 Kz) + Teto Diário (7.833 Kz) — 20:00 – 20:15
+- ChatGPT: 1 notificação(ões) — ex.: O custo escondido de ter ASN próprio — Ter ASN e prefixos próprios dá autonomia, mas também cria obrigações.…
+- Meta AI: 1 notificação(ões) — ex.: Para ti — YZ450F usada: achado ou furada?
