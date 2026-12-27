@@ -1,91 +1,17 @@
-## [2026-12-26 22:02] Resumo do Ciclo
+## [2026-12-27 01:00] Resumo do Ciclo
+
 
 ### Crítico / Ação Necessária
-- 17:23 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO — J-MC aka Congo Records Congo Records: 🎥 Estaremos com #Wilissi ⏎ Neste Domingo a partir das 16H ⏰ ⏎ Siga-nos em todas as redes sociais para acompanhar as próximas edições do #PodC… _(atualização)_
-- 18:13 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO — J-MC aka Congo Records Congo Records: 🎥 Estaremos com #Wilissi ⏎ Neste Domingo a partir das 16H ⏰ ⏎ Siga-nos em todas as redes sociais para acompanhar as próximas edições do #PodC… _(atualização)_
-- 19:03 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO — J-MC aka Congo Records Congo Records: 🎥 Estaremos com #Wilissi ⏎ Neste Domingo a partir das 16H ⏰ ⏎ Siga-nos em todas as redes sociais para acompanhar as próximas edições do #PodC… _(atualização)_
-- 20:15 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO (2 mensagens) — J-MC aka Congo Records Congo Records: 🔗 DJEE M É BOM MC MAS NÃO É TUDO AQUILO QUE ELE DIZ … (youtu.be) _(atualização)_
-- 22:13 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO (2 mensagens) — J-MC aka Congo Records Congo Records: 🔗 DJEE M É BOM MC MAS NÃO É TUDO AQUILO QUE ELE DIZ … (youtu.be) _(atualização)_
-- 22:47 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO (2 mensagens) — J-MC aka Congo Records Congo Records: 🔗 DJEE M É BOM MC MAS NÃO É TUDO AQUILO QUE ELE DIZ … (youtu.be) _(atualização)_
-- 22:55 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO (2 mensagens) — J-MC aka Congo Records Congo Records: 🔗 DJEE M É BOM MC MAS NÃO É TUDO AQUILO QUE ELE DIZ … (youtu.be) _(atualização)_
+_(nada a assinalar)_
 
 ### Movimentos Financeiros & Pagamentos
-- 11:45 [Gmail] Host2Africa — Confirmação de pagamento da factura | Invoice Payment Confirmation ⏎ Caro SPACEALL COMERCIO E PREST DE SERVIÇOS (SPACEALL), ⏎ Este é um recibo de pagamento da Factura 1577 enviada 10/12/2026 ⏎ Revendedor…
-- 11:45 [Multicaixa] Pagamento de Serviço — Com valor de 7.990,00 (Kz) efetuado com sucesso
-- 14:07 [Mensagens] Africell — Esgotaste 100% do teu pacote (Afrinet_12GB_7D_4000kz). Aproveita descontos na App MyAfricell ou marca *123*1# e usa Multicaixa Express. _(atualização)_
-- 14:13 [Mensagens] Africell — Esgotaste 100% do teu pacote (Afrinet_12GB_7D_4000kz). Aproveita descontos na App MyAfricell ou marca *123*1# e usa Multicaixa Express. _(atualização)_
-- 14:25 [Mensagens] africell — Subscreveste ao Afrinet 5GB (7d) será renovado automaticamente em 2027-01-02 às 13:25. 2000kz será deduzido do teu saldo. Marca *123*2*2# para desativar a renovação automática. _(atualização)_
-- 14:35 [Multicaixa] Pagamento de Serviço — Com valor de 2.000,00 (Kz) efetuado com sucesso
-- 15:05 [Mensagens] africell — Subscreveste ao Afrinet 5GB (7d) será renovado automaticamente em 2027-01-02 às 13:25. 2000kz será deduzido do teu saldo. Marca *123*2*2# para desativar a renovação automática. _(atualização)_
-- 15:05 [Multicaixa] Pagamento de Serviço — Com valor de 2.000,00 (Kz) efetuado com sucesso _(atualização)_
-- 15:05 [Multicaixa] Pagamento de Serviço — Com valor de 7.990,00 (Kz) efetuado com sucesso _(atualização)_
-- 17:13 [Multicaixa] Transferência Bancária — Transferência no valor de 2.000,00 (Kz) efetuada com sucesso
+_(nada a assinalar)_
 
 ### Operacional & Negócio
-- 02:57 [Gmail] Celestino cc Sozinho — Suporte AngolanVPN ⏎ A rede está muito fraca na minha zona, será que dá pra melhorar.
-- 02:57 [Gmail] Celestino cc Sozinho — Suporte AngolanVPN
-- 02:57 [Gmail] Celestino cc Sozinho — Suporte AngolanVPN ⏎ Bom dia ! ⏎ A minha rede está muito fraca... ⏎ Gostaria que aumentassem a frequência da rede pôr favor ⏎ .
-- 03:17 [Outlook] AC Notificação — Feliz Aniversário, Delcia Cambolo Gomes ! ⏎ Atenciosamente / Best Regards AC Notificação | mob: ac.notificacao@angolacables.co.ao https://www.angolacables.com | AS 37468 Antes de imprimir esta mensagem,…
-- 10:01 [Gmail] 31 mensagens novas _(atualização)_
-- 10:13 [Buitanda] 🎄 Feliz Natal! — A equipa Buitanda deseja-lhe um Feliz Natal com a sua família. _(atualização)_
-- 10:13 [Gmail] Microsoft Security — Responda a novos ataques autónomos e ao futuro risco criptográfico ⏎ O que estamos a fazer atualmente e as medidas que pode tomar hoje ⏎ Está a ter problemas com a visualização deste e-mail? | Ver c… _(atualização)_
-- 10:13 [Gmail] SPACEALL, augusto.gomes@quanto.ao, geral@quanto.ao, SPACEALL, geral@quanto.ao — BUSINESS CASE - VEXTN para APLICAÇÃO DE BUSINESS INTELLIGENCE ⏎ Boa tarde Lukeba, ⏎ Obrigado pela análise. Concordamos com as lacunas e com… _(atualização)_
-- 10:13 [Gmail] Wi-Fi NOW — LIVE in 15 minutes: Who will win the 2026 WiFi NOW Awards? ⏎ The Wi-Fi industry's most coveted awards - and most glamorous award show - are back. ⏎ Wi-Fi NOW Special Events ⏎ View this email in your browser… _(atualização)_
-- 10:13 [Gmail] Skilling Hub Events — Build your AI Economics and FinOps expertise with Microskilling ⏎ Build what’s next. ⏎ Become a Frontier Firm with Microsoft Partner Skilling. ⏎ As part of the Microsoft Partner Skilling Hub commun… _(atualização)_
-- 10:13 [Gmail] Wi-Fi NOW — Join the celebrations this Tuesday: Who will win the 2026 WiFi NOW Awards? ⏎ The Wi-Fi industry's most coveted awards - and most glamorous award show - are back. ⏎ Wi-Fi NOW Special Events ⏎ View this email… _(atualização)_
-- 10:13 [Gmail] Wi-Fi NOW — WiFi NOW World Congress 2027 is open for business! ⏎ Explore the programme for Mountain View, California, April 19–21, 2027. ⏎ Wi-Fi NOW Event Announcement ⏎ View this email in your browser ⏎ [WiFi NOW World… _(atualização)_
-- 10:15 [Gmail] Wi-Fi NOW — Join the celebrations this Tuesday: Who will win the 2026 WiFi NOW Awards? ⏎ The Wi-Fi industry's most coveted awards - and most glamorous award show - are back. ⏎ Wi-Fi NOW Special Events ⏎ View this email… _(atualização)_
-- 10:35 [Gmail] Elisandro Popula — Suporte AngolanVPN ⏎ elisandropopula@gmail.com
-- 11:01 [Gmail] 32 mensagens novas _(atualização)_
-- 11:01 [LinkedIn] Visualização pela sua rede — Geraldo Dala: O sucesso dos outros nunca deve constituir uma ameaça à nossa própria grandeza.
-- 11:05 [Outlook] noreply@zadarastorage.com — Password Reset - Clouds 2Africa ⏎ Clouds2Africa Password Reset Hi, lukeba.jorge, We've received a request to reset your password in Clouds2 Services. If you didn't make the request just ignor…
-- 11:11 [Gmail] Skilling Hub Events — Build your AI Economics and FinOps expertise with Microskilling ⏎ Build what’s next. ⏎ Become a Frontier Firm with Microsoft Partner Skilling. ⏎ As part of the Microsoft Partner Skilling Hub commun… _(atualização)_
-- 11:11 [Gmail] Wi-Fi NOW — Join the celebrations this Tuesday: Who will win the 2026 WiFi NOW Awards? ⏎ The Wi-Fi industry's most coveted awards - and most glamorous award show - are back. ⏎ Wi-Fi NOW Special Events ⏎ View this email… _(atualização)_
-- 11:11 [Gmail] Wi-Fi NOW — LIVE in 15 minutes: Who will win the 2026 WiFi NOW Awards? ⏎ The Wi-Fi industry's most coveted awards - and most glamorous award show - are back. ⏎ Wi-Fi NOW Special Events ⏎ View this email in your browser… _(atualização)_
-- 11:11 [Gmail] Wi-Fi NOW — WiFi NOW World Congress 2027 is open for business! ⏎ Explore the programme for Mountain View, California, April 19–21, 2027. ⏎ Wi-Fi NOW Event Announcement ⏎ View this email in your browser ⏎ [WiFi NOW World… _(atualização)_
-- 11:11 [Gmail] Microsoft Security — Responda a novos ataques autónomos e ao futuro risco criptográfico ⏎ O que estamos a fazer atualmente e as medidas que pode tomar hoje ⏎ Está a ter problemas com a visualização deste e-mail? | Ver c… _(atualização)_
-- 11:11 [Gmail] SPACEALL, augusto.gomes@quanto.ao, geral@quanto.ao, SPACEALL, geral@quanto.ao — BUSINESS CASE - VEXTN para APLICAÇÃO DE BUSINESS INTELLIGENCE ⏎ Boa tarde Lukeba, ⏎ Obrigado pela análise. Concordamos com as lacunas e com… _(atualização)_
-- 11:15 [Gmail] Wi-Fi NOW — Join the celebrations this Tuesday: Who will win the 2026 WiFi NOW Awards? ⏎ The Wi-Fi industry's most coveted awards - and most glamorous award show - are back. ⏎ Wi-Fi NOW Special Events ⏎ View this email… _(atualização)_
-- 11:15 [Outlook] noreply@zadarastorage.com — Password Reset - Clouds 2Africa ⏎ Password Reset Hi, lukeba.jorge, we've received a request to reset your password in Zadara Cloud Services. If you didn't make the request just ignore this em…
-- 12:27 [Gmail] AliExpress — Nova rotação acabou de chegar ⏎ Navegue menos e descubra mais ⏎ RockTek G2 Next Google TV Box Deluxe Netflix Cer... ⏎ -10%153.849,52 Kz ⏎ Adaptador CarPlay Wireless ⏎ -53%96.821,82 Kz ⏎ Rastreador de Voo AD…
-- 12:37 [WhatsApp Business] SÓ BUSINESS 💷💸💵 (718 mensagens) — ~ Adef Star Winner: T4 Em Arrendamento No Morro-Bento Beira Estrada Principal ⏎ ATT: 100.000,00 ANUAL TEM ALTERAÇÕES POR CONTA DO PROPRIETÁRIO. ⏎ CASO TIVER DÚVIDA QUE PROPRIETÁRIO N… _(atualização)_
-- 13:05 [LinkedIn] • Adilson Camacho — Você tem novas notificações de • Adilson Camacho e Maximino Paca. E mais 11 atualizações.
-- 14:01 [LinkedIn] • Adilson Camacho — Você tem novas notificações de • Adilson Camacho e Maximino Paca. E mais 11 atualizações. _(atualização)_
-- 14:01 [LinkedIn] Visualização pela sua rede — Geraldo Dala: O sucesso dos outros nunca deve constituir uma ameaça à nossa própria grandeza. _(atualização)_
-- 14:25 [Mensagens] Africell — Caro cliente, recebeu o valor de 5GB(7D) da Africell. Obrigado. _(atualização)_
-- 15:05 [Gmail] Wi-Fi NOW — Join the celebrations this Tuesday: Who will win the 2026 WiFi NOW Awards? ⏎ The Wi-Fi industry's most coveted awards - and most glamorous award show - are back. ⏎ Wi-Fi NOW Special Events ⏎ View this email… _(atualização)_
-- 15:05 [Mensagens] Africell — Caro cliente, recebeu o valor de 5GB(7D) da Africell. Obrigado. _(atualização)_
-- 16:07 [Gmail] Wi-Fi NOW — Join the celebrations this Tuesday: Who will win the 2026 WiFi NOW Awards? ⏎ The Wi-Fi industry's most coveted awards - and most glamorous award show - are back. ⏎ Wi-Fi NOW Special Events ⏎ View this email… _(atualização)_
-- 16:19 [Gmail] AliExpress — Nós escolhemos e você decide ⏎ Navegue menos e descubra mais ⏎ RockTek G2 Next Google TV Box Deluxe Netflix Cer... ⏎ -10%153.849,52 Kz ⏎ Adaptador CarPlay Wireless ⏎ -53%96.821,82 Kz ⏎ Rastreador de Voo ADS…
-- 17:13 [Gmail] AliExpress — Nova rotação acabou de chegar ⏎ Navegue menos e descubra mais ⏎ RockTek G2 Next Google TV Box Deluxe Netflix Cer... ⏎ -10%153.849,52 Kz ⏎ Adaptador CarPlay Wireless ⏎ -53%96.821,82 Kz ⏎ Rastreador de Voo AD… _(atualização)_
-- 17:13 [Gmail] AliExpress — Nós escolhemos e você decide ⏎ Navegue menos e descubra mais ⏎ RockTek G2 Next Google TV Box Deluxe Netflix Cer... ⏎ -10%153.849,52 Kz ⏎ Adaptador CarPlay Wireless ⏎ -53%96.821,82 Kz ⏎ Rastreador de Voo ADS… _(atualização)_
-- 17:19 [Gmail] Skilling Hub Events — Build your AI Economics and FinOps expertise with Microskilling ⏎ Build what’s next. ⏎ Become a Frontier Firm with Microsoft Partner Skilling. ⏎ As part of the Microsoft Partner Skilling Hub commun… _(atualização)_
-- 17:19 [Gmail] Wi-Fi NOW — Join the celebrations this Tuesday: Who will win the 2026 WiFi NOW Awards? ⏎ The Wi-Fi industry's most coveted awards - and most glamorous award show - are back. ⏎ Wi-Fi NOW Special Events ⏎ View this email… _(atualização)_
-- 17:19 [Gmail] Wi-Fi NOW — LIVE in 15 minutes: Who will win the 2026 WiFi NOW Awards? ⏎ The Wi-Fi industry's most coveted awards - and most glamorous award show - are back. ⏎ Wi-Fi NOW Special Events ⏎ View this email in your browser… _(atualização)_
-- 18:25 [Gmail] AliExpress — Escolhas inteligentes para você ⏎ Navegue menos e descubra mais ⏎ RockTek G2 Next Google TV Box Deluxe Netflix Cer... ⏎ -10%153.849,52 Kz ⏎ Adaptador CarPlay Wireless ⏎ -53%96.821,82 Kz ⏎ Rastreador de Voo…
-- 18:59 [LinkedIn] Vita Ngombo — Sales Manager da empresa Angola Cables e mais 13 pessoas reagiram a uma publicação: Mery Christmas and blessed holidays to everyone. Be kind, be joyful.
-- 19:25 [Gmail] Wi-Fi NOW — LIVE in 15 minutes: Who will win the 2026 WiFi NOW Awards? ⏎ The Wi-Fi industry's most coveted awards - and most glamorous award show - are back. ⏎ Wi-Fi NOW Special Events ⏎ View this email in your browser… _(atualização)_
-- 19:25 [Gmail] Wi-Fi NOW — Join the celebrations this Tuesday: Who will win the 2026 WiFi NOW Awards? ⏎ The Wi-Fi industry's most coveted awards - and most glamorous award show - are back. ⏎ Wi-Fi NOW Special Events ⏎ View this email… _(atualização)_
-- 19:25 [Gmail] Skilling Hub Events — Build your AI Economics and FinOps expertise with Microskilling ⏎ Build what’s next. ⏎ Become a Frontier Firm with Microsoft Partner Skilling. ⏎ As part of the Microsoft Partner Skilling Hub commun… _(atualização)_
-- 20:07 [LinkedIn] Vita Ngombo — Sales Manager da empresa Angola Cables e mais 13 pessoas reagiram a uma publicação: Mery Christmas and blessed holidays to everyone. Be kind, be joyful. _(atualização)_
-- 20:33 [Gmail] Jovany Gara — [Solici…] GaraCentral - NIF: 55555555 ⏎ SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL ⏎ Nome do Responsável: Jovany Gara ⏎ Empresa: GaraCentral ⏎ NIF da Empresa: 55555555 ⏎ E-mail Corporativo:…
+_(nada a assinalar)_
 
 ### Ruído / Informativo (Agrupado)
-- WhatsApp Business: 145 notificação(ões) — ex.: MOVIMENTO HORRORCORE 2.0 (6 mensagens) — GUARDIAO POETA MISTIKO: 🔗 Underground Lusófono (www.facebook.com)
-- Instagram: 55 notificação(ões) — ex.: (skitvandarken) Bomshot’s Soldiers Of Armageddon — sickdastardly83: Enviou o seu reel
-- Gmail: 21 notificação(ões) — ex.: Wi-Fi NOW — Wi-Fi News: Japan's upper 6 GHz Wi-Fi | MediaTek remains world's no. 1 Wi-Fi chipset co. | WiFi N…
-- YouTube: 18 notificação(ões) — ex.: The WTF Zone — The Anticrust Just Wants Ishtara To Pet Him... 😱💀 #HorrorFilm #Weirdcore #Shorts
-- SimpleX: 9 notificação(ões) — ex.: hackliberty.org — https://github.com/mozilla-ai/llamafile the llama looks so ugly
-- Messenger: 8 notificação(ões) — ex.: HORRORCORE 2.0 - Novo Aeon — Guardião Mistiko: Guardião enviou uma mensagem.
-- Fotos: 8 notificação(ões) — ex.: 📸 — Belas fotos de selfie
-- Tempo: 3 notificação(ões) — ex.: Maianga | Tempestades — É possível que troveje esta tarde
-- Mensagens: 2 notificação(ões) — ex.: Abesboi — É como Mano? Qual é a boa Today?
-- AngolanVPN: 2 notificação(ões) — ex.: Não ligado
-- Controlador autorizações: 2 notificação(ões) — ex.: 21 apps não utilizadas — As autorizações e os ficheiros temporários foram removidos e as notificações foram i…
-- Mapa da Corrida: 2 notificação(ões) — ex.: Mapa da Corrida — É hora de Mapa da Corrida. Vamos começar!
-- Meta AI: 2 notificação(ões) — ex.: Para ti — Linha do tempo do seu namoro para compartilhar
-- CapCut: 1 notificação(ões) — ex.: Aprimore a sua aparência natural — ⚜️Crie a sua obra-prima⚜️
-- Serviços do Google Play: 1 notificação(ões) — ex.: O Gmail vai deixar de funcionar em breve — Quando atinge o limite de armazenamento da sua conta, o Gmail, o G…
-- Chrome: 1 notificação(ões) — ex.: What's My IP - Free Network Tools & IP Address Lookup — A página está preparada para ser visualizada
-- Pinterest: 1 notificação(ões) — ex.: Tão bonito
-- Calendário: 1 notificação(ões) — ex.: Fecho Diário de Caixa: Reserva Fixa (9.400 Kz) + Teto Diário (7.833 Kz) — 20:00 – 20:15
+- WhatsApp Business: 9 notificação(ões) — ex.: SITE FADEN (20 mensagens) — Pedro AFRICELL NOVO: Feliz Natal!
+- Instagram: 3 notificação(ões) — ex.: curtidas e reel enviado por skitvandarken
+- Messenger: 1 notificação(ões) — mensagens não lidas
+- LinkedIn: 1 notificação(ões) — (sem conteúdo)
