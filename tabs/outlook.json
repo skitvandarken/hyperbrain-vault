@@ -1,15 +1,15 @@
 {
   "schema": "hyperbrain.tab.outlook.v1",
-  "generated_at": "2026-12-27T23:20:27.839Z",
+  "generated_at": "2026-12-28T14:05:04.409Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-28"
   },
-  "total": 52,
+  "total": 53,
   "counts": {
     "acao": 3,
     "agenda": 11,
-    "negocio": 21,
+    "negocio": 22,
     "oficial": 2,
     "operacional": 15
   },
@@ -209,6 +209,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Weekly Meeting | MKT & TelCables Nigeria — 10:00 - 11:00 ⏎ Reunião do Microsoft Teams"
+    },
+    {
+      "subcategory": "negocio",
+      "type": "Negócio",
+      "topic": "DIA/IPT | ENC: Pedido de contacto: África Subsaariana",
+      "body": "Muito obrigado, daremos o devido tratamento. Atenciosamente / Best regards, Osvaldo Francisco Gestor de Produtos | mob: +244 925069870 | osvaldo.francisco@angolacables.co.ao https:…",
+      "date": "2026-12-28",
+      "at": "15:01",
+      "platform": "Email",
+      "source": "Osvaldo Francisco",
+      "app": "Outlook",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Osvaldo Francisco — RE: DIA/IPT | ENC: Pedido de contacto: África Subsaariana ⏎ Muito obrigado, daremos o devido tratamento. Atenciosamente / Best regards, Osvaldo Francisco Gestor de Produtos | mob: +244 925069870 | osvaldo.francisco@angolacables.co.ao https://www.angolacables.com | AS 37468 De: Lukeba Jorge <lukeba."
     },
     {
       "subcategory": "negocio",

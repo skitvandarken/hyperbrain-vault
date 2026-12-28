@@ -1,14 +1,14 @@
 {
   "schema": "hyperbrain.tab.acsa.v1",
-  "generated_at": "2026-12-27T23:20:27.846Z",
+  "generated_at": "2026-12-28T14:05:04.420Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-28"
   },
-  "total": 39,
+  "total": 40,
   "counts": {
     "high": 5,
-    "medium": 19,
+    "medium": 20,
     "low": 15,
     "deduplicated": 5
   },
@@ -135,6 +135,24 @@
       "messages": 3,
       "sender": "",
       "categoryLabel": "Ação"
+    },
+    {
+      "id": "outlook:2026-12-28:15:01:DIA/IPT | ENC: Pedido de contacto: África Subsaariana",
+      "source": "outlook",
+      "sources": [
+        "outlook"
+      ],
+      "title": "DIA/IPT | ENC: Pedido de contacto: África Subsaariana",
+      "summary": "Muito obrigado, daremos o devido tratamento. Atenciosamente / Best regards, Osvaldo Francisco Gestor de Produtos | mob: +244 925069870 | osvaldo.francisco@angolacables.co.ao https:…",
+      "value": "medium",
+      "action": null,
+      "date": "2026-12-28",
+      "time": "15:01",
+      "timestamp": "2026-12-28 15:01",
+      "participants": [],
+      "messages": 0,
+      "sender": "Osvaldo Francisco",
+      "categoryLabel": "Negócio"
     },
     {
       "id": "teams:meeting:marketing-sprint-planning-meetings",

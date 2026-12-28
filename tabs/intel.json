@@ -1,18 +1,18 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-27T23:20:27.560Z",
+  "generated_at": "2026-12-28T14:05:03.932Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-28"
   },
-  "total": 111,
+  "total": 112,
   "counts": {
     "webinar": 5,
     "evento": 14,
     "seguranca": 18,
     "noticia": 48,
     "produto": 8,
-    "outro": 18
+    "outro": 19
   },
   "items": [
     {
@@ -1316,6 +1316,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Better Stack — Herdr Desktop Keeps Your Agents Running When Your Laptop Sleeps"
+    },
+    {
+      "subcategory": "outro",
+      "type": "Outro",
+      "topic": "Asimov was sooo ahead of his time. His Three Laws of Robotics he came up with in… 1942. WHAT?!",
+      "body": "So extraordinary that they’re relevant today – to the AI revolution that’s taking place before our very eyes. But it’s hard for adapted Three Laws to cover everything-AI. So I want…",
+      "date": "2026-12-28",
+      "at": "15:01",
+      "platform": "LinkedIn",
+      "source": "Eugene Kaspersky",
+      "app": "LinkedIn",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Eugene Kaspersky publicou — Asimov was sooo ahead of his time. His Three Laws of Robotics he came up with in… 1942. WHAT?! ⏎ So extraordinary that they’re relevant today – to the AI revolution that’s taking place before our very eyes. But it’s hard for adapted Three Laws to cover everything-AI. ⏎ So I want to have a pop at adapting them for AI in cybersecurity. Well, we need to start somewhere, and it looks like we need to start… yesterday – so shockingly fast AI progress is these days."
     },
     {
       "subcategory": "outro",
