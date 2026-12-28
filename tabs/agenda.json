@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.tab.agenda.v1",
-  "generated_at": "2026-12-27T23:00:31.630Z",
+  "generated_at": "2026-12-28T07:47:57.107Z",
   "reference_day": "2026-12-28",
   "calendars": [
     {
@@ -12,9 +12,9 @@
       "name": "fluxodigital2017@gmail.com"
     }
   ],
-  "total": 352,
+  "total": 353,
   "counts": {
-    "today": 6,
+    "today": 7,
     "upcoming": 112,
     "past": 234,
     "recurring": 4
@@ -99,6 +99,33 @@
       "recurrence": [],
       "recurrence_label": "",
       "updated": "2026-12-10T20:45:35.692Z",
+      "bucket": "today"
+    },
+    {
+      "key": "fluxodigital2017@gmail.com::hc2sb0fo2kmpqq7tu9af8var6k",
+      "id": "hc2sb0fo2kmpqq7tu9af8var6k",
+      "calendar_id": "fluxodigital2017@gmail.com",
+      "calendar_name": "fluxodigital2017@gmail.com",
+      "summary": "Abertura Candidaturas: Programa de Estágio Profissional e Comunitário Mumala 2026/2027 (Gratuito)",
+      "description": "Abertura das candidaturas à Edição 2026–2027 do Programa de Estágio Profissional e Comunitário Mumala (Development Workshop Angola, ANPG, Azule Energy, Sonangol e parceiros). · • Vagas: 150 jovens universitários (finalistas e recém-licencia…",
+      "location": "Online / 10 Províncias de Angola (incl. Luanda)",
+      "start": "2026-12-28T09:00:00+01:00",
+      "end": "2026-12-28T10:00:00+01:00",
+      "date": "2026-12-28",
+      "time": "09:00",
+      "end_date": "2026-12-28",
+      "end_time": "10:00",
+      "all_day": false,
+      "status": "confirmed",
+      "html_link": "https://www.google.com/calendar/event?eid=aGMyc2IwZm8ya21wcXE3dHU5YWY4dmFyNmsgZmx1eG9kaWdpdGFsMjAxN0Bt",
+      "meet_link": "",
+      "organizer": "fluxodigital2017@gmail.com",
+      "attendees": [],
+      "attendees_count": 0,
+      "recurring": false,
+      "recurrence": [],
+      "recurrence_label": "",
+      "updated": "2026-12-28T05:44:41.293Z",
       "bucket": "today"
     },
     {
