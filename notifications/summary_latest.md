@@ -1,9 +1,10 @@
-## [2026-12-28 19:00] Resumo do Ciclo
+## [2026-12-28 22:00] Resumo do Ciclo
 
 ### Crítico / Ação Necessária
 - 16:01 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO — J-MC aka Congo Records Congo Records: 🔗 CONVERSA COM WILISSI NO PODCAST VIVA A ARTE 191ª E… (youtu.be) _(atualização)_
 - 16:32 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO — J-MC aka Congo Records Congo Records: 🔗 CONVERSA COM WILISSI NO PODCAST VIVA A ARTE 191ª E… (youtu.be) _(atualização)_
 - 19:11 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO — J-MC aka Congo Records Congo Records: 🎥 Cypher Viva Arte Zaire (Congo Records) ⏎ Fomos a norte do País. Esse projeto surge para engrandecer o cultura Hip Hop de Cabinda ao Cunene… _(atualização)_
+- 22:41 [SimpleX] hackliberty.org — it's crazy how locked down much of the web is becoming, twitter is forcing phone numbers and app usage now ⏎ there is p2p solutions coming _(atualização)_
 
 ### Movimentos Financeiros & Pagamentos
 - 16:01 [Multicaixa] Compra — Veja aqui o detalhe da sua compra
@@ -37,19 +38,30 @@
 - 17:53 [LinkedIn] LinkedIn — Sua publicação conseguiu 7 impressões até agora. Veja mais análises.
 - 18:11 [LinkedIn] (sem conteúdo)
 - 19:49 [GitHub] Run succeeded — spaceallcorp/acsa ⏎ 🚀 Secure Angular Deploy with Firebase - mvp (7a1724a)
+- 20:11 [GitHub] Run succeeded — spaceallcorp/acsa ⏎ 🚀 Secure Angular Deploy with Firebase - mvp (ef7ad48)
+- 20:33 [Gmail] WiFi NOW — New reports: Wi-Fi HaLow, Bluetooth and service provider Wi-Fi ⏎ View this email in your browser ⏎ Download our latest expert reports ⏎ Technology guides from WiFi NOW and in-depth reports from our partners ⏎…
+- 21:31 [Gmail] Lukeba Jorge — Resumo Executivo de Marcas — Handover para Gestão de Marcas ⏎ Prezado, ⏎ No seguimento do nosso alinhamento, partilhamos formalmente o handover das nossas marcas e respectivos activos digitais para o voss… _(atualização)_
+- 21:31 [Gmail] Reddit — u/asimovs-auditor respondeu ao teu post em r/selfhosted ⏎ Thanks for posting to r/selfhosted. Your post has been removed because you didn't reply to the bot's question about AI use within 3 hours. You're welcom… _(atualização)_
+- 21:31 [Gmail] Google — Partilhou alguns dados da Conta Google com a app Medium ⏎ Acompanhe os dados da sua Conta Google ⏎ fluxodigital2017@gmail.com ⏎ Recebeu este email porque usou a funcionalidade Iniciar sessão com a Google para i… _(atualização)_
+- 21:31 [Gmail] Google — Partilhou alguns dados da Conta Google com a app Hacker Noon ⏎ Acompanhe os dados da sua Conta Google ⏎ fluxodigital2017@gmail.com ⏎ Recebeu este email porque usou a funcionalidade Iniciar sessão com a Google p…
+- 21:31 [LinkedIn] 3 mensagens novas — Carlos Guerreiro: E quanto a nível profissional, tudo bem?
+- 21:47 [LinkedIn] 4 mensagens novas — Carlos Guerreiro: Estás aí? _(atualização)_
+- 22:09 [Outlook] Samuel Carvalho — Fw: Logotipo do parceiro “COLT” ⏎ Enviado a partir do Outlook para iOS De: Jorge Serra <jorge.serra.parceiro@telcables.pt> Enviado: Monday, 28 December 2026 12:27:09 Para: Samuel Carvalho <samuel.carva…
 
 ### Ruído / Informativo (Agrupado)
-- Instagram: 17 notificação(ões) — ex.: Bomshot’s Soldiers Of Armageddon — naduyadisma: Enviou uma mensagem: I got a mask to you guys! The ai told me…
-- WhatsApp Business: 14 notificação(ões) — ex.: SÓ BUSINESS 💷💸💵 (970 mensagens) — ~ Adef Star Winner: VENDE SE ESTÁ RESIDÊNCIA ❤️ T3 3.SALA .3.QUARTO 1.QU…
-- YouTube: 12 notificação(ões) — ex.: 🔴 Veja o canal Killah Priest em direto dentro de 30 minutos! — Killah Priest LIVE Podcraft
-- SimpleX: 9 notificação(ões) — ex.: hackliberty.org — I think you will see apps that tick all boxes appear soon
-- Gmail: 7 notificação(ões) — ex.: Wi-Fi NOW — Wi-Fi News: Japan's upper 6 GHz Wi-Fi | MediaTek remains world's no. 1 Wi-Fi chipset co. | WiFi N…
-- Messenger: 4 notificação(ões) — ex.: David M M Artur — 🙏🏾❤️💪🏾
+- Instagram: 26 notificação(ões) — ex.: Bomshot’s Soldiers Of Armageddon — naduyadisma: Enviou uma mensagem: I got a mask to you guys! The ai told me…
+- SimpleX: 22 notificação(ões) — ex.: hackliberty.org — I think you will see apps that tick all boxes appear soon
+- WhatsApp Business: 15 notificação(ões) — ex.: SÓ BUSINESS 💷💸💵 (970 mensagens) — ~ Adef Star Winner: VENDE SE ESTÁ RESIDÊNCIA ❤️ T3 3.SALA .3.QUARTO 1.QU…
+- YouTube: 15 notificação(ões) — ex.: 🔴 Veja o canal Killah Priest em direto dentro de 30 minutos! — Killah Priest LIVE Podcraft
+- Gmail: 8 notificação(ões) — ex.: Wi-Fi NOW — Wi-Fi News: Japan's upper 6 GHz Wi-Fi | MediaTek remains world's no. 1 Wi-Fi chipset co. | WiFi N…
+- Messenger: 5 notificação(ões) — ex.: David M M Artur — 🙏🏾❤️💪🏾
+- Agenda: 4 notificação(ões) — ex.: Abertura de Candidaturas: Estágio Profissional e Comunitário Mumala 2026–2027 (DW Angola) — 09:00
 - Tempo: 3 notificação(ões) — ex.: Maianga | Chuva — É possível que chova esta manhã
+- Fotos: 3 notificação(ões) — ex.: 📸 — Belas fotos
 - Mapa da Corrida: 3 notificação(ões) — ex.: Mapa da Corrida — É hora de Mapa da Corrida. Vamos começar!
-- Agenda: 2 notificação(ões) — ex.: Abertura de Candidaturas: Estágio Profissional e Comunitário Mumala 2026–2027 (DW Angola) — 09:00
+- Mensagens: 3 notificação(ões) — ex.: Africell — Esgotaste 50% do teu pacote (Afrinet_5GB_7D_New). Aproveita 5GB por apenas 1.000 Kz, exclusivo na…
+- Relógio: 3 notificação(ões) — ex.: Desligar o seu alarme previsto?
 - Calendário: 2 notificação(ões) — ex.: Abertura de Candidaturas: Estágio Profissional e Comunitário Mumala 2026–2027 (DW Angola) — 09:00 – 18:00 ⏎ O…
-- Fotos: 2 notificação(ões) — ex.: 📸 — Belas fotos
-- Mensagens: 2 notificação(ões) — ex.: Africell — Esgotaste 50% do teu pacote (Afrinet_5GB_7D_New). Aproveita 5GB por apenas 1.000 Kz, exclusivo na…
-- Relógio: 2 notificação(ões) — ex.: Desligar o seu alarme previsto?
+- CapCut: 2 notificação(ões) — ex.: @Voce — @Cinematic Place com quem você interagiu publicou um modelo
 - Buitanda: 1 notificação(ões) — ex.: 🎄 Fora o velho, venha o novo! — Descontos loucos para dar espaço ao stock novo. Só até 31 de Dezembro!
+- Meta AI: 1 notificação(ões) — ex.: Para ti — Vagas de $17 a $25/h perto de você hoje
