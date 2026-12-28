@@ -1,16 +1,16 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-28T18:35:13.357Z",
+  "generated_at": "2026-12-28T22:05:13.996Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-28"
   },
-  "total": 113,
+  "total": 114,
   "counts": {
     "webinar": 5,
     "evento": 14,
     "seguranca": 18,
-    "noticia": 49,
+    "noticia": 50,
     "produto": 8,
     "outro": 19
   },
@@ -532,6 +532,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Eugene Kaspersky publicou — * On the benefits of total distrust – or a farewell to corporate VPN * ⏎ Corporate VPN is a technology of great historical importance: it’s what first made remote work a normal part of working life. The peak came during covid: without VPNs, mass remote-working simply wouldn’t have taken off. ⏎ But mass adoption also exposed the model’s limitations. By its very nature, a VPN doesn’t give the user access to a specific service; instead, it hands them the keys to an entire network or subnet. From there, the all-too-familiar fun begins: vulnerable gateways, stolen credentials, sprawling exceptions…"
+    },
+    {
+      "subcategory": "noticia",
+      "type": "Notícia",
+      "topic": "\"REAL software doesn't use AI code\"",
+      "body": "",
+      "date": "2026-12-28",
+      "at": "23:01",
+      "platform": "YouTube",
+      "source": "ForrestKnight",
+      "app": "YouTube",
+      "tag": "GERAL",
+      "title": "",
+      "text": "ForrestKnight — \"REAL software doesn't use AI code\""
     },
     {
       "subcategory": "noticia",
