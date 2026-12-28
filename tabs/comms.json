@@ -1,18 +1,43 @@
 {
   "schema": "hyperbrain.tab.comms.v1",
-  "generated_at": "2026-12-27T23:20:27.925Z",
+  "generated_at": "2026-12-28T16:30:14.206Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-28"
   },
-  "total": 23,
+  "total": 24,
   "counts": {
-    "followups": 20,
+    "followups": 21,
     "followups_profissional": 2,
-    "followups_pessoal": 18,
+    "followups_pessoal": 19,
     "memory": 3
   },
   "followups": [
+    {
+      "id": "followup:955-297-389",
+      "contact": "955 297 389",
+      "aliases": [
+        "955 297 389"
+      ],
+      "phone": "",
+      "scope": "pessoal",
+      "attempts": 1,
+      "channels": [
+        "SMS"
+      ],
+      "last_date": "2026-12-28",
+      "last_time": "17:25",
+      "timestamp": "2026-12-28 17:25",
+      "note": "SMS: «Sr. Lukeba, conseguiu falar com ele? Tem alguma novidade?»",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "time": "17:25",
+          "channel": "SMS",
+          "summary": "SMS: «Sr. Lukeba, conseguiu falar com ele? Tem alguma novidade?»"
+        }
+      ]
+    },
     {
       "id": "followup:956-587-047",
       "contact": "956 587 047",
