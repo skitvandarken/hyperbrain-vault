@@ -1,16 +1,16 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-29T15:45:13.298Z",
+  "generated_at": "2026-12-29T17:15:13.684Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-29"
   },
-  "total": 117,
+  "total": 118,
   "counts": {
     "webinar": 5,
     "evento": 14,
     "seguranca": 18,
-    "noticia": 50,
+    "noticia": 51,
     "produto": 8,
     "outro": 22
   },
@@ -532,6 +532,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Eugene Kaspersky publicou — * On the benefits of total distrust – or a farewell to corporate VPN * ⏎ Corporate VPN is a technology of great historical importance: it’s what first made remote work a normal part of working life. The peak came during covid: without VPNs, mass remote-working simply wouldn’t have taken off. ⏎ But mass adoption also exposed the model’s limitations. By its very nature, a VPN doesn’t give the user access to a specific service; instead, it hands them the keys to an entire network or subnet. From there, the all-too-familiar fun begins: vulnerable gateways, stolen credentials, sprawling exceptions…"
+    },
+    {
+      "subcategory": "noticia",
+      "type": "Notícia",
+      "topic": "Knowledge Brief: Meet the WiFi NOW Awards 2026 winners",
+      "body": "Plus: Three embedded wireless architectures, and how EasyMesh coordinates whole-home Wi-Fi. DECEMBER 26, 2026 Weekly Knowledge Brief When warehouse robots lose Wi-Fi, more on embed…",
+      "date": "2026-12-29",
+      "at": "18:14",
+      "platform": "Email",
+      "source": "WiFi NOW",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "WiFi NOW — Knowledge Brief: Meet the WiFi NOW Awards 2026 winners ⏎ Plus: Three embedded wireless architectures, and how EasyMesh coordinates whole-home Wi-Fi. ⏎ View this email in your browser ⏎ DECEMBER 26, 2026 ⏎ Weekly Knowledge Brief ⏎ When warehouse robots lose Wi-Fi, more on embedded wireless & EasyMesh ⏎ [TECHNOLOGY GUIDES] ⏎ Physical AI Part One: What happens when a warehouse robot loses Wi-Fi? ⏎ Physical AI helps machines interpret what their sensors tell them, make decisions, and act. So what happens when a robot turns out of the aisle and loses contact with the fleet manager? Read the guide…"
     },
     {
       "subcategory": "noticia",
