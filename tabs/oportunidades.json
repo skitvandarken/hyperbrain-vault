@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 133,
+    "compra": 134,
     "venda": 41
   },
-  "generated_at": "2026-12-28T14:40:24Z",
+  "generated_at": "2026-12-29T00:00:27Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "Arreda-se um Armazém na Gamek à direita · 2 escritórios · 1 casa de banho · 1 tanque de água de 20 mil litros · Preço 500 mil kwanzas por mês negociável · Modalidade de pagamento anual · Comissão parte do cliente · Taxa…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-29 01:00:00",
+      "localizacao": "Gamek à direita",
+      "preco": "500 mil",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "1 casa de banho"
+    },
     {
       "categoria": "venda",
       "contato": "936268575",
@@ -2402,5 +2416,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 174
+  "total": 175
 }
