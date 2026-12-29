@@ -1,14 +1,14 @@
 {
   "schema": "hyperbrain.tab.formacao.v1",
-  "generated_at": "2026-12-29T14:25:15.386Z",
+  "generated_at": "2026-12-29T15:35:15.001Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-29"
   },
-  "total": 20,
+  "total": 21,
   "counts": {
     "curso": 8,
-    "bolsa": 5,
+    "bolsa": 6,
     "webinar": 6,
     "evento": 1
   },
@@ -124,6 +124,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "#17 Imersão FullCycle (191 mensagens) — 📣 Mencionou o seu nome: ~ Equipe Full Cycle: ✨ Fica o convite: conheça o MBA Eng. Software com IA e garanta o seu acesso vitalício. ⏎ Bora bater um papo com o nosso time. Vamos entender o seu momento e liberar a melhor oferta do ano, sem nenhuma taxa de matrícula. ⏎ 👉 https://fcycle.co/16-11-mba-ia-black-vitalicia"
+    },
+    {
+      "subcategory": "bolsa",
+      "type": "Bolsa",
+      "topic": "Prazo Hoje] Inscrições Curso IDEFF: IRPS e IRPC em Angola",
+      "body": "",
+      "date": "2026-12-29",
+      "at": "16:31",
+      "platform": "Agenda",
+      "source": "Agenda",
+      "app": "Agenda",
+      "tag": "GERAL",
+      "title": "",
+      "text": "[Prazo Hoje] Inscrições Curso IDEFF: IRPS e IRPC em Angola — 17:00"
     },
     {
       "subcategory": "bolsa",
