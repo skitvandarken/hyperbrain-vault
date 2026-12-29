@@ -1,18 +1,18 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-29T10:45:14.901Z",
+  "generated_at": "2026-12-29T15:25:14.574Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-29"
   },
-  "total": 115,
+  "total": 116,
   "counts": {
     "webinar": 5,
     "evento": 14,
     "seguranca": 18,
     "noticia": 50,
     "produto": 8,
-    "outro": 20
+    "outro": 21
   },
   "items": [
     {
@@ -1344,6 +1344,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Better Stack — Herdr Desktop Keeps Your Agents Running When Your Laptop Sleeps"
+    },
+    {
+      "subcategory": "outro",
+      "type": "Outro",
+      "topic": "Who will you meet at WiFi NOW World Congress?",
+      "body": "Meet Wi-Fi Alliance, Bluetooth SIG, FiRa Consortium, and a who's who of wireless industry leaders in Mountain View this April. Wi-Fi NOW Event Announcement [WiFi NOW World Congress…",
+      "date": "2026-12-29",
+      "at": "16:21",
+      "platform": "Email",
+      "source": "Wi-Fi NOW",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Wi-Fi NOW — Who will you meet at WiFi NOW World Congress? ⏎ Meet Wi-Fi Alliance, Bluetooth SIG, FiRa Consortium, and a who's who of wireless industry leaders in Mountain View this April. ⏎ Wi-Fi NOW Event Announcement ⏎ View this email in your browser ⏎ [WiFi NOW World Congress 2027] ⏎ Who will you meet at WWC in Mountain View? ⏎ Explore our program & practical information ⏎ Dear - ⏎ We’ve been doing events for more than a decade, but we’ve never seen this much interest in a WWC event before. So why is it happening, you ask? We think it's because the time has come for Wi-Fi and its sister technologies -…"
     },
     {
       "subcategory": "outro",
