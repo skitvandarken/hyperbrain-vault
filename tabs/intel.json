@@ -1,18 +1,18 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-29T15:25:14.574Z",
+  "generated_at": "2026-12-29T15:45:13.298Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-29"
   },
-  "total": 116,
+  "total": 117,
   "counts": {
     "webinar": 5,
     "evento": 14,
     "seguranca": 18,
     "noticia": 50,
     "produto": 8,
-    "outro": 21
+    "outro": 22
   },
   "items": [
     {
@@ -1344,6 +1344,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Better Stack — Herdr Desktop Keeps Your Agents Running When Your Laptop Sleeps"
+    },
+    {
+      "subcategory": "outro",
+      "type": "Outro",
+      "topic": "Fast, effective cyberattacks run by autonomous AI frameworks like ARTEX and CyberStrikeAI became a trend – numbered in the thousands.",
+      "body": "The biggest risk with AI-powered hacking is that any organization is now more likely to come under attack in the first place. An attacker used to be able to target one or two compa…",
+      "date": "2026-12-29",
+      "at": "16:41",
+      "platform": "LinkedIn",
+      "source": "Eugene Kaspersky",
+      "app": "LinkedIn",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Eugene Kaspersky publicou — Fast, effective cyberattacks run by autonomous AI frameworks like ARTEX and CyberStrikeAI became a trend – numbered in the thousands. ⏎ The biggest risk with AI-powered hacking is that any organization is now more likely to come under attack in the first place. An attacker used to be able to target one or two companies at a time: exploring each victim’s network, and carrying out each step by hand. With AI, one person can oversee 20 to 30 attacks at once. “No one will notice us” and “Who would target us?” no longer hold up. ⏎ How these offensive frameworks operate? What an AI-powered attack lo…"
     },
     {
       "subcategory": "outro",
