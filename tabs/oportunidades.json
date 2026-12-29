@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 134,
+    "compra": 135,
     "venda": 41
   },
-  "generated_at": "2026-12-29T00:00:27Z",
+  "generated_at": "2026-12-29T09:30:35Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "TODAS AS MELHORIAS POR CONTA DO PROPRIETÁRIO · ARRENDA -SE UMA T2 NO SEGUNDO ANDAR · MORRO BENTO LADO OPOSTO DO KOLY VILA · SKY BAR · 1 MINUTO DA VIA PRINCIPAL · PREÇO:170 MIL FIXO · MOSAICADA TETO FALSO · QUINTAL ENTRA…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-29 10:29:00",
+      "localizacao": "MORRO BENTO LADO OPOSTO DO KOLY VILA",
+      "preco": "170 MIL",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "ARRENDA -SE UMA T2 NO SEGUNDO ANDAR"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -2416,5 +2430,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 175
+  "total": 176
 }
