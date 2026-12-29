@@ -1,10 +1,62 @@
 {
   "counts": {
     "compra": 135,
-    "venda": 41
+    "venda": 45
   },
-  "generated_at": "2026-12-29T09:30:35Z",
+  "generated_at": "2026-12-29T12:38:03Z",
   "oportunidades": [
+    {
+      "categoria": "venda",
+      "contato": "942090078",
+      "descricao": "[Solicitação de Proposta] Consultoria Amanhecer - NIF: 02393741 · SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL Nome do Responsável: Silvio Fançony Antônio Empresa: Consultoria Amanhecer NIF da Empresa: 0239…",
+      "fonte": "Thunderbird",
+      "horario": "2026-12-29 13:25:00",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Solicitação de Proposta] Consultoria Amanhecer - NIF: 02393741"
+    },
+    {
+      "categoria": "venda",
+      "contato": "945933102",
+      "descricao": "[Solicitação de Proposta] GaraCentral - NIF: 55555555 · SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL Nome do Responsável: Jovany Gara Empresa: GaraCentral NIF da Empresa: 55555555 E-mail Corporativo: garavi…",
+      "fonte": "Thunderbird",
+      "horario": "2026-12-29 13:25:00",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Solicitação de Proposta] GaraCentral - NIF: 55555555"
+    },
+    {
+      "categoria": "venda",
+      "contato": "931388522",
+      "descricao": "[Solicitação de Proposta] Sonagolo - NIF: Alberto7 · SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL Nome do Responsável: Alberto Nangolo Empresa: Sonagolo NIF da Empresa: Alberto7 E-mail Corporativo: gramilso…",
+      "fonte": "Thunderbird",
+      "horario": "2026-12-29 13:25:00",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Solicitação de Proposta] Sonagolo - NIF: Alberto7"
+    },
+    {
+      "categoria": "venda",
+      "contato": "900985443",
+      "descricao": "[Solicitação de Proposta] mf - NIF: 3578900985443 · SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL Nome do Responsável: Mateus Empresa: mf NIF da Empresa: 3578900985443 E-mail Corporativo: mateusskidra@gmail.…",
+      "fonte": "Thunderbird",
+      "horario": "2026-12-29 13:25:00",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Solicitação de Proposta] mf - NIF: 3578900985443"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -2430,5 +2482,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 176
+  "total": 180
 }
