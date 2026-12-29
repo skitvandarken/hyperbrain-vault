@@ -1,13 +1,21 @@
 {
   "schema": "hyperbrain.tab.financial.v1",
-  "generated_at": "2026-12-29T08:40:12.606Z",
+  "generated_at": "2026-12-29T11:50:13.489Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-29"
   },
-  "total": 140,
+  "total": 141,
   "latest_day": "2026-12-29",
   "items": [
+    {
+      "date": "2026-12-29",
+      "at": "12:45",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Transferência Bancária — Transferência no valor de 12.800,00 (Kz) efetuada com sucesso"
+    },
     {
       "date": "2026-12-29",
       "at": "09:38",
