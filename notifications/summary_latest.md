@@ -1,4 +1,4 @@
-## [2026-12-29 13:00] Resumo do Ciclo
+## [2026-12-29 16:01] Resumo do Ciclo
 
 ### Crítico / Ação Necessária
 - 02:56 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO (2 mensagens) — ~ Ademaro António: 📷 O evento será amanhã (terça-feira).. Para facilitar a localização. _(atualização)_
@@ -12,6 +12,8 @@
 - 11:53 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO (2 mensagens) — ~ Ademaro António: 📷 O evento será amanhã (terça-feira).. Para facilitar a localização. _(atualização)_
 - 12:33 [Gmail] Google Play — Pagamento da subscrição de Google One recusado ⏎ A sua subscrição vai ser cancelada ⏎ ATUALIZE O PAGAMENTO ⏎ Olá, Lukeba ⏎ A transação foi recusada. [OR-PFGVEM-18] ⏎ Se não atualizar o seu método de pagame…
 - 12:41 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO (3 mensagens) — ~ Saulo Dilangue A Ovelha: 🔗 1,3 mil visualizações | Reel by Underground Lusófo… (www.facebook.com) _(atualização)_
+- 15:57 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO (3 mensagens) — ~ Saulo Dilangue A Ovelha: 🔗 1,3 mil visualizações | Reel by Underground Lusófo… (www.facebook.com) _(atualização)_
+- 16:21 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO (3 mensagens) — ~ Saulo Dilangue A Ovelha: 🔗 1,3 mil visualizações | Reel by Underground Lusófo… (www.facebook.com) _(atualização)_
 
 ### Movimentos Financeiros & Pagamentos
 - 10:38 [Multicaixa] Compra — Veja aqui o detalhe da sua compra
@@ -61,18 +63,34 @@
 - 13:21 [Gmail] InfoQ Team — Please confirm your InfoQ registration ⏎ Hi Lukeba, ⏎ Thanks for signing up for InfoQ.com. To complete your registration, please confirm your email address (fluxodigital2017@gmail.com) by clicking the butto…
 - 13:21 [Gmail] InfoQ Accounts — Verify email ⏎ Someone has created a InfoQCon account with this email address. If this was you, click the link below to verify your email address ⏎ Link to e-mail address verification ⏎ This link will e…
 - 13:37 [Gmail] Google — Partilhou alguns dados da Conta Google com a app RedotPay ⏎ Acompanhe os dados da sua Conta Google ⏎ fluxodigital2017@gmail.com ⏎ Recebeu este email porque usou a funcionalidade Iniciar sessão com a Google para…
+- 14:25 [Thunderbird] geral@quanto.ao — RE: BUSINESS CASE - VEXTN para APLICAÇÃO DE BUSINESS INTELLIGENCE ⏎ Boa tarde Lukeba, Obrigado pela análise. Concordamos com as lacunas e com a ordem proposta, e já tratámos os pontos que não dependiam… _(atualização)_
+- 14:25 [Thunderbird] Feliciano Augusto Adão — Suporte AngolanVPN ⏎ O meu não está a ligar _(atualização)_
+- 14:25 [Thunderbird] Elisandro Popula — Suporte AngolanVPN ⏎ elisandropopula@gmail.com _(atualização)_
+- 14:25 [Thunderbird] WhatsApp for Business — Messaging-first strategies for business growth ⏎ What’s new for you from WhatsApp for Business One customer wants to know if a product is available right away. Another needs help troubleshooting… _(atualização)_
+- 14:25 [Thunderbird] Gramilson Daniel — [Solicitação de Proposta] Sonagolo - NIF: Alberto7 ⏎ SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL Nome do Responsável: Alberto Nangolo Empresa: Sonagolo NIF da Empresa: Alberto7 E-mail C… _(atualização)_
+- 14:25 [Thunderbird] Feliciano Augusto Adão — Suporte AngolanVPN ⏎ Os aplicativos não estão a processar como deveriam esta muito lento _(atualização)_
+- 14:25 [Thunderbird] WiFi NOW — New reports: Wi-Fi HaLow, Bluetooth and service provider Wi-Fi ⏎ View this email in your browser WiFi NOW Resource Centre: Expert Reports. Technology guides and research from WiFi NOW and our partners ** Down… _(atualização)_
+- 14:25 [Thunderbird] Lukeba Jorge — Resumo Executivo de Marcas — Handover para Gestão de Marcas ⏎ Prezado, No seguimento do nosso alinhamento, partilhamos formalmente o handover das nossas marcas e respectivos activos digitais para o vosso… _(atualização)_
+- 14:25 [Thunderbird] Silvio Ferramentas — [Solicitação de Proposta] Consultoria Amanhecer - NIF: 02393741 ⏎ SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL Nome do Responsável: Silvio Fançony Antônio Empresa: Consultoria Amanhece… _(atualização)_
+- 14:25 [Thunderbird] Jovany Gara — [Solicitação de Proposta] GaraCentral - NIF: 55555555 ⏎ SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL Nome do Responsável: Jovany Gara Empresa: GaraCentral NIF da Empresa: 55555555 E-mail Corp… _(atualização)_
+- 14:25 [Thunderbird] Mateus Skidra — [Solicitação de Proposta] mf - NIF: 3578900985443 ⏎ SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL Nome do Responsável: Mateus Empresa: mf NIF da Empresa: 3578900985443 E-mail Corporativo: ma… _(atualização)_
+- 15:57 [Outlook] Service Desk — RE: ACTUALIZAÇÃO DO CERTIFICADO DE SEGURANÇA DO LOOKING GLASS ⏎ Saudações caro @Lukeba Jorge,
+- 16:13 [Outlook] BrightTALK — Securing the Agentic Factory: IT/OT Resilience for Modern Manufacturing ⏎ Manufacturers are under growing pressure to modernize factory operations, sup... Hi Lukeba. Here’s this week’s top tech webinars. 12…
+- 16:19 [Outlook] Inacio Jose — RE: ACTUALIZAÇÃO DO CERTIFICADO DE SEGURANÇA DO LOOKING GLASS ⏎ @Lukeba Jorge, retornaremos brevemente.
 
 ### Ruído / Informativo (Agrupado)
-- WhatsApp Business: 50 notificação(ões) — ex.: SÓ BUSINESS 💷💸💵 (989 mensagens) — ~ Adef Star Winner: Arreda-se um Armazém na Gamek à direita ⏎ 2 escritór…
-- YouTube: 10 notificação(ões) — ex.: The WTF Zone — Ishtara Dances on Table (Cinematic Version)
+- WhatsApp Business: 63 notificação(ões) — ex.: SÓ BUSINESS 💷💸💵 (989 mensagens) — ~ Adef Star Winner: Arreda-se um Armazém na Gamek à direita ⏎ 2 escritór…
+- YouTube: 13 notificação(ões) — ex.: The WTF Zone — Ishtara Dances on Table (Cinematic Version)
 - Gmail: 10 notificação(ões) — ex.: WiFi NOW — Knowledge Brief: How Plume improves home Wi-Fi reliability before Wi-Fi 8 ⏎ Plus: Why the connecte…
-- Messenger: 8 notificação(ões) — ex.: Karma Termostato — Karma respondeu à tua história: Foco total
+- Messenger: 9 notificação(ões) — ex.: Karma Termostato — Karma respondeu à tua história: Foco total
+- CapCut: 8 notificação(ões) — ex.: @Voce — @Cinematic Place com quem você interagiu publicou um modelo
 - SimpleX: 6 notificação(ões) — ex.: hackliberty.org — https://media.ccc.de/v/40c3-3954-the-chilling-effects-of-us-sanctions-against-autistici-inv…
 - Instagram: 5 notificação(ões) — ex.: Bomshot’s Soldiers Of Armageddon — noman_boggart: Enviou uma mensagem: Dam Bolic mad af
-- CapCut: 5 notificação(ões) — ex.: @Voce — @Cinematic Place com quem você interagiu publicou um modelo
 - Mensagens: 4 notificação(ões) — ex.: Africell — Esgotaste 80% do teu pacote (Afrinet_5GB_7D_New). Aproveita 5GB por apenas 1.000 Kz, exclusivo na…
 - Fotos: 4 notificação(ões) — ex.: Tem pouco espaço de armazenamento — O armazenamento é partilhado entre o Fotos, o Gmail e o Drive. Adquira ma…
+- Thunderbird: 4 notificação(ões) — ex.: Wi-Fi NOW — Wi-Fi News: Japan's upper 6 GHz Wi-Fi | MediaTek remains world's no. 1 Wi-Fi chipset co. | WiFi N…
 - Tempo: 2 notificação(ões) — ex.: Maianga | Chuva — É possível que chova madrugada
+- Pinterest: 2 notificação(ões) — ex.: Fluxodigital, tanta gratidão
 - Meta AI: 1 notificação(ões) — ex.: Para ti — Vagas de $17 a $25/h perto de você hoje
 - ChatGPT: 1 notificação(ões) — ex.: Para si, do ChatGPT — Transforme as suas conversas de 2026 numa carta escrita só para si.
 - Relógio: 1 notificação(ões) — ex.: Desligar o seu alarme previsto?
