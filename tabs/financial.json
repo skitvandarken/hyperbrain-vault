@@ -1,13 +1,21 @@
 {
   "schema": "hyperbrain.tab.financial.v1",
-  "generated_at": "2026-12-29T11:50:13.489Z",
+  "generated_at": "2026-12-29T11:55:07.383Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-29"
   },
-  "total": 141,
+  "total": 142,
   "latest_day": "2026-12-29",
   "items": [
+    {
+      "date": "2026-12-29",
+      "at": "12:53",
+      "app": "Gmail",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Google Play — O Recibo da Encomenda do Google Play de 29/12/2026 ⏎ Obrigado ⏎ A sua subscrição do serviço Google Commerce Limited no Google Play continua e cobrámos-lhe o respetivo valor. Faça a gestão das suas subscrições ⏎ Número da encomenda: SOP.3374-8258-8239-41326..0 ⏎ Data da encomenda: 29/12/2026 12:52:47 +1 GMT ⏎ A sua conta: fluxodigital2017@gmail.com ⏎ Item ⏎ Preço ⏎ Google AI Pro (5 TB) (Google One) (de Google LLC) ⏎ 9,99 US$/mês ⏎ Subscrição de renovação automática ⏎ Imposto: 0,00 US$ ⏎ Total: 9,99 US$/mês ⏎ Método de pagamento: ⏎ Visa-2826 ⏎ Ao subscrever, autoriza-nos a cobrar o custo da sub…"
+    },
     {
       "date": "2026-12-29",
       "at": "12:45",
