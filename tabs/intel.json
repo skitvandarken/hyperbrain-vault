@@ -1,18 +1,18 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-28T23:15:13.703Z",
+  "generated_at": "2026-12-29T10:45:14.901Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-29"
   },
-  "total": 114,
+  "total": 115,
   "counts": {
     "webinar": 5,
     "evento": 14,
     "seguranca": 18,
     "noticia": 50,
     "produto": 8,
-    "outro": 19
+    "outro": 20
   },
   "items": [
     {
@@ -1344,6 +1344,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Better Stack — Herdr Desktop Keeps Your Agents Running When Your Laptop Sleeps"
+    },
+    {
+      "subcategory": "outro",
+      "type": "Outro",
+      "topic": "Cria um plano para a carreira que queres",
+      "body": "Obtém um mapa das competências a desenvolver a seguir Descobre que competências desenvolver Pede ao ChatGPT que compare a função ou a mudança que pretendes com a tua experiência. C…",
+      "date": "2026-12-29",
+      "at": "11:41",
+      "platform": "Email",
+      "source": "ChatGPT",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "ChatGPT — Cria um plano para a carreira que queres ⏎ Obtém um mapa das competências a desenvolver a seguir ⏎ Descobre que competências desenvolver ⏎ Pede ao ChatGPT que compare a função ou a mudança que pretendes com a tua experiência. ⏎ Cria o teu plano ⏎ A partir daí, podes obter um mapa de competências, ideias para praticar e um próximo passo realista. ⏎ Outros passos para explorar uma função ⏎ Avalia o trabalho em duas funções ⏎ Cria um plano de carreira de 30 dias ⏎ Experimenta uma simulação de entrevista ⏎ Este email foi útil? ⏎ Foi útil Não foi útil ⏎ OpenAI ⏎ 1455 3rd Street ⏎ San Francisco, CA…"
     },
     {
       "subcategory": "outro",
