@@ -1,17 +1,17 @@
 {
   "schema": "hyperbrain.tab.outlook.v1",
-  "generated_at": "2026-12-29T12:33:42.473Z",
+  "generated_at": "2026-12-29T13:57:33.092Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-29"
   },
-  "total": 57,
+  "total": 58,
   "counts": {
     "acao": 3,
     "agenda": 11,
     "negocio": 26,
     "oficial": 2,
-    "operacional": 15
+    "operacional": 16
   },
   "items": [
     {
@@ -601,6 +601,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "SME Serviço de Migração e Estrangeiros — Passaporte Entregue SMEO1711260731600 ⏎ Caro(a) Utente, O pedido SMEO1711260731600 está concluído. O passaporte #AO2691813 foi levantado. Serviço de Migração e Estrangeiros Pela Legalidade e Pela Integridade. Modelo 2026.15"
+    },
+    {
+      "subcategory": "operacional",
+      "type": "Interno",
+      "topic": "ACTUALIZAÇÃO DO CERTIFICADO DE SEGURANÇA DO LOOKING GLASS",
+      "body": "Saudações caro @Lukeba Jorge,",
+      "date": "2026-12-29",
+      "at": "14:57",
+      "platform": "Email",
+      "source": "Service Desk",
+      "app": "Outlook",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Service Desk — RE: ACTUALIZAÇÃO DO CERTIFICADO DE SEGURANÇA DO LOOKING GLASS ⏎ Saudações caro @Lukeba Jorge,"
     },
     {
       "subcategory": "operacional",
