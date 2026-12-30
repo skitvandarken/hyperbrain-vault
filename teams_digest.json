@@ -1,22 +1,22 @@
 {
   "schema": "hyperbrain.teams.digest.v1",
-  "generated_at": "2026-12-30T09:00:12.489Z",
+  "generated_at": "2026-12-30T09:05:12.618Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-24"
+    "to": "2026-12-30"
   },
   "counts": {
-    "raw": 144,
-    "unique": 119,
-    "threads": 25,
+    "raw": 146,
+    "unique": 121,
+    "threads": 27,
     "high": 4,
-    "medium": 6,
-    "low": 15
+    "medium": 7,
+    "low": 16
   },
   "intents": {
-    "context": 82,
+    "meeting": 10,
+    "context": 83,
     "noise": 10,
-    "meeting": 9,
     "system": 3,
     "action": 7,
     "announcement": 6,
@@ -267,6 +267,21 @@
       "actions": []
     },
     {
+      "id": "meeting:bi-weekly-meeting-mkt-telcables-nigeria",
+      "name": "Bi-Weekly Meeting | MKT & TelCables Nigeria",
+      "type": "meeting",
+      "messages": 1,
+      "participants": [],
+      "first_seen": "2026-12-30 11:01",
+      "last_seen": "2026-12-30 11:01",
+      "intents": {
+        "meeting": 1
+      },
+      "value": "medium",
+      "summary": "Reunião iniciada.",
+      "actions": []
+    },
+    {
       "id": "dm:marcos-stefan",
       "name": "Marcos Stefan",
       "type": "dm",
@@ -317,6 +332,23 @@
       },
       "value": "low",
       "summary": "DespertAI",
+      "actions": []
+    },
+    {
+      "id": "channel:lukeba-e-sebastiao",
+      "name": "Lukeba e Sebastião",
+      "type": "channel",
+      "messages": 1,
+      "participants": [
+        "Sebastião António"
+      ],
+      "first_seen": "2026-12-30 11:01",
+      "last_seen": "2026-12-30 11:01",
+      "intents": {
+        "context": 1
+      },
+      "value": "low",
+      "summary": "O edvaldo que não fazemos gestão a nivel de paginas contacta só o Inacio",
       "actions": []
     },
     {

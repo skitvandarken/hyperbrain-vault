@@ -1,16 +1,16 @@
 {
   "schema": "hyperbrain.tab.acsa.v1",
-  "generated_at": "2026-12-30T09:00:13.417Z",
+  "generated_at": "2026-12-30T09:05:13.606Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-30"
   },
-  "total": 41,
+  "total": 42,
   "counts": {
     "high": 5,
     "medium": 21,
-    "low": 15,
-    "deduplicated": 5
+    "low": 16,
+    "deduplicated": 6
   },
   "items": [
     {
@@ -137,22 +137,23 @@
       "categoryLabel": "Ação"
     },
     {
-      "id": "outlook:2026-12-30:09:59:Bi-Weekly Meeting | MKT & TelCables Nigeria",
-      "source": "outlook",
+      "id": "teams:meeting:bi-weekly-meeting-mkt-telcables-nigeria",
+      "source": "teams",
       "sources": [
+        "teams",
         "outlook"
       ],
       "title": "Bi-Weekly Meeting | MKT & TelCables Nigeria",
-      "summary": "Reunião do Microsoft Teams",
+      "summary": "Reunião iniciada.",
       "value": "medium",
       "action": null,
       "date": "2026-12-30",
-      "time": "09:59",
-      "timestamp": "2026-12-30 09:59",
+      "time": "11:01",
+      "timestamp": "2026-12-30 11:01",
       "participants": [],
-      "messages": 0,
-      "sender": "Bi-Weekly Meeting | MKT & TelCables Nigeria",
-      "categoryLabel": "Agenda"
+      "messages": 1,
+      "sender": "",
+      "categoryLabel": "Reunião"
     },
     {
       "id": "outlook:2026-12-28:15:01:DIA/IPT | ENC: Pedido de contacto: África Subsaariana",
@@ -543,6 +544,26 @@
       "messages": 0,
       "sender": "Jumaragabriela Idalina",
       "categoryLabel": "Negócio"
+    },
+    {
+      "id": "teams:channel:lukeba-e-sebastiao",
+      "source": "teams",
+      "sources": [
+        "teams"
+      ],
+      "title": "Lukeba e Sebastião",
+      "summary": "O edvaldo que não fazemos gestão a nivel de paginas contacta só o Inacio",
+      "value": "low",
+      "action": null,
+      "date": "2026-12-30",
+      "time": "11:01",
+      "timestamp": "2026-12-30 11:01",
+      "participants": [
+        "Sebastião António"
+      ],
+      "messages": 1,
+      "sender": "",
+      "categoryLabel": "Contexto"
     },
     {
       "id": "teams:channel:rgp-website-telcables-europe",
