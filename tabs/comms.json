@@ -1,18 +1,43 @@
 {
   "schema": "hyperbrain.tab.comms.v1",
-  "generated_at": "2026-12-30T05:05:13.672Z",
+  "generated_at": "2026-12-30T12:20:13.311Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-30"
   },
-  "total": 24,
+  "total": 25,
   "counts": {
-    "followups": 21,
+    "followups": 22,
     "followups_profissional": 2,
-    "followups_pessoal": 19,
+    "followups_pessoal": 20,
     "memory": 3
   },
   "followups": [
+    {
+      "id": "followup:spcb",
+      "contact": "SPCB",
+      "aliases": [
+        "SPCB"
+      ],
+      "phone": "",
+      "scope": "pessoal",
+      "attempts": 1,
+      "channels": [
+        "SMS"
+      ],
+      "last_date": "2026-12-30",
+      "last_time": "13:19",
+      "timestamp": "2026-12-30 13:19",
+      "note": "SMS: «Neste Natal, não deixe o fogo tomar conta da sua festa. Mantenha materiais inflamáveis afa…»",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "time": "13:19",
+          "channel": "SMS",
+          "summary": "SMS: «Neste Natal, não deixe o fogo tomar conta da sua festa. Mantenha materiais inflamáveis afa…»"
+        }
+      ]
+    },
     {
       "id": "followup:955-297-389",
       "contact": "955 297 389",
