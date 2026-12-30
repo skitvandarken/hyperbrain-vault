@@ -1,18 +1,18 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-29T17:15:13.684Z",
+  "generated_at": "2026-12-30T05:05:13.328Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-29"
+    "to": "2026-12-30"
   },
-  "total": 118,
+  "total": 119,
   "counts": {
     "webinar": 5,
     "evento": 14,
     "seguranca": 18,
     "noticia": 51,
     "produto": 8,
-    "outro": 22
+    "outro": 23
   },
   "items": [
     {
@@ -1358,6 +1358,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Better Stack — Herdr Desktop Keeps Your Agents Running When Your Laptop Sleeps"
+    },
+    {
+      "subcategory": "outro",
+      "type": "Outro",
+      "topic": "https://github.com/skitvandarken/vextn-connect/releases/download/v0.4.9/vextn-connect-setup-0.4.9-amd64.exe",
+      "body": "",
+      "date": "2026-12-30",
+      "at": "06:04",
+      "platform": "Email",
+      "source": "mim",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "mim — https://github.com/skitvandarken/vextn-connect/releases/download/v0.4.9/vextn-connect-setup-0.4.9-amd64.exe"
     },
     {
       "subcategory": "outro",
