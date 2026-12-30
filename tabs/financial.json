@@ -1,13 +1,21 @@
 {
   "schema": "hyperbrain.tab.financial.v1",
-  "generated_at": "2026-12-30T16:50:12.731Z",
+  "generated_at": "2026-12-30T18:20:14.332Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-30"
   },
-  "total": 147,
+  "total": 148,
   "latest_day": "2026-12-30",
   "items": [
+    {
+      "date": "2026-12-30",
+      "at": "19:19",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Transferência Express — Transferência de 5.000,00 (Kz) efetuada com sucesso"
+    },
     {
       "date": "2026-12-30",
       "at": "17:49",
