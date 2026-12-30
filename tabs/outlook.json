@@ -1,14 +1,14 @@
 {
   "schema": "hyperbrain.tab.outlook.v1",
-  "generated_at": "2026-12-30T09:00:13.409Z",
+  "generated_at": "2026-12-30T10:15:13.558Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-30"
   },
-  "total": 60,
+  "total": 61,
   "counts": {
     "acao": 3,
-    "agenda": 12,
+    "agenda": 13,
     "negocio": 26,
     "oficial": 2,
     "operacional": 17
@@ -55,6 +55,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "SME Serviço de Migração e Estrangeiros — Passaporte Emitido SMEO1711260731600 ⏎ Caro(a) Utente, O passaporte #AO2691813 está pronto para ser levantado em Marginal. Serviço de Migração e Estrangeiros Pela Legalidade e Pela Integridade. Modelo 2026.15"
+    },
+    {
+      "subcategory": "agenda",
+      "type": "Agenda",
+      "topic": "Bi-Weekly Meeting | MKT & TelCables Europe",
+      "body": "Reunião do Microsoft Teams",
+      "date": "2026-12-30",
+      "at": "11:13",
+      "platform": "Microsoft Teams",
+      "source": "Bi-Weekly Meeting | MKT & TelCables Europe",
+      "app": "Outlook",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Bi-Weekly Meeting | MKT & TelCables Europe — 11:15 - 12:00 ⏎ Reunião do Microsoft Teams"
     },
     {
       "subcategory": "agenda",

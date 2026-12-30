@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.tab.acsa.v1",
-  "generated_at": "2026-12-30T09:05:13.606Z",
+  "generated_at": "2026-12-30T10:15:13.566Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-30"
@@ -8,9 +8,9 @@
   "total": 42,
   "counts": {
     "high": 5,
-    "medium": 21,
-    "low": 16,
-    "deduplicated": 6
+    "medium": 22,
+    "low": 15,
+    "deduplicated": 7
   },
   "items": [
     {
@@ -135,6 +135,27 @@
       "messages": 3,
       "sender": "",
       "categoryLabel": "Ação"
+    },
+    {
+      "id": "teams:meeting:bi-weekly-meeting-mkt-telcables-europe",
+      "source": "teams",
+      "sources": [
+        "teams",
+        "outlook"
+      ],
+      "title": "Bi-Weekly Meeting | MKT & TelCables Europe",
+      "summary": "equipa, espero que se encontrem, abaixo as peças de comunicação para que partilhem em seus perfis, sob o lema de Segurança",
+      "value": "medium",
+      "action": null,
+      "date": "2026-12-30",
+      "time": "11:13",
+      "timestamp": "2026-12-30 11:13",
+      "participants": [
+        "José Kayesse"
+      ],
+      "messages": 1,
+      "sender": "",
+      "categoryLabel": "Reunião"
     },
     {
       "id": "teams:meeting:bi-weekly-meeting-mkt-telcables-nigeria",
@@ -774,26 +795,6 @@
       "messages": 0,
       "sender": "SME Serviço de Migração e Estrangeiros",
       "categoryLabel": "Oficial"
-    },
-    {
-      "id": "teams:meeting:bi-weekly-meeting-mkt-telcables-europe",
-      "source": "teams",
-      "sources": [
-        "teams"
-      ],
-      "title": "Bi-Weekly Meeting | MKT & TelCables Europe",
-      "summary": "equipa, espero que se encontrem, abaixo as peças de comunicação para que partilhem em seus perfis, sob o lema de Segurança",
-      "value": "low",
-      "action": null,
-      "date": "2026-11-27",
-      "time": "15:02",
-      "timestamp": "2026-11-27 15:02",
-      "participants": [
-        "José Kayesse"
-      ],
-      "messages": 1,
-      "sender": "",
-      "categoryLabel": "Reunião"
     },
     {
       "id": "teams:dm:edvaldo-e-lukeba",
