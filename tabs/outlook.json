@@ -1,17 +1,17 @@
 {
   "schema": "hyperbrain.tab.outlook.v1",
-  "generated_at": "2026-12-30T10:15:13.558Z",
+  "generated_at": "2026-12-30T17:10:15.494Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-30"
   },
-  "total": 61,
+  "total": 62,
   "counts": {
     "acao": 3,
     "agenda": 13,
     "negocio": 26,
     "oficial": 2,
-    "operacional": 17
+    "operacional": 18
   },
   "items": [
     {
@@ -629,6 +629,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "SME Serviço de Migração e Estrangeiros — Passaporte Entregue SMEO1711260731600 ⏎ Caro(a) Utente, O pedido SMEO1711260731600 está concluído. O passaporte #AO2691813 foi levantado. Serviço de Migração e Estrangeiros Pela Legalidade e Pela Integridade. Modelo 2026.15"
+    },
+    {
+      "subcategory": "operacional",
+      "type": "Interno",
+      "topic": "ACTUALIZAÇÃO DO CERTIFICADO DE SEGURANÇA DO LOOKING GLASS",
+      "body": "Saudações @Inacio Jose, Dou nota que o certificado SSL foi renovado com sucesso. From: Inacio Jose <inacio.jose@angolacables.co.ao> Date: Wednesday, December 30, 2026 at 5:35 PM To…",
+      "date": "2026-12-30",
+      "at": "18:05",
+      "platform": "Email",
+      "source": "Adilson Camenha",
+      "app": "Outlook",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Adilson Camenha — Re: ACTUALIZAÇÃO DO CERTIFICADO DE SEGURANÇA DO LOOKING GLASS ⏎ Saudações @Inacio Jose, Dou nota que o certificado SSL foi renovado com sucesso. From: Inacio Jose <inacio.jose@angolacables.co.ao> Date: Wednesday, December 30, 2026 at 5:35 PM To: Service Desk <servicedesk@ang"
     },
     {
       "subcategory": "operacional",

@@ -1,14 +1,14 @@
 {
   "schema": "hyperbrain.tab.acsa.v1",
-  "generated_at": "2026-12-30T10:15:13.566Z",
+  "generated_at": "2026-12-30T17:10:15.503Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-30"
   },
-  "total": 42,
+  "total": 43,
   "counts": {
     "high": 5,
-    "medium": 22,
+    "medium": 23,
     "low": 15,
     "deduplicated": 7
   },
@@ -135,6 +135,24 @@
       "messages": 3,
       "sender": "",
       "categoryLabel": "Ação"
+    },
+    {
+      "id": "outlook:2026-12-30:18:05:ACTUALIZAÇÃO DO CERTIFICADO DE SEGURANÇA DO LOOKING GLASS",
+      "source": "outlook",
+      "sources": [
+        "outlook"
+      ],
+      "title": "ACTUALIZAÇÃO DO CERTIFICADO DE SEGURANÇA DO LOOKING GLASS",
+      "summary": "Saudações @Inacio Jose, Dou nota que o certificado SSL foi renovado com sucesso. From: Inacio Jose <inacio.jose@angolacables.co.ao> Date: Wednesday, December 30, 2026 at 5:35 PM To…",
+      "value": "medium",
+      "action": null,
+      "date": "2026-12-30",
+      "time": "18:05",
+      "timestamp": "2026-12-30 18:05",
+      "participants": [],
+      "messages": 0,
+      "sender": "Adilson Camenha",
+      "categoryLabel": "Interno"
     },
     {
       "id": "teams:meeting:bi-weekly-meeting-mkt-telcables-europe",
