@@ -1,17 +1,17 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-30T05:05:13.328Z",
+  "generated_at": "2026-12-30T08:55:12.887Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-30"
   },
-  "total": 119,
+  "total": 121,
   "counts": {
     "webinar": 5,
     "evento": 14,
     "seguranca": 18,
-    "noticia": 51,
-    "produto": 8,
+    "noticia": 52,
+    "produto": 9,
     "outro": 23
   },
   "items": [
@@ -532,6 +532,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Eugene Kaspersky publicou — * On the benefits of total distrust – or a farewell to corporate VPN * ⏎ Corporate VPN is a technology of great historical importance: it’s what first made remote work a normal part of working life. The peak came during covid: without VPNs, mass remote-working simply wouldn’t have taken off. ⏎ But mass adoption also exposed the model’s limitations. By its very nature, a VPN doesn’t give the user access to a specific service; instead, it hands them the keys to an entire network or subnet. From there, the all-too-familiar fun begins: vulnerable gateways, stolen credentials, sprawling exceptions…"
+    },
+    {
+      "subcategory": "noticia",
+      "type": "Notícia",
+      "topic": "Your news, delivered to the most influential audience in Wi-Fi & wireless",
+      "body": "WiFi NOW Newswire, Global Distribution: Syndicated Global News ** Your press releases, delivered to the wireless industry's decision-makers Your Wi-Fi, Wi-Fi HaLow, and UWB news de…",
+      "date": "2026-12-30",
+      "at": "09:55",
+      "platform": "Email",
+      "source": "WiFi NOW",
+      "app": "Thunderbird",
+      "tag": "GERAL",
+      "title": "",
+      "text": "WiFi NOW — Your news, delivered to the most influential audience in Wi-Fi & wireless ⏎ View this email in your browser WiFi NOW Newswire, Global Distribution: Syndicated Global News ** Your press releases, delivered to the wireless industry's decision-makers Your Wi-Fi, Wi-Fi HaLow, and UWB news deserves to be read by the people who shape the wireless industry. With a WiFi NOW Syndicated subscription, we distribute your press releases to the formidable WiFi NOW audience, one of the most influential in tech: * Email: Your story featured in our Syndicated Global News mailing, sent to nearly 20… _(atualização)_"
     },
     {
       "subcategory": "noticia",
@@ -1246,6 +1260,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Wi-Fi NOW — Wi-Fi News: Wi-Fi 8 is not about speed, Cisco says | Gfiber's edge AI & Wi-Fi 8 CPE | Weekly roundup ⏎ All the Wi-Fi news & analysis. Every week - right here. ⏎ WiFi NOW Weekly Newsletter ⏎ View this email in your browser ⏎ Wednesday, November 11, 2026 ⏎ Cisco's Wi-Fi 8 take, Gfiber's edge AI & Wi-Fi 8 CPE, & weekly roundup ⏎ [INDUSTRY LEADERS] ⏎ Interview: Wi‑Fi 8 isn’t about speed - but that’s exactly the point, says Cisco Wireless CTO Matt MacPherson ⏎ Instead, the next generation of Wi-Fi is being designed around making wireless networks behave more predictably under pressure. Read more h…"
+    },
+    {
+      "subcategory": "produto",
+      "type": "Produto",
+      "topic": "[GitHub] A third-party OAuth application has been added to your account",
+      "body": "Hey skitvandarken! A third-party OAuth application (Google Antigravity) with repo and workflow scopes was recently authorized to access your account. Visit https://github.com/setti…",
+      "date": "2026-12-30",
+      "at": "09:55",
+      "platform": "Email",
+      "source": "GitHub",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "GitHub — [GitHub] A third-party OAuth application has been added to your account ⏎ Hey skitvandarken! ⏎ A third-party OAuth application (Google Antigravity) with repo and workflow scopes was recently authorized to access your account. ⏎ Visit https://github.com/settings/connections/applications/Ov23liqK7zUW1cAPleVE for more information. ⏎ To see this and other security events for your account, visit https://github.com/settings/security-log ⏎ If you run into problems, please contact support by visiting https://github.com/contact ⏎ Thanks, ⏎ The GitHub Team"
     },
     {
       "subcategory": "produto",
