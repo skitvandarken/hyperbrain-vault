@@ -1,18 +1,68 @@
 {
   "schema": "hyperbrain.tab.comms.v1",
-  "generated_at": "2026-12-31T19:25:14.735Z",
+  "generated_at": "2026-12-31T20:00:09.317Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-31"
   },
-  "total": 28,
+  "total": 30,
   "counts": {
-    "followups": 25,
+    "followups": 27,
     "followups_profissional": 2,
-    "followups_pessoal": 23,
+    "followups_pessoal": 25,
     "memory": 3
   },
   "followups": [
+    {
+      "id": "followup:agt",
+      "contact": "AGT",
+      "aliases": [
+        "AGT"
+      ],
+      "phone": "",
+      "scope": "pessoal",
+      "attempts": 1,
+      "channels": [
+        "SMS"
+      ],
+      "last_date": "2026-12-31",
+      "last_time": "20:56",
+      "timestamp": "2026-12-31 20:56",
+      "note": "SMS: «Caro Contribuinte null - 5000777013, A Administracao Geral Tributaria (AGT) informa que, a…»",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "time": "20:56",
+          "channel": "SMS",
+          "summary": "SMS: «Caro Contribuinte null - 5000777013, A Administracao Geral Tributaria (AGT) informa que, a…»"
+        }
+      ]
+    },
+    {
+      "id": "followup:bombeiros",
+      "contact": "BOMBEIROS",
+      "aliases": [
+        "BOMBEIROS"
+      ],
+      "phone": "",
+      "scope": "pessoal",
+      "attempts": 1,
+      "channels": [
+        "SMS"
+      ],
+      "last_date": "2026-12-31",
+      "last_time": "20:56",
+      "timestamp": "2026-12-31 20:56",
+      "note": "SMS: «A vida não tem preço. Evite comportamentos de risco durante as celebrações.»",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "time": "20:56",
+          "channel": "SMS",
+          "summary": "SMS: «A vida não tem preço. Evite comportamentos de risco durante as celebrações.»"
+        }
+      ]
+    },
     {
       "id": "followup:filipa-irma",
       "contact": "Filipa Irmã",
