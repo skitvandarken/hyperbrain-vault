@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 139,
+    "compra": 140,
     "venda": 45
   },
-  "generated_at": "2026-12-31T08:35:56Z",
+  "generated_at": "2026-12-31T10:55:26Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "Arrendamento T2 tudo sozinho bem localizado carro para na porta da casa 3 minuto ate a estrada · 2-quartos /1 suite · 1-sala · 1-cuzinha na marquise · 1-w.c de apoio · Condicoes da casa tecto normal ladrilhda tem agua e…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-31 11:54:00",
+      "localizacao": "carro para na porta da casa 3 minuto ate a estra",
+      "preco": "de 100 mil kz",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Arrendamento T2 tudo sozinho bem localizado carro para na porta da casa 3 minuto ate a est…"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -2538,5 +2552,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 184
+  "total": 185
 }
