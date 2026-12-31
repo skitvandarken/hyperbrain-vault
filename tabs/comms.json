@@ -1,18 +1,43 @@
 {
   "schema": "hyperbrain.tab.comms.v1",
-  "generated_at": "2026-12-31T05:35:13.837Z",
+  "generated_at": "2026-12-31T07:45:13.514Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-31"
   },
-  "total": 25,
+  "total": 26,
   "counts": {
-    "followups": 22,
+    "followups": 23,
     "followups_profissional": 2,
-    "followups_pessoal": 20,
+    "followups_pessoal": 21,
     "memory": 3
   },
   "followups": [
+    {
+      "id": "followup:244-953-709-234",
+      "contact": "+244 953 709 234",
+      "aliases": [
+        "+244 953 709 234"
+      ],
+      "phone": "",
+      "scope": "pessoal",
+      "attempts": 1,
+      "channels": [
+        "Telefone"
+      ],
+      "last_date": "2026-12-31",
+      "last_time": "08:43",
+      "timestamp": "2026-12-31 08:43",
+      "note": "Chamada não atendida",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "time": "08:43",
+          "channel": "Telefone",
+          "summary": "Chamada não atendida"
+        }
+      ]
+    },
     {
       "id": "followup:spcb",
       "contact": "SPCB",
