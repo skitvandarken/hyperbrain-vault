@@ -1,13 +1,21 @@
 {
   "schema": "hyperbrain.tab.financial.v1",
-  "generated_at": "2026-12-31T12:00:15.136Z",
+  "generated_at": "2026-12-31T12:20:13.215Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-31"
   },
-  "total": 154,
+  "total": 155,
   "latest_day": "2026-12-31",
   "items": [
+    {
+      "date": "2026-12-31",
+      "at": "13:18",
+      "app": "Multicaixa",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "Pagamento de Serviço — Com valor de 2.000,00 (Kz) efetuado com sucesso"
+    },
     {
       "date": "2026-12-31",
       "at": "13:00",
