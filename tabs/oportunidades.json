@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 137,
+    "compra": 138,
     "venda": 45
   },
-  "generated_at": "2026-12-30T10:20:29Z",
+  "generated_at": "2026-12-31T08:25:23Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "924027757",
+      "descricao": "CPU Fornecedor: 📱 Samsung Galaxy A36 5G | [128GB] 6GB · Estado Semi-novo 💯% limpo · ✅ Câmara principal 50 MP com estabilização óptica (OIS) · ✅ Ultra grande-angular 12 MP · ✅ Macro 5 MP · ✅ Câmara frontal 12 MP · ✅ Vídeo…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-31 09:21:00",
+      "localizacao": "Gamek, do Morro Bento 📍",
+      "preco": "265 mil kz",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "CPU Fornecedor: 📱 Samsung Galaxy A36 5G | [128GB] 6GB"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -2510,5 +2524,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 182
+  "total": 183
 }
