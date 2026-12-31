@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.tab.comms.v1",
-  "generated_at": "2026-12-31T20:05:25.656Z",
+  "generated_at": "2026-12-31T20:10:11.712Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-31"
@@ -21,15 +21,21 @@
       ],
       "phone": "",
       "scope": "pessoal",
-      "attempts": 1,
+      "attempts": 2,
       "channels": [
         "Telefone"
       ],
       "last_date": "2026-12-31",
-      "last_time": "21:04",
-      "timestamp": "2026-12-31 21:04",
+      "last_time": "21:06",
+      "timestamp": "2026-12-31 21:06",
       "note": "Chamada não atendida",
       "history": [
+        {
+          "date": "2026-12-31",
+          "time": "21:06",
+          "channel": "Telefone",
+          "summary": "Chamada não atendida"
+        },
         {
           "date": "2026-12-31",
           "time": "21:04",
