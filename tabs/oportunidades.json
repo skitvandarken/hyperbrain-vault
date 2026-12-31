@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 140,
+    "compra": 141,
     "venda": 45
   },
-  "generated_at": "2026-12-31T10:55:26Z",
+  "generated_at": "2026-12-31T11:05:46Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "ARRENDAMENTO DE DOIS APARTAMENTOS TIPOLOGIA T2 · CASA LIMPA NUNCA FOI HABITADA · 2- QUARTOS (UM DELES SUITE) · 1-SALA VASTA · 1- COZINHA MONTADA · 1- WC DE APOIO · DENTO DEUM RESIDENCIAL LIMPO · ÁGUA E LUZ DA RED PÚBLICA…",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-31 12:02:00",
+      "localizacao": "MORRO BENTO GAMEK A DIREITA PERTO A ESCOLA DOM ALEXAN",
+      "preco": "300 MIL",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "ARRENDAMENTO DE DOIS APARTAMENTOS TIPOLOGIA T2"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -2552,5 +2566,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 185
+  "total": 186
 }
