@@ -1,13 +1,21 @@
 {
   "schema": "hyperbrain.tab.financial.v1",
-  "generated_at": "2026-12-31T07:05:13.683Z",
+  "generated_at": "2026-12-31T07:10:14.079Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-31"
   },
-  "total": 149,
+  "total": 150,
   "latest_day": "2026-12-31",
   "items": [
+    {
+      "date": "2026-12-31",
+      "at": "08:07",
+      "app": "Mensagens",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "africell — Subscreveste ao 1300MB+110Min+110SMS será renovado automaticamente em 2027-01-03 às 08:02. 700kz será deduzido do teu saldo. Marca *123*2*2# para desativar a renovação automática. _(atualização)_"
+    },
     {
       "date": "2026-12-31",
       "at": "08:03",
