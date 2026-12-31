@@ -1,15 +1,15 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-31T05:35:13.558Z",
+  "generated_at": "2026-12-31T06:10:15.099Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-31"
   },
-  "total": 121,
+  "total": 122,
   "counts": {
     "webinar": 5,
     "evento": 14,
-    "seguranca": 18,
+    "seguranca": 19,
     "noticia": 52,
     "produto": 9,
     "outro": 23
@@ -280,6 +280,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "WiFi NOW — April 19-21 2027: WWC is back - with more wireless insights & more reasons to join! ⏎ Now covering Wi-Fi, UWB, Bluetooth, & emerging wireless tech - don't miss it. ⏎ Wi-Fi NOW Announcement ⏎ View this email in your browser ⏎ WWC is back - with more wireless insights & more reasons to join! ⏎ The next era of wireless innovation is taking shape: AI is transforming how networks are designed, managed, and experienced. Wi-Fi 8 is bringing a new focus on reliability and performance, while UWB, Wi-Fi HaLow, and Bluetooth are creating new opportunities across personal devices as well as industry. ⏎ N…"
+    },
+    {
+      "subcategory": "seguranca",
+      "type": "Segurança",
+      "topic": "[skitvandarken] A security advisory on domutils affects at least one of your repositories",
+      "body": "domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets() High severity domutils CVE-2026-145165 View all alerts Affected Repositories sk…",
+      "date": "2026-12-31",
+      "at": "07:09",
+      "platform": "Email",
+      "source": "GitHub",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "GitHub — [skitvandarken] A security advisory on domutils affects at least one of your repositories ⏎ domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets() ⏎ High severity ⏎ domutils ⏎ CVE-2026-145165 ⏎ View all alerts ⏎ Affected Repositories ⏎ skitvandarken/acablesa ⏎ package-lock.json"
     },
     {
       "subcategory": "seguranca",
