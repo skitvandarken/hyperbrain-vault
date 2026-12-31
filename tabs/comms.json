@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.tab.comms.v1",
-  "generated_at": "2026-12-31T15:20:14.456Z",
+  "generated_at": "2026-12-31T19:25:14.735Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-31"
@@ -13,6 +13,43 @@
     "memory": 3
   },
   "followups": [
+    {
+      "id": "followup:filipa-irma",
+      "contact": "Filipa Irmã",
+      "aliases": [
+        "Filipa Irmã"
+      ],
+      "phone": "",
+      "scope": "pessoal",
+      "attempts": 3,
+      "channels": [
+        "Telefone"
+      ],
+      "last_date": "2026-12-31",
+      "last_time": "20:24",
+      "timestamp": "2026-12-31 20:24",
+      "note": "Chamada não atendida",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "time": "20:24",
+          "channel": "Telefone",
+          "summary": "Chamada não atendida"
+        },
+        {
+          "date": "2026-12-10",
+          "time": "10:42",
+          "channel": "Telefone",
+          "summary": "Chamada não atendida"
+        },
+        {
+          "date": "2026-12-10",
+          "time": "10:38",
+          "channel": "Telefone",
+          "summary": "Chamada não atendida"
+        }
+      ]
+    },
     {
       "id": "followup:estrela-joaquim",
       "contact": "Estrela Joaquim",
@@ -377,37 +414,6 @@
         {
           "date": "2026-12-13",
           "time": "16:09",
-          "channel": "Telefone",
-          "summary": "Chamada não atendida"
-        }
-      ]
-    },
-    {
-      "id": "followup:filipa-irma",
-      "contact": "Filipa Irmã",
-      "aliases": [
-        "Filipa Irmã"
-      ],
-      "phone": "",
-      "scope": "pessoal",
-      "attempts": 2,
-      "channels": [
-        "Telefone"
-      ],
-      "last_date": "2026-12-10",
-      "last_time": "10:42",
-      "timestamp": "2026-12-10 10:42",
-      "note": "Chamada não atendida",
-      "history": [
-        {
-          "date": "2026-12-10",
-          "time": "10:42",
-          "channel": "Telefone",
-          "summary": "Chamada não atendida"
-        },
-        {
-          "date": "2026-12-10",
-          "time": "10:38",
           "channel": "Telefone",
           "summary": "Chamada não atendida"
         }
