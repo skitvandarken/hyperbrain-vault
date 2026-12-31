@@ -1,18 +1,43 @@
 {
   "schema": "hyperbrain.tab.comms.v1",
-  "generated_at": "2026-12-31T07:45:13.514Z",
+  "generated_at": "2026-12-31T09:30:13.909Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-31"
   },
-  "total": 26,
+  "total": 27,
   "counts": {
-    "followups": 23,
+    "followups": 24,
     "followups_profissional": 2,
-    "followups_pessoal": 21,
+    "followups_pessoal": 22,
     "memory": 3
   },
   "followups": [
+    {
+      "id": "followup:esta-a-tentar-sincronizar-com-outro-dispositivo",
+      "contact": "Está a tentar sincronizar com outro dispositivo?",
+      "aliases": [
+        "Está a tentar sincronizar com outro dispositivo?"
+      ],
+      "phone": "",
+      "scope": "pessoal",
+      "attempts": 1,
+      "channels": [
+        "SMS"
+      ],
+      "last_date": "2026-12-31",
+      "last_time": "10:29",
+      "timestamp": "2026-12-31 10:29",
+      "note": "SMS: «Está a tentar sincronizar com outro dispositivo?»",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "time": "10:29",
+          "channel": "SMS",
+          "summary": "SMS: «Está a tentar sincronizar com outro dispositivo?»"
+        }
+      ]
+    },
     {
       "id": "followup:244-953-709-234",
       "contact": "+244 953 709 234",
