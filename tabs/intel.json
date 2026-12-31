@@ -1,9 +1,9 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-30T09:05:13.198Z",
+  "generated_at": "2026-12-31T05:35:13.558Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-30"
+    "to": "2026-12-31"
   },
   "total": 121,
   "counts": {
