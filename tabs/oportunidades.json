@@ -1,10 +1,24 @@
 {
   "counts": {
-    "compra": 138,
+    "compra": 139,
     "venda": 45
   },
-  "generated_at": "2026-12-31T08:25:23Z",
+  "generated_at": "2026-12-31T08:35:56Z",
   "oportunidades": [
+    {
+      "categoria": "compra",
+      "contato": "",
+      "descricao": "Arrenda-se um Quarto · lado oposto da igreja universal · Preço: 35 mil kz pagamento anual · Comissão da parte do cliente · Taxa: 4000mil kz · Corre 🏃🏻🏃🏻🏃🏻",
+      "fonte": "WhatsApp Business",
+      "horario": "2026-12-31 09:31:00",
+      "localizacao": "",
+      "preco": "4000mil kz",
+      "tags": [
+        "whatsapp",
+        "processado"
+      ],
+      "titulo": "Arrenda-se um Quarto"
+    },
     {
       "categoria": "compra",
       "contato": "924027757",
@@ -2524,5 +2538,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 183
+  "total": 184
 }
