@@ -1,18 +1,18 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2026-12-31T06:10:15.099Z",
+  "generated_at": "2026-12-31T10:30:13.452Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-31"
   },
-  "total": 122,
+  "total": 123,
   "counts": {
     "webinar": 5,
     "evento": 14,
     "seguranca": 19,
     "noticia": 52,
     "produto": 9,
-    "outro": 23
+    "outro": 24
   },
   "items": [
     {
@@ -1400,6 +1400,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Better Stack — Herdr Desktop Keeps Your Agents Running When Your Laptop Sleeps"
+    },
+    {
+      "subcategory": "outro",
+      "type": "Outro",
+      "topic": "Misconfigured Alerts - Fluxodigital20 space",
+      "body": "Misconfigured Alerts Hi there! The following misconfigured alerts were detected on space Fluxodigital20 space. Firing Too Often 1 alerts — 32 transitions Alerts firing ≥ 30 times w…",
+      "date": "2026-12-31",
+      "at": "11:28",
+      "platform": "Email",
+      "source": "Netdata Cloud",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Netdata Cloud — Misconfigured Alerts - Fluxodigital20 space ⏎ Misconfigured Alerts ⏎ Hi there! ⏎ The following misconfigured alerts were detected on space Fluxodigital20 space. ⏎ Firing Too Often ⏎ 1 alerts — 32 transitions ⏎ Alerts firing ≥ 30 times within 3d ⏎ Alert Name ⏎ Chart ⏎ Context ⏎ Node ⏎ Transitions ⏎ Alert Name:plugin_data_collection_status ⏎ Chart:netdata.go_d_zfspool_data_collection_status ⏎ Context:netdata.plugin_data_collection_status ⏎ Node:mkt-master ⏎ Transitions:32 ⏎ Go to Alerts ⏎ Monitor your entire infrastructure stack in real-time. ⏎ {C} Netdata Inc, 8 The Green, #7720 19901, Dover D…"
     },
     {
       "subcategory": "outro",
