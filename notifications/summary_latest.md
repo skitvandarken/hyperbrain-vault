@@ -1,4 +1,4 @@
-## [2026-12-31 16:00] Resumo do Ciclo
+## [2026-12-31 20:23] Resumo do Ciclo
 
 ### Crítico / Ação Necessária
 - 07:49 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO (3 mensagens) — ~ Ofarts Abcb: 🎥 Saudações estimado egrégios. Os nossos serviços estão em pé. Caso pretendas homenagear um parceiro seu ou a ti mesmo, não exite. Criamos Bustos em 3… _(atualização)_
@@ -60,19 +60,19 @@
 - 16:30 [Calendário] Prazo Final: Candidaturas Pitchers – BlueInvest Africa 2027 — 16:00 – 17:00 ⏎ Online (VC4A / BlueInvest Africa)
 
 ### Ruído / Informativo (Agrupado)
-- WhatsApp Business: 70 notificação(ões) — ex.: vextn (91 mensagens) — José júlio kayesse: Uiiii
-- Instagram: 21 notificação(ões) — ex.: Bomshot’s Soldiers Of Armageddon — kung_fu_shanda79 e outras pessoas: 10+ mensagens novas
+- WhatsApp Business: 71 notificação(ões) — ex.: vextn (91 mensagens) — José júlio kayesse: Uiiii
+- Instagram: 23 notificação(ões) — ex.: Bomshot’s Soldiers Of Armageddon — kung_fu_shanda79 e outras pessoas: 10+ mensagens novas
+- YouTube: 15 notificação(ões) — ex.: 🔴 Killah Priest — Queen Bee Talks Wu-Tang Legacy Astro Destiny 2026 Year in Review & 2027 AstroNumerology Fo…
 - SimpleX: 14 notificação(ões) — ex.: hackliberty.org — The best way to deal with authoritarian countries is to transfer your assets using Bitcoin…
-- YouTube: 14 notificação(ões) — ex.: 🔴 Killah Priest — Queen Bee Talks Wu-Tang Legacy Astro Destiny 2026 Year in Review & 2027 AstroNumerology Fo…
 - CapCut: 9 notificação(ões) — ex.: Oi, aqui é o CapCut📸 — Quer criar um vídeo?🕹️
 - Mensagens: 7 notificação(ões) — ex.: Africell — Esgotaste 80% do teu pacote (Tudo_CB_Todos_3_dias_700Kz_RV). Aproveita 5GB por apenas 1.000 Kz, ex…
-- Fotos: 5 notificação(ões) — ex.: Em flagrante: — 📷
+- Fotos: 6 notificação(ões) — ex.: Em flagrante: — 📷
 - Relógio: 4 notificação(ões) — ex.: Desligar o seu alarme previsto?
 - Meta AI: 2 notificação(ões) — ex.: For you — Your Meta AI 2026 recap is one tap away
+- Telefone: 2 notificação(ões) — ex.: Chamada não atendida — +244 953 709 234
 - Agenda: 2 notificação(ões) — ex.: Lembrete: Abertura de Bilhetes – Expo Cultura Angola 2027 — 10:00 ⏎ Luanda, Angola
 - Captura Samsung: 1 notificação(ões) — ex.: Captura de ecrã guardada — Toque aqui para ver a sua captura de ecrã.
 - Tempo: 1 notificação(ões) — ex.: Maianga | Índice de UV — UV será extremo. Limite a exposição solar sempre
-- Telefone: 1 notificação(ões) — ex.: Chamada não atendida — +244 953 709 234
 - Calendário: 1 notificação(ões) — ex.: Lembrete: Abertura de Bilhetes – Expo Cultura Angola 2027 — 10:00 – 10:15 ⏎ Luanda, Angola
 - Buitanda: 1 notificação(ões) — ex.: 🎆 Último dia de descontos! — Hoje termina. Aproveite os preços de 2026 na app Buitanda!
 - ChatGPT: 1 notificação(ões) — ex.: O seu 2026, um autocolante de cada vez — Abra o seu conjunto personalizado de autocolantes, inspirado nas gra…
