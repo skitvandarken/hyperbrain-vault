@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.tab.comms.v1",
-  "generated_at": "2026-12-31T09:35:18.691Z",
+  "generated_at": "2026-12-31T15:20:14.456Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-31"
@@ -13,6 +13,43 @@
     "memory": 3
   },
   "followups": [
+    {
+      "id": "followup:estrela-joaquim",
+      "contact": "Estrela Joaquim",
+      "aliases": [
+        "Estrela Joaquim"
+      ],
+      "phone": "",
+      "scope": "pessoal",
+      "attempts": 3,
+      "channels": [
+        "Telefone"
+      ],
+      "last_date": "2026-12-31",
+      "last_time": "16:20",
+      "timestamp": "2026-12-31 16:20",
+      "note": "Chamada não atendida",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "time": "16:20",
+          "channel": "Telefone",
+          "summary": "Chamada não atendida"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "17:18",
+          "channel": "Telefone",
+          "summary": "Chamada não atendida"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "17:14",
+          "channel": "Telefone",
+          "summary": "Chamada não atendida"
+        }
+      ]
+    },
     {
       "id": "followup:nossa",
       "contact": "NOSSA",
@@ -235,37 +272,6 @@
           "time": "14:25",
           "channel": "SMS",
           "summary": "SMS: «Certo mano, sabado nas primeiras horas dou um sinal»"
-        }
-      ]
-    },
-    {
-      "id": "followup:estrela-joaquim",
-      "contact": "Estrela Joaquim",
-      "aliases": [
-        "Estrela Joaquim"
-      ],
-      "phone": "",
-      "scope": "pessoal",
-      "attempts": 2,
-      "channels": [
-        "Telefone"
-      ],
-      "last_date": "2026-12-22",
-      "last_time": "17:18",
-      "timestamp": "2026-12-22 17:18",
-      "note": "Chamada não atendida",
-      "history": [
-        {
-          "date": "2026-12-22",
-          "time": "17:18",
-          "channel": "Telefone",
-          "summary": "Chamada não atendida"
-        },
-        {
-          "date": "2026-12-22",
-          "time": "17:14",
-          "channel": "Telefone",
-          "summary": "Chamada não atendida"
         }
       ]
     },
