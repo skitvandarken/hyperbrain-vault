@@ -1,4 +1,4 @@
-## [2026-12-31 20:23] Resumo do Ciclo
+## [2026-12-31 22:00] Resumo do Ciclo
 
 ### Crítico / Ação Necessária
 - 07:49 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO (3 mensagens) — ~ Ofarts Abcb: 🎥 Saudações estimado egrégios. Os nossos serviços estão em pé. Caso pretendas homenagear um parceiro seu ou a ti mesmo, não exite. Criamos Bustos em 3… _(atualização)_
@@ -11,6 +11,8 @@
 - 15:30 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO (2 mensagens) — ~ Ofarts Abcb: 🎥 Saudações estimado egrégios. Os nossos serviços estão em pé. Caso pretendas homenagear um parceiro seu ou a ti mesmo, não exite. Criamos Bustos em 3… _(atualização)_
 - 16:06 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO (2 mensagens) — ~ Ofarts Abcb: 🎥 Saudações estimado egrégios. Os nossos serviços estão em pé. Caso pretendas homenagear um parceiro seu ou a ti mesmo, não exite. Criamos Bustos em 3… _(atualização)_
 - 16:12 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO (2 mensagens) — ~ Ofarts Abcb: 🎥 Saudações estimado egrégios. Os nossos serviços estão em pé. Caso pretendas homenagear um parceiro seu ou a ti mesmo, não exite. Criamos Bustos em 3… _(atualização)_
+- 21:24 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO (2 mensagens) — J-MC aka Congo Records Congo Records: 🔗 O DEEZY É DAS PESSOAS QUE MAIS NOS FACILITOU (youtu.be) _(atualização)_
+- 22:02 [WhatsApp Business] OS AMIGOS DO PROPRIO AMOROSO CRITICO (2 mensagens) — J-MC aka Congo Records Congo Records: 🔗 O DEEZY É DAS PESSOAS QUE MAIS NOS FACILITOU (youtu.be) _(atualização)_
 
 ### Movimentos Financeiros & Pagamentos
 - 09:03 [Multicaixa] Pagamento de Serviço — Com valor de 700,00 (Kz) efetuado com sucesso
@@ -58,21 +60,37 @@
 - 15:34 [Outlook] Talentos Humanos — Recibo de Vencimento Dezembro 2026 ⏎ Caro Colaborador(a), Verifica em anexo a informação do teu recibo e caso tenhas dúvidas, entra por favor no workflow: https://intranet.angolacables.co.ao/sites/WF/…
 - 16:30 [Agenda] Prazo Final: Candidaturas Pitchers – BlueInvest Africa 2027 — 16:00
 - 16:30 [Calendário] Prazo Final: Candidaturas Pitchers – BlueInvest Africa 2027 — 16:00 – 17:00 ⏎ Online (VC4A / BlueInvest Africa)
+- 21:24 [Gmail] DOC — Alteração de palavras-passe nas contas sob a sua gestão ⏎ Cordiais Saudações, Caro Parceiro, ⏎ Esperamos que se encontre bem. ⏎ Por razões de segurança, pedimos que informe os seus clientes e garanta a alteração d… _(atualização)_
+- 21:24 [Gmail] Netdata Cloud — Misconfigured Alerts - Fluxodigital20 space ⏎ Misconfigured Alerts ⏎ Hi there! ⏎ The following misconfigured alerts were detected on space Fluxodigital20 space. ⏎ Firing Too Often ⏎ 1 alerts — 32 transit… _(atualização)_
+- 21:24 [Gmail] WiFi NOW — New reports: Wi-Fi HaLow, Bluetooth and service provider Wi-Fi ⏎ View this email in your browser ⏎ Download our latest expert reports ⏎ Technology guides from WiFi NOW and in-depth reports from our partners ⏎…
+- 21:24 [Thunderbird] WiFi NOW — New reports: Wi-Fi HaLow, Bluetooth and service provider Wi-Fi ⏎ View this email in your browser WiFi NOW Resource Centre: Expert Reports. Technology guides and research from WiFi NOW and our partners ** Down… _(atualização)_
+- 21:24 [Thunderbird] Mendix — Welcome to Mendix - Let’s Get Started ⏎ Hi Lukeba, Welcome to Mendix – we’re excited to have you on board! Mendix is the most powerful platform for automating your enterprise. Build intelligent agents, orchestr… _(atualização)_
+- 21:56 [Gmail] Filipe chipala Mestre — Suporte AngolanVPN
+- 21:56 [Gmail] geral@quanto.ao, SPACEALL, geral@quanto.ao — RE: BUSINESS CASE - VEXTN para APLICAÇÃO DE BUSINESS INTELLIGENCE ⏎ Boa tarde Lukeba, ⏎ Obrigado pela análise. Concordamos com as lacunas e com a ordem proposta, e já tratámo…
+- 21:56 [Gmail] WiFi NOW — New reports: Wi-Fi HaLow, Bluetooth and service provider Wi-Fi ⏎ View this email in your browser ⏎ Download our latest expert reports ⏎ Technology guides from WiFi NOW and in-depth reports from our partners ⏎… _(atualização)_
+- 21:56 [Thunderbird] Mendix — Welcome to Mendix - Let’s Get Started ⏎ Hi Lukeba, Welcome to Mendix – we’re excited to have you on board! Mendix is the most powerful platform for automating your enterprise. Build intelligent agents, orchestr… _(atualização)_
+- 21:56 [Thunderbird] WiFi NOW — New reports: Wi-Fi HaLow, Bluetooth and service provider Wi-Fi ⏎ View this email in your browser WiFi NOW Resource Centre: Expert Reports. Technology guides and research from WiFi NOW and our partners ** Down… _(atualização)_
+- 21:56 [Thunderbird] Filipe chipala Mestre — Suporte AngolanVPN _(atualização)_
 
 ### Ruído / Informativo (Agrupado)
-- WhatsApp Business: 71 notificação(ões) — ex.: vextn (91 mensagens) — José júlio kayesse: Uiiii
-- Instagram: 23 notificação(ões) — ex.: Bomshot’s Soldiers Of Armageddon — kung_fu_shanda79 e outras pessoas: 10+ mensagens novas
+- WhatsApp Business: 85 notificação(ões) — ex.: vextn (91 mensagens) — José júlio kayesse: Uiiii
+- Instagram: 27 notificação(ões) — ex.: Bomshot’s Soldiers Of Armageddon — kung_fu_shanda79 e outras pessoas: 10+ mensagens novas
+- SimpleX: 16 notificação(ões) — ex.: hackliberty.org — The best way to deal with authoritarian countries is to transfer your assets using Bitcoin…
 - YouTube: 15 notificação(ões) — ex.: 🔴 Killah Priest — Queen Bee Talks Wu-Tang Legacy Astro Destiny 2026 Year in Review & 2027 AstroNumerology Fo…
-- SimpleX: 14 notificação(ões) — ex.: hackliberty.org — The best way to deal with authoritarian countries is to transfer your assets using Bitcoin…
+- Mensagens: 9 notificação(ões) — ex.: Africell — Esgotaste 80% do teu pacote (Tudo_CB_Todos_3_dias_700Kz_RV). Aproveita 5GB por apenas 1.000 Kz, ex…
 - CapCut: 9 notificação(ões) — ex.: Oi, aqui é o CapCut📸 — Quer criar um vídeo?🕹️
-- Mensagens: 7 notificação(ões) — ex.: Africell — Esgotaste 80% do teu pacote (Tudo_CB_Todos_3_dias_700Kz_RV). Aproveita 5GB por apenas 1.000 Kz, ex…
 - Fotos: 6 notificação(ões) — ex.: Em flagrante: — 📷
+- Telefone: 5 notificação(ões) — ex.: Chamada não atendida — +244 953 709 234
 - Relógio: 4 notificação(ões) — ex.: Desligar o seu alarme previsto?
 - Meta AI: 2 notificação(ões) — ex.: For you — Your Meta AI 2026 recap is one tap away
-- Telefone: 2 notificação(ões) — ex.: Chamada não atendida — +244 953 709 234
 - Agenda: 2 notificação(ões) — ex.: Lembrete: Abertura de Bilhetes – Expo Cultura Angola 2027 — 10:00 ⏎ Luanda, Angola
+- Calendário: 2 notificação(ões) — ex.: Lembrete: Abertura de Bilhetes – Expo Cultura Angola 2027 — 10:00 – 10:15 ⏎ Luanda, Angola
+- Gmail: 2 notificação(ões) — ex.: WiFi NOW — Wi-Fi News: Our ten wireless predictions for 2027 - and the week's news in detail. ⏎ Happy New Yea…
+- Thunderbird: 2 notificação(ões) — ex.: WiFi NOW — Wi-Fi News: Our ten wireless predictions for 2027 - and the week's news in detail. ⏎ WiFi NOW Week…
 - Captura Samsung: 1 notificação(ões) — ex.: Captura de ecrã guardada — Toque aqui para ver a sua captura de ecrã.
 - Tempo: 1 notificação(ões) — ex.: Maianga | Índice de UV — UV será extremo. Limite a exposição solar sempre
-- Calendário: 1 notificação(ões) — ex.: Lembrete: Abertura de Bilhetes – Expo Cultura Angola 2027 — 10:00 – 10:15 ⏎ Luanda, Angola
 - Buitanda: 1 notificação(ões) — ex.: 🎆 Último dia de descontos! — Hoje termina. Aproveite os preços de 2026 na app Buitanda!
 - ChatGPT: 1 notificação(ões) — ex.: O seu 2026, um autocolante de cada vez — Abra o seu conjunto personalizado de autocolantes, inspirado nas gra…
+- Spotify: 1 notificação(ões) — ex.: Transferido
+- Pinterest: 1 notificação(ões) — ex.: Tão bonito
+- Messenger: 1 notificação(ões) — ex.: Nuno Rocha — Feliz Ano Novo Skit
