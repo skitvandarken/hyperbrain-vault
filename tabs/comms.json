@@ -1,18 +1,43 @@
 {
   "schema": "hyperbrain.tab.comms.v1",
-  "generated_at": "2026-12-31T09:30:13.909Z",
+  "generated_at": "2026-12-31T09:35:18.691Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-31"
   },
-  "total": 27,
+  "total": 28,
   "counts": {
-    "followups": 24,
+    "followups": 25,
     "followups_profissional": 2,
-    "followups_pessoal": 22,
+    "followups_pessoal": 23,
     "memory": 3
   },
   "followups": [
+    {
+      "id": "followup:nossa",
+      "contact": "NOSSA",
+      "aliases": [
+        "NOSSA"
+      ],
+      "phone": "",
+      "scope": "pessoal",
+      "attempts": 1,
+      "channels": [
+        "SMS"
+      ],
+      "last_date": "2026-12-31",
+      "last_time": "10:31",
+      "timestamp": "2026-12-31 10:31",
+      "note": "SMS: «Agradecemos por confiar a proteção da sua saúde nas nossas mãos por mais um ano. Conte con…»",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "time": "10:31",
+          "channel": "SMS",
+          "summary": "SMS: «Agradecemos por confiar a proteção da sua saúde nas nossas mãos por mais um ano. Conte con…»"
+        }
+      ]
+    },
     {
       "id": "followup:esta-a-tentar-sincronizar-com-outro-dispositivo",
       "contact": "Está a tentar sincronizar com outro dispositivo?",
