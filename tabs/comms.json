@@ -1,18 +1,43 @@
 {
   "schema": "hyperbrain.tab.comms.v1",
-  "generated_at": "2026-12-31T20:00:09.317Z",
+  "generated_at": "2026-12-31T20:05:25.656Z",
   "window": {
     "from": "2026-11-16",
     "to": "2026-12-31"
   },
-  "total": 30,
+  "total": 31,
   "counts": {
-    "followups": 27,
+    "followups": 28,
     "followups_profissional": 2,
-    "followups_pessoal": 25,
+    "followups_pessoal": 26,
     "memory": 3
   },
   "followups": [
+    {
+      "id": "followup:variavel",
+      "contact": "Variável Africell",
+      "aliases": [
+        "Variável Africell"
+      ],
+      "phone": "",
+      "scope": "pessoal",
+      "attempts": 1,
+      "channels": [
+        "Telefone"
+      ],
+      "last_date": "2026-12-31",
+      "last_time": "21:04",
+      "timestamp": "2026-12-31 21:04",
+      "note": "Chamada não atendida",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "time": "21:04",
+          "channel": "Telefone",
+          "summary": "Chamada não atendida"
+        }
+      ]
+    },
     {
       "id": "followup:agt",
       "contact": "AGT",
