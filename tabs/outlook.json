@@ -1,15 +1,15 @@
 {
   "schema": "hyperbrain.tab.outlook.v1",
-  "generated_at": "2027-01-01T01:05:08.645Z",
+  "generated_at": "2027-01-01T09:53:46.331Z",
   "window": {
     "from": "2026-11-16",
     "to": "2027-01-01"
   },
-  "total": 62,
+  "total": 63,
   "counts": {
     "acao": 3,
     "agenda": 13,
-    "negocio": 26,
+    "negocio": 27,
     "oficial": 2,
     "operacional": 18
   },
@@ -237,6 +237,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Weekly Meeting | MKT & TelCables Nigeria — 10:00 - 11:00 ⏎ Reunião do Microsoft Teams"
+    },
+    {
+      "subcategory": "negocio",
+      "type": "Negócio",
+      "topic": "[Solicitação de Proposta] Elias Cassoma - NIF: 005882619HO040",
+      "body": "SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL Nome do Responsável: eliascassoma@7.hotmail Empresa: Elias Cassoma NIF da Empresa: 005882619HO040 E-mail Corporativo: eli…",
+      "date": "2027-01-01",
+      "at": "10:50",
+      "platform": "Email",
+      "source": "Elias Cassoma Elias",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Elias Cassoma Elias — [Solicitação de Proposta] Elias Cassoma - NIF: 005882619HO040 ⏎ SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL ⏎ Nome do Responsável: eliascassoma@7.hotmail ⏎ Empresa: Elias Cassoma ⏎ NIF da Empresa: 005882619HO040 ⏎ E-mail Corporativo: eliascassoma@7.hotmail ⏎ Telefone / WhatsApp: 929348443 ⏎ Topologia de Ligação: Ponto A (Angola) ↔ Ponto B (em Angola) ⏎ Segmento de Indústria: Provedor de Serviços ⏎ Enviado via AngolanVPN Enterprise App"
     },
     {
       "subcategory": "negocio",
