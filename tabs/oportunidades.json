@@ -1,10 +1,23 @@
 {
   "counts": {
     "compra": 141,
-    "venda": 45
+    "venda": 46
   },
-  "generated_at": "2026-12-31T11:05:46Z",
+  "generated_at": "2027-01-01T09:53:44Z",
   "oportunidades": [
+    {
+      "categoria": "venda",
+      "contato": "929348443",
+      "descricao": "[Solicitação de Proposta] Elias Cassoma - NIF: 005882619HO040 · SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL · Nome do Responsável: eliascassoma@7.hotmail · Empresa: Elias Cassoma · NIF da Empresa: 00588261…",
+      "fonte": "Gmail",
+      "horario": "2027-01-01 10:50:00",
+      "localizacao": "",
+      "preco": "",
+      "tags": [
+        "processado"
+      ],
+      "titulo": "Solicitação de Proposta] Elias Cassoma - NIF: 005882619HO040"
+    },
     {
       "categoria": "compra",
       "contato": "",
@@ -2566,5 +2579,5 @@
     }
   ],
   "schema": "hyperbrain.tab.oportunidades.v1",
-  "total": 186
+  "total": 187
 }
