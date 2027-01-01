@@ -1,9 +1,9 @@
 {
   "schema": "hyperbrain.tab.formacao.v1",
-  "generated_at": "2026-12-31T14:15:13.734Z",
+  "generated_at": "2027-01-01T01:05:08.566Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2026-12-31"
+    "to": "2027-01-01"
   },
   "total": 22,
   "counts": {
@@ -13,6 +13,20 @@
     "evento": 1
   },
   "items": [
+    {
+      "subcategory": "curso",
+      "type": "Curso",
+      "topic": "MBA em Engenharia de Software com IA",
+      "body": "MBA em Engenharia de Software com IA — formação para AI Engineers.",
+      "date": "2027-01-01",
+      "at": "02:04",
+      "platform": "WhatsApp Business",
+      "source": "Full Cycle - Angolan Community",
+      "app": "WhatsApp Business",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Full Cycle - Angolan Community (5 mensagens) — Hilário Samuel HC: 2027 será o nosso ano, pois assim o faremos. ⏎ Feliz Ano Novo!🤍"
+    },
     {
       "subcategory": "curso",
       "type": "Curso",
@@ -110,20 +124,6 @@
       "tag": "GERAL",
       "title": "",
       "text": "JetBrains Academy — What Game Developers Study"
-    },
-    {
-      "subcategory": "curso",
-      "type": "Curso",
-      "topic": "MBA em Engenharia de Software com IA",
-      "body": "MBA em Engenharia de Software com IA — formação para AI Engineers.",
-      "date": "2026-11-16",
-      "at": "13:51",
-      "platform": "WhatsApp Business",
-      "source": "Imersão FullCycle",
-      "app": "WhatsApp Business",
-      "tag": "GERAL",
-      "title": "",
-      "text": "#17 Imersão FullCycle (191 mensagens) — 📣 Mencionou o seu nome: ~ Equipe Full Cycle: ✨ Fica o convite: conheça o MBA Eng. Software com IA e garanta o seu acesso vitalício. ⏎ Bora bater um papo com o nosso time. Vamos entender o seu momento e liberar a melhor oferta do ano, sem nenhuma taxa de matrícula. ⏎ 👉 https://fcycle.co/16-11-mba-ia-black-vitalicia"
     },
     {
       "subcategory": "bolsa",
