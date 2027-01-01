@@ -1,14 +1,14 @@
 {
   "schema": "hyperbrain.tab.acsa.v1",
-  "generated_at": "2027-01-01T01:05:08.652Z",
+  "generated_at": "2027-01-01T10:55:10.008Z",
   "window": {
     "from": "2026-11-16",
     "to": "2027-01-01"
   },
-  "total": 43,
+  "total": 44,
   "counts": {
     "high": 5,
-    "medium": 23,
+    "medium": 24,
     "low": 15,
     "deduplicated": 7
   },
@@ -135,6 +135,24 @@
       "messages": 3,
       "sender": "",
       "categoryLabel": "Ação"
+    },
+    {
+      "id": "outlook:2027-01-01:11:54:[Solicitação de Proposta] Elias Cassoma - NIF: 005882619HO040",
+      "source": "outlook",
+      "sources": [
+        "outlook"
+      ],
+      "title": "[Solicitação de Proposta] Elias Cassoma - NIF: 005882619HO040",
+      "summary": "SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL Nome do Responsável: eliascassoma@7.hotmail Empresa: Elias Cassoma NIF da Empresa: 005882619HO040 E-mail Corporativo: eli…",
+      "value": "medium",
+      "action": null,
+      "date": "2027-01-01",
+      "time": "11:54",
+      "timestamp": "2027-01-01 11:54",
+      "participants": [],
+      "messages": 0,
+      "sender": "Elias Cassoma Elias",
+      "categoryLabel": "Negócio"
     },
     {
       "id": "outlook:2026-12-30:18:05:ACTUALIZAÇÃO DO CERTIFICADO DE SEGURANÇA DO LOOKING GLASS",
