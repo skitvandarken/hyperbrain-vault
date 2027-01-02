@@ -1,9 +1,9 @@
 {
   "schema": "hyperbrain.tab.financial.v1",
-  "generated_at": "2027-01-01T01:05:08.040Z",
+  "generated_at": "2027-01-02T12:35:21.285Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2027-01-01"
+    "to": "2027-01-02"
   },
   "total": 158,
   "latest_day": "2027-01-01",

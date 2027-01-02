@@ -1,15 +1,15 @@
 {
   "schema": "hyperbrain.tab.outlook.v1",
-  "generated_at": "2027-01-01T10:55:09.976Z",
+  "generated_at": "2027-01-02T12:35:21.696Z",
   "window": {
     "from": "2026-11-16",
-    "to": "2027-01-01"
+    "to": "2027-01-02"
   },
-  "total": 63,
+  "total": 64,
   "counts": {
     "acao": 3,
     "agenda": 13,
-    "negocio": 27,
+    "negocio": 28,
     "oficial": 2,
     "operacional": 18
   },
@@ -237,6 +237,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Weekly Meeting | MKT & TelCables Nigeria — 10:00 - 11:00 ⏎ Reunião do Microsoft Teams"
+    },
+    {
+      "subcategory": "negocio",
+      "type": "Negócio",
+      "topic": "[Solicitação de Proposta] Cassoma - NIF: 005882619HO040",
+      "body": "SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL Nome do Responsável: Elias sakalui Cassoma Empresa: Cassoma NIF da Empresa: 005882619HO040 E-mail Corporativo: eliascasso…",
+      "date": "2027-01-02",
+      "at": "13:32",
+      "platform": "Email",
+      "source": "Elias Cassoma Elias",
+      "app": "Thunderbird",
+      "tag": "GERAL",
+      "title": "",
+      "text": "Elias Cassoma Elias — [Solicitação de Proposta] Cassoma - NIF: 005882619HO040 ⏎ SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL Nome do Responsável: Elias sakalui Cassoma Empresa: Cassoma NIF da Empresa: 005882619HO040 E-mail Corporativo: eliascassoma@7.hotmail Telefone / WhatsApp: 929348443 Topologia de Ligação: Ponto A (Angola) ↔ Ponto B (no Estrangeiro) Segmento de Indústria: Comércio & Retalho Enviado via AngolanVPN Enterprise App _(atualização)_"
     },
     {
       "subcategory": "negocio",
