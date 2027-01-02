@@ -1,13 +1,21 @@
 {
   "schema": "hyperbrain.tab.financial.v1",
-  "generated_at": "2027-01-02T12:35:21.285Z",
+  "generated_at": "2027-01-02T14:10:29.793Z",
   "window": {
     "from": "2026-11-16",
     "to": "2027-01-02"
   },
-  "total": 158,
-  "latest_day": "2027-01-01",
+  "total": 159,
+  "latest_day": "2027-01-02",
   "items": [
+    {
+      "date": "2027-01-02",
+      "at": "15:06",
+      "app": "Gmail",
+      "tag": "FINANCEIRO",
+      "title": "",
+      "text": "WiFi NOW — Your news, delivered to the most influential audience in Wi-Fi & wireless ⏎ Reach nearly 20,000 wireless experts for $795 per month ⏎ View this email in your browser ⏎ Your press releases, delivered to the wireless industry's decision-makers ⏎ Your Wi-Fi, Wi-Fi HaLow, and UWB news deserves to be read by the people who shape the wireless industry. With a WiFi NOW Syndicated subscription, we distribute your press releases to the formidable WiFi NOW audience, one of the most influential in tech: ⏎ Email: Your story featured in our Syndicated Global News mailing, sent to nearly 20,000 wireless ex… _(atualização)_"
+    },
     {
       "date": "2027-01-01",
       "at": "02:04",

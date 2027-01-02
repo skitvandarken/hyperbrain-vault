@@ -1,6 +1,6 @@
 {
   "schema": "hyperbrain.tab.outlook.v1",
-  "generated_at": "2027-01-02T12:45:24.151Z",
+  "generated_at": "2027-01-02T14:10:30.216Z",
   "window": {
     "from": "2026-11-16",
     "to": "2027-01-02"
@@ -244,7 +244,7 @@
       "topic": "[Solicitação de Proposta] Cassoma - NIF: 005882619HO040",
       "body": "SOLICITAÇÃO DE PROPOSTA DE INTERLIGAÇÃO PRIVADA - SPACEALL Nome do Responsável: Elias sakalui Cassoma Empresa: Cassoma NIF da Empresa: 005882619HO040 E-mail Corporativo: eliascasso…",
       "date": "2027-01-02",
-      "at": "13:40",
+      "at": "15:06",
       "platform": "Email",
       "source": "Elias Cassoma Elias",
       "app": "Thunderbird",
