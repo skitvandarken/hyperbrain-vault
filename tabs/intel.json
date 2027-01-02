@@ -1,16 +1,16 @@
 {
   "schema": "hyperbrain.tab.intel.v1",
-  "generated_at": "2027-01-02T12:45:23.927Z",
+  "generated_at": "2027-01-02T13:30:29.961Z",
   "window": {
     "from": "2026-11-16",
     "to": "2027-01-02"
   },
-  "total": 124,
+  "total": 125,
   "counts": {
     "webinar": 5,
     "evento": 14,
     "seguranca": 19,
-    "noticia": 53,
+    "noticia": 54,
     "produto": 9,
     "outro": 24
   },
@@ -546,6 +546,20 @@
       "tag": "GERAL",
       "title": "",
       "text": "Eugene Kaspersky publicou — * On the benefits of total distrust – or a farewell to corporate VPN * ⏎ Corporate VPN is a technology of great historical importance: it’s what first made remote work a normal part of working life. The peak came during covid: without VPNs, mass remote-working simply wouldn’t have taken off. ⏎ But mass adoption also exposed the model’s limitations. By its very nature, a VPN doesn’t give the user access to a specific service; instead, it hands them the keys to an entire network or subnet. From there, the all-too-familiar fun begins: vulnerable gateways, stolen credentials, sprawling exceptions…"
+    },
+    {
+      "subcategory": "noticia",
+      "type": "Notícia",
+      "topic": "Knowledge Brief: What's new in Bluetooth® technology | Auracast™, Channel Sounding & HDT | Free 40-page Bluetooth® guide",
+      "body": "Two Tech Watch interviews, our 40-page Bluetooth® Technology Guide, and an expert insight on where Bluetooth® technology goes next. JANUARY 2, 2027 Bluetooth® Knowledge Brief Two T…",
+      "date": "2027-01-02",
+      "at": "14:26",
+      "platform": "Email",
+      "source": "WiFi NOW",
+      "app": "Gmail",
+      "tag": "GERAL",
+      "title": "",
+      "text": "WiFi NOW — Knowledge Brief: What's new in Bluetooth® technology | Auracast™, Channel Sounding & HDT | Free 40-page Bluetooth® guide ⏎ Two Tech Watch interviews, our 40-page Bluetooth® Technology Guide, and an expert insight on where Bluetooth® technology goes next. ⏎ View this email in your browser ⏎ JANUARY 2, 2027 ⏎ Bluetooth® Knowledge Brief ⏎ Two Tech Watch interviews, our Bluetooth® Technology Guide, & an expert insight ⏎ [TECH WATCH] ⏎ What’s new in Bluetooth® technology: Auracast™, Channel Sounding, & HDT ⏎ Bluetooth SIG’s Damon Barnes breaks down three new Bluetooth features, and the use cases a…"
     },
     {
       "subcategory": "noticia",
